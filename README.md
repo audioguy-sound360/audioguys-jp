@@ -7,9 +7,10 @@ AUDIOGUYS.JP — AIミュージック × サウンド・エンジニアリング
 - 将来 `audioguys.jp` を取得したら、カスタムドメインをこのリポジトリ（GitHub Pages）または Cloudflare Pages に向けるだけで移行できます。
 
 ## 構成
-1. カバーストーリー: AI音楽のプラットフォーム別基準（TIDAL / Deezer / Spotify）
-2. Latest Articles: AIマスタリング・空間音響・AIレーベル・著書・プラグイン・QC
-3. 音響コラム連載: 著書『バランス・エンジニアの手帖』抜粋
-4. AUDIOGUY Ecosystem: Plugins / Studio / AI Label / Books
+1. Cover story: AI音楽のプラットフォーム別基準（TIDAL / Deezer / Spotify）
+2. AIミュージック・ニュース: プラットフォーム政策・検出技術・著作権と収益・週間ダイジェスト
+3. サウンド & エンジニアリング: AIマスタリング・Dolby Atmos QC・プラグイン・著書・レポート
+4. 音響コラム連載: 著書『バランス・エンジニアの手帖』抜粋
+5. AUDIOGUY Ecosystem: Plugins / Studio / AI Label / Books
 
 © 2026 AUDIOGUY Inc.
