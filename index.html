@@ -266,7 +266,9 @@
       border-bottom: 1px solid var(--line);
       padding: 10px 0; font-size: 12px; color: var(--muted);
       display: flex; gap: 18px; overflow-x: auto; align-items: center;
+      scrollbar-width: none; -webkit-overflow-scrolling: touch;
     }
+    .strip::-webkit-scrollbar { display: none; height: 0; }
     .pill {
       padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line);
       background: var(--surface); color: var(--ink); font-weight: 500; white-space: nowrap;
