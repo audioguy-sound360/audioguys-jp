@@ -1,26 +1,26 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" data-theme="sage">
 <head>
   <meta charset="utf-8" />
   <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>AUDIOGUYS.JP — AIミュージック × サウンド・エンジニアリング・マガジン</title>
-  <meta name="description" content="AI音楽と音響制作の実務マガジン。プラットフォーム政策の解説、AI音源のマスタリング、Dolby Atmos / 空間音響、自社プラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。" />
+  <title>AUDIOGUYS.JP — AIミュージック × サウンド・クリエイション・マガジン</title>
+  <meta name="description" content="AI音楽づくりと音響の実務マガジン。プラットフォーム政策の解説、AI音源のマスタリング、Dolby Atmos / 空間音響、自社プラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。" />
   <link rel="canonical" href="https://audioguys.jp/" />
   <link rel="alternate" hreflang="ja" href="https://audioguys.jp/" />
   <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/" />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
   <meta name="googlebot" content="index,follow" />
   <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
-  <meta name="theme-color" content="#F2EEE2" />
+  <meta name="theme-color" content="#F7F9F7" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AUDIOGUYS.JP" />
   <meta property="og:locale" content="ja_JP" />
   <meta property="og:url" content="https://audioguys.jp/" />
-  <meta property="og:title" content="AUDIOGUYS.JP — AIミュージック × サウンド・エンジニアリング・マガジン" />
-  <meta property="og:description" content="AI音楽と音響制作の実務マガジン。TIDAL・Deezer・SpotifyのAI音楽基準、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。" />
+  <meta property="og:title" content="AUDIOGUYS.JP — AIミュージック × サウンド・クリエイション・マガジン" />
+  <meta property="og:description" content="AI音楽づくりと音響の実務マガジン。TIDAL・Deezer・SpotifyのAI音楽基準、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AUDIOGUYS.JP — AIミュージック × サウンド・エンジニアリング・マガジン" />
+  <meta name="twitter:title" content="AUDIOGUYS.JP — AIミュージック × サウンド・クリエイション・マガジン" />
   <meta name="twitter:description" content="AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源マスタリング、Dolby Atmos、プラグイン、音響コラム。" />
   <script type="application/ld+json">
   {
@@ -58,17 +58,75 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #F2EEE2;
-      --surface: #FAF7EE;
-      --ink: #23211E;
-      --muted: #6E685F;
-      --line: #DCD5C5;
-      --c1: #9D4F39; /* Terracotta */
-      --c2: #2E4A62; /* Indigo */
-      --c3: #C8A049; /* Ochre */
-      --c4: #5A7564; /* Sage */
-      --c5: #6B5B75; /* Plum */
-      --c6: #3F7273; /* Sabiasagi */
+      /* ── Sage Green × Cream（既定テーマ） ───────────────────── */
+      --bg: #F7F9F7;
+      --bg-rgb: 247, 249, 247;
+      --surface: #FFFFFF;
+      --ink: #2F5D50;
+      --muted: #68746E;
+      --line: #DCE5DE;
+      --c1: #2F5D50; /* Deep Sage */
+      --c2: #4F7D6C; /* Sage */
+      --c3: #C3A46B; /* Champagne Gold */
+      --c4: #55705F; /* Moss */
+      --c5: #7E6C4F; /* Bronze */
+      --c6: #3F7273; /* Deep Teal */
+      --gold-ink: #E0D0A6;   /* 濃色地の上で読めるゴールド */
+      --hero-mut: #CFDDD6;
+      --hero-soft: #E3EDE7;
+      --hero-line: rgba(255,255,255,0.18);
+      --tint: #FBFCFA;
+      --tint-strong: #EEF3EF;
+      --btn-ink: #20302A;
+      --scrim: rgba(16,34,28,0.72);
+      --card-shadow: 0 1px 2px rgba(47,93,80,0.05), 0 10px 26px rgba(47,93,80,0.05);
+    }
+    /* 読者が任意で切り替えられる代替テーマ（既定はセージ） */
+    html[data-theme="navy"] {
+      --bg: #FAF8F5;
+      --bg-rgb: 250, 248, 245;
+      --surface: #FFFFFF;
+      --ink: #1B365D;
+      --muted: #6E6A62;
+      --line: #E3DBCC;
+      --c1: #1B365D;
+      --c2: #3E6E8E;
+      --c3: #B08A3E;
+      --c4: #55707E;
+      --c5: #8C6B4F;
+      --c6: #3F7273;
+      --gold-ink: #D9BE85;
+      --hero-mut: #CBD3DF;
+      --hero-soft: #DCE3EC;
+      --hero-line: rgba(255,255,255,0.18);
+      --tint: #FFFDF8;
+      --tint-strong: #F3EFE6;
+      --btn-ink: #17223A;
+      --scrim: rgba(12,20,33,0.72);
+      --card-shadow: 0 1px 2px rgba(27,54,93,0.05), 0 10px 26px rgba(27,54,93,0.05);
+    }
+    html[data-theme="terra"] {
+      --bg: #FCF9F5;
+      --bg-rgb: 252, 249, 245;
+      --surface: #FFFFFF;
+      --ink: #B84A39;
+      --muted: #7A6A62;
+      --line: #EDDCD1;
+      --c1: #B84A39;
+      --c2: #AD4A2A;
+      --c3: #C08A4A;
+      --c4: #A8452F;
+      --c5: #8A5A3C;
+      --c6: #3F7273;
+      --gold-ink: #F6E3C0;
+      --hero-mut: #F0D7CB;
+      --hero-soft: #F7E3D9;
+      --hero-line: rgba(255,255,255,0.20);
+      --tint: #FFFBF7;
+      --tint-strong: #F7EFE8;
+      --btn-ink: #33140E;
+      --scrim: rgba(46,20,14,0.72);
+      --card-shadow: 0 1px 2px rgba(184,74,57,0.05), 0 10px 26px rgba(184,74,57,0.05);
     }
     * { box-sizing: border-box; }
     body {
@@ -78,6 +136,7 @@
       font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.75;
       -webkit-font-smoothing: antialiased;
+      transition: background-color .25s ease, color .25s ease;
     }
     body.locked { overflow: hidden; }
     a { color: inherit; text-decoration: none; }
@@ -87,7 +146,7 @@
     /* Top Masthead */
     header {
       border-bottom: 1px solid var(--line);
-      background: rgba(242, 238, 226, 0.94);
+      background: rgba(var(--bg-rgb), 0.94);
       position: sticky; top: 0; z-index: 20;
       backdrop-filter: blur(8px);
     }
@@ -95,14 +154,31 @@
       display: flex; align-items: center; justify-content: space-between;
       height: 68px; gap: 20px;
     }
-    .brand { display: flex; align-items: baseline; gap: 10px; }
+    .brand { display: flex; align-items: baseline; gap: 10px; color: inherit; cursor: pointer; }
+    .brand:hover .brand-logo { color: var(--c2); }
     .brand-logo {
       font-family: 'Space Grotesk', sans-serif;
       font-weight: 700; font-size: 20px; letter-spacing: 0.08em;
+      transition: color .15s ease;
     }
     .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; }
     nav { display: flex; gap: 18px; font-size: 13px; font-weight: 500; }
     nav a:hover { color: var(--c1); }
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .theme-switch {
+      display: flex; align-items: center; gap: 5px;
+      padding: 4px 6px; border: 1px solid var(--line); border-radius: 999px;
+      background: var(--surface);
+    }
+    .theme-dot {
+      width: 11px; height: 11px; border-radius: 50%; padding: 0; cursor: pointer;
+      border: 1px solid rgba(0,0,0,0.10); -webkit-appearance: none; appearance: none;
+    }
+    .theme-dot[data-theme-set="sage"] { background: #2F5D50; }
+    .theme-dot[data-theme-set="navy"] { background: #1B365D; }
+    .theme-dot[data-theme-set="terra"] { background: #B84A39; }
+    .theme-dot[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px var(--ink); }
+    .theme-dot:focus-visible { outline: 2px solid var(--c2); outline-offset: 3px; }
     .nav-cta {
       font-size: 12px; font-weight: 700;
       padding: 8px 14px; border-radius: 999px;
@@ -144,27 +220,27 @@
     }
     .hero-tag {
       display: inline-block; font-size: 11px; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--c3); font-weight: 700; margin-bottom: 12px;
+      text-transform: uppercase; color: var(--gold-ink); font-weight: 700; margin-bottom: 12px;
     }
     .hero-main h1 {
       font-size: 27px; line-height: 1.4; margin: 0 0 16px; font-weight: 900;
     }
-    .hero-main p { color: #CFC8BA; font-size: 14.5px; margin: 0 0 22px; }
+    .hero-main p { color: var(--hero-mut); font-size: 14.5px; margin: 0 0 22px; }
     .hero-points {
       list-style: none; padding: 0; margin: 0 0 24px;
-      border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px;
+      border-top: 1px solid var(--hero-line); padding-top: 16px;
     }
     .hero-points li {
-      font-size: 13px; color: #E4DDCF; margin: 0 0 8px; padding-left: 16px; position: relative;
+      font-size: 13px; color: var(--hero-soft); margin: 0 0 8px; padding-left: 16px; position: relative;
     }
-    .hero-points li::before { content: "—"; position: absolute; left: 0; color: var(--c3); }
+    .hero-points li::before { content: "—"; position: absolute; left: 0; color: var(--gold-ink); }
     .hero-meta {
       display: flex; justify-content: space-between; align-items: center;
-      border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px; font-size: 12px; color: #CFC8BA;
+      border-top: 1px solid var(--hero-line); padding-top: 16px; font-size: 12px; color: var(--hero-mut);
       gap: 14px; flex-wrap: wrap;
     }
     .btn-light {
-      background: var(--c3); color: var(--ink); font-weight: 700;
+      background: var(--c3); color: var(--btn-ink); font-weight: 700;
       padding: 9px 18px; border-radius: 999px; font-size: 13px; cursor: pointer; border: none;
     }
 
@@ -175,6 +251,7 @@
     .side-box {
       background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
       flex: 1; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--card-shadow);
     }
     .side-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: var(--c1); }
     .side-box h3 { margin: 6px 0 8px; font-size: 17px; line-height: 1.45; }
@@ -209,6 +286,7 @@
     .card {
       background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
       overflow: hidden; display: flex; flex-direction: column; transition: transform .15s;
+      box-shadow: var(--card-shadow);
     }
     .card:hover { transform: translateY(-2px); }
     .card-band { height: 6px; }
@@ -229,8 +307,9 @@
     }
     .col-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 20px; }
     .col-card {
-      background: #FFFDF6; border: 1px solid var(--line); border-radius: 14px; padding: 26px;
+      background: var(--tint); border: 1px solid var(--line); border-radius: 14px; padding: 26px;
       display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--card-shadow);
     }
     .col-card .series { font-size: 11px; letter-spacing: 0.1em; color: var(--c1); font-weight: 700; }
     .col-card h3 {
@@ -251,6 +330,7 @@
     .eco-card {
       background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
       display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--card-shadow);
     }
     .eco-num { font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; color: var(--muted); }
     .eco-card h4 { margin: 6px 0 8px; font-size: 16px; }
@@ -260,16 +340,25 @@
     /* Company / Footer */
     footer {
       margin-top: 52px; background: var(--ink); color: var(--bg); padding: 40px 0; font-size: 13px;
+      transition: background-color .25s ease;
     }
-    .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; }
-    footer h4 { margin: 0 0 10px; font-size: 14px; color: var(--c3); }
-    footer p, footer li { color: #CFC8BA; margin: 4px 0; list-style: none; }
+    .foot-grid { display: grid; grid-template-columns: 1.35fr .85fr 1fr .85fr; gap: 30px; }
+    footer h4 { margin: 0 0 10px; font-size: 14px; color: var(--gold-ink); }
+    footer p, footer li { color: var(--hero-mut); margin: 4px 0; list-style: none; }
     footer ul { padding: 0; margin: 0; }
     footer li { cursor: pointer; }
+    footer a { transition: color .15s ease; }
+    footer a:hover, footer li:hover { color: var(--gold-ink); }
+    .foot-social li { margin: 6px 0; }
+    .foot-social a { display: inline-flex; align-items: center; gap: 6px; }
+    .foot-bottom {
+      margin-top: 26px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.14);
+      font-size: 11.5px; color: var(--hero-mut);
+    }
 
     /* Article Reader Modal */
     .modal-bg {
-      display: none; position: fixed; inset: 0; background: rgba(20,18,16,0.72);
+      display: none; position: fixed; inset: 0; background: var(--scrim);
       z-index: 50; padding: 32px 16px; overflow-y: auto;
     }
     .modal-bg.open { display: flex; justify-content: center; align-items: flex-start; }
@@ -289,7 +378,7 @@
 
     /* v5 article blocks */
     .summary-box {
-      background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--c1);
+      background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--c1);
       border-radius: 10px; padding: 16px 20px; margin: 0 0 24px;
     }
     .summary-box .label {
@@ -304,13 +393,13 @@
       background: var(--c4); color: #fff; font-weight: 700; padding: 9px 10px;
       text-align: left; border: 1px solid var(--line); vertical-align: middle;
     }
-    .art-table td { padding: 9px 10px; border: 1px solid var(--line); background: #fff; vertical-align: top; line-height: 1.65; }
-    .art-table td:first-child { font-weight: 700; background: #F4F0E4; white-space: nowrap; }
+    .art-table td { padding: 9px 10px; border: 1px solid var(--line); background: var(--surface); vertical-align: top; line-height: 1.65; }
+    .art-table td:first-child { font-weight: 700; background: var(--tint-strong); white-space: nowrap; }
     .table-src { font-size: 11px; color: var(--muted); margin: 6px 0 20px; }
 
     .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 8px; }
     .stat {
-      background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 12px; text-align: center;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 12px; text-align: center;
     }
     .stat b { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 22px; line-height: 1.2; color: var(--c1); }
     .stat span { font-size: 11.5px; color: var(--muted); display: block; margin-top: 4px; line-height: 1.5; }
@@ -326,7 +415,7 @@
     ul.check li::before { content: "\2714"; position: absolute; left: 0; color: var(--c4); }
 
     .engineer {
-      margin: 26px 0 20px; padding: 18px 20px; background: #EAE4D4; border-radius: 12px;
+      margin: 26px 0 20px; padding: 18px 20px; background: var(--tint-strong); border-radius: 12px;
     }
     .engineer .eng-label { font-size: 11px; letter-spacing: 0.12em; color: var(--c1); font-weight: 700; margin-bottom: 8px; }
     .engineer p { font-size: 14px; }
@@ -342,7 +431,7 @@
     .hashtags { font-size: 11px; color: var(--c6); margin-top: 14px; line-height: 1.9; }
     .mag-cta {
       margin-top: 18px; padding: 14px 16px; border: 1px dashed var(--line);
-      border-radius: 10px; font-size: 12.5px; background: #fff; line-height: 1.8;
+      border-radius: 10px; font-size: 12.5px; background: var(--surface); line-height: 1.8;
     }
     .mag-cta b { color: var(--c1); }
 
@@ -360,6 +449,9 @@
     @media (max-width: 640px) {
       .wrap { padding: 0 16px; }
       .nav-bar { height: auto; min-height: 56px; padding: 8px 0; gap: 10px; }
+      .nav-right { gap: 8px; }
+      .theme-switch { padding: 3px 4px; gap: 4px; }
+      .theme-dot { width: 10px; height: 10px; }
       .brand { flex-wrap: nowrap; min-width: 0; }
       .brand-sub { display: none; }
       .brand-logo { font-size: 17px; white-space: nowrap; }
@@ -393,19 +485,26 @@
 <body>
   <header>
     <div class="wrap nav-bar">
-      <div class="brand">
+      <a class="brand" href="#" id="brandHome" aria-label="AUDIOGUYS.JP トップへ戻る">
         <span class="brand-logo">AUDIOGUYS.JP</span>
-        <span class="brand-sub">AI MUSIC &amp; SOUND ENGINEERING MAGAZINE</span>
-      </div>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
       <nav>
         <a href="#news">AI Music News</a>
-        <a href="#sound">Sound &amp; Engineering</a>
+        <a href="#sound">Sound &amp; Creation</a>
         <a href="#column">音響コラム</a>
         <a href="#plugins">Plugins</a>
         <a href="#books">Books</a>
         <a href="#company">About</a>
       </nav>
-      <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      <div class="nav-right">
+        <div class="theme-switch" role="group" aria-label="テーマカラーを選ぶ">
+          <button class="theme-dot" type="button" data-theme-set="sage" aria-pressed="true" aria-label="セージグリーン" title="セージグリーン"></button>
+          <button class="theme-dot" type="button" data-theme-set="navy" aria-pressed="false" aria-label="ディープネイビー" title="ディープネイビー"></button>
+          <button class="theme-dot" type="button" data-theme-set="terra" aria-pressed="false" aria-label="テラコッタ" title="テラコッタ"></button>
+        </div>
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
     </div>
   </header>
 
@@ -548,11 +647,11 @@
       </div>
     </section>
 
-    <!-- SOUND & ENGINEERING -->
+    <!-- SOUND & CREATION -->
     <section id="sound" style="margin-top:48px;">
       <div class="section-head">
-        <h2>サウンド &amp; エンジニアリング</h2>
-        <span>ニュースと一緒に読む音響情報 — AI音源の仕上げ、Dolby Atmos、プラグイン、著書</span>
+        <h2>サウンド &amp; クリエイション</h2>
+        <span>ニュースと一緒に読む音づくりのヒント — AI音源の仕上げ、Dolby Atmos、プラグイン、著書</span>
       </div>
 
       <div class="grid-3">
@@ -754,12 +853,22 @@
         </ul>
       </div>
       <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
         <h4>Contact (日本語対応)</h4>
         <p>ビジネス・取材・制作のご相談：</p>
         <p><strong>audioguy@audioguyrecords.com</strong></p>
-        <p style="margin-top:8px; font-size:12px;">© 2026 AUDIOGUY Inc. All rights reserved.</p>
       </div>
     </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
   </footer>
 
   <!-- READER MODAL -->
@@ -1274,6 +1383,39 @@
         }
       });
     });
+
+    /* 左上ロゴ → フィルターを「すべて」に戻してページ先頭へ */
+    (function () {
+      var brand = document.getElementById('brandHome');
+      if (!brand) return;
+      brand.addEventListener('click', function (e) {
+        e.preventDefault();
+        applyFilter('all');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+      });
+    })();
+
+    /* テーマカラー切替（既定：セージグリーン） */
+    var THEME_COLORS = { sage: '#F7F9F7', navy: '#FAF8F5', terra: '#FCF9F5' };
+    function setTheme(name) {
+      if (!THEME_COLORS[name]) name = 'sage';
+      document.documentElement.setAttribute('data-theme', name);
+      document.querySelectorAll('.theme-dot').forEach(function (b) {
+        b.setAttribute('aria-pressed', b.dataset.themeSet === name ? 'true' : 'false');
+      });
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute('content', THEME_COLORS[name]);
+      try { localStorage.setItem('agjp-theme', name); } catch (err) {}
+    }
+    document.querySelectorAll('.theme-dot').forEach(function (b) {
+      b.addEventListener('click', function () { setTheme(b.dataset.themeSet); });
+    });
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('agjp-theme'); } catch (err) {}
+      setTheme(saved || 'sage');
+    })();
   </script>
 </body>
 </html>
