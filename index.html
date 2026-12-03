@@ -261,7 +261,7 @@
     .column-sec {
       margin-top: 52px; padding: 36px 0; border-top: 2px solid var(--ink);
     }
-    .col-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 20px; }
+    .col-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 20px; }
     .col-card {
       background: var(--tint); border: 1px solid var(--line); border-radius: 14px; padding: 26px;
       display: flex; flex-direction: column; justify-content: space-between;
@@ -519,18 +519,18 @@
     <section class="hero" id="magazine">
       <article class="hero-main">
         <div>
-          <span class="hero-tag">COVER STORY · ISSUE NO. 01 · 2026.12.03</span>
-          <h1>TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準</h1>
-          <p>同じAI生成曲でも、リリースする場所によって扱いが変わり始めています。TIDALの約2,700万曲削除発表を起点に、3社の基準とクリエイターが今やるべきことを整理しました。</p>
+          <span class="hero-tag">COVER STORY · ISSUE NO. 02 · 2026.12.04</span>
+          <h1>PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く</h1>
+          <p>英国のPRS for Musicが12月2日、デンマークのKodaが起こしたSuno訴訟に加わりました。同じ週、米国ではUdioにプロンプトと出力ログの提出が命じられています。争点は「学習の許諾」から「何を証拠にするか」へ移りつつあります。</p>
           <ul class="hero-points">
-            <li>TIDALは12月9日から「完全AI生成」の新規納品を拒否、既存曲も削除へ</li>
-            <li>Deezerは自動タグと検索非表示スイッチ、Spotifyは禁止せずAI利用の表示を支援</li>
-            <li>3社に共通する線引きは「AIを道具として使った音楽」は許容という点</li>
+            <li>PRSは12月2日、KodaのSuno訴訟（デンマーク東部高等裁判所）に参加。a-ha、Coldplay、Oasis、Wham!の楽曲を証拠に追加</li>
+            <li>Sunoは企業価値54億ドル・有料購読者200万人。TIDALでAIバッジが付いた曲の94%がSuno由来と発表</li>
+            <li>米国では12月1日付の命令で、Udioがソニーミュージックへプロンプト・出力ログを12月18日までに提出へ</li>
           </ul>
         </div>
         <div class="hero-meta">
-          <span>AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 8分</span>
-          <button class="btn-light" onclick="openArticle('news1')">記事を読む →</button>
+          <span>AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.04 · 読了 7分</span>
+          <button class="btn-light" onclick="openArticle('news5')">記事を読む →</button>
         </div>
       </article>
 
@@ -539,9 +539,17 @@
           <div>
             <span class="side-label">AI MUSIC NEWS · 今週のヘッドライン</span>
             <div style="margin-top:10px;">
+              <div class="news-item" onclick="openArticle('news5')">
+                <span class="d">12.02</span>
+                <span class="t">PRS、KodaのSuno訴訟に参加 — 欧州の包囲網<span class="badge-new">TOP</span></span>
+              </div>
+              <div class="news-item" onclick="openArticle('news5')">
+                <span class="d">12.18</span>
+                <span class="t">Udio、ソニーへプロンプト・出力ログを提出へ</span>
+              </div>
               <div class="news-item" onclick="openArticle('news1')">
                 <span class="d">12.09</span>
-                <span class="t">TIDAL、完全AI生成音楽の削除を開始<span class="badge-new">TOP</span></span>
+                <span class="t">TIDAL、完全AI生成音楽の削除を開始</span>
               </div>
               <div class="news-item" onclick="openArticle('news2')">
                 <span class="d">DEEZER</span>
@@ -551,21 +559,17 @@
                 <span class="d">SPOTIFY</span>
                 <span class="t">禁止ではなく「表示」— AI利用クレジットの行方</span>
               </div>
-              <div class="news-item" onclick="openArticle('news4')">
-                <span class="d">12.03</span>
-                <span class="t">今週のAI音楽ニュース・ダイジェスト</span>
-              </div>
             </div>
           </div>
           <span class="side-link" onclick="document.getElementById('news').scrollIntoView()">AI音楽ニュースをまとめて読む →</span>
         </div>
         <div class="side-box">
           <div>
-            <span class="side-label">音響コラム · 第1回</span>
-            <h3>音量を上げる前に決めること<br>— ゲインとヘッドルームの本質</h3>
+            <span class="side-label">音響コラム · 第3回</span>
+            <h3>部屋の響きを読む<br>— 初期反射と残響がモニタリングを決める</h3>
             <p>ニュースの隣で読む、現場の音づくり。著書『バランス・エンジニアの手帖』から毎回抜粋してお届けします。</p>
           </div>
-          <span class="side-link" onclick="openArticle('col1')">コラムを読む →</span>
+          <span class="side-link" onclick="openArticle('col3')">コラムを読む →</span>
         </div>
       </div>
     </section>
@@ -578,11 +582,26 @@
       </div>
 
       <div class="grid-2">
+        <article class="card" data-tags="news copyright">
+          <div class="card-band" style="background: var(--c1);"></div>
+          <div class="card-body">
+            <div>
+              <span class="cat" style="color: var(--c1);">COPYRIGHT &amp; LEGAL <span class="badge-new">COVER</span></span>
+              <h3>PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く</h3>
+              <p>PRSがKodaのSuno訴訟に加わった12月2日の発表と、同じ週に米国で進んだUdioへのログ提出命令。二つの法廷の動きから、制作側が今残すべき記録を整理します。</p>
+            </div>
+            <div class="card-foot">
+              <span>2026.12.04 · 読了 7分</span>
+              <button class="read-btn" onclick="openArticle('news5')">全文を読む →</button>
+            </div>
+          </div>
+        </article>
+
         <article class="card" data-tags="news platform">
           <div class="card-band" style="background: var(--c1);"></div>
           <div class="card-body">
             <div>
-              <span class="cat" style="color: var(--c1);">PLATFORM POLICY <span class="badge-new">COVER</span></span>
+              <span class="cat" style="color: var(--c1);">PLATFORM POLICY</span>
               <h3>TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準</h3>
               <p>TIDALの約2,700万曲削除発表を起点に、3社の基準・数字・クリエイターへの影響を整理。今週いちばん読むべき一本です。</p>
             </div>
@@ -771,6 +790,19 @@
           <div>
             <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
             <span class="side-link" onclick="openArticle('col2')">コラムを読む →</span>
+          </div>
+        </article>
+
+        <article class="col-card" data-tags="column">
+          <div class="col-fig" data-fig="figCol3" data-fig-variant="mobile" aria-hidden="true"></div>
+          <div>
+            <span class="series">第3回 · 部屋の響きと初期反射</span>
+            <h3>部屋の響きを読む — 初期反射と残響がモニタリングを決める</h3>
+            <p>直接音のあとに届く初期反射は、音像の定位と明瞭度を決めます。20ミリ秒という境界、低域の減衰、そして「配置 → 計測 → 吸音」という直し方の順番を整理します。</p>
+          </div>
+          <div>
+            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <span class="side-link" onclick="openArticle('col3')">コラムを読む →</span>
           </div>
         </article>
       </div>
@@ -1017,8 +1049,167 @@
     </svg>
   </template>
 
+  <template id="figCol3">
+    <svg class="only-desktop" viewBox="0 0 720 262" role="img" aria-label="直接音・初期反射・後期残響の時間軸（インパルス応答）の模式図" font-family="'Noto Sans JP', sans-serif">
+      <rect x="118" y="26" width="182" height="170" rx="6" fill="#F6EFDD" opacity="0.55"/>
+      <rect x="300" y="26" width="364" height="170" rx="6" fill="#EEF3EF"/>
+
+      <line x1="56" y1="196" x2="662" y2="196" stroke="#DCE5DE" stroke-width="1.4"/>
+      <path d="M 655 192 L 664 196 L 655 200" fill="none" stroke="#DCE5DE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="170" y1="26" x2="170" y2="196" stroke="#C3A46B" stroke-width="1" stroke-dasharray="4 4"/>
+      <line x1="300" y1="26" x2="300" y2="196" stroke="#C3A46B" stroke-width="1" stroke-dasharray="2 4"/>
+
+      <rect x="100" y="62" width="7" height="134" rx="1.5" fill="#2F5D50"/>
+      <rect x="133" y="130" width="6" height="66" rx="1.5" fill="#4F7D6C"/>
+      <rect x="156" y="148" width="6" height="48" rx="1.5" fill="#4F7D6C"/>
+      <rect x="181" y="161" width="6" height="35" rx="1.5" fill="#4F7D6C"/>
+      <rect x="210" y="172" width="6" height="24" rx="1.5" fill="#4F7D6C"/>
+      <rect x="246" y="181" width="6" height="15" rx="1.5" fill="#4F7D6C"/>
+
+      <path d="M 306 196 L 306 172 L 322 164 L 344 174 L 370 168 L 398 178 L 430 172 L 466 181 L 506 176 L 552 184 L 600 180 L 650 188 L 650 196 Z" fill="#4F7D6C" opacity="0.16"/>
+      <path d="M 306 172 L 322 164 L 344 174 L 370 168 L 398 178 L 430 172 L 466 181 L 506 176 L 552 184 L 600 180 L 650 188" fill="none" stroke="#4F7D6C" stroke-width="1.6" stroke-linejoin="round"/>
+
+      <text x="100" y="48" font-size="13.5" font-weight="700" fill="#2F5D50" text-anchor="middle">直接音</text>
+      <text x="209" y="48" font-size="13.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">初期反射</text>
+      <text x="209" y="66" font-size="12" fill="#7E6C4F" text-anchor="middle">定位と明瞭度を決める</text>
+      <text x="482" y="48" font-size="13.5" font-weight="700" fill="#2F5D50" text-anchor="middle">後期残響</text>
+      <text x="482" y="66" font-size="12" fill="#4F7D6C" text-anchor="middle">広がりと距離感をつくる</text>
+
+      <text x="100" y="216" font-size="11.5" fill="#68746E" text-anchor="middle">0</text>
+      <text x="170" y="216" font-size="11.5" fill="#7E6C4F" text-anchor="middle">20 ms</text>
+      <text x="300" y="216" font-size="11.5" fill="#7E6C4F" text-anchor="middle">80 ms</text>
+      <text x="664" y="216" font-size="11.5" fill="#68746E" text-anchor="end">時間</text>
+
+      <text x="56" y="244" font-size="12.5" fill="#68746E">初期反射が強すぎると音像がにじみ、後期残響が長すぎると低域がもたつきます。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="直接音・初期反射・後期残響の時間軸の模式図" font-family="'Noto Sans JP', sans-serif">
+      <rect x="66" y="22" width="84" height="112" rx="4" fill="#F6EFDD" opacity="0.55"/>
+      <rect x="150" y="22" width="174" height="112" rx="4" fill="#EEF3EF"/>
+
+      <line x1="14" y1="134" x2="328" y2="134" stroke="#DCE5DE" stroke-width="1.1"/>
+      <path d="M 322 131 L 329 134 L 322 137" fill="none" stroke="#DCE5DE" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="92" y1="22" x2="92" y2="134" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="150" y1="22" x2="150" y2="134" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="2 3"/>
+
+      <rect x="55" y="58" width="4" height="76" fill="#2F5D50"/>
+      <rect x="72" y="96" width="3.5" height="38" fill="#4F7D6C"/>
+      <rect x="82" y="106" width="3.5" height="28" fill="#4F7D6C"/>
+      <rect x="98" y="113" width="3.5" height="21" fill="#4F7D6C"/>
+      <rect x="112" y="119" width="3.5" height="15" fill="#4F7D6C"/>
+      <rect x="128" y="123" width="3.5" height="11" fill="#4F7D6C"/>
+
+      <path d="M 154 134 L 154 118 L 168 110 L 186 118 L 206 114 L 228 122 L 252 118 L 278 125 L 306 121 L 322 127 L 322 134 Z" fill="#4F7D6C" opacity="0.16"/>
+      <path d="M 154 118 L 168 110 L 186 118 L 206 114 L 228 122 L 252 118 L 278 125 L 306 121 L 322 127" fill="none" stroke="#4F7D6C" stroke-width="1.3" stroke-linejoin="round"/>
+
+      <text x="56" y="42" font-size="9.5" font-weight="700" fill="#2F5D50" text-anchor="middle">直接音</text>
+      <text x="108" y="42" font-size="9.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">初期反射</text>
+      <text x="242" y="42" font-size="9.5" font-weight="700" fill="#2F5D50" text-anchor="middle">後期残響</text>
+      <text x="108" y="55" font-size="8.5" fill="#7E6C4F" text-anchor="middle">定位・明瞭度</text>
+      <text x="242" y="55" font-size="8.5" fill="#4F7D6C" text-anchor="middle">広がり・距離感</text>
+
+      <text x="56" y="150" font-size="8.5" fill="#68746E" text-anchor="middle">0</text>
+      <text x="92" y="150" font-size="8.5" fill="#7E6C4F" text-anchor="middle">20 ms</text>
+      <text x="150" y="150" font-size="8.5" fill="#7E6C4F" text-anchor="middle">80 ms</text>
+      <text x="326" y="150" font-size="8.5" fill="#68746E" text-anchor="end">時間</text>
+
+      <text x="14" y="174" font-size="9.5" fill="#68746E">反射は位置を、残響は奥行きを決めます。</text>
+    </svg>
+  </template>
+
   <script>
     const ARTICLES = {
+      news5: {
+        cat: 'copyright',
+        tag: 'COPYRIGHT & LEGAL · COVER STORY',
+        title: 'PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く',
+        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.04 · 読了 7分',
+        body: `
+          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日はプラットフォームごとに分かれたAI音楽の扱いを整理しました。今日はその裏側、欧州と米国で同時に動いている法廷の手続を追います。</p>
+
+          <div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>英国のPRS for Musicが2026年12月2日、デンマークのKodaがSunoに対して起こした訴訟（デンマーク東部高等裁判所）に参加すると発表しました。</li>
+              <li>PRSは会員の楽曲として、a-ha「Take on Me」、Coldplay「Fix You」、Oasis「Wonderwall」、Wham!「Last Christmas」を証拠に加えます。</li>
+              <li>Sunoは企業価値54億ドル・有料購読者200万人。TIDALでAIバッジが付いた曲の94%がSuno由来という集計も示されました。</li>
+              <li>同じ週の米国では、Udioがソニーミュージックへプロンプトと出力ログのサンプルを12月18日までに提出するよう命じられています。</li>
+              <li>いずれも判決ではなく係争中の手続です。ただし「何をしたか」をログで示す段階に入った点は、制作側の記録の残し方にも関わります。</li>
+            </ul>
+          </div>
+
+          <h4>1. 何が発表されたか — PRS、Kodaの訴訟に参加</h4>
+          <p>12月2日、英国の著作権管理団体PRS for Musicは、デンマークのKodaがSunoに対して起こした訴訟に加わると発表しました。審理はデンマーク東部高等裁判所で行われています。訴えの内容は、Sunoが権利者の許諾と対価なしに著作権で保護された楽曲を学習に使い、サービスを運営しているというものです。</p>
+          <p>PRSは参加によって、会員の楽曲を証拠として追加します。公表資料で挙げられているのは、a-ha「Take on Me」、Coldplay「Fix You」、Oasis「Wonderwall」、Wham!「Last Christmas」の4曲です。Kodaの訴訟はすでに進行中で、PRSは新たに訴えを起こすのではなく既存の手続に加わる形を選びました。PRSは、会員の権利を執行するうえでこれが最も実効的な方法だと説明しています。</p>
+          <p>PRS for Musicは190,000人の会員を抱える団体で、2025年には約10億7,000万ポンドの使用料を分配し、約12億4,000万ポンドを徴収したと発表資料に記しています。単独の団体ではなく、国境を越えて足並みを揃える動きが始まった、と読むべきでしょう。</p>
+          <p>PRSのベン・マコーウェン・ウィルソンCEOは声明で「音楽は、採掘されるための単なるデータではない」と述べています。Kodaのグローム・アリルセンCEOは、学習データの透明性、権利者の許諾、公正な対価の3点を繰り返し求める姿勢を示しました。</p>
+
+          <h4>2. 数字で見る — 54億ドル、200万人、94%</h4>
+          <div class="stat-row">
+            <div class="stat"><b>54億ドル</b><span>Sunoの企業価値（PRS発表の記述）</span></div>
+            <div class="stat"><b>200万人</b><span>有料購読者数</span></div>
+            <div class="stat"><b>94%</b><span>TIDALでAIバッジが付いた曲のうちSuno由来</span></div>
+          </div>
+          <p class="table-src">出典：PRS for Music 発表（2026.12.2）／企業価値・購読者数は同発表の記述、94%はTIDALの集計として同発表が引用した数値</p>
+          <p>3つ目の数字が、制作の現場にいちばん近い数字です。TIDALでAIバッジが付いた曲の94%がSuno由来という集計は、前日の記事で扱ったTIDALのAI音楽削除が、実質的にSunoの生成物の扱いを決める作業でもあったことを示します。プラットフォームの政策と法廷の争点が、同じ企業を軸に重なっているわけです。</p>
+
+          <h4>3. 同じ週の米国 — Udioに「プロンプトと出力ログ」の提出命令</h4>
+          <p>米国では12月1日付で、ニューヨーク南部地区連邦地方裁判所のジャネット・A・バルガス判事が、Udioに対してプロンプトと出力ログのサンプルを12月18日までにソニーミュージックへ提出するよう命じました。ログとは、利用者がUdioに入力したプロンプトと、それに対して生成された曲の記録です。</p>
+          <p>この命令は、ソニーミュージックとアリスタ系の2レーベルが2024年6月に起こした訴訟のなかで出されました。両者は11月18日の共同書面で期限の延期を求め、裁判所はこれを認めています。抽出するサンプルの設計には中立的な統計専門家が関与しており、どの範囲を代表サンプルとするかの調整が続いています。</p>
+          <p>ここで押さえておきたいのは、これは侵害の認定ではないという点です。提出されるのは証拠の一部で、サンプルの規模も公表されていません。ソニーとUdioの双方が、サンプルを見たうえで追加の証拠を求める権利を留保しています。</p>
+          <table class="art-table">
+            <tr><th>項目</th><th>デンマーク（Suno）</th><th>米国・NY（Udio）</th></tr>
+            <tr><td>訴えた側</td><td>Koda＋PRS for Music</td><td>ソニーミュージック（アリスタ含む）</td></tr>
+            <tr><td>手続の段階</td><td>高等裁判所での審理継続中、PRSが参加</td><td>証拠開示（ログのサンプル提出）</td></tr>
+            <tr><td>直近の動き</td><td>2026年12月2日 PRSの参加発表</td><td>2026年12月18日 提出期限</td></tr>
+            <tr><td>主な争点</td><td>許諾・対価なしの学習と運営</td><td>学習のフェアユース、出力の再現性</td></tr>
+          </table>
+          <p class="table-src">出典：PRS for Music（2026.12.2）、Music Business Worldwide（2026.12.2）、米国ニューヨーク南部地区連邦地方裁判所 令状（2026.12.1付）</p>
+
+          <h4>4. 何が争点か — 「学習」と「出力」</h4>
+          <p>Suno側の主張は、今回のPRS発表では示されていません。一方、Udioは訴訟への答弁で、学習はフェアユースだと主張し、既存の歌詞を含むプロンプトや、特定アーティストの声に似すぎる出力を防ぐフィルターを実装したと説明しています。</p>
+          <p>背景には、各国で分かれた司法の判断があります。ドイツではGEMAが2026年7月、ミュンヘン地方裁判所の一審でSunoに対する勝訴判決を得ました。カナダではSOCANが2026年9月、連邦裁判所に訴訟を提起しています。</p>
+          <p>米国では、ユニバーサルが2025年10月にUdioと和解してライセンス契約を結び、ワーナーも翌月に続きました。ソニーは現在もUdioを訴えている唯一のメジャーです。和解と訴訟が並ぶ構図そのものが、AI音楽のライセンス市場の現在地を示しています。</p>
+
+          <h4>5. エンジニアの視点 — 「ログを残す」が実務になる</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <p>この二つの動きは、制作の現場にひとつの実務を突きつけます。生成の記録を残すことです。使ったプロンプト、モデルとバージョン、生成日、書き出したステム。権利者側が「何がどう生成されたか」をログで立証しようとしているのなら、制作側も同じ種類の記録を持っておく方が、後で説明できます。</p>
+            <p>求められる場面は増えています。配信プラットフォームへのAI利用の申告、レーベルやクライアントとの契約、賞や助成でのAI利用の開示。前日の記事で扱ったDDEXのクレジットも、突き詰めれば「どこにAIを使ったか」の記録が前提です。</p>
+            <p>音の側からも一言。争点が「出力が原盤を再現しているか」に移ると、判定の材料は音そのものになります。私たちがAI音源のマスタリングで見ている金属的な高域のリンギングや不自然なトランジェントは、品質の問題であると同時に、「人の演奏ではない」と聴き分けられる手がかりでもあります。AIを道具として使った曲は、その跡を消すのではなく、意図して整える。それが結果として、説明できる音づくりになります。</p>
+            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+          </div>
+
+          <h4>6. 注意したいこと</h4>
+          <ul class="check">
+            <li>いずれも判決ではなく、審理・証拠開示の途中の手続です。結論は出ていません。</li>
+            <li>企業価値54億ドルと有料購読者200万人はPRS発表の記述で、算定時点は明示されていません。</li>
+            <li>94%はTIDALで「AIバッジが付いた曲」の内訳で、TIDALの全カタログに対する比率ではありません。</li>
+            <li>Udioへの命令は代表サンプルの提出を求めるもので、侵害の認定でも賠償額の判断でもありません。</li>
+            <li>各国の判断は分かれています。ドイツの一審と米国の進行中の事件を、同じ結論として扱うことはできません。</li>
+          </ul>
+
+          <h4>まとめ</h4>
+          <p>許諾なき学習をめぐる争いは、「訴えるかどうか」から「何を証拠にするか」へ進んでいます。制作側にできるのは、AIの使い方を記録すること、出力を人の判断で整えること、必要な場面で正確に申告すること。この3つです。</p>
+          <p>制度が固まるのを待つのではなく、記録を習慣にしておくこと。それが結局、いちばん安い保険になります。AI音源の仕上げや、生成物の音質についてのご相談は、下のリンクからどうぞ。</p>
+
+          <div class="sources">
+            <b>出典（一次資料 → 海外メディア）</b>
+            ・PRS for Music — PRS joins Koda in fight against AI music service Suno（2026.12.2） <a href="https://www.prsformusic.com/news-and-insights/press/prs-joins-koda-in-fight-against-ai-music-service-suno" target="_blank" rel="noopener">prsformusic.com</a><br>
+            ・PRS for Music — Legal action against Suno <a href="https://www.prsformusic.com/music-and-royalties/artificial-intelligence/legal-action-against-suno" target="_blank" rel="noopener">prsformusic.com/music-and-royalties/artificial-intelligence/legal-action-against-suno</a><br>
+            ・Music Business Worldwide — Udio ordered to hand Sony Music a sample of its 'prompt and output logs' by December 18（2026.12.2） <a href="https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/" target="_blank" rel="noopener">musicbusinessworldwide.com</a>
+            <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。数値・日付は発表時点のもので、その後変更される可能性があります。</div>
+          </div>
+
+          <div class="mag-cta">
+            <b>オーディオガイからのお知らせ</b><br>
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+          </div>
+
+          <div class="hashtags">#AI音楽 #AImusic #Suno #Udio #PRSforMusic #Koda #GEMA #SOCAN #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUY</div>
+        `
+      },
+
       news1: {
         cat: 'platform',
         tag: 'PLATFORM POLICY · COVER STORY',
@@ -1475,6 +1666,51 @@
           <p>深さは「足すもの」ではなく「置き方」で決まります。この順番を意識するだけで、空間音響の判断は驚くほど整理されます。</p>
           <div class="mag-cta">第3回は「部屋の響きを読む — スタジオ選びと残響の扱い」を予定しています。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第3巻・第4巻より抜粋・再構成。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        `
+      },
+      col3: {
+        cat: 'column',
+        figId: 'figCol3',
+        figCaption: '図3　直接音・初期反射・後期残響の時間軸（インパルス応答）。初期反射は定位と明瞭度を、後期残響は広がりと距離感を決めます。',
+        tag: '音響コラム · 第3回',
+        title: '部屋の響きを読む — 初期反射と残響がモニタリングを決める',
+        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        body: `
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>「スタジオでは良かったのに、家で聴くと音がにじむ」「同じプロジェクトなのに、部屋を変えたら低音が増えた」。ミックスの相談で、この種の違和感は珍しくありません。原因の多くはミックスではなく、聴いている部屋そのものです。</p>
+          <p>スピーカーから耳に届く音は、直接音だけではありません。壁、机、天井で反射した音が、数ミリ秒から数秒の遅れで重なっています。部屋は、こちらの意図に関係なく、常にひとつのエフェクトをかけている——そう考えると、モニタリングの見え方が変わります。</p>
+          <h4>部屋が音に加える3つの時間</h4>
+          <p>反射を時間で分けると、大きく3つになります。直接音（0ミリ秒）、初期反射（数ミリ秒からおよそ80ミリ秒）、後期残響（それ以降）。この3つが、聴き手に届く音の位置と広がりを決めています。</p>
+          <p>初期反射は、壁や机、天井から返ってくる最初の反射です。後期残響は、反射を何度も繰り返した結果として残る、方向感のない響きの層です。ホールなら2秒前後、小さなスタジオなら0.2〜0.4秒程度が目安になります。</p>
+          <h4>初期反射が定位と明瞭度を決める</h4>
+          <p>人が音の方向を判断するとき、最初に届いた音を基準にします。これをプレシデンス効果（先行音効果）と呼びます。最初の反射が直接音からおよそ20ミリ秒以内、レベル差が10dB程度までなら、人はそれを別の音として聴かず、直接音と一体化して知覚します。方向も直接音の側に寄ります。</p>
+          <p>この性質は、モニタリングでは両刃の剣です。初期反射が適度に散らばっていれば、音像は自然に厚みを増します。逆に、左右の壁や机から同じタイミングで強い反射が返ってくると、音像はにじみ、定位はぼやけます。「センターが定まらない」「奥行きが浅い」と感じるとき、まず疑うべきはこの初期反射です。</p>
+          <p>放送向けの基準は、この点を数値で縛っています。欧州放送連合（EBU）のリスニングルーム指針（Tech 3276）では、直接音から15ミリ秒以内に届く反射は、1〜8kHzのすべての帯域で直接音より10dB以上低く抑えることが求められています。20ミリ秒を大きく超える反射は、別の音として分離して聴こえます。机の上のノートPCの画面や後ろの壁からの反射がこれにあたり、ディレイやコムフィルターのような色づきとして現れます。</p>
+          <h4>残響時間だけでは足りない — 低域の減衰を見る</h4>
+          <p>部屋の指標としてよく使われるのが残響時間（RT60）です。音が止まったあと、音圧が60dB下がるまでの時間を指します。EBUのTech 3276では、200Hzから4kHzの1/3オクターブ帯域の平均（Tm）を0.2〜0.4秒の範囲に収めること、体積100m³あたり0.25秒を基準に部屋の大きさで調整することが示されています。</p>
+          <p>ただし、RT60は中域の平均値です。小さな部屋では、低域だけが極端に長く残ることがよくあります。250Hz以下の残響が中高域より長いと、ベースやキックが「もこもこ」と重なり、ミックスの低域判断を誤らせます。定在波（室モード）による山と谷も、同じ帯域で数dBの凹凸をつくります。</p>
+          <p>ですから、部屋を見るときは「残響時間」と「低域の減衰」を分けて確認します。中域の響きが整っていても、低域が0.6秒残る部屋では、いくらミックスを詰めても家では崩れます。</p>
+          <h4>測る — インパルス応答を一度取ってみる</h4>
+          <p>部屋の性質は、インパルス応答（IR）を測ると一目で分かります。スピーカーからスイープ信号を出し、マイクで録った応答を逆畳み込みする方法が一般的です。測定用のソフトウェアは無料のものもあり、数十分あれば自室の性格が数字で見えます。</p>
+          <ul class="check">
+            <li>時間軸の波形（ETC：エネルギー時間曲線）で、直接音から20ミリ秒以内にどのくらいの反射が入っているか</li>
+            <li>RT60の周波数特性で、低域が跳ねていないか</li>
+            <li>明瞭度の指標（C50・C80）で、音楽的な抜けが残っているか</li>
+          </ul>
+          <p>この3つが分かれば、対策の順番も決まります。逆に、周波数特性だけを眺めてイコライザーで直そうとすると、定在波の谷は埋められないまま、別の帯域が歪みます。</p>
+          <h4>直す — 配置が先、吸音は後</h4>
+          <p>最初に手を入れるべきは、吸音材の量ではなくスピーカーの位置です。壁から離す距離、左右の対称性、スピーカーと聴取位置がつくる三角形。これだけで初期反射の到来時間とレベルは大きく変わります。机の反射が強い場合は、机の角度やスピーカーの高さを数センチ変えるだけでも効果があります。</p>
+          <p>吸音は、直接音の近くではなく、初期反射が返ってくる面に入れます。左右の壁の第一次反射点、机の上面、天井。後壁は吸音よりも拡散の方が扱いやすく、響きを殺さずに反射の偏りを散らせます。低域は、コーナーに置く低域吸音（バストラップ）の効果が大きく、まずは4隅のうち2隅から試すのが現実的です。</p>
+          <p>ヘッドホンでの確認は、部屋の影響を外した基準になります。スピーカーとヘッドホンで同じ判断ができるなら、そのミックスは部屋に依存していません。逆に差が大きい項目は、部屋の影響を受けている可能性が高いので、判断を保留します。</p>
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>直接音から20ミリ秒以内の反射が、左右で偏っていないか（ETCで確認）</li>
+            <li>RT60が中域で0.2〜0.4秒に収まり、低域が跳ねていないか</li>
+            <li>スピーカーとヘッドホンで同じ判断になるか。違う場合は、その帯域だけ保留する</li>
+          </ul>
+          <p>部屋は敵ではありません。性格を知って、判断のクセとして扱えばいい。測って、置き場所を直して、最後に吸音で整える。この順番を守るだけで、モニタリングの信頼度は確実に上がります。</p>
+          <div class="mag-cta">第4回は「モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき」を予定しています。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第3巻・第5巻より抜粋・再構成。EBU Tech 3276（Listening conditions for the assessment of sound programme material, 1998）。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         `
       }
     };

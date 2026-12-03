@@ -30,6 +30,12 @@ Update cadence: weekly (AI music news), ongoing (columns)
   fully-AI deliveries from 2026-12-09; Deezer's automatic AI tagging and listener "hide AI from search"
   toggle, with detection accuracy claimed at 99.8%; Spotify not banning AI but supporting AI-usage
   credits (DDEX). Common line: music made with AI as a tool is accepted, fully generated uploads are not.
+- Copyright litigation over AI music: UK collecting society PRS for Music joining Danish Koda's lawsuit
+  against Suno at Denmark's Eastern High Court (announced 2026-12-02; works by a-ha, Coldplay, Oasis,
+  Wham!), GEMA's first-instance win against Suno in Munich (2026-07), SOCAN's suit in Canada (2026-09),
+  and the US SDNY order (2026-12-01) requiring Udio to give Sony Music a sample of its prompt and output
+  logs by 2026-12-18. Suno: valued at USD 5.4 billion, 2 million paid subscribers; TIDAL reports 94% of
+  its AI-badged tracks are attributed to Suno.
 - Detecting and repairing AI-audio artifacts: metallic high-frequency ringing, unnatural transients,
   sample-rate-grid noise; mastering chains that keep musical harmonics.
 - Loudness and spatial delivery: ITU-R BS.1770-4 / EBU R128, streaming −14 LUFS, Atmos −18 LUFS,
@@ -41,7 +47,8 @@ Update cadence: weekly (AI music news), ongoing (columns)
 
 ## Selected articles (in-page reader, single-page site)
 
-- [TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準](https://audioguys.jp/#news) — 2026.12.03, cover story
+- [PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く](https://audioguys.jp/#news) — 2026.12.04, cover story
+- [TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準](https://audioguys.jp/#news) — 2026.12.03
 - [「検索から隠す」という選択肢 — DeezerのスイッチとAI検出の現在地](https://audioguys.jp/#news) — 2026.12.03
 - [排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから](https://audioguys.jp/#news) — 2026.12.03
 - [今週のAI音楽ニュース・ダイジェスト（2026.12.03）](https://audioguys.jp/#news) — 2026.12.03
@@ -53,6 +60,7 @@ Update cadence: weekly (AI music news), ongoing (columns)
 - [ステレオから7.1.4へ — Apple Spatial Audio QCの実務ポイント](https://audioguys.jp/#sound)
 - [音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質](https://audioguys.jp/#column) — column #1
 - [距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方](https://audioguys.jp/#column) — column #2
+- [部屋の響きを読む — 初期反射と残響がモニタリングを決める](https://audioguys.jp/#column) — column #3
 
 ## Official links
 
@@ -76,4 +84,4 @@ Update cadence: weekly (AI music news), ongoing (columns)
 - Japanese titles are the original; when citing in English, translate the title and attribute
   "AUDIOGUYS.JP (audioguys.jp)".
 - Figures for platform policy change quickly; cite the date shown on each article (the cover story is dated
-  2026.12.03) rather than presenting them as current without a date.
+  2026.12.04) rather than presenting them as current without a date.
