@@ -82,6 +82,7 @@
     body.locked { overflow: hidden; }
     a { color: inherit; text-decoration: none; }
     .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    section[id], footer[id], article[id] { scroll-margin-top: 84px; }
 
     /* Top Masthead */
     header {
@@ -120,6 +121,14 @@
       cursor: pointer;
     }
     .pill.active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    .pill { font: inherit; font-size: 12px; letter-spacing: inherit; -webkit-appearance: none; appearance: none; }
+    .pill:hover { border-color: var(--ink); }
+    .pill:focus-visible { outline: 2px solid var(--c2); outline-offset: 2px; }
+    article[data-tags][hidden], section[hidden] { display: none !important; }
+    .filter-empty {
+      display: none; margin: 36px 0 0; padding: 22px; border: 1px dashed var(--line);
+      border-radius: 12px; background: var(--surface); font-size: 13px; color: var(--muted); text-align: center;
+    }
 
     /* Cover Story (Magazine First) */
     .hero {
@@ -392,8 +401,8 @@
         <a href="#news">AI Music News</a>
         <a href="#sound">Sound &amp; Engineering</a>
         <a href="#column">音響コラム</a>
-        <a href="#ecosystem">Plugins</a>
-        <a href="#ecosystem">Books</a>
+        <a href="#plugins">Plugins</a>
+        <a href="#books">Books</a>
         <a href="#company">About</a>
       </nav>
       <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
@@ -401,17 +410,17 @@
   </header>
 
   <main class="wrap">
-    <div class="strip">
-      <span class="pill active">すべて (All)</span>
-      <span class="pill">AI音楽ニュース</span>
-      <span class="pill">プラットフォーム政策</span>
-      <span class="pill">著作権・収益</span>
-      <span class="pill">AIツール / モデル</span>
-      <span class="pill">音響コラム</span>
-      <span class="pill">AI Mastering</span>
-      <span class="pill">Dolby Atmos</span>
-      <span class="pill">Plugins</span>
-      <span class="pill">Books</span>
+    <div class="strip" role="group" aria-label="カテゴリで記事を絞り込む">
+      <button class="pill active" type="button" data-filter="all" aria-pressed="true">すべて (All)</button>
+      <button class="pill" type="button" data-filter="news" aria-pressed="false">AI音楽ニュース</button>
+      <button class="pill" type="button" data-filter="platform" aria-pressed="false">プラットフォーム政策</button>
+      <button class="pill" type="button" data-filter="copyright" aria-pressed="false">著作権・収益</button>
+      <button class="pill" type="button" data-filter="tools" aria-pressed="false">AIツール / モデル</button>
+      <button class="pill" type="button" data-filter="column" aria-pressed="false">音響コラム</button>
+      <button class="pill" type="button" data-filter="mastering" aria-pressed="false">AI Mastering</button>
+      <button class="pill" type="button" data-filter="atmos" aria-pressed="false">Dolby Atmos</button>
+      <button class="pill" type="button" data-filter="plugins" aria-pressed="false">Plugins</button>
+      <button class="pill" type="button" data-filter="books" aria-pressed="false">Books</button>
     </div>
 
     <!-- MAGAZINE COVER HERO -->
@@ -477,7 +486,7 @@
       </div>
 
       <div class="grid-2">
-        <article class="card">
+        <article class="card" data-tags="news platform">
           <div class="card-band" style="background: var(--c1);"></div>
           <div class="card-body">
             <div>
@@ -492,7 +501,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-tags="news platform tools">
           <div class="card-band" style="background: var(--c6);"></div>
           <div class="card-body">
             <div>
@@ -507,7 +516,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-tags="news copyright">
           <div class="card-band" style="background: var(--c2);"></div>
           <div class="card-body">
             <div>
@@ -522,7 +531,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-tags="news copyright">
           <div class="card-band" style="background: var(--c3);"></div>
           <div class="card-body">
             <div>
@@ -547,7 +556,7 @@
       </div>
 
       <div class="grid-3">
-        <article class="card">
+        <article class="card" data-tags="mastering">
           <div class="card-band" style="background: var(--c3);"></div>
           <div class="card-body">
             <div>
@@ -562,7 +571,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-tags="atmos">
           <div class="card-band" style="background: var(--c2);"></div>
           <div class="card-body">
             <div>
@@ -577,7 +586,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-tags="news tools">
           <div class="card-band" style="background: var(--c4);"></div>
           <div class="card-body">
             <div>
@@ -592,7 +601,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-tags="books" id="books">
           <div class="card-band" style="background: var(--c1);"></div>
           <div class="card-body">
             <div>
@@ -607,7 +616,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-tags="plugins" id="plugins">
           <div class="card-band" style="background: var(--c5);"></div>
           <div class="card-body">
             <div>
@@ -622,7 +631,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-tags="atmos tools">
           <div class="card-band" style="background: var(--c6);"></div>
           <div class="card-body">
             <div>
@@ -647,7 +656,7 @@
       </div>
 
       <div class="col-grid">
-        <article class="col-card">
+        <article class="col-card" data-tags="column">
           <div>
             <span class="series">第1回 · ゲインとヘッドルーム</span>
             <h3>音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</h3>
@@ -659,7 +668,7 @@
           </div>
         </article>
 
-        <article class="col-card">
+        <article class="col-card" data-tags="column">
           <div>
             <span class="series">第2回 · 空間とリバーブ</span>
             <h3>距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</h3>
@@ -677,6 +686,8 @@
         <span style="font-weight:700;color:var(--c2);cursor:pointer;" onclick="openArticle('art4')">シリーズ紹介を読む →</span>
       </div>
     </section>
+
+    <div class="filter-empty" id="filterEmpty">該当する記事がまだありません。「すべて (All)」に戻すと全記事が表示されます。</div>
 
     <!-- AUDIOGUY ECOSYSTEM -->
     <section class="eco" id="ecosystem">
@@ -1224,6 +1235,44 @@
     }
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') closeArticle();
+    });
+
+    /* Category tabs (top strip) — real filtering */
+    function applyFilter(cat) {
+      document.querySelectorAll('.pill[data-filter]').forEach(function (b) {
+        var on = b.dataset.filter === cat;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      var shown = 0;
+      document.querySelectorAll('article[data-tags]').forEach(function (a) {
+        var tags2 = a.dataset.tags.split(/\s+/);
+        var show = cat === 'all' || tags2.indexOf(cat) !== -1;
+        a.hidden = !show;
+        if (show) shown++;
+      });
+      ['news', 'sound', 'column'].forEach(function (id) {
+        var sec = document.getElementById(id);
+        if (!sec) return;
+        var any = Array.prototype.some.call(sec.querySelectorAll('article[data-tags]'), function (a) { return !a.hidden; });
+        sec.hidden = !any;
+      });
+      var empty = document.getElementById('filterEmpty');
+      if (empty) empty.style.display = shown ? 'none' : 'block';
+      return shown;
+    }
+    document.querySelectorAll('.pill[data-filter]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var cat = btn.dataset.filter;
+        applyFilter(cat);
+        if (cat === 'all') { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+        var target = ['news', 'sound', 'column'].map(function (id) { return document.getElementById(id); })
+          .filter(function (sec) { return sec && !sec.hidden; })[0];
+        if (target) {
+          var top = target.getBoundingClientRect().top + window.scrollY - 76;
+          window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+        }
+      });
     });
   </script>
 </body>
