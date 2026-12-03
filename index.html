@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja" data-theme="sage">
+<html lang="ja">
 <head>
   <meta charset="utf-8" />
   <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
@@ -58,7 +58,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      /* ── Sage Green × Cream（既定テーマ） ───────────────────── */
+      /* ── AUDIOGUYS ブランドカラー：Sage Green × Cream × Champagne Gold ── */
       --bg: #F7F9F7;
       --bg-rgb: 247, 249, 247;
       --surface: #FFFFFF;
@@ -81,123 +81,6 @@
       --scrim: rgba(16,34,28,0.72);
       --card-shadow: 0 1px 2px rgba(47,93,80,0.05), 0 10px 26px rgba(47,93,80,0.05);
     }
-    /* 読者が任意で切り替えられる代替テーマ（6種。既定はセージ）
-       色は著書「バランス・エンジニアの手帖」全6巻／AUDIOGUYSプラグイン6種のボリュームカラー */
-    html[data-theme="v1"] { /* 01 Terracotta — Spatial Leveler */
-      --bg: #FAF6EF;
-      --bg-rgb: 250, 246, 239;
-      --surface: #FFFFFF;
-      --ink: #9D4F39;
-      --muted: #7A6A62;
-      --line: #EDE3D6;
-      --c1: #9D4F39;
-      --c2: #A85A3F;
-      --c3: #C8A049;
-      --c4: #7A5A48;
-      --c5: #6B5B75;
-      --c6: #3F7273;
-      --gold-ink: #F7E6C6;
-      --hero-mut: #F7E7E0;
-      --hero-soft: #FBEFE9;
-      --hero-line: rgba(255,255,255,0.20);
-      --tint: #FFFAF4;
-      --tint-strong: #F6EDE2;
-      --btn-ink: #33150F;
-      --scrim: rgba(51,21,15,0.72);
-      --card-shadow: 0 1px 2px rgba(157,79,57,0.05), 0 10px 26px rgba(157,79,57,0.05);
-    }
-    html[data-theme="v2"] { /* 02 Deep Navy — Spatial Reverb */
-      --bg: #FAF8F5;
-      --bg-rgb: 250, 248, 245;
-      --surface: #FFFFFF;
-      --ink: #2E4A62;
-      --muted: #6E6A62;
-      --line: #E0DCD2;
-      --c1: #2E4A62;
-      --c2: #4A6F8C;
-      --c3: #C8A049;
-      --c4: #55707E;
-      --c5: #8C6B4F;
-      --c6: #3F7273;
-      --gold-ink: #D9BE85;
-      --hero-mut: #CFDBE6;
-      --hero-soft: #DCE3EC;
-      --hero-line: rgba(255,255,255,0.18);
-      --tint: #FFFDF8;
-      --tint-strong: #F2EEE6;
-      --btn-ink: #16263A;
-      --scrim: rgba(15,26,40,0.72);
-      --card-shadow: 0 1px 2px rgba(46,74,98,0.05), 0 10px 26px rgba(46,74,98,0.05);
-    }
-    html[data-theme="v3"] { /* 03 Amber Gold — De-Artifact Mastering */
-      --bg: #FAF7EF;
-      --bg-rgb: 250, 247, 239;
-      --surface: #FFFFFF;
-      --ink: #8A6520;
-      --muted: #77705F;
-      --line: #E8DFC8;
-      --c1: #8A6520;
-      --c2: #8E6A28;
-      --c3: #C8A049;
-      --c4: #6E5A2E;
-      --c5: #7E6C4F;
-      --c6: #3F7273;
-      --gold-ink: #FBEFD5;
-      --hero-mut: #F9EFD9;
-      --hero-soft: #FCF4E3;
-      --hero-line: rgba(255,255,255,0.20);
-      --tint: #FFFCF4;
-      --tint-strong: #F5EEDD;
-      --btn-ink: #2A1E06;
-      --scrim: rgba(42,30,6,0.72);
-      --card-shadow: 0 1px 2px rgba(138,101,32,0.05), 0 10px 26px rgba(138,101,32,0.05);
-    }
-    html[data-theme="v5"] { /* 05 Plum — Spatial Delay */
-      --bg: #FAF6FA;
-      --bg-rgb: 250, 246, 250;
-      --surface: #FFFFFF;
-      --ink: #6B5B75;
-      --muted: #746C7A;
-      --line: #E5DDE8;
-      --c1: #6B5B75;
-      --c2: #7C6A88;
-      --c3: #C8A049;
-      --c4: #6E5A78;
-      --c5: #8C6B4F;
-      --c6: #3F7273;
-      --gold-ink: #E6DCEF;
-      --hero-mut: #F0EAF5;
-      --hero-soft: #F4EFF8;
-      --hero-line: rgba(255,255,255,0.20);
-      --tint: #FDFAFD;
-      --tint-strong: #F3EDF5;
-      --btn-ink: #241A2B;
-      --scrim: rgba(36,26,43,0.72);
-      --card-shadow: 0 1px 2px rgba(107,91,117,0.05), 0 10px 26px rgba(107,91,117,0.05);
-    }
-    html[data-theme="v6"] { /* 06 Sabiasagi Teal — Spatial Upmix */
-      --bg: #F8FAFA;
-      --bg-rgb: 248, 250, 250;
-      --surface: #FFFFFF;
-      --ink: #3F7273;
-      --muted: #68787A;
-      --line: #D9E6E6;
-      --c1: #3F7273;
-      --c2: #4F8181;
-      --c3: #C8A049;
-      --c4: #4A6B6B;
-      --c5: #7E6C4F;
-      --c6: #2F5D50;
-      --gold-ink: #F3E6C8;
-      --hero-mut: #E4F2F2;
-      --hero-soft: #EAF6F6;
-      --hero-line: rgba(255,255,255,0.20);
-      --tint: #FBFDFD;
-      --tint-strong: #EDF4F4;
-      --btn-ink: #0F2626;
-      --scrim: rgba(15,38,38,0.72);
-      --card-shadow: 0 1px 2px rgba(63,114,115,0.05), 0 10px 26px rgba(63,114,115,0.05);
-    }
     * { box-sizing: border-box; }
     body {
       margin: 0;
@@ -206,7 +89,6 @@
       font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.75;
       -webkit-font-smoothing: antialiased;
-      transition: background-color .25s ease, color .25s ease;
     }
     body.locked { overflow: hidden; }
     a { color: inherit; text-decoration: none; }
@@ -224,37 +106,24 @@
       display: flex; align-items: center; justify-content: space-between;
       height: 68px; gap: 20px;
     }
-    .brand { display: flex; align-items: baseline; gap: 10px; color: inherit; cursor: pointer; }
+    .brand {
+      display: flex; flex-direction: column; align-items: flex-start; gap: 3px;
+      color: inherit; cursor: pointer; min-width: 0; flex-shrink: 0;
+    }
     .brand:hover .brand-logo { color: var(--c2); }
     .brand-logo {
       font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700; font-size: 20px; letter-spacing: 0.08em;
-      transition: color .15s ease;
+      font-weight: 700; font-size: 20px; letter-spacing: 0.08em; line-height: 1.1;
+      white-space: nowrap; transition: color .15s ease;
     }
-    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; }
+    .brand-sub {
+      font-size: 10.5px; color: var(--muted); letter-spacing: 0.09em;
+      white-space: nowrap; line-height: 1.4; flex-shrink: 0;
+    }
     nav { display: flex; gap: 18px; font-size: 13px; font-weight: 500; }
     nav a { white-space: nowrap; }
     nav a:hover { color: var(--c1); }
     .nav-right { display: flex; align-items: center; gap: 14px; }
-    .theme-switch {
-      display: flex; align-items: center; gap: 6px;
-      padding: 5px 8px; border: 1px solid var(--line); border-radius: 999px;
-      background: var(--surface);
-    }
-    .theme-dot {
-      width: 13px; height: 13px; border-radius: 50%; padding: 0; cursor: pointer;
-      border: 1px solid rgba(0,0,0,0.10); -webkit-appearance: none; appearance: none;
-      transition: transform .15s ease;
-    }
-    .theme-dot:hover { transform: scale(1.12); }
-    .theme-dot[data-theme-set="v1"] { background: #9D4F39; }
-    .theme-dot[data-theme-set="v2"] { background: #2E4A62; }
-    .theme-dot[data-theme-set="v3"] { background: #C8A049; }
-    .theme-dot[data-theme-set="sage"] { background: #2F5D50; }
-    .theme-dot[data-theme-set="v5"] { background: #6B5B75; }
-    .theme-dot[data-theme-set="v6"] { background: #3F7273; }
-    .theme-dot[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px var(--ink); }
-    .theme-dot:focus-visible { outline: 2px solid var(--c2); outline-offset: 3px; }
     .nav-cta {
       font-size: 12px; font-weight: 700;
       padding: 8px 14px; border-radius: 999px;
@@ -419,7 +288,6 @@
     /* Company / Footer */
     footer {
       margin-top: 52px; background: var(--ink); color: var(--bg); padding: 40px 0; font-size: 13px;
-      transition: background-color .25s ease;
     }
     .foot-grid { display: grid; grid-template-columns: 1.35fr .85fr 1fr .85fr; gap: 30px; }
     footer h4 { margin: 0 0 10px; font-size: 14px; color: var(--gold-ink); }
@@ -526,42 +394,46 @@
     }
 
     @media (max-width: 1150px) {
-      .brand-sub { display: none; }
       nav { gap: 14px; }
     }
 
     @media (max-width: 768px) {
-      .wrap { padding: 0 16px; }
+      .wrap { padding: 0 14px; }
       .hero-main { padding: 26px 20px; }
       .foot-grid { gap: 24px; }
     }
 
     @media (max-width: 640px) {
-      .wrap { padding: 0 14px; }
+      .wrap { padding: 0 12px; }
       .nav-bar { height: auto; min-height: 56px; padding: 8px 0; gap: 8px; }
       .nav-right { gap: 8px; }
-      .theme-switch { padding: 4px 6px; gap: 3px; }
-      .theme-dot { width: 10px; height: 10px; }
-      .brand { flex-wrap: nowrap; min-width: 0; }
-      .brand-sub { display: none; }
+      .brand { min-width: 0; gap: 2px; }
       .brand-logo { font-size: 16px; white-space: nowrap; }
+      .brand-sub { font-size: 9px; letter-spacing: 0.07em; }
       .nav-cta { font-size: 10.5px; padding: 6px 9px; white-space: nowrap; flex-shrink: 0; }
       .strip { gap: 8px; padding: 8px 0; }
       .pill { font-size: 11.5px; padding: 4px 10px; }
-      .hero { padding: 22px 0 24px; gap: 16px; }
-      .hero-main { padding: 22px 16px; }
+      .hero { padding: 18px 0 20px; gap: 12px; }
+      .hero-main { padding: 18px 16px; border-radius: 14px; }
       .hero-main h1 { font-size: 21px; line-height: 1.45; }
-      .hero-main p { font-size: 13.5px; }
+      .hero-main p { font-size: 13.5px; margin-bottom: 18px; }
       .hero-points li { font-size: 12.5px; }
+      .hero-points { margin-bottom: 18px; }
       .hero-meta { font-size: 11px; }
       .hero-side { gap: 12px; }
-      .side-box { padding: 16px; }
-      .section-head { margin: 30px 0 14px; }
+      .side-box { padding: 14px; border-radius: 12px; }
+      .side-box h3 { font-size: 16px; }
+      .section-head { margin: 26px 0 12px; }
       .section-head h2 { font-size: 19px; }
-      .col-card { padding: 18px; }
+      .col-card { padding: 16px; border-radius: 12px; }
       .col-card h3 { font-size: 17px; }
-      .card-body { padding: 16px; }
-      .eco-grid, .grid-2, .grid-3 { gap: 14px; }
+      .card-body { padding: 15px; }
+      .card { border-radius: 12px; }
+      .eco-card { padding: 15px; border-radius: 12px; }
+      .eco { margin-top: 40px; padding: 28px 0; }
+      .column-sec { margin-top: 40px; padding: 28px 0; }
+      .col-note { padding: 12px 14px; }
+      .eco-grid, .grid-2, .grid-3 { gap: 12px; }
       .modal-bg { padding: 0; }
       .modal { border-radius: 0; min-height: 100vh; padding: 56px 14px 40px; }
       .modal-close { top: 12px; right: 12px; }
@@ -569,15 +441,15 @@
       .modal-body p { font-size: 14.5px; }
       .qna .q { font-size: 14.5px; }
       .qna .a { font-size: 14px; }
-      footer { padding: 30px 0; }
+      footer { padding: 26px 0; }
     }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap nav-bar">
-      <a class="brand" href="#" id="brandHome" aria-label="AUDIOGUYS.JP トップへ戻る">
-        <span class="brand-logo">AUDIOGUYS.JP</span>
+      <a class="brand" href="#" id="brandHome" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
         <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
       </a>
       <nav>
@@ -589,14 +461,6 @@
         <a href="#company">About</a>
       </nav>
       <div class="nav-right">
-        <div class="theme-switch" role="group" aria-label="テーマカラーを選ぶ（著書・プラグイン6巻のカラー）">
-          <button class="theme-dot" type="button" data-theme-set="v1" aria-pressed="false" aria-label="01 テラコッタ — Spatial Leveler" title="01 テラコッタ / Spatial Leveler"></button>
-          <button class="theme-dot" type="button" data-theme-set="v2" aria-pressed="false" aria-label="02 ディープネイビー — Spatial Reverb" title="02 ディープネイビー / Spatial Reverb"></button>
-          <button class="theme-dot" type="button" data-theme-set="v3" aria-pressed="false" aria-label="03 アンバーゴールド — De-Artifact Mastering" title="03 アンバーゴールド / De-Artifact Mastering"></button>
-          <button class="theme-dot" type="button" data-theme-set="sage" aria-pressed="true" aria-label="04 セージグリーン（既定） — Comp Limiter" title="04 セージグリーン / Comp Limiter（既定）"></button>
-          <button class="theme-dot" type="button" data-theme-set="v5" aria-pressed="false" aria-label="05 プラム — Spatial Delay" title="05 プラム / Spatial Delay"></button>
-          <button class="theme-dot" type="button" data-theme-set="v6" aria-pressed="false" aria-label="06 錆浅葱テール — Spatial Upmix" title="06 錆浅葱テール / Spatial Upmix"></button>
-        </div>
         <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
       </div>
     </div>
@@ -1488,27 +1352,6 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
         if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
       });
-    })();
-
-    /* テーマカラー切替（既定：セージグリーン） */
-    var THEME_COLORS = { sage: '#F7F9F7', v1: '#FAF6EF', v2: '#FAF8F5', v3: '#FAF7EF', v5: '#FAF6FA', v6: '#F8FAFA' };
-    function setTheme(name) {
-      if (!THEME_COLORS[name]) name = 'sage';
-      document.documentElement.setAttribute('data-theme', name);
-      document.querySelectorAll('.theme-dot').forEach(function (b) {
-        b.setAttribute('aria-pressed', b.dataset.themeSet === name ? 'true' : 'false');
-      });
-      var m = document.querySelector('meta[name="theme-color"]');
-      if (m) m.setAttribute('content', THEME_COLORS[name]);
-      try { localStorage.setItem('agjp-theme', name); } catch (err) {}
-    }
-    document.querySelectorAll('.theme-dot').forEach(function (b) {
-      b.addEventListener('click', function () { setTheme(b.dataset.themeSet); });
-    });
-    (function () {
-      var saved = null;
-      try { saved = localStorage.getItem('agjp-theme'); } catch (err) {}
-      setTheme(saved || 'sage');
     })();
   </script>
 </body>
