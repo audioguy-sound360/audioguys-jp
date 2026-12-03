@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AUDIOGUYS.JP — AIミュージック × サウンド・エンジニアリング・マガジン</title>
+  <meta name="description" content="AI音楽と音響制作の実務マガジン。プラットフォーム政策の解説、AI音源のマスタリング、Dolby Atmos / 空間音響、自社プラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F2EEE2;
+      --surface: #FAF7EE;
+      --ink: #23211E;
+      --muted: #6E685F;
+      --line: #DCD5C5;
+      --c1: #9D4F39; /* Terracotta */
+      --c2: #2E4A62; /* Indigo */
+      --c3: #C8A049; /* Ochre */
+      --c4: #5A7564; /* Sage */
+      --c5: #6B5B75; /* Plum */
+      --c6: #3F7273; /* Sabiasagi */
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    body.locked { overflow: hidden; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Masthead */
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(242, 238, 226, 0.94);
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(8px);
+    }
+    .nav-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px; gap: 20px;
+    }
+    .brand { display: flex; align-items: baseline; gap: 10px; }
+    .brand-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700; font-size: 20px; letter-spacing: 0.08em;
+    }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; }
+    nav { display: flex; gap: 18px; font-size: 13px; font-weight: 500; }
+    nav a:hover { color: var(--c1); }
+    .nav-cta {
+      font-size: 12px; font-weight: 700;
+      padding: 8px 14px; border-radius: 999px;
+      background: var(--ink); color: var(--bg);
+    }
+
+    /* Magazine Category Strip */
+    .strip {
+      border-bottom: 1px solid var(--line);
+      padding: 10px 0; font-size: 12px; color: var(--muted);
+      display: flex; gap: 18px; overflow-x: auto; align-items: center;
+    }
+    .pill {
+      padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line);
+      background: var(--surface); color: var(--ink); font-weight: 500; white-space: nowrap;
+      cursor: pointer;
+    }
+    .pill.active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+    /* Cover Story (Magazine First) */
+    .hero {
+      padding: 40px 0 36px;
+      border-bottom: 1px solid var(--line);
+      display: grid; grid-template-columns: 1.35fr 1fr; gap: 36px; align-items: stretch;
+    }
+    .hero-main {
+      background: var(--ink); color: var(--bg);
+      padding: 36px; border-radius: 16px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      position: relative; overflow: hidden;
+    }
+    .hero-tag {
+      display: inline-block; font-size: 11px; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--c3); font-weight: 700; margin-bottom: 12px;
+    }
+    .hero-main h1 {
+      font-size: 27px; line-height: 1.4; margin: 0 0 16px; font-weight: 900;
+    }
+    .hero-main p { color: #CFC8BA; font-size: 14.5px; margin: 0 0 22px; }
+    .hero-points {
+      list-style: none; padding: 0; margin: 0 0 24px;
+      border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px;
+    }
+    .hero-points li {
+      font-size: 13px; color: #E4DDCF; margin: 0 0 8px; padding-left: 16px; position: relative;
+    }
+    .hero-points li::before { content: "—"; position: absolute; left: 0; color: var(--c3); }
+    .hero-meta {
+      display: flex; justify-content: space-between; align-items: center;
+      border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px; font-size: 12px; color: #CFC8BA;
+      gap: 14px; flex-wrap: wrap;
+    }
+    .btn-light {
+      background: var(--c3); color: var(--ink); font-weight: 700;
+      padding: 9px 18px; border-radius: 999px; font-size: 13px; cursor: pointer; border: none;
+    }
+
+    /* Editorial Sidebar (Latest Issues & AUDIOGUY Pick) */
+    .hero-side {
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .side-box {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+      flex: 1; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .side-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: var(--c1); }
+    .side-box h3 { margin: 6px 0 8px; font-size: 17px; line-height: 1.45; }
+    .side-box p { margin: 0; font-size: 13px; color: var(--muted); }
+    .side-link { font-size: 12px; font-weight: 700; color: var(--c2); margin-top: 12px; display: inline-block; cursor: pointer; }
+
+    /* Article Feed */
+    .section-head {
+      display: flex; justify-content: space-between; align-items: baseline;
+      margin: 40px 0 20px; gap: 16px; flex-wrap: wrap;
+    }
+    .section-head h2 { margin: 0; font-size: 22px; font-weight: 900; }
+    .section-head span { font-size: 12px; color: var(--muted); }
+
+    .grid-3 {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+      overflow: hidden; display: flex; flex-direction: column; transition: transform .15s;
+    }
+    .card:hover { transform: translateY(-2px); }
+    .card-band { height: 6px; }
+    .card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .cat { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+    .card h3 { font-size: 16px; line-height: 1.45; margin: 8px 0 10px; }
+    .card p { font-size: 13px; color: var(--muted); margin: 0 0 16px; }
+    .card-foot {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px;
+      gap: 10px;
+    }
+    .read-btn { font-weight: 700; color: var(--ink); cursor: pointer; background: none; border: none; padding: 0; font-size: 12px; }
+
+    /* Sound Column Section */
+    .column-sec {
+      margin-top: 52px; padding: 36px 0; border-top: 2px solid var(--ink);
+    }
+    .col-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 20px; }
+    .col-card {
+      background: #FFFDF6; border: 1px solid var(--line); border-radius: 14px; padding: 26px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .col-card .series { font-size: 11px; letter-spacing: 0.1em; color: var(--c1); font-weight: 700; }
+    .col-card h3 {
+      font-family: 'Noto Serif JP', serif; font-size: 19px; line-height: 1.6; margin: 10px 0 10px; font-weight: 700;
+    }
+    .col-card p { font-size: 13px; color: var(--muted); margin: 0 0 16px; }
+    .col-card .byline { font-size: 11.5px; color: var(--muted); }
+    .col-note {
+      margin-top: 16px; font-size: 12px; color: var(--muted);
+      background: var(--surface); border: 1px dashed var(--line); border-radius: 10px; padding: 14px 16px;
+    }
+
+    /* Integrated AUDIOGUY Ecosystem Section */
+    .eco {
+      margin-top: 52px; padding: 40px 0; border-top: 2px solid var(--ink);
+    }
+    .eco-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 20px; }
+    .eco-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .eco-num { font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; color: var(--muted); }
+    .eco-card h4 { margin: 6px 0 8px; font-size: 16px; }
+    .eco-card p { font-size: 13px; color: var(--muted); margin: 0 0 14px; }
+    .eco-link { font-size: 12px; font-weight: 700; color: var(--c1); cursor: pointer; }
+
+    /* Company / Footer */
+    footer {
+      margin-top: 52px; background: var(--ink); color: var(--bg); padding: 40px 0; font-size: 13px;
+    }
+    .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; }
+    footer h4 { margin: 0 0 10px; font-size: 14px; color: var(--c3); }
+    footer p, footer li { color: #CFC8BA; margin: 4px 0; list-style: none; }
+    footer ul { padding: 0; margin: 0; }
+    footer li { cursor: pointer; }
+
+    /* Article Reader Modal */
+    .modal-bg {
+      display: none; position: fixed; inset: 0; background: rgba(20,18,16,0.72);
+      z-index: 50; padding: 32px 16px; overflow-y: auto;
+    }
+    .modal-bg.open { display: flex; justify-content: center; align-items: flex-start; }
+    .modal {
+      background: var(--surface); color: var(--ink); max-width: 760px; width: 100%;
+      border-radius: 16px; padding: 36px; position: relative; box-shadow: 0 24px 60px rgba(0,0,0,0.3);
+    }
+    .modal-close {
+      position: absolute; top: 20px; right: 20px; background: var(--ink); color: var(--bg);
+      border: none; border-radius: 999px; padding: 6px 14px; cursor: pointer; font-weight: 700; font-size: 12px;
+    }
+    .modal h2 { font-size: 24px; line-height: 1.45; margin: 8px 0 10px; font-weight: 900; }
+    .modal-body p { font-size: 15px; line-height: 1.95; margin: 0 0 16px; }
+    .modal-body h4 { font-size: 16.5px; margin: 26px 0 8px; color: var(--c2); font-weight: 700; }
+    .modal-lead { font-size: 14px; color: var(--muted); margin: 0 0 20px; }
+    .byline { font-size: 12px; color: var(--muted); margin: 0 0 20px; }
+
+    /* v5 article blocks */
+    .summary-box {
+      background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--c1);
+      border-radius: 10px; padding: 16px 20px; margin: 0 0 24px;
+    }
+    .summary-box .label {
+      display: block; font-size: 11px; letter-spacing: 0.12em; color: var(--c1);
+      font-weight: 700; margin-bottom: 8px;
+    }
+    .summary-box ul { margin: 0; padding-left: 18px; }
+    .summary-box li { font-size: 14px; line-height: 1.8; margin: 5px 0; }
+
+    .art-table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; font-size: 12.5px; }
+    .art-table th {
+      background: var(--c4); color: #fff; font-weight: 700; padding: 9px 10px;
+      text-align: left; border: 1px solid var(--line); vertical-align: middle;
+    }
+    .art-table td { padding: 9px 10px; border: 1px solid var(--line); background: #fff; vertical-align: top; line-height: 1.65; }
+    .art-table td:first-child { font-weight: 700; background: #F4F0E4; white-space: nowrap; }
+    .table-src { font-size: 11px; color: var(--muted); margin: 6px 0 20px; }
+
+    .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 8px; }
+    .stat {
+      background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 12px; text-align: center;
+    }
+    .stat b { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 22px; line-height: 1.2; color: var(--c1); }
+    .stat span { font-size: 11.5px; color: var(--muted); display: block; margin-top: 4px; line-height: 1.5; }
+
+    .qna { margin: 4px 0 6px; }
+    .qna .q { font-weight: 900; font-size: 15.5px; margin: 18px 0 6px; color: var(--ink); }
+    .qna .q .mark { color: var(--c1); }
+    .qna .a { font-size: 14.5px; line-height: 1.9; margin: 0; }
+    .qna .a .mark { color: var(--c2); font-weight: 900; }
+
+    ul.check { padding-left: 0; list-style: none; margin: 10px 0 18px; }
+    ul.check li { font-size: 14px; line-height: 1.8; padding-left: 24px; position: relative; margin: 6px 0; }
+    ul.check li::before { content: "\2714"; position: absolute; left: 0; color: var(--c4); }
+
+    .engineer {
+      margin: 26px 0 20px; padding: 18px 20px; background: #EAE4D4; border-radius: 12px;
+    }
+    .engineer .eng-label { font-size: 11px; letter-spacing: 0.12em; color: var(--c1); font-weight: 700; margin-bottom: 8px; }
+    .engineer p { font-size: 14px; }
+    .engineer .sig { font-size: 11.5px; color: var(--muted); margin: 10px 0 0; }
+
+    .sources {
+      font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line);
+      padding-top: 14px; margin-top: 24px; line-height: 1.9;
+    }
+    .sources b { display: block; font-size: 11px; letter-spacing: 0.1em; color: var(--ink); margin-bottom: 6px; }
+    .sources a { color: var(--c2); text-decoration: underline; word-break: break-all; }
+    .notice { font-size: 11px; color: var(--muted); margin-top: 10px; }
+    .hashtags { font-size: 11px; color: var(--c6); margin-top: 14px; line-height: 1.9; }
+    .mag-cta {
+      margin-top: 18px; padding: 14px 16px; border: 1px dashed var(--line);
+      border-radius: 10px; font-size: 12.5px; background: #fff; line-height: 1.8;
+    }
+    .mag-cta b { color: var(--c1); }
+
+    @media (max-width: 900px) {
+      .hero, .grid-3, .eco-grid, .foot-grid, .col-grid { grid-template-columns: 1fr; }
+      nav { display: none; }
+      .hero-main h1 { font-size: 23px; }
+      .modal { padding: 26px 20px; }
+      .modal h2 { font-size: 20px; }
+      .stat-row { grid-template-columns: 1fr; }
+      .art-table { font-size: 11.5px; }
+      .art-table th, .art-table td { padding: 7px 7px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <div class="brand">
+        <span class="brand-logo">AUDIOGUYS.JP</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND ENGINEERING MAGAZINE</span>
+      </div>
+      <nav>
+        <a href="#magazine">Magazine</a>
+        <a href="#column">音響コラム</a>
+        <a href="#ecosystem">Plugins</a>
+        <a href="#ecosystem">Studio</a>
+        <a href="#ecosystem">Books</a>
+        <a href="#company">About</a>
+      </nav>
+      <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="strip">
+      <span class="pill active">すべて (All)</span>
+      <span class="pill">プラットフォーム政策</span>
+      <span class="pill">AI Mastering</span>
+      <span class="pill">Spatial Audio / Dolby Atmos</span>
+      <span class="pill">AI Music Label</span>
+      <span class="pill">Plugins &amp; Gear</span>
+      <span class="pill">音響コラム</span>
+      <span class="pill">Books</span>
+    </div>
+
+    <!-- MAGAZINE COVER HERO -->
+    <section class="hero" id="magazine">
+      <article class="hero-main">
+        <div>
+          <span class="hero-tag">COVER STORY · ISSUE NO. 01 · 2026.12.03</span>
+          <h1>TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準</h1>
+          <p>同じAI生成曲でも、リリースする場所によって扱いが変わり始めています。TIDALの約2,700万曲削除発表を起点に、3社の基準とクリエイターが今やるべきことを整理しました。</p>
+          <ul class="hero-points">
+            <li>TIDALは12月9日から「完全AI生成」の新規納品を拒否、既存曲も削除へ</li>
+            <li>Deezerは自動タグと検索非表示スイッチ、Spotifyは禁止せずAI利用の表示を支援</li>
+            <li>3社に共通する線引きは「AIを道具として使った音楽」は許容という点</li>
+          </ul>
+        </div>
+        <div class="hero-meta">
+          <span>AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 8分</span>
+          <button class="btn-light" onclick="openArticle('news1')">記事を読む →</button>
+        </div>
+      </article>
+
+      <div class="hero-side">
+        <div class="side-box">
+          <div>
+            <span class="side-label">FIELD REPORT · TOKYO</span>
+            <h3>東京・銀座 音響ハウス 7st<br>Dolby Atmos ショーケース・レポート</h3>
+            <p>桜井エンジニアと交わした空間表現と音作りの対話。日韓スタジオの現場知見が交差した1日を振り返ります。</p>
+          </div>
+          <span class="side-link" onclick="openArticle('art2')">レポートを読む →</span>
+        </div>
+        <div class="side-box">
+          <div>
+            <span class="side-label">AI LABEL NOTE · 灯 (TOMORI)</span>
+            <h3>俳句 × AI音楽レーベル『灯（Tomori）』制作ノート<br>— 日本語の響きをどう作るか</h3>
+            <p>AIに日本語の「間（ま）」と季節感を宿らせるためのプロンプト設計と、ステレオ・ステム仕上げの裏側。</p>
+          </div>
+          <span class="side-link" onclick="openArticle('art3')">制作ノートを読む →</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LATEST MAGAZINE FEED -->
+    <section>
+      <div class="section-head">
+        <h2>Latest Articles · 創刊号ピックアップ</h2>
+        <span>毎週更新 · 日本語 / 韓国語 同時連載</span>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-band" style="background: var(--c3);"></div>
+          <div class="card-body">
+            <div>
+              <span class="cat" style="color: var(--c1);">AI MASTERING</span>
+              <h3>AI音源特有の金属的アーチファクトをどう聴き分け、整えるか</h3>
+              <p>高域のリンギングや不自然なトランジェントを抑え、音楽的な倍音だけを自然に残すマスタリング・チェーンの設計。</p>
+            </div>
+            <div class="card-foot">
+              <span>2026.12.03 · 読了 6分</span>
+              <button class="read-btn" onclick="openArticle('art1')">全文を読む →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-band" style="background: var(--c2);"></div>
+          <div class="card-body">
+            <div>
+              <span class="cat" style="color: var(--c2);">SPATIAL AUDIO</span>
+              <h3>東京・銀座 音響ハウス 7st Dolby Atmos リスニング・レポート</h3>
+              <p>5月の出会いから実現した7stでの試聴会。トップスピーカーとベッドのバランスについての日韓エンジニア対談。</p>
+            </div>
+            <div class="card-foot">
+              <span>2026.11.30 · 読了 5分</span>
+              <button class="read-btn" onclick="openArticle('art2')">全文を読む →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-band" style="background: var(--c4);"></div>
+          <div class="card-body">
+            <div>
+              <span class="cat" style="color: var(--c4);">AI MUSIC LABEL</span>
+              <h3>俳句 × AI音楽レーベル『灯（Tomori）』— 日本語の余韻をデザインする</h3>
+              <p>『十二月の灯り』制作を通じて見えた、AIボーカルの日本語発音とアコースティック質感の両立。</p>
+            </div>
+            <div class="card-foot">
+              <span>2026.12.01 · 読了 5分</span>
+              <button class="read-btn" onclick="openArticle('art3')">全文を読む →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-band" style="background: var(--c1);"></div>
+          <div class="card-body">
+            <div>
+              <span class="cat" style="color: var(--c1);">BOOKS · 連載</span>
+              <h3>『バランス・エンジニアの手帖』第1〜5巻 エッセンス解説</h3>
+              <p>Amazon JPで配信中の技術書シリーズから、今日から使えるミックス・バランスの思考法を抜粋。</p>
+            </div>
+            <div class="card-foot">
+              <span>Amazon JP 配信中 · 第1〜5巻</span>
+              <button class="read-btn" onclick="openArticle('art4')">全文を読む →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-band" style="background: var(--c5);"></div>
+          <div class="card-body">
+            <div>
+              <span class="cat" style="color: var(--c5);">PLUGINS &amp; GEAR</span>
+              <h3>30日間無料体験：AUDIOGUYS 6種プラグイン開発哲学</h3>
+              <p>「現場のエンジニアが毎日手放せない道具」を目指して開発した6つのVST3/AUプラグインの設計思想。</p>
+            </div>
+            <div class="card-foot">
+              <span>30-Day Free Trial</span>
+              <button class="read-btn" onclick="openArticle('art5')">全文を読む →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-band" style="background: var(--c6);"></div>
+          <div class="card-body">
+            <div>
+              <span class="cat" style="color: var(--c6);">WORKFLOW</span>
+              <h3>ステレオから7.1.4へ — Apple Spatial Audio QCの実務ポイント</h3>
+              <p>バイノーラル変換時の位相崩れやラウドネス差（ΔLU）を防ぎ、納品基準をクリアするための実践チェック。</p>
+            </div>
+            <div class="card-foot">
+              <span>Spatial Audio Guide</span>
+              <button class="read-btn" onclick="openArticle('art6')">全文を読む →</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SOUND COLUMN (Books excerpt) -->
+    <section class="column-sec" id="column">
+      <div class="section-head" style="margin-top:0;">
+        <h2>音響コラム · バランス・エンジニアの手帖</h2>
+        <span>著書 全5巻から一部抜粋・再構成して連載</span>
+      </div>
+
+      <div class="col-grid">
+        <article class="col-card">
+          <div>
+            <span class="series">第1回 · ゲインとヘッドルーム</span>
+            <h3>音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</h3>
+            <p>「-18dBFS」という数字を守ることより、各段のノイズフロアと余白をどう設計するか。録音からマスタリングまで一貫する考え方を、現場の失敗例とともに整理します。</p>
+          </div>
+          <div>
+            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <span class="side-link" onclick="openArticle('col1')">コラムを読む →</span>
+          </div>
+        </article>
+
+        <article class="col-card">
+          <div>
+            <span class="series">第2回 · 空間とリバーブ</span>
+            <h3>距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</h3>
+            <p>距離感をつくる3つの手がかりと、ステレオのリバーブがそのうち1つしか使っていない理由。空間音響で「奥行き」を設計するときの判断基準を扱います。</p>
+          </div>
+          <div>
+            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <span class="side-link" onclick="openArticle('col2')">コラムを読む →</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-note">
+        本コラムは著書『バランス・エンジニアの手帖』（全5巻・Amazon Kindle）の内容を一部抜粋・再構成したものです。連載は毎回、現場で使える形に書き直して更新します。
+        <span style="font-weight:700;color:var(--c2);cursor:pointer;" onclick="openArticle('art4')">シリーズ紹介を読む →</span>
+      </div>
+    </section>
+
+    <!-- AUDIOGUY ECOSYSTEM -->
+    <section class="eco" id="ecosystem">
+      <div class="section-head">
+        <h2>AUDIOGUY Ecosystem · 私たちの仕事</h2>
+        <span>東京とソウルをつなぐ4つの事業領域</span>
+      </div>
+
+      <div class="eco-grid">
+        <div class="eco-card">
+          <div>
+            <span class="eco-num">01 / PLUGINS</span>
+            <h4>AUDIOGUYS プラグイン 6種</h4>
+            <p>Spatial Leveler・Reverb・De-Artifact Mastering・Comp Limiter・Delay・Upmix。30日間無料体験。</p>
+          </div>
+          <a class="eco-link" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">製品ページへ ↗</a>
+        </div>
+
+        <div class="eco-card">
+          <div>
+            <span class="eco-num">02 / STUDIO</span>
+            <h4>SOUND360 スタジオ</h4>
+            <p>1,500枚以上の音盤制作実績。Dolby Atmos ミキシング・マスタリングの日本向け受託窓口。</p>
+          </div>
+          <a class="eco-link" href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">スタジオ案内 ↗</a>
+        </div>
+
+        <div class="eco-card">
+          <div>
+            <span class="eco-num">03 / AI LABEL</span>
+            <h4>AUDIOGUY AI 音楽レーベル</h4>
+            <p>『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』— 日本語詩とAI音楽を融合させた新レーベル。</p>
+          </div>
+          <span class="eco-link" onclick="openArticle('art3')">制作ノートを見る →</span>
+        </div>
+
+        <div class="eco-card">
+          <div>
+            <span class="eco-num">04 / BOOKS</span>
+            <h4>バランス・エンジニアの手帖</h4>
+            <p>チェ・ジョンフン著（全5巻）。現場で培った音のバランス論を日本語Kindleで公開中。</p>
+          </div>
+          <a class="eco-link" href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon JP ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li onclick="document.getElementById('magazine').scrollIntoView()">Magazine (AI &amp; Sound)</li>
+          <li onclick="document.getElementById('column').scrollIntoView()">音響コラム（著書連載）</li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+        <p style="margin-top:8px; font-size:12px;">© 2026 AUDIOGUY Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- READER MODAL -->
+  <div class="modal-bg" id="modalBg" onclick="if(event.target===this)closeArticle()">
+    <div class="modal">
+      <button class="modal-close" onclick="closeArticle()">閉じる ✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    const ARTICLES = {
+      news1: {
+        tag: 'PLATFORM POLICY · COVER STORY',
+        title: 'TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準',
+        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 8分',
+        body: `
+          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。SunoやUdioで曲を作り、配信まで進めたことはありますか。同じ曲でも、リリースする場所によって扱いが大きく変わり始めています。</p>
+
+          <div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>TIDALは2026年12月9日から「完全AI生成」の新規納品を拒否し、既存曲も削除へ（対象は約2,700万曲、カタログの6.3%）。</li>
+              <li>Deezerはアップロード時に自動タグを付け、検索からAI音楽を隠すスイッチを提供。Spotifyは禁止せず、AI利用の表示（DDEXクレジット）を支援する立場。</li>
+              <li>3社に共通する線引きは「AIを道具として使った音楽」は許容するという点。争点は「最初から最後までAIが作った音楽」をどこまで受け入れるか。</li>
+              <li>クリエイターの実務は「どこにAIを使ったかの記録」と「正確な申告」。検出技術をかいくぐる発想は長持ちしない。</li>
+            </ul>
+          </div>
+
+          <h4>1. 何が発表されたか — TIDALの「AI Music Is Banned」</h4>
+          <p>11月25日、TIDALは12月9日より完全AI生成音楽の新規納品を拒否し、すでに登録された楽曲も削除すると発表しました。TIDALは24bit/192kHzのロスレスとDolby Atmosを扱う定額制ストリーミングサービスです。公式マガジンに「AI Music Is Banned」と題した記事を掲載し、方針を明らかにしています。</p>
+          <p>TIDALは6月から完全AI生成の楽曲にラベルを付け、ロイヤルティを支払わない運用を続けてきました。今回はその一歩先、プラットフォームから外す段階に踏み込んだ形です。同社が示した数字では、直近90日に届いた楽曲の43%が完全AI生成と判定され、11月6日には1日の受付の60%以上が完全AI生成だったといいます。</p>
+          <p>判定にはフランスの音響研究機関IRCAMの子会社、IRCAM Amplifyの技術を用い、納品メタデータに「AIツールのみで制作」と記された音源は自動的に拒否されます。</p>
+
+          <h4>2. 数字で見る — 削除対象は約2,700万曲</h4>
+          <div class="stat-row">
+            <div class="stat"><b>2,700万</b><span>削除対象とされる曲数</span></div>
+            <div class="stat"><b>6.3%</b><span>カタログに占める割合</span></div>
+            <div class="stat"><b>96%</b><span>直近3か月の再生が0回の曲</span></div>
+          </div>
+          <p class="table-src">出典：TIDAL 公式発表（2026.11.25）、Forbes（2026.11.25）／数値はいずれも発表時点のもの</p>
+          <p>削除対象の大半は、登録はされているものの実際には聴かれていない曲です。つまり今回の措置は、リスナーの再生体験というより、納品とカタログ管理の側に大きな影響を与えます。配信を代行するディストリビューターにとっては、預かった音源がプラットフォーム側で一括して外れる事態になり得ます。</p>
+
+          <h4>3. プラットフォーム別・基準の比較</h4>
+          <table class="art-table">
+            <tr><th>項目</th><th>TIDAL</th><th>Deezer</th><th>Spotify</th></tr>
+            <tr><td>完全AI生成</td><td>12月9日から納品拒否・削除</td><td>アップロード時に自動タグ、推薦・編集プレイリストから除外</td><td>禁止していない</td></tr>
+            <tr><td>ロイヤルティ</td><td>支払わない（6月から）</td><td>不正再生は精算から除外</td><td>一般楽曲と同じ</td></tr>
+            <tr><td>リスナーの選択</td><td>—</td><td>検索からAI音楽を隠すスイッチ（年内に全世界へ適用予定）</td><td>—</td></tr>
+            <tr><td>判定・表示の方法</td><td>IRCAM Amplify ＋ 納品メタデータ</td><td>自社検出（精度99.8%と主張）</td><td>AI利用の表示（DDEXクレジット）を支援</td></tr>
+            <tr><td>AI補助制作</td><td>許容</td><td>許容</td><td>許容</td></tr>
+          </table>
+          <p class="table-src">出典：TIDAL 公式発表（2026.11.25）、Music Business Worldwide（2026.10.19）、Spotify 発表（2025.09.25）</p>
+          <p>3社に共通しているのは、「AIを道具として使った音楽」は止めていないという点です。差が出るのは、最初から最後までAIが作った音楽をどこまで受け入れるか。TIDALは受け入れず、Deezerは受け入れるが目立たせず、Spotifyは受け入れて表示で判断をリスナーに委ねる——整理するとこうなります。</p>
+
+          <h4>4. クリエイターが最も迷う質問</h4>
+          <div class="qna">
+            <p class="q"><span class="mark">Q.</span> AIを少しでも使ったら、私の曲も全部消えてしまいますか。</p>
+            <p class="a"><span class="mark">A.</span> いいえ。TIDALは「AIツールの助けを借りたが、成果物の全体がAIではない曲」はプラットフォームに残ると明言しています。Spotifyも、AIを責任をもって使うアーティストを不利に扱わないとしています。ただしTIDALは検出技術が向上すれば「相当部分をAIで作った音楽」まで表示対象を広げると予告しており、いまの許容範囲がそのまま続くとは限りません。</p>
+            <p class="q"><span class="mark">Q.</span> 「AI補助」として認められるのは、どこまでですか。</p>
+            <p class="a"><span class="mark">A.</span> 各社が共通して例に挙げるのは、作曲のアイデア出し、ボーカルのノイズ除去、楽器の補完、ミキシング・マスタリングでのAIプラグイン利用、編集作業などです。逆に、プロンプトだけ入力して完成した音源をそのまま納品する形は「完全AI生成」に近づきます。境界は曖昧なので、迷ったときは「人が何をしたか」を説明できる状態にしておくのが安全です。</p>
+            <p class="q"><span class="mark">Q.</span> 今日から何をすればいいですか。</p>
+            <p class="a"><span class="mark">A.</span> 次の4点を、作品ごとに残しておくことから始めてください。</p>
+          </div>
+          <ul class="check">
+            <li>どの部分をAIで作り、どの部分を自分で作ったかを曲ごとに記録する</li>
+            <li>DAWのプロジェクトファイル、MIDI、バージョン別の音源、プロンプトの履歴を保管する</li>
+            <li>配信業者へのAI利用の申告を正確に行う（メタデータは判定にも使われる）</li>
+            <li>配信業者の異議申し立て手続きと、テイクダウン時の連絡経路を事前に確認する</li>
+          </ul>
+
+          <h4>5. エンジニアの視点 — 検出器は何を聴いているのか</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <p>IRCAM Amplifyは判定の原理を公開していません。手がかりになるのは、Deezerの研究チームが2025年に発表した論文（ISMIR 2025）です。生成モデルは音を合成する最終段で信号を複数回アップサンプリングしますが、その過程が周波数軸に一定間隔の微小なピークを残すといいます。研究チームはこの痕跡だけでSunoとUdioの音源をほぼ100%判別できたと報告しました。</p>
+            <p>ただし同じ研究で、学習していない新しいモデルでは精度が大きく下がること、人が編集したリミックスやピッチ変換がAI音源と誤認されやすいことも示されています。つまり検出は万能ではなく、プラットフォーム側も納品メタデータの申告内容を併せて見ているということです。</p>
+            <p>技術的な検出をかいくぐるより、人の貢献を正確に申告し、記録として残すほうが長持ちします。マスタリングやDolby Atmos化などの後工程を人が担った場合も、その工程と使用ツールを残しておくことが、結果的に身を守ります。</p>
+            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+          </div>
+
+          <h4>6. まだ決まっていないこと</h4>
+          <p>ここで、現時点で未確定の点も整理しておきます。</p>
+          <ul class="check">
+            <li>TIDALは誤判定された曲の異議申し立て手続きをまだ公開していません。Deezerは配信業者を通じた申し立てを案内し、5営業日以内に回答がなければDeezerへ直接問い合わせる流れです。</li>
+            <li>Deezerが検索から隠す対象に含める「関連アーティスト」の範囲は、まだ定義されていません。</li>
+            <li>韓国音楽著作権協会のAI音楽登録基準は8月の施行後に撤回され、韓国国内の基準は再び議論中です。</li>
+          </ul>
+
+          <h4>まとめ</h4>
+          <p>AI音楽の受け入れ方はプラットフォームごとに違いますが、方向はひとつに集まりつつあります。「AIが全部作った音楽」は徐々に居場所を失い、「人がAIを道具として使った音楽」は記録と申告を前提に受け入れられる。制作の現場では、この前提がすでに始まっています。</p>
+          <p>みなさんは、AI音楽をプラットフォームが別扱いすることについて、どう思いますか。次回もAI音楽の動きを整理してお届けします。</p>
+
+          <div class="sources">
+            <b>出典（一次資料 → 海外メディア）</b>
+            ・TIDAL — AI Music Is Banned（2026.11.25） <a href="https://tidal.com/magazine/article/ai-music-is-banned/1-99745" target="_blank" rel="noopener">tidal.com/magazine/article/ai-music-is-banned/1-99745</a><br>
+            ・TIDAL AI Policy <a href="https://www.tidal.com/ai-policy" target="_blank" rel="noopener">tidal.com/ai-policy</a><br>
+            ・Forbes — Tidal Will Delete 27 Million AI-Generated Tracks Starting December 9（2026.11.25） <a href="https://www.forbes.com/sites/gabrielalinzainescu/2026/11/25/tidal-will-delete-27-million-ai-generated-tracks-starting-december-9/" target="_blank" rel="noopener">forbes.com</a><br>
+            ・Music Business Worldwide — Deezer AI search toggle（2026.10.19） <a href="https://www.musicbusinessworldwide.com/90000-synthetic-tracks-a-day-why-deezer-is-handing-users-the-ultimate-ai-kill-switch/" target="_blank" rel="noopener">musicbusinessworldwide.com</a><br>
+            ・Variety — Spotify Announces New AI Safeguards（2025.09.26） <a href="https://au.variety.com/2025/digital/news/spotify-new-ai-safeguards-28228" target="_blank" rel="noopener">au.variety.com</a><br>
+            ・A Fourier Explanation of AI-music Artifacts（Deezer Research, ISMIR 2025） <a href="https://arxiv.org/html/2506.19108v1" target="_blank" rel="noopener">arxiv.org/html/2506.19108v1</a>
+            <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。数値・日付は発表時点のもので、その後変更される可能性があります。</div>
+          </div>
+
+          <div class="mag-cta">
+            <b>オーディオガイからのお知らせ</b><br>
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+          </div>
+
+          <div class="hashtags">#AI音楽 #AImusic #TIDAL #Deezer #Spotify #Suno #Udio #AI作曲 #AI音楽著作権 #音楽配信 #音楽ニュース #AUDIOGUY</div>
+        `
+      },
+
+      art1: {
+        tag: 'AI MASTERING',
+        title: 'AI生成音源を商業マスター品質へ — Suno・Dolby Atmos時代のエンジニアリング実践',
+        meta: '執筆：チェ・ジョンフン（AUDIOGUY / SOUND360 代表） · 2026.12.03',
+        body: `
+          <p>AI音楽生成ツール（Sunoなど）の進化により、誰でも数分で楽曲の骨格を作れる時代になりました。しかし、生成されたオーディオをそのまま商業配信やハイエンド環境で再生すると、特有の「金属的な高域のざらつき（アーチファクト）」や「位相の曖昧さ」に気づきます。</p>
+          <h4>1. なぜAI音源は「硬く」聴こえるのか</h4>
+          <p>拡散モデルやボコーダー処理を経た音源には、特定の狭帯域に連続的なリンギングが残りやすく、通常のブロードバンドEQで削ると楽曲本来の煌めきまで失われてしまいます。</p>
+          <h4>2. アプローチ：周囲のエネルギーを基準に「異常値だけ」を整える</h4>
+          <p>私たちのスタジオでは、固定帯域を削るのではなく、隣接する周波数帯の中央値と比較して突出した狭いピークだけをダイナミックに抑える手法を採用しています。さらに、16kHz以上の不要なデジタルノイズを穏やかにロールオフし、アナログトランスやテープの自然な倍音を補うことで、人間の耳に馴染む温度感を取り戻します。</p>
+          <h4>3. 自社プラグイン『De-Artifact Mastering』への実装</h4>
+          <p>この現場ノウハウをそのままツール化したのが、AUDIOGUYSの『De-Artifact Mastering』です。30日間の無料体験版を用意していますので、ぜひご自身のAI制作音源で前後比較（DELTAモニター）を試してみてください。</p>
+          <div class="mag-cta"><b>AUDIOGUYS</b> — AI音源のアーチファクト処理を含む6種のプラグインは、30日間すべての機能をお試しいただけます。<a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">製品ページへ ↗</a></div>
+        `
+      },
+      art2: {
+        tag: 'FIELD REPORT · SPATIAL AUDIO',
+        title: '東京・銀座 音響ハウス 7st Dolby Atmos ショーケース・レポート',
+        meta: 'AUDIOGUY Editorial · 2026.11.30',
+        body: `
+          <p>今年5月のスタジオ見学での出会いをきっかけに協議を重ね、東京・銀座の名門スタジオ「音響ハウス（ONKIO HAUS）」7stにて、AUDIOGUYによるDolby Atmosリスニング・ショーケースを開催いたしました。</p>
+          <h4>桜井エンジニアとの音作りの対話</h4>
+          <p>当日は音響ハウスの桜井エンジニアとともに、ステレオから7.1.4空間への展開、特にトップスピーカーと耳の高さのベッドチャンネルがどう支え合うかについて実践的な意見を交わしました。日本の熟練エンジニアが持つ「繊細な空間の余白」への美意識は、私たちのプラグイン設計にも大きな刺激を与えてくれました。</p>
+          <h4>日韓の音づくりをつなぐ架け橋として</h4>
+          <p>AUDIOGUYはこれからも東京とソウルを行き来しながら、現場のエンジニア同士が技術と感性を共有できる場を広げていきます。</p>
+        `
+      },
+      art3: {
+        tag: 'AI MUSIC LABEL · 灯 (TOMORI)',
+        title: '俳句 × AI音楽レーベル『灯（Tomori）』制作ノート — 日本語の響きをどう作るか',
+        meta: 'AUDIOGUY AI Lab · 2026.12.01',
+        body: `
+          <p>AUDIOGUYの日本語AI音楽レーベルでは、『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』という3つのプロジェクトを通じて、「日本語の詩情とAI音楽の融合」を探求しています。</p>
+          <h4>なぜ「俳句」をベースにするのか</h4>
+          <p>情報量を詰め込みすぎた歌詞は、AIボーカルにおいて発音の破綻や不自然なブレスを生みがちです。五・七・五をベースにした余白のある日本語詞にすることで、メロディと声のニュアンスが驚くほど自然に息づき始めます。</p>
+          <h4>仕上げは必ず人間の耳とマスタリングで</h4>
+          <p>AIが生み出した原石を、SOUND360のエンジニアリングと自社プラグインで丁寧に磨き上げてリリースする——それが『AUDIOGUY AI音楽レーベル』の流儀です。</p>
+        `
+      },
+      art4: {
+        tag: 'BOOKS · 連載',
+        title: '『バランス・エンジニアの手帖』第1〜5巻 エッセンス解説 — 現場で使える「聴く力」の育て方',
+        meta: 'チェ・ジョンフン著 · Amazon Kindle（日本語版） · 2026.12',
+        body: `
+          <p>ソウルで約30年にわたり録音・ミックス・マスタリングを手がけてきた著者が、23年間書き続けてきたコラムをもとにまとめた日本語版シリーズ『バランス・エンジニアの手帖』。全5巻を通じて語られるのは、機材の使い方よりも前にある「どう聴くか」という土台の話です。</p>
+          <p>各巻は独立して読めますが、1巻から順に読むと、録音の入口から部屋、デジタル、そして旅する現場へと、エンジニアの視界が少しずつ広がっていく構成になっています。</p>
+          <h4>第1巻『一枚のレコードができるまで：バランスと聴く力の哲学』</h4>
+          <p>一枚のレコードが完成するまでの流れを追いながら、「良い音」を言葉にするための聴き方の基本を整理します。音量・距離感・音色の3つを手がかりに、感覚を再現可能な判断に変えていく入口の一冊です。（Amazon Kindle ¥980・Kindle Unlimited 対応）</p>
+          <h4>第2巻『マイクを立てる場所、ミックスをつくる手：録音とミックスの現場ノート』</h4>
+          <p>マイキングとゲイン構成、そしてミックスでのバランスの取り方を、実際のセッション記録とともに解説。マイクをどこに置くかという判断が、後のミックスの自由度をどれだけ決めてしまうか——現場の実感がそのまま残っています。（¥1,100）</p>
+          <h4>第3巻『音が住む部屋：スタジオとセッションの記録』</h4>
+          <p>響きは「足すもの」ではなく「そこにあるもの」。スタジオの部屋鳴り、残響の扱い、演奏者とのコミュニケーションを通して、空間を設計する視点を扱います。リバーブの使い方の前に読むと、判断の基準がはっきりします。</p>
+          <h4>第4巻『ステレオの向こうへ：デジタルとドルビーアトモス』</h4>
+          <p>デジタル音声の基礎から、Dolby Atmosによる空間音響の実務まで。ステレオで培ったバランス感覚を、7.1.4のベッドとオブジェクトにどう翻訳するか。K-POPのイマーシブ制作で得た知見も織り交ぜています。</p>
+          <h4>第5巻『旅する録音、見つけた音：バランス・エンジニアという仕事』</h4>
+          <p>教会、ホール、そして海外の現場へ。ロケーション録音の失敗と発見、そして「エンジニアという仕事」を続けてきた理由を綴る最終巻。技術書でありながら、音に携わる人のキャリア論としても読めます。</p>
+          <h4>読み方の提案</h4>
+          <p>全5巻はKindle Unlimitedの対象です。まず第1巻で「聴く力」の地図を手に入れ、必要になった巻からつまみ読みする——現場で忙しい方にはその読み方が向いています。第3巻以降も順次刊行中で、詳しくはAmazonの著者ページからご確認いただけます。</p>
+          <p><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener" style="font-weight:700;color:var(--c1);">第1巻（Amazon Kindle）を見る ↗</a></p>
+          <div class="mag-cta">本マガジンの<a onclick="closeArticle();setTimeout(function(){document.getElementById('column').scrollIntoView();},50)" style="text-decoration:underline;font-weight:700;cursor:pointer;">「音量コラム」連載</a>は、この5巻から一部を抜粋・再構成してお届けしています。</div>
+        `
+      },
+      art5: {
+        tag: 'PLUGINS & GEAR · AUDIOGUYS',
+        title: '30日間無料体験：AUDIOGUYS 6種プラグイン開発哲学 — 「毎日手放せない道具」だけを作る',
+        meta: 'AUDIOGUY Product Team · 2026.12.03',
+        body: `
+          <p>DAWのプラグインは、すでに世の中に数えきれないほどあります。それでも私たちが6種類のVST3 / AUプラグインを開発したのは、現場で毎日のように「これがないと仕事にならない」と感じる工程が、はっきりと6つあったからです。</p>
+          <h4>開発の出発点：「便利」より「判断が速くなる」</h4>
+          <p>私たちが道具に求めるのは、機能の多さではなく判断の速さです。いま何が起きているのかが一目で分かり、次の一手が決まる。だからUIは情報を隠さず、比較と前後差（DELTA）をその場で確認できる形にしました。30日間の無料体験版では、実際の自分の素材でその判断速度を試していただけます。</p>
+          <h4>6つの道具と、それぞれの役割</h4>
+          <p><strong>01 Spatial Leveler</strong> — モノラルから7.1.4までをひとつの画面で扱うレベル管理。BS.1770-4に基づくラウドネス比較に加え、7.1.4とバイノーラルのΔLU（ラウドネス差）を可視化するバイノーラル・ギャップ・ガードを搭載。空間音響の納品前チェックが一段早くなります。</p>
+          <p><strong>02 Spatial Reverb</strong> — 距離感をつくる残響。C80（明瞭度）に連動してバイノーラル時のマスキングを防ぐ設計で、ヘッドホン再生でも音が団子になりません。</p>
+          <p><strong>03 De-Artifact Mastering</strong> — AI生成音源やロービット素材に現れる金属的なアーチファクトを、周囲の帯域と比較して「異常値だけ」整えるマスタリング・ツール。不要倍音の自然な再合成と、処理後の純度を確認できるメーターを備えます。</p>
+          <p><strong>04 Mastering Comp Limiter</strong> — クレストファクターに応じて3段に自動で分担するコンプ／リミッター。強く潰さずに密度を上げたいマスタリング向けです。</p>
+          <p><strong>05 Spatial Delay</strong> — ドップラー感のない3D軌道設計と、仮想壁面の反射スナップ。空間内の移動を「効果」ではなく「配置」として扱えます。</p>
+          <p><strong>06 Spatial Upmix</strong> — ステレオ素材からベッドとオブジェクトを分離するアップミックス。Bed = Full − ΣAux の整合性を保ち、Apple系の再生環境を想定した事前検証メーターとオブジェクトの位相ロックを備えています。</p>
+          <h4>無料体験の使い方</h4>
+          <p>体験版は30日間、全機能を制限なく試せます。おすすめは、いま進行中の案件をそのまま読み込んで、処理前後を交互に聴き比べること。判断が速くなったかどうかが、購入を決める唯一の基準だと考えています。</p>
+          <p><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="font-weight:700;color:var(--c1);">AUDIOGUYS 製品ページ（30日間無料体験）↗</a></p>
+        `
+      },
+      art6: {
+        tag: 'WORKFLOW · SPATIAL AUDIO',
+        title: 'ステレオから7.1.4へ — Apple Spatial Audio QCの実務ポイント',
+        meta: 'AUDIOGUY Studio Note · 2026.12.03',
+        body: `
+          <p>Dolby Atmosの制作が増えても、納品後に実際に多くの人が聴くのはヘッドホンでのバイノーラル再生です。7.1.4のスピーカー環境で完璧に聴こえるミックスが、バイノーラルに落とすと別物になる——この落差をどれだけ早く見つけられるかが、空間音響のQCの中心にあります。</p>
+          <h4>1. 確認は「バイノーラル出力」に対して行う</h4>
+          <p>スピーカー再生での確認は必須ですが、それだけでは不十分です。Apple系の再生環境で実際に使われるバイノーラル・レンダリングを通した音を、制作の早い段階から並行して聴きます。終盤で初めて聴くと、手戻りが大きくなります。</p>
+          <h4>2. ラウドネス差（ΔLU）を数値で持っておく</h4>
+          <p>7.1.4とバイノーラルで知覚ラウドネスがずれると、再生環境を変えた瞬間に「音が小さい／大きい」という印象だけが残ります。当スタジオでは両者の統合ラウドネスを測定し、ΔLUを±1LU以内に収めることを内部基準にしています。バイノーラル変換で低下しやすい低域とトップ成分は、この差が出やすい帯域です。</p>
+          <h4>3. モノ互換と低域の相関を先に確認する</h4>
+          <p>HRTF処理を通すと、特定の帯域で打ち消しやコーミングが起こります。モノラル fold-downでの音色変化、低域の相関（位相）を先に確認しておくと、後工程での「なにか薄い」という感覚の原因を切り分けやすくなります。</p>
+          <h4>4. LFEとオブジェクトの置き方のルールを決める</h4>
+          <p>LFEはバイノーラル再生で大きく減衰するため、楽曲の成立に必須の要素をLFEだけに置かないこと。逆に、真上・真後ろに寄せすぎたオブジェクトは、ヘッドホンでは定位がぼやけます。主要な要素は安定して定位する範囲に置き、空間の広がりは補助的な要素でつくる——この分担を先に決めておくと、QCの判断がぶれません。</p>
+          <h4>5. 納品仕様はディストリビューターごとに確認する</h4>
+          <p>納品フォーマットやメタデータの要件は流通経路によって異なります。制作側の思い込みで揃えるのではなく、最新の仕様書を案件ごとに確認するのが結局は一番速い方法です。</p>
+          <p>こうした確認作業を画面の中で完結させるために開発したのが、AUDIOGUYSのSpatial Leveler（バイノーラル・ギャップ・ガード）とSpatial Upmix（事前検証メーター）です。数値で把握できる部分は数値に任せ、耳は「音楽として気持ちいいか」の判断に集中させる。それが私たちの考える空間音響の実務です。</p>
+        `
+      },
+
+      col1: {
+        tag: '音響コラム · 第1回',
+        title: '音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質',
+        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        body: `
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>録音の現場で、いちばん多く繰り返される相談があります。「音量をもう少し上げたいのですが、どうすればいいですか」。答えはいつも同じで、上げ方を決める前に、決めるべきことがあります。</p>
+          <h4>「-18dBFS」は目的ではなく、通過点</h4>
+          <p>デジタル録音では「平均レベルを-18dBFS前後に」と言われることがあります。これは業務用機器の動作レベルとおおよそ揃えるための目安で、守ること自体が目的ではありません。大事なのは、各段階でノイズフロアから十分に離れ、かつ次の段で余白（ヘッドルーム）が残っている状態を作ることです。</p>
+          <p>マイクプリで小さく録ってDAWで持ち上げると、プリアンプのノイズも一緒に持ち上がります。逆にプリで上げすぎると、入力段で歪みます。もっとも良いのは、プリの段でADCの気持ちいい入力範囲にきちんと乗せて、その後は下げ方向で調整すること。小さく録って後から持ち上げる癖がつくと、同じマイクでも音の密度が変わって聴こえます。</p>
+          <h4>ヘッドルームは「余白」ではなく「判断の空間」</h4>
+          <p>ミックスのバスに3〜6dB、マスタリングのリミッター前にも数dBの余白を残します。これは音割れを避けるためだけの数字ではありません。余白があると、プラグインが想定した動作範囲に収まり、判断をやり直す余地が生まれます。余白のないミックスは、一度何かを足すと全部を作り直すしかなくなります。</p>
+          <p>DAWの内部処理は32bit floatなので、内部で多少オーバーしても音は壊れません。壊れるのはADCとDACの境界、そしてプラグイン内部で飽和する設計のものです。だから「メーターが赤くなければ大丈夫」ではなく、どの段でどれだけ余白があるかを把握しておく必要があります。</p>
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>録音時：プリのゲインでADCの最適入力に乗せ、DAW側では下げて受ける</li>
+            <li>ミックス時：マスターに3〜6dBの余白を残し、各バスのピークが想定範囲に収まっているか確認する</li>
+            <li>マスタリング時：リミッターが「働く余地」を数dB残し、上げ幅と音の変化を必ず前後で聴き比べる</li>
+          </ul>
+          <p>音量は最後に決まるもの、というのが私の考え方です。先に余白を設計しておけば、音量を上げる判断はもっと単純になります。</p>
+          <div class="mag-cta">次回は「距離感はどこから生まれるか — リバーブと7.1.4の深さの作り方」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第1巻・第2巻より抜粋・再構成。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        `
+      },
+      col2: {
+        tag: '音響コラム · 第2回',
+        title: '距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方',
+        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        body: `
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>「奥行きが出ない」「音が前に出てこない」。ミックスの相談で多いこの言葉は、たいていリバーブの量の問題として扱われます。ですが、距離感はリバーブだけで決まるものではありません。</p>
+          <h4>距離感をつくる3つの手がかり</h4>
+          <p>人が音の遠近を判断する手がかりは、大きく3つあります。ひとつは音量。ふたつめは直接音と反射音の比率。そして三つめは、距離による音色の変化——空気と空間が高い周波数を先に吸収するため、遠くの音ほど柔らかく聴こえます。</p>
+          <p>ステレオのリバーブは、このうち主に2番目だけを使っています。だからリバーブをいくら足しても「奥に下がる」感じが出ず、音が濁るだけになることがあります。逆に、音量と音色だけで距離を作ると、リバーブをほとんど使わなくても奥行きが出ます。</p>
+          <h4>7.1.4では「深さ」の材料が増える</h4>
+          <p>空間音響では、前後の反射と高さの情報が加わります。オブジェクトを後方に置くだけでは足りず、その音にどの空間の響きを乗せるかで距離の説得力が変わります。前方のオブジェクトに後方のリバーブを深く送ると、聴き手は「奥にいる音が前から届いている」と感じ、位置の整合が崩れます。</p>
+          <p>当スタジオでは、リバーブを「距離を作る機材」ではなく「空間に配置する道具」として扱います。まずオブジェクトをどこに置くかを決め、その位置から見た反射を設計し、最後に音量と音色で微調整する。順番を逆にすると、どれだけ良いリバーブを使っても定位は安定しません。</p>
+          <h4>バイノーラルで気をつけること</h4>
+          <p>ヘッドホン再生では、リバーブを深くかけすぎるとマスキングが起き、声や主旋律の輪郭が消えます。C80（明瞭度）を指標に、リバーブのリターン側で高域を少しずつ落としながら、直接音の明瞭さが残る点を探します。プリディレイを20〜40msの範囲で動かすと、同じリバーブでも前後の位置がはっきり変わります。</p>
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>リバーブを足す前に、音量と音色だけでどこまで距離を作れるか試す</li>
+            <li>オブジェクトの位置とリバーブの送り先（前方／後方）が一致しているか確認する</li>
+            <li>バイノーラルで聴き、C80と声の輪郭が残っているかを確認してから量を決める</li>
+          </ul>
+          <p>深さは「足すもの」ではなく「置き方」で決まります。この順番を意識するだけで、空間音響の判断は驚くほど整理されます。</p>
+          <div class="mag-cta">第3回は「部屋の響きを読む — スタジオ選びと残響の扱い」を予定しています。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第3巻・第4巻より抜粋・再構成。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        `
+      }
+    };
+
+    function openArticle(id) {
+      const a = ARTICLES[id];
+      if (!a) return;
+      document.getElementById('modalContent').innerHTML = `
+        <span class="cat" style="color:var(--c1)">${a.tag}</span>
+        <h2>${a.title}</h2>
+        <p class="byline">${a.meta}</p>
+        <div class="modal-body">${a.body}</div>
+      `;
+      document.getElementById('modalBg').classList.add('open');
+      document.body.classList.add('locked');
+      document.getElementById('modalBg').scrollTop = 0;
+    }
+    function closeArticle() {
+      document.getElementById('modalBg').classList.remove('open');
+      document.body.classList.remove('locked');
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeArticle();
+    });
+  </script>
+</body>
+</html>
