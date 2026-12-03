@@ -59,6 +59,9 @@
   <style>
     :root {
       /* ── AUDIOGUYS ブランドカラー：Sage Green × Cream × Champagne Gold ── */
+      --header-h: 68px;   /* 実測値に JS が同期 */
+      --strip-h: 44px;    /* 実測値に JS が同期 */
+      --bar-h: 112px;     /* ヘッダー + カテゴリ帯の合計 */
       --bg: #F7F9F7;
       --bg-rgb: 247, 249, 247;
       --surface: #FFFFFF;
@@ -93,7 +96,7 @@
     body.locked { overflow: hidden; }
     a { color: inherit; text-decoration: none; }
     .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
-    section[id], footer[id], article[id] { scroll-margin-top: 84px; }
+    section[id], footer[id], article[id] { scroll-margin-top: calc(var(--header-h) + var(--strip-h) + 16px); }
 
     /* Top Masthead */
     header {
@@ -131,13 +134,18 @@
       white-space: nowrap; flex-shrink: 0;
     }
 
-    /* Magazine Category Strip */
+    /* Magazine Category Strip — ヘッダー直下に貼り付くスティッキー帯 */
     .strip {
+      position: -webkit-sticky; position: sticky; top: var(--header-h); z-index: 15;
       border-bottom: 1px solid var(--line);
+      background: rgba(var(--bg-rgb), 0.97);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
       padding: 10px 0; font-size: 12px; color: var(--muted);
       display: flex; gap: 18px; overflow-x: auto; align-items: center;
       scrollbar-width: none; -webkit-overflow-scrolling: touch;
+      transition: box-shadow .2s ease;
     }
+    .strip.is-stuck { box-shadow: 0 12px 22px -18px rgba(47,93,80,0.55); }
     .strip::-webkit-scrollbar { display: none; height: 0; }
     .pill {
       padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line);
@@ -323,6 +331,29 @@
     .modal-lead { font-size: 14px; color: var(--muted); margin: 0 0 20px; }
     .byline { font-size: 12px; color: var(--muted); margin: 0 0 20px; }
 
+    /* 記事内カテゴリタグ → そのカテゴリで絞り込むボタン */
+    .cat-btn {
+      display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+      font: inherit; color: var(--c1); background: var(--tint-strong);
+      border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px 4px 12px;
+      transition: border-color .15s ease, background .15s ease;
+    }
+    .cat-btn:hover { border-color: var(--c1); background: var(--surface); }
+    .cat-btn:focus-visible { outline: 2px solid var(--c2); outline-offset: 2px; }
+    .cat-btn .cat-go { font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--muted); }
+    .cat-btn:hover .cat-go { color: var(--c1); }
+
+    /* コラム内のインライン SVG 図版 */
+    .fig {
+      margin: 4px 0 24px; padding: 16px 16px 12px;
+      background: var(--tint); border: 1px solid var(--line); border-radius: 12px;
+    }
+    .fig svg { display: block; width: 100%; height: auto; }
+    .fig figcaption { margin-top: 9px; font-size: 11.5px; color: var(--muted); text-align: center; line-height: 1.7; }
+    .fig .only-mobile { display: none; }
+    .col-fig { margin: 0 0 16px; }
+    .col-fig svg { display: block; width: 100%; height: auto; border-radius: 10px; }
+
     /* v5 article blocks */
     .summary-box {
       background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--c1);
@@ -439,6 +470,10 @@
       .modal-close { top: 12px; right: 12px; }
       .modal h2 { font-size: 19px; }
       .modal-body p { font-size: 14.5px; }
+      .fig { padding: 10px 8px 8px; }
+      .fig .only-desktop { display: none; }
+      .fig .only-mobile { display: block; }
+      .fig figcaption { font-size: 11px; margin-top: 7px; }
       .qna .q { font-size: 14.5px; }
       .qna .a { font-size: 14px; }
       footer { padding: 26px 0; }
@@ -714,6 +749,7 @@
 
       <div class="col-grid">
         <article class="col-card" data-tags="column">
+          <div class="col-fig" data-fig="figCol1" data-fig-variant="mobile" aria-hidden="true"></div>
           <div>
             <span class="series">第1回 · ゲインとヘッドルーム</span>
             <h3>音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</h3>
@@ -726,6 +762,7 @@
         </article>
 
         <article class="col-card" data-tags="column">
+          <div class="col-fig" data-fig="figCol2" data-fig-variant="mobile" aria-hidden="true"></div>
           <div>
             <span class="series">第2回 · 空間とリバーブ</span>
             <h3>距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</h3>
@@ -837,9 +874,153 @@
     </div>
   </div>
 
+
+  <!-- ── コラム図版（インライン SVG / ブランドカラー） ───────────────── -->
+  <template id="figCol1">
+    <svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="録音・ミックス・マスタリングの3段と、0dBFSまでの余白（ヘッドルーム）の模式図" font-family="'Noto Sans JP', sans-serif">
+      <line x1="84" y1="62" x2="528" y2="62" stroke="#C3A46B" stroke-width="1.2" stroke-dasharray="6 4"/>
+      <text x="84" y="52" font-size="9.5" fill="#7E6C4F" letter-spacing="0.04em">0 dBFS — デジタルの上限</text>
+      <line x1="84" y1="200" x2="528" y2="200" stroke="#DCE5DE" stroke-width="1.2"/>
+
+      <rect x="100" y="62" width="76" height="138" rx="6" fill="#EEF3EF"/>
+      <rect x="100" y="62" width="76" height="62" rx="6" fill="#F6EFDD"/>
+      <rect x="100" y="124" width="76" height="76" rx="6" fill="#4F7D6C"/>
+      <text x="138" y="118" font-size="8.5" fill="#7E6C4F" text-anchor="middle">−18 dBFS 前後</text>
+
+      <rect x="270" y="62" width="76" height="138" rx="6" fill="#EEF3EF"/>
+      <rect x="270" y="62" width="76" height="56" rx="6" fill="#F6EFDD"/>
+      <rect x="270" y="118" width="76" height="82" rx="6" fill="#4F7D6C"/>
+      <text x="308" y="112" font-size="8.5" fill="#7E6C4F" text-anchor="middle">3〜6 dB あける</text>
+
+      <rect x="440" y="62" width="76" height="138" rx="6" fill="#EEF3EF"/>
+      <rect x="440" y="62" width="76" height="48" rx="6" fill="#F6EFDD"/>
+      <rect x="440" y="110" width="76" height="90" rx="6" fill="#4F7D6C"/>
+      <text x="478" y="104" font-size="8.5" fill="#7E6C4F" text-anchor="middle">数 dB 残す</text>
+
+      <line x1="184" y1="150" x2="248" y2="150" stroke="#C3A46B" stroke-width="1.4"/>
+      <path d="M 244 146 L 252 150 L 244 154" fill="none" stroke="#C3A46B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="354" y1="150" x2="418" y2="150" stroke="#C3A46B" stroke-width="1.4"/>
+      <path d="M 414 146 L 422 150 L 414 154" fill="none" stroke="#C3A46B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <line x1="532" y1="62" x2="532" y2="110" stroke="#C3A46B" stroke-width="1.1"/>
+      <line x1="527" y1="62" x2="537" y2="62" stroke="#C3A46B" stroke-width="1.1"/>
+      <line x1="527" y1="110" x2="537" y2="110" stroke="#C3A46B" stroke-width="1.1"/>
+      <text x="546" y="84" font-size="10" font-weight="700" fill="#7E6C4F">ヘッドルーム</text>
+      <text x="546" y="99" font-size="8.5" fill="#68746E">＝ 0 dBFS までの余白</text>
+
+      <text x="138" y="222" font-size="10.5" font-weight="700" fill="#2F5D50" text-anchor="middle">録音</text>
+      <text x="138" y="237" font-size="9" fill="#68746E" text-anchor="middle">プリ〜ADC</text>
+      <text x="308" y="222" font-size="10.5" font-weight="700" fill="#2F5D50" text-anchor="middle">ミックス</text>
+      <text x="308" y="237" font-size="9" fill="#68746E" text-anchor="middle">バス</text>
+      <text x="478" y="222" font-size="10.5" font-weight="700" fill="#2F5D50" text-anchor="middle">マスタリング</text>
+      <text x="478" y="237" font-size="9" fill="#68746E" text-anchor="middle">リミッター前</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 215" role="img" aria-label="録音・ミックス・マスタリングの3段と、0dBFSまでの余白の模式図" font-family="'Noto Sans JP', sans-serif">
+      <line x1="24" y1="48" x2="316" y2="48" stroke="#C3A46B" stroke-width="1.1" stroke-dasharray="5 4"/>
+      <text x="24" y="39" font-size="8" fill="#7E6C4F">0 dBFS</text>
+      <line x1="24" y1="152" x2="316" y2="152" stroke="#DCE5DE" stroke-width="1"/>
+
+      <rect x="56" y="48" width="52" height="104" rx="5" fill="#EEF3EF"/>
+      <rect x="56" y="48" width="52" height="52" rx="5" fill="#F6EFDD"/>
+      <rect x="56" y="100" width="52" height="52" rx="5" fill="#4F7D6C"/>
+
+      <rect x="140" y="48" width="52" height="104" rx="5" fill="#EEF3EF"/>
+      <rect x="140" y="48" width="52" height="48" rx="5" fill="#F6EFDD"/>
+      <rect x="140" y="96" width="52" height="56" rx="5" fill="#4F7D6C"/>
+
+      <rect x="224" y="48" width="52" height="104" rx="5" fill="#EEF3EF"/>
+      <rect x="224" y="48" width="52" height="42" rx="5" fill="#F6EFDD"/>
+      <rect x="224" y="90" width="52" height="62" rx="5" fill="#4F7D6C"/>
+
+      <line x1="116" y1="120" x2="132" y2="120" stroke="#C3A46B" stroke-width="1.2"/>
+      <path d="M 129 117 L 135 120 L 129 123" fill="none" stroke="#C3A46B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="200" y1="120" x2="216" y2="120" stroke="#C3A46B" stroke-width="1.2"/>
+      <path d="M 213 117 L 219 120 L 213 123" fill="none" stroke="#C3A46B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <line x1="286" y1="48" x2="286" y2="90" stroke="#C3A46B" stroke-width="1"/>
+      <line x1="282" y1="48" x2="290" y2="48" stroke="#C3A46B" stroke-width="1"/>
+      <line x1="282" y1="90" x2="290" y2="90" stroke="#C3A46B" stroke-width="1"/>
+      <text x="296" y="72" font-size="7.5" fill="#7E6C4F">余白</text>
+
+      <text x="82" y="172" font-size="9.5" font-weight="700" fill="#2F5D50" text-anchor="middle">録音</text>
+      <text x="82" y="186" font-size="8" fill="#68746E" text-anchor="middle">−18 dBFS</text>
+      <text x="166" y="172" font-size="9.5" font-weight="700" fill="#2F5D50" text-anchor="middle">ミックス</text>
+      <text x="166" y="186" font-size="8" fill="#68746E" text-anchor="middle">3〜6 dB</text>
+      <text x="250" y="172" font-size="9.5" font-weight="700" fill="#2F5D50" text-anchor="middle">マスタリング</text>
+      <text x="250" y="186" font-size="8" fill="#68746E" text-anchor="middle">数 dB</text>
+    </svg>
+  </template>
+
+  <template id="figCol2">
+    <svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="距離感をつくる3つの手がかり（音量・直接音と反射音の比率・音色）と天井反射の模式図" font-family="'Noto Sans JP', sans-serif">
+      <line x1="36" y1="84" x2="434" y2="84" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="36" y1="200" x2="434" y2="200" stroke="#DCE5DE" stroke-width="1.2"/>
+
+      <path d="M 326 118 L 236 84 L 104 166" fill="none" stroke="#C3A46B" stroke-width="1.4" stroke-dasharray="5 4"/>
+      <path d="M 108 159 L 103 169 L 113 166" fill="none" stroke="#C3A46B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="272" y="76" font-size="8.5" fill="#7E6C4F" text-anchor="middle">天井反射</text>
+
+      <line x1="338" y1="131" x2="107" y2="170" stroke="#2F5D50" stroke-width="1.8"/>
+      <path d="M 111 164 L 104 172 L 114 171" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="224" y="144" font-size="9" fill="#2F5D50" text-anchor="middle" transform="rotate(-9.7 224 144)">直接音</text>
+
+      <circle cx="92" cy="178" r="10" fill="#2F5D50"/>
+      <text x="92" y="158" font-size="9" fill="#68746E" text-anchor="middle">聴き手</text>
+      <circle cx="330" cy="126" r="8" fill="#C3A46B"/>
+      <text x="330" y="110" font-size="9" fill="#68746E" text-anchor="middle">音源</text>
+
+      <line x1="76" y1="222" x2="384" y2="222" stroke="#C3A46B" stroke-width="1" stroke-dasharray="1 3"/>
+      <path d="M 380 218 L 388 222 L 380 226" fill="none" stroke="#C3A46B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="68" y="226" font-size="8.5" fill="#68746E" text-anchor="end">近い</text>
+      <text x="396" y="226" font-size="8.5" fill="#68746E">遠い</text>
+
+      <line x1="452" y1="64" x2="452" y2="232" stroke="#DCE5DE" stroke-width="1"/>
+
+      <rect x="466" y="74" width="8" height="24" rx="2" fill="#4F7D6C"/>
+      <rect x="478" y="82" width="8" height="16" rx="2" fill="#4F7D6C"/>
+      <rect x="490" y="89" width="8" height="9" rx="2" fill="#4F7D6C"/>
+      <text x="508" y="86" font-size="9.5" font-weight="700" fill="#2F5D50">① 音量</text>
+      <text x="508" y="100" font-size="8.5" fill="#68746E">離れるほど小さく</text>
+
+      <line x1="466" y1="140" x2="494" y2="140" stroke="#2F5D50" stroke-width="2"/>
+      <line x1="466" y1="150" x2="494" y2="150" stroke="#C3A46B" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <text x="508" y="150" font-size="9.5" font-weight="700" fill="#2F5D50">② 直接音と反射音の比率</text>
+      <text x="508" y="164" font-size="8.5" fill="#68746E">比率で距離が決まる</text>
+
+      <path d="M 466 204 C 476 206 486 212 494 220" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="508" y="214" font-size="9.5" font-weight="700" fill="#2F5D50">③ 音色（高域の減衰）</text>
+      <text x="508" y="228" font-size="8.5" fill="#68746E">遠い音ほど柔らかい</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 215" role="img" aria-label="直接音と天井反射、距離による音量・音色の変化の模式図" font-family="'Noto Sans JP', sans-serif">
+      <line x1="16" y1="56" x2="324" y2="56" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="16" y1="150" x2="324" y2="150" stroke="#DCE5DE" stroke-width="1"/>
+
+      <path d="M 244 90 L 180 56 L 72 128" fill="none" stroke="#C3A46B" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <path d="M 76 122 L 71 131 L 80 129" fill="none" stroke="#C3A46B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="204" y="48" font-size="7.5" fill="#7E6C4F" text-anchor="middle">天井反射</text>
+
+      <line x1="246" y1="99" x2="75" y2="130" stroke="#2F5D50" stroke-width="1.6"/>
+      <path d="M 79 125 L 72 132 L 81 132" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="150" y="112" font-size="8" fill="#2F5D50" text-anchor="middle" transform="rotate(-10.7 150 112)">直接音</text>
+
+      <circle cx="66" cy="136" r="8" fill="#2F5D50"/>
+      <text x="66" y="164" font-size="8" fill="#68746E" text-anchor="middle">聴き手</text>
+      <circle cx="252" cy="96" r="7" fill="#C3A46B"/>
+      <text x="252" y="84" font-size="8" fill="#68746E" text-anchor="middle">音源</text>
+
+      <line x1="60" y1="182" x2="256" y2="182" stroke="#C3A46B" stroke-width="1" stroke-dasharray="1 3"/>
+      <path d="M 252 179 L 259 182 L 252 185" fill="none" stroke="#C3A46B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="54" y="186" font-size="8" fill="#68746E" text-anchor="end">近い</text>
+      <text x="266" y="186" font-size="8" fill="#68746E">遠い</text>
+    </svg>
+  </template>
+
   <script>
     const ARTICLES = {
       news1: {
+        cat: 'platform',
         tag: 'PLATFORM POLICY · COVER STORY',
         title: 'TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準',
         meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 8分',
@@ -940,6 +1121,7 @@
       },
 
       news2: {
+        cat: 'platform',
         tag: 'PLATFORM · 検出技術',
         title: '「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地',
         meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 6分',
@@ -1016,6 +1198,7 @@
       },
 
       news3: {
+        cat: 'copyright',
         tag: 'COPYRIGHT & REVENUE',
         title: '排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから',
         meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 6分',
@@ -1086,6 +1269,7 @@
       },
 
       news4: {
+        cat: 'news',
         tag: 'WEEKLY DIGEST',
         title: '今週のAI音楽ニュース・ダイジェスト（2026.12.03）',
         meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 5分',
@@ -1130,6 +1314,7 @@
       },
 
       art1: {
+        cat: 'mastering',
         tag: 'AI MASTERING',
         title: 'AI生成音源を商業マスター品質へ — Suno・Dolby Atmos時代のエンジニアリング実践',
         meta: '執筆：チェ・ジョンフン（AUDIOGUY / SOUND360 代表） · 2026.12.03',
@@ -1145,6 +1330,7 @@
         `
       },
       art2: {
+        cat: 'atmos',
         tag: 'FIELD REPORT · SPATIAL AUDIO',
         title: '東京・銀座 音響ハウス 7st Dolby Atmos ショーケース・レポート',
         meta: 'AUDIOGUY Editorial · 2026.11.30',
@@ -1157,6 +1343,7 @@
         `
       },
       art3: {
+        cat: 'tools',
         tag: 'AI MUSIC LABEL · 灯 (TOMORI)',
         title: '俳句 × AI音楽レーベル『灯（Tomori）』制作ノート — 日本語の響きをどう作るか',
         meta: 'AUDIOGUY AI Lab · 2026.12.01',
@@ -1169,6 +1356,7 @@
         `
       },
       art4: {
+        cat: 'books',
         tag: 'BOOKS · 連載',
         title: '『バランス・エンジニアの手帖』第1〜5巻 エッセンス解説 — 現場で使える「聴く力」の育て方',
         meta: 'チェ・ジョンフン著 · Amazon Kindle（日本語版） · 2026.12',
@@ -1192,6 +1380,7 @@
         `
       },
       art5: {
+        cat: 'plugins',
         tag: 'PLUGINS & GEAR · AUDIOGUYS',
         title: '30日間無料体験：AUDIOGUYS 6種プラグイン開発哲学 — 「毎日手放せない道具」だけを作る',
         meta: 'AUDIOGUY Product Team · 2026.12.03',
@@ -1212,6 +1401,7 @@
         `
       },
       art6: {
+        cat: 'atmos',
         tag: 'WORKFLOW · SPATIAL AUDIO',
         title: 'ステレオから7.1.4へ — Apple Spatial Audio QCの実務ポイント',
         meta: 'AUDIOGUY Studio Note · 2026.12.03',
@@ -1232,6 +1422,9 @@
       },
 
       col1: {
+        cat: 'column',
+        figId: 'figCol1',
+        figCaption: '図1　録音 → ミックス → マスタリングの3段で、0 dBFS までの余白（ヘッドルーム）をどう残すか。',
         tag: '音響コラム · 第1回',
         title: '音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質',
         meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
@@ -1256,6 +1449,9 @@
         `
       },
       col2: {
+        cat: 'column',
+        figId: 'figCol2',
+        figCaption: '図2　距離感をつくる3つの手がかり（音量・直接音と反射音の比率・音色）と、天井反射が生む奥行き。',
         tag: '音響コラム · 第2回',
         title: '距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方',
         meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
@@ -1286,16 +1482,35 @@
     function openArticle(id) {
       const a = ARTICLES[id];
       if (!a) return;
+      const catChip = a.cat
+        ? `<button type="button" class="cat cat-btn" data-cat="${a.cat}" aria-label="${CAT_LABELS[a.cat] || a.cat} の記事だけを表示">${a.tag}<span class="cat-go">絞り込む ›</span></button>`
+        : `<span class="cat" style="color:var(--c1)">${a.tag}</span>`;
       document.getElementById('modalContent').innerHTML = `
-        <span class="cat" style="color:var(--c1)">${a.tag}</span>
+        ${catChip}
         <h2>${a.title}</h2>
         <p class="byline">${a.meta}</p>
+        ${a.figId ? `<figure class="fig">${figHtml(a.figId)}<figcaption>${a.figCaption || ''}</figcaption></figure>` : ''}
         <div class="modal-body">${a.body}</div>
       `;
       document.getElementById('modalBg').classList.add('open');
       document.body.classList.add('locked');
       document.getElementById('modalBg').scrollTop = 0;
     }
+    function figHtml(id) {
+      var t = document.getElementById(id);
+      return t ? t.innerHTML : '';
+    }
+    /* コラムカードのサムネイルに簡略版の図を差し込む */
+    (function mountCardFigs() {
+      document.querySelectorAll('[data-fig]').forEach(function (el) {
+        var t = document.getElementById(el.dataset.fig);
+        if (!t || !t.content) return;
+        var pick = el.dataset.figVariant
+          ? t.content.querySelector('.only-' + el.dataset.figVariant)
+          : t.content.firstElementChild;
+        if (pick) el.appendChild(pick.cloneNode(true));
+      });
+    })();
     function closeArticle() {
       document.getElementById('modalBg').classList.remove('open');
       document.body.classList.remove('locked');
@@ -1304,7 +1519,48 @@
       if (e.key === 'Escape') closeArticle();
     });
 
+    /* ── スティッキー帯：ヘッダー実測高さを CSS 変数に同期 ── */
+    var headerEl = document.querySelector('header');
+    var stripEl = document.querySelector('.strip');
+    var mainEl = document.querySelector('main');
+    var mainTop = 0;
+
+    function measureBars() {
+      var h = headerEl ? headerEl.offsetHeight : 0;
+      var s = stripEl ? stripEl.offsetHeight : 0;
+      var root = document.documentElement.style;
+      root.setProperty('--header-h', h + 'px');
+      root.setProperty('--strip-h', s + 'px');
+      root.setProperty('--bar-h', (h + s) + 'px');
+      if (mainEl) mainTop = mainEl.getBoundingClientRect().top + window.scrollY;
+      return h + s;
+    }
+    measureBars();
+    window.addEventListener('resize', measureBars, { passive: true });
+    window.addEventListener('orientationchange', measureBars, { passive: true });
+    window.addEventListener('load', measureBars);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measureBars);
+    if (window.ResizeObserver && headerEl) new ResizeObserver(measureBars).observe(headerEl);
+    if (window.ResizeObserver && stripEl) new ResizeObserver(measureBars).observe(stripEl);
+
+    /* 帯が貼り付いている間は下線に影を落として境界を明示 */
+    (function stuckShadow() {
+      if (!stripEl) return;
+      var pending = false;
+      function paint() {
+        pending = false;
+        var h = headerEl ? headerEl.offsetHeight : 0;
+        stripEl.classList.toggle('is-stuck', window.scrollY > mainTop - h + 1);
+      }
+      window.addEventListener('scroll', function () {
+        if (!pending) { pending = true; requestAnimationFrame(paint); }
+      }, { passive: true });
+      paint();
+    })();
+
     /* Category tabs (top strip) — real filtering */
+    var SECTIONS = ['news', 'sound', 'column'];
+
     function applyFilter(cat) {
       document.querySelectorAll('.pill[data-filter]').forEach(function (b) {
         var on = b.dataset.filter === cat;
@@ -1318,7 +1574,7 @@
         a.hidden = !show;
         if (show) shown++;
       });
-      ['news', 'sound', 'column'].forEach(function (id) {
+      SECTIONS.forEach(function (id) {
         var sec = document.getElementById(id);
         if (!sec) return;
         var any = Array.prototype.some.call(sec.querySelectorAll('article[data-tags]'), function (a) { return !a.hidden; });
@@ -1328,19 +1584,78 @@
       if (empty) empty.style.display = shown ? 'none' : 'block';
       return shown;
     }
+
+    /* アクティブなピルが横スクロール内で見える位置に寄せる */
+    function centerPill(btn) {
+      if (!stripEl || !btn || stripEl.scrollWidth <= stripEl.clientWidth + 2) return;
+      var sr = stripEl.getBoundingClientRect();
+      var br = btn.getBoundingClientRect();
+      if (br.left >= sr.left + 8 && br.right <= sr.right - 8) return;
+      var left = stripEl.scrollLeft + (br.left - sr.left) - (stripEl.clientWidth - btn.offsetWidth) / 2;
+      if (stripEl.scrollTo) stripEl.scrollTo({ left: Math.max(left, 0), behavior: 'smooth' });
+      else stripEl.scrollLeft = Math.max(left, 0);
+    }
+
+    /* 絞り込んだ結果が帯の下や画面外に隠れたら、先頭セクションへ寄せる */
+    function revealResults() {
+      var target = SECTIONS.map(function (id) { return document.getElementById(id); })
+        .filter(function (sec) { return sec && !sec.hidden; })[0];
+      var bars = (headerEl ? headerEl.offsetHeight : 0) + (stripEl ? stripEl.offsetHeight : 0);
+      var gap = 16;
+      if (!target) {
+        var empty = document.getElementById('filterEmpty');
+        if (!empty) return;
+        target = empty;
+      }
+      var rect = target.getBoundingClientRect();
+      var hiddenUp = rect.top < bars + gap;
+      var hiddenDown = rect.top > window.innerHeight - 160;
+      if (!hiddenUp && !hiddenDown) return;
+      var top = rect.top + window.scrollY - bars - gap;
+      window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+    }
+
     document.querySelectorAll('.pill[data-filter]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var cat = btn.dataset.filter;
         applyFilter(cat);
+        centerPill(btn);
         if (cat === 'all') { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
-        var target = ['news', 'sound', 'column'].map(function (id) { return document.getElementById(id); })
-          .filter(function (sec) { return sec && !sec.hidden; })[0];
-        if (target) {
-          var top = target.getBoundingClientRect().top + window.scrollY - 76;
-          window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
-        }
+        revealResults();
       });
     });
+
+    /* 記事モーダルのカテゴリタグ → モーダルを閉じてそのカテゴリへ */
+    var CAT_LABELS = {
+      all: 'すべて', news: 'AI音楽ニュース', platform: 'プラットフォーム政策',
+      copyright: '著作権・収益', tools: 'AIツール / モデル', column: '音響コラム',
+      mastering: 'AI Mastering', atmos: 'Dolby Atmos', plugins: 'Plugins', books: 'Books'
+    };
+
+    function filterFromModal(cat) {
+      var c = cat || 'all';
+      closeArticle();
+      applyFilter(c);
+      var pill = document.querySelector('.pill[data-filter="' + c + '"]');
+      if (pill) centerPill(pill);
+      requestAnimationFrame(function () {
+        setTimeout(function () {
+          if (c === 'all') { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+          revealResults();
+        }, 20);
+      });
+    }
+
+    (function modalCatLink() {
+      var host = document.getElementById('modalContent');
+      if (!host) return;
+      host.addEventListener('click', function (e) {
+        var b = e.target.closest ? e.target.closest('.cat-btn') : null;
+        if (!b) return;
+        e.preventDefault();
+        filterFromModal(b.dataset.cat);
+      });
+    })();
 
     /* 左上ロゴ → フィルターを「すべて」に戻してページ先頭へ */
     (function () {
