@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+# Search engines and AI answer engines are welcome.
+# Google, Bing, ChatGPT, Claude, Perplexity, Gemini and other agents may index and cite this site.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://audioguys.jp/sitemap.xml

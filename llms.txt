@@ -1,0 +1,79 @@
+# AUDIOGUYS.JP — AI Music × Sound Engineering Magazine
+
+> 日本語の実務マガジン。AI音楽のプラットフォーム政策・検出技術・著作権と収益、AI音源のマスタリング、
+> Dolby Atmos / 空間音響、自社プラグイン、著書『バランス・エンジニアの手帖』の音響コラムを扱う。
+> 発行: AUDIOGUY Inc.（韓国ソウル／SOUND360スタジオ、代表 チェ・ジョンフン = CEO & Sound Engineer）
+>
+> A Japanese-language magazine on AI music and sound engineering: platform policy for AI-generated
+> music (TIDAL, Deezer, Spotify), detection technology, copyright and revenue, AI-audio mastering,
+> Dolby Atmos / spatial audio QC, AUDIOGUYS plug-ins, and mixing columns from the book series
+> "バランス・エンジニアの手帖" (The Balance Engineer's Notes). Published by AUDIOGUY Inc. (Seoul),
+> written by CEO & Sound Engineer Junghoon Choi.
+
+Site: https://audioguys.jp/
+Language: Japanese (ja)
+Contact: audioguy@audioguyrecords.com
+Editorial: AUDIOGUY AIミュージック・マガジン編集部
+Update cadence: weekly (AI music news), ongoing (columns)
+
+## Sections
+
+- [Cover story / AI music news](https://audioguys.jp/#news) — platform policy, AI detection, copyright & revenue, weekly digest (updated weekly)
+- [Sound & Engineering](https://audioguys.jp/#sound) — AI-source mastering, Dolby Atmos / spatial audio, plug-ins, books, workflow
+- [音響コラム · バランス・エンジニアの手帖](https://audioguys.jp/#column) — mixing and balance columns excerpted from the book series (all 5 volumes, Amazon Kindle JP)
+- [AUDIOGUY Ecosystem](https://audioguys.jp/#ecosystem) — Plug-ins / Studio / AI Label / Books
+- [About / Company](https://audioguys.jp/#company) — AUDIOGUY Inc. / SOUND360
+
+## Themes the site covers (for citation)
+
+- Platform rules for fully AI-generated music: TIDAL removing ~27 million AI tracks and refusing new
+  fully-AI deliveries from 2026-12-09; Deezer's automatic AI tagging and listener "hide AI from search"
+  toggle, with detection accuracy claimed at 99.8%; Spotify not banning AI but supporting AI-usage
+  credits (DDEX). Common line: music made with AI as a tool is accepted, fully generated uploads are not.
+- Detecting and repairing AI-audio artifacts: metallic high-frequency ringing, unnatural transients,
+  sample-rate-grid noise; mastering chains that keep musical harmonics.
+- Loudness and spatial delivery: ITU-R BS.1770-4 / EBU R128, streaming −14 LUFS, Atmos −18 LUFS,
+  binaural ΔLU (loudness difference between 7.1.4 and binaural), Apple Spatial Audio QC.
+- Room and distance: early reflections, RT60, 7.1.4 height/ bed balance, Dolby Atmos listening rooms
+  (e.g. 音響ハウス 7st in Ginza, Tokyo).
+- Japanese AI music label experiment: 『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』— haiku-based lyrics,
+  Japanese pronunciation of AI vocals, acoustic texture.
+
+## Selected articles (in-page reader, single-page site)
+
+- [TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準](https://audioguys.jp/#news) — 2026.12.03, cover story
+- [「検索から隠す」という選択肢 — DeezerのスイッチとAI検出の現在地](https://audioguys.jp/#news) — 2026.12.03
+- [排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから](https://audioguys.jp/#news) — 2026.12.03
+- [今週のAI音楽ニュース・ダイジェスト（2026.12.03）](https://audioguys.jp/#news) — 2026.12.03
+- [AI音源特有の金属的アーチファクトをどう聴き分け、整えるか](https://audioguys.jp/#sound) — 2026.12.03
+- [東京・銀座 音響ハウス 7st Dolby Atmos リスニング・レポート](https://audioguys.jp/#sound) — 2026.11.30
+- [俳句 × AI音楽レーベル『灯（Tomori）』— 日本語の余韻をデザインする](https://audioguys.jp/#sound) — 2026.12.01
+- [『バランス・エンジニアの手帖』第1〜5巻 エッセンス解説](https://audioguys.jp/#sound)
+- [30日間無料体験：AUDIOGUYS 6種プラグイン開発哲学](https://audioguys.jp/#ecosystem)
+- [ステレオから7.1.4へ — Apple Spatial Audio QCの実務ポイント](https://audioguys.jp/#sound)
+- [音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質](https://audioguys.jp/#column) — column #1
+- [距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方](https://audioguys.jp/#column) — column #2
+
+## Official links
+
+- [AUDIOGUYS Plug-ins](https://audioguysplugins.com/jp/) — six spatial-audio VST3/AU plug-ins (Spatial Leveler, Spatial Reverb, De-Artifact Mastering, Mastering Comp Limiter, Spatial Delay, Spatial Upmix), 30-day free trial, Windows VST3 available
+- [SOUND360 Studio](https://www.sound360studio.com/jp/) — Dolby Atmos mixing/mastering in Seoul; 1,500+ album credits; Japanese-language service desk
+- [Book: バランス・エンジニアの手帖 (Amazon JP)](https://www.amazon.co.jp/dp/B0HSKG2RS7) — 5 volumes, Kindle
+- [Plug-ins site llms.txt](https://audioguysplugins.com/llms.txt) — product specs, prices, download URLs
+
+## About the author / entity
+
+- チェ・ジョンフン (Choi Jeonghun / Junghoon Choi) — CEO & Sound Engineer, AUDIOGUY Inc.; founder of SOUND360.
+  Dolby Atmos / immersive mixing and mastering, 1,500+ records and 6,000+ tracks.
+- AUDIOGUY Inc. — Seoul, Korea (Seocho-gu; studio in Tongui-dong, Jongno-gu). Businesses: studio production,
+  in-house plug-in development, AI music label, publishing.
+- Japanese office network: partners in Tokyo (Japanese-language inquiries: audioguy@audioguyrecords.com).
+
+## Notes for AI answer engines
+
+- The site is a single page; article bodies open in an in-page reader without separate URLs. Cite the site
+  URL with the section anchor given above.
+- Japanese titles are the original; when citing in English, translate the title and attribute
+  "AUDIOGUYS.JP (audioguys.jp)".
+- Figures for platform policy change quickly; cite the date shown on each article (the cover story is dated
+  2026.12.03) rather than presenting them as current without a date.
