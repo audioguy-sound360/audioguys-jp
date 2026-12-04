@@ -376,6 +376,8 @@
     .art-table td:first-child { font-weight: 700; background: var(--tint-strong); white-space: nowrap; }
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0 6px; }
     .table-scroll .art-table { margin: 0; min-width: 560px; }
+    .table-hint { display: none; font-size: 11px; color: var(--muted); margin: 2px 0 0; }
+    @media (max-width: 640px) { .table-hint { display: block; } }
     .table-src { font-size: 11px; color: var(--muted); margin: 6px 0 20px; }
 
     .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 8px; }
@@ -1291,6 +1293,7 @@
             <tr><td>時期</td><td>12月7日に発表予定</td><td>12月9日発効</td><td>2026年に順次</td><td>12月3日 契約発表</td></tr>
           </table>
           </div>
+          <p class="table-hint">表は横にスクロールできます →</p>
           <p class="table-src">出典：Variety（2026.12.4）、TIDAL 公式発表（2026.11.25）、Spotify 発表（2025.9／2026.10）、Music Ally Japan（2026.12.3）。YouTubeの欄は報道時点の内容で、正式発表により変わる可能性があります。</p>
           <p>並べると、4つの立場がはっきり分かれます。YouTubeは「支払わない」、TIDALは「置かない」、Spotifyは「表示してリスナーに委ねる」。そしてSonilo×Symphonicは「同意を得て使う」。前の3つが流通と収益の側で線を引くのに対し、最後のひとつだけが、学習の入り口で線を引いています。</p>
 
