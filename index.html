@@ -374,6 +374,8 @@
     }
     .art-table td { padding: 9px 10px; border: 1px solid var(--line); background: var(--surface); vertical-align: top; line-height: 1.65; }
     .art-table td:first-child { font-weight: 700; background: var(--tint-strong); white-space: nowrap; }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0 6px; }
+    .table-scroll .art-table { margin: 0; min-width: 560px; }
     .table-src { font-size: 11px; color: var(--muted); margin: 6px 0 20px; }
 
     .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 8px; }
@@ -1175,7 +1177,7 @@
       <circle cx="176" cy="74" r="3.4" fill="#C3A46B"/>
 
       <text x="308" y="70" font-size="11.5" font-weight="700" fill="#7E6C4F">ピーク +0.8 dBTP</text>
-      <text x="308" y="97" font-size="11" fill="#68746E">0 dBFS（サンプル上限）</text>
+      <text x="308" y="97" font-size="11" fill="#68746E">0 dBFS（上限）</text>
       <text x="308" y="129" font-size="11" fill="#3F7273">−1.0 dBTP 天井</text>
 
       <circle cx="62" cy="226" r="3" fill="#2F5D50"/>
@@ -1183,24 +1185,24 @@
 
       <line x1="440" y1="46" x2="440" y2="214" stroke="#DCE5DE" stroke-width="1"/>
 
-      <line x1="640" y1="52" x2="640" y2="196" stroke="#DCE5DE" stroke-width="1.2"/>
-      <line x1="632" y1="68" x2="642" y2="68" stroke="#DCE5DE" stroke-width="1"/>
-      <line x1="632" y1="100" x2="642" y2="100" stroke="#C3A46B" stroke-width="1.2"/>
-      <line x1="632" y1="132" x2="642" y2="132" stroke="#DCE5DE" stroke-width="1"/>
-      <line x1="632" y1="164" x2="642" y2="164" stroke="#DCE5DE" stroke-width="1"/>
-      <line x1="632" y1="196" x2="642" y2="196" stroke="#DCE5DE" stroke-width="1"/>
-      <text x="648" y="72" font-size="9.5" fill="#68746E">+1</text>
-      <text x="648" y="104" font-size="9.5" fill="#7E6C4F">0</text>
-      <text x="648" y="136" font-size="9.5" fill="#68746E">−1</text>
-      <text x="648" y="168" font-size="9.5" fill="#68746E">−2</text>
-      <text x="648" y="200" font-size="9.5" fill="#68746E">−3 dBFS</text>
+      <line x1="620" y1="52" x2="620" y2="196" stroke="#DCE5DE" stroke-width="1.2"/>
+      <line x1="612" y1="68" x2="620" y2="68" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="612" y1="100" x2="620" y2="100" stroke="#C3A46B" stroke-width="1.2"/>
+      <line x1="612" y1="132" x2="620" y2="132" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="612" y1="164" x2="620" y2="164" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="612" y1="196" x2="620" y2="196" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="626" y="72" font-size="9.5" fill="#68746E">+1</text>
+      <text x="626" y="104" font-size="9.5" fill="#7E6C4F">0</text>
+      <text x="626" y="136" font-size="9.5" fill="#68746E">−1</text>
+      <text x="626" y="168" font-size="9.5" fill="#68746E">−2</text>
+      <text x="626" y="200" font-size="9.5" fill="#68746E">−3 dBFS</text>
 
-      <circle cx="640" cy="74" r="5" fill="#C3A46B"/>
-      <text x="624" y="70" font-size="11" font-weight="700" fill="#7E6C4F" text-anchor="end">トゥルーピーク +0.8 dBTP</text>
-      <circle cx="640" cy="103" r="5" fill="#2F5D50"/>
-      <text x="624" y="99" font-size="11" fill="#2F5D50" text-anchor="end">サンプルピーク −0.1 dBFS</text>
-      <line x1="626" y1="132" x2="660" y2="132" stroke="#3F7273" stroke-width="1.2" stroke-dasharray="2 3"/>
-      <text x="624" y="128" font-size="11" fill="#3F7273" text-anchor="end">設計の天井 −1.0 dBTP</text>
+      <circle cx="620" cy="74" r="5" fill="#C3A46B"/>
+      <text x="604" y="70" font-size="11" font-weight="700" fill="#7E6C4F" text-anchor="end">トゥルーピーク +0.8 dBTP</text>
+      <circle cx="620" cy="103" r="5" fill="#2F5D50"/>
+      <text x="604" y="99" font-size="11" fill="#2F5D50" text-anchor="end">サンプルピーク −0.1 dBFS</text>
+      <rect x="615" y="127" width="10" height="10" rx="1.5" fill="none" stroke="#3F7273" stroke-width="1.6" stroke-dasharray="2 2"/>
+      <text x="604" y="135" font-size="11" fill="#3F7273" text-anchor="end">設計の天井 −1.0 dBTP</text>
 
       <text x="56" y="246" font-size="10.5" fill="#68746E">※ 模式図です。実際のオーバー量は素材と符号化で変わります。LUFS は平均、dBTP は瞬間の最大値。</text>
     </svg>
@@ -1229,7 +1231,7 @@
       <circle cx="138" cy="64" r="2.6" fill="#C3A46B"/>
 
       <text x="24" y="80" font-size="8.5" fill="#7E6C4F">0 dBFS</text>
-      <text x="300" y="120" font-size="8.5" fill="#3F7273" text-anchor="end">−1.0 dBTP 天井</text>
+      <text x="24" y="104" font-size="8.5" fill="#3F7273">−1.0 dBTP 天井</text>
       <text x="150" y="56" font-size="8.5" font-weight="700" fill="#7E6C4F">ピーク +0.8 dBTP</text>
       <text x="24" y="178" font-size="9" fill="#68746E">LUFS は平均、dBTP は瞬間の最大値。</text>
     </svg>
@@ -1279,6 +1281,7 @@
           <p>3メジャーが支持している点も重要です。レーベルとプラットフォームが、訴訟で争う領域（学習と生成）と、協力する領域（声の無断利用の検知）を分け始めている。この線引きは、制作側の実務にも影響します。</p>
 
           <h4>4. 比較 — 4つの動きを並べる</h4>
+          <div class="table-scroll">
           <table class="art-table">
             <tr><th>項目</th><th>YouTube（報道）</th><th>TIDAL</th><th>Spotify</th><th>Sonilo×Symphonic</th></tr>
             <tr><td>完全AI生成曲</td><td>収益化しない（範囲は未公表）</td><td>納品拒否・既存曲も削除</td><td>禁止しない。レコメンドから除外</td><td>生成AI企業側。学習に使う</td></tr>
@@ -1287,6 +1290,7 @@
             <tr><td>学習データ</td><td>言及なし</td><td>言及なし</td><td>ライセンス契約を推進</td><td>オプトインしたカタログのみ</td></tr>
             <tr><td>時期</td><td>12月7日に発表予定</td><td>12月9日発効</td><td>2026年に順次</td><td>12月3日 契約発表</td></tr>
           </table>
+          </div>
           <p class="table-src">出典：Variety（2026.12.4）、TIDAL 公式発表（2026.11.25）、Spotify 発表（2025.9／2026.10）、Music Ally Japan（2026.12.3）。YouTubeの欄は報道時点の内容で、正式発表により変わる可能性があります。</p>
           <p>並べると、4つの立場がはっきり分かれます。YouTubeは「支払わない」、TIDALは「置かない」、Spotifyは「表示してリスナーに委ねる」。そしてSonilo×Symphonicは「同意を得て使う」。前の3つが流通と収益の側で線を引くのに対し、最後のひとつだけが、学習の入り口で線を引いています。</p>
 
