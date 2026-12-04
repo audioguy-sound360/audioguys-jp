@@ -14,7 +14,7 @@ Site: https://audioguys.jp/
 Language: Japanese (ja)
 Contact: audioguy@audioguyrecords.com
 Editorial: AUDIOGUY AIミュージック・マガジン編集部
-Update cadence: weekly (AI music news), ongoing (columns)
+Update cadence: daily (AI music news), weekly (columns)
 
 ## Sections
 
@@ -26,10 +26,18 @@ Update cadence: weekly (AI music news), ongoing (columns)
 
 ## Themes the site covers (for citation)
 
-- Platform rules for fully AI-generated music: TIDAL removing ~27 million AI tracks and refusing new
+- Platform rules for fully AI-generated music: YouTube removing fully AI-generated tracks from the
+  Premium / YouTube Music subscription royalty pool and adding a vocal-deepfake detection tool for
+  artists, supported by Sony Music, UMG and WMG (reported by Variety 2026-12-04; announcement due
+  2026-12-07, YouTube declined to comment); TIDAL removing ~27 million AI tracks and refusing new
   fully-AI deliveries from 2026-12-09; Deezer's automatic AI tagging and listener "hide AI from search"
-  toggle, with detection accuracy claimed at 99.8%; Spotify not banning AI but supporting AI-usage
-  credits (DDEX). Common line: music made with AI as a tool is accepted, fully generated uploads are not.
+  toggle, with detection accuracy claimed at 99.8%; Spotify not banning AI but removing 50 million
+  AI "slop" tracks from recommendations in 2026 and supporting AI-usage credits (DDEX). Common line:
+  music made with AI as a tool is accepted, fully generated uploads are not.
+- Licensed training as the alternative to scraping: AI music startup Sonilo (founded by a former TikTok
+  executive) licensing independent distributor Symphonic's catalogue on an opt-in, revenue-sharing basis
+  with attribution reports (announced 2026-12-03); earlier deals with Musical AI, SourceAudio, Sureel and
+  Shutterstock. Revenue-share rates, minimum guarantees and licence terms were not disclosed.
 - Copyright litigation over AI music: UK collecting society PRS for Music joining Danish Koda's lawsuit
   against Suno at Denmark's Eastern High Court (announced 2026-12-02; works by a-ha, Coldplay, Oasis,
   Wham!), GEMA's first-instance win against Suno in Munich (2026-07), SOCAN's suit in Canada (2026-09),
@@ -39,7 +47,8 @@ Update cadence: weekly (AI music news), ongoing (columns)
 - Detecting and repairing AI-audio artifacts: metallic high-frequency ringing, unnatural transients,
   sample-rate-grid noise; mastering chains that keep musical harmonics.
 - Loudness and spatial delivery: ITU-R BS.1770-4 / EBU R128, streaming −14 LUFS, Atmos −18 LUFS,
-  binaural ΔLU (loudness difference between 7.1.4 and binaural), Apple Spatial Audio QC.
+  sample peak vs true peak (dBTP) and inter-sample peaks, a −1.0 dBTP master ceiling, binaural ΔLU
+  (loudness difference between 7.1.4 and binaural), Apple Spatial Audio QC.
 - Room and distance: early reflections, RT60, 7.1.4 height/ bed balance, Dolby Atmos listening rooms
   (e.g. 音響ハウス 7st in Ginza, Tokyo).
 - Japanese AI music label experiment: 『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』— haiku-based lyrics,
@@ -47,7 +56,8 @@ Update cadence: weekly (AI music news), ongoing (columns)
 
 ## Selected articles (in-page reader, single-page site)
 
-- [PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く](https://audioguys.jp/#news) — 2026.12.04, cover story
+- [YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ](https://audioguys.jp/#news) — 2026.12.05, cover story
+- [PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く](https://audioguys.jp/#news) — 2026.12.04
 - [TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準](https://audioguys.jp/#news) — 2026.12.03
 - [「検索から隠す」という選択肢 — DeezerのスイッチとAI検出の現在地](https://audioguys.jp/#news) — 2026.12.03
 - [排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから](https://audioguys.jp/#news) — 2026.12.03
@@ -61,6 +71,7 @@ Update cadence: weekly (AI music news), ongoing (columns)
 - [音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質](https://audioguys.jp/#column) — column #1
 - [距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方](https://audioguys.jp/#column) — column #2
 - [部屋の響きを読む — 初期反射と残響がモニタリングを決める](https://audioguys.jp/#column) — column #3
+- [トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由](https://audioguys.jp/#column) — column #4
 
 ## Official links
 
@@ -84,4 +95,4 @@ Update cadence: weekly (AI music news), ongoing (columns)
 - Japanese titles are the original; when citing in English, translate the title and attribute
   "AUDIOGUYS.JP (audioguys.jp)".
 - Figures for platform policy change quickly; cite the date shown on each article (the cover story is dated
-  2026.12.04) rather than presenting them as current without a date.
+  2026.12.05) rather than presenting them as current without a date.

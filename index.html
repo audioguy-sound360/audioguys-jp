@@ -262,6 +262,7 @@
       margin-top: 52px; padding: 36px 0; border-top: 2px solid var(--ink);
     }
     .col-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 20px; }
+    @media (min-width: 900px) { .col-grid.is-four { grid-template-columns: repeat(2, 1fr); } }
     .col-card {
       background: var(--tint); border: 1px solid var(--line); border-radius: 14px; padding: 26px;
       display: flex; flex-direction: column; justify-content: space-between;
@@ -519,18 +520,18 @@
     <section class="hero" id="magazine">
       <article class="hero-main">
         <div>
-          <span class="hero-tag">COVER STORY · ISSUE NO. 02 · 2026.12.04</span>
-          <h1>PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く</h1>
-          <p>英国のPRS for Musicが12月2日、デンマークのKodaが起こしたSuno訴訟に加わりました。同じ週、米国ではUdioにプロンプトと出力ログの提出が命じられています。争点は「学習の許諾」から「何を証拠にするか」へ移りつつあります。</p>
+          <span class="hero-tag">COVER STORY · ISSUE NO. 03 · 2026.12.05</span>
+          <h1>YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ</h1>
+          <p>米YouTubeが、完全AI生成の楽曲をYouTube Premium / YouTube Musicの購読ロイヤルティプールから外す方針であると、Varietyが12月4日に報じました。正式発表は12月7日（月）の予定です。同じ週、SoniloとSymphonicは「同意して使う」学習ライセンスを結び、TIDALの全面禁止は12月9日に発効します。排除と許諾、2つの道を並べます。</p>
           <ul class="hero-points">
-            <li>PRSは12月2日、KodaのSuno訴訟（デンマーク東部高等裁判所）に参加。a-ha、Coldplay、Oasis、Wham!の楽曲を証拠に追加</li>
-            <li>Sunoは企業価値54億ドル・有料購読者200万人。TIDALでAIバッジが付いた曲の94%がSuno由来と発表</li>
-            <li>米国では12月1日付の命令で、Udioがソニーミュージックへプロンプト・出力ログを12月18日までに提出へ</li>
+            <li>YouTubeは完全AI生成曲を購読プールから除外へ。Premium・Musicの購読者は10月時点で1億5,000万人超（Variety 12/4報道、正式発表は12/7予定）</li>
+            <li>広告収益も「オリジナルで真正（original / authentic）」が要件。声の無断ディープフェイクを検知するツールも導入し、ソニー・UMG・WMGの3メジャーが支持</li>
+            <li>逆向きの動きも同じ週：Sonilo×Symphonicがオプトイン＋収益分配の学習ライセンス（12/3）、TIDALの完全AI生成禁止は12/9発効</li>
           </ul>
         </div>
         <div class="hero-meta">
-          <span>AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.04 · 読了 7分</span>
-          <button class="btn-light" onclick="openArticle('news5')">記事を読む →</button>
+          <span>AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.05 · 読了 9分</span>
+          <button class="btn-light" onclick="openArticle('news6')">記事を読む →</button>
         </div>
       </article>
 
@@ -539,25 +540,25 @@
           <div>
             <span class="side-label">AI MUSIC NEWS · 今週のヘッドライン</span>
             <div style="margin-top:10px;">
-              <div class="news-item" onclick="openArticle('news5')">
-                <span class="d">12.02</span>
-                <span class="t">PRS、KodaのSuno訴訟に参加 — 欧州の包囲網<span class="badge-new">TOP</span></span>
+              <div class="news-item" onclick="openArticle('news6')">
+                <span class="d">12.04</span>
+                <span class="t">YouTube、完全AI生成曲を収益プールから外す<span class="badge-new">TOP</span></span>
+              </div>
+              <div class="news-item" onclick="openArticle('news6')">
+                <span class="d">12.07</span>
+                <span class="t">YouTube、正式発表は月曜に — 対象範囲が焦点</span>
+              </div>
+              <div class="news-item" onclick="openArticle('news6')">
+                <span class="d">12.03</span>
+                <span class="t">Sonilo×Symphonic、オプトイン学習ライセンス</span>
+              </div>
+              <div class="news-item" onclick="openArticle('news1')">
+                <span class="d">12.09</span>
+                <span class="t">TIDAL、完全AI生成音楽の全面禁止が発効</span>
               </div>
               <div class="news-item" onclick="openArticle('news5')">
                 <span class="d">12.18</span>
                 <span class="t">Udio、ソニーへプロンプト・出力ログを提出へ</span>
-              </div>
-              <div class="news-item" onclick="openArticle('news1')">
-                <span class="d">12.09</span>
-                <span class="t">TIDAL、完全AI生成音楽の削除を開始</span>
-              </div>
-              <div class="news-item" onclick="openArticle('news2')">
-                <span class="d">DEEZER</span>
-                <span class="t">リスナーが検索からAI音楽を隠せるスイッチ</span>
-              </div>
-              <div class="news-item" onclick="openArticle('news3')">
-                <span class="d">SPOTIFY</span>
-                <span class="t">禁止ではなく「表示」— AI利用クレジットの行方</span>
               </div>
             </div>
           </div>
@@ -565,11 +566,11 @@
         </div>
         <div class="side-box">
           <div>
-            <span class="side-label">音響コラム · 第3回</span>
-            <h3>部屋の響きを読む<br>— 初期反射と残響がモニタリングを決める</h3>
+            <span class="side-label">音響コラム · 第4回</span>
+            <h3>トゥルーピークとヘッドルーム<br>— −14 LUFSでも歪む理由</h3>
             <p>ニュースの隣で読む、現場の音づくり。著書『バランス・エンジニアの手帖』から毎回抜粋してお届けします。</p>
           </div>
-          <span class="side-link" onclick="openArticle('col3')">コラムを読む →</span>
+          <span class="side-link" onclick="openArticle('col4')">コラムを読む →</span>
         </div>
       </div>
     </section>
@@ -582,11 +583,26 @@
       </div>
 
       <div class="grid-2">
+        <article class="card" data-tags="news platform copyright">
+          <div class="card-band" style="background: var(--c1);"></div>
+          <div class="card-body">
+            <div>
+              <span class="cat" style="color: var(--c1);">PLATFORM POLICY <span class="badge-new">COVER</span></span>
+              <h3>YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ</h3>
+              <p>12月4日に報じられたYouTubeの方針と、同じ週に締結が発表されたSonilo×Symphonicのオプトイン契約。排除・表示・許諾という3つの道を、数字と条件で並べます。</p>
+            </div>
+            <div class="card-foot">
+              <span>2026.12.05 · 読了 9分</span>
+              <button class="read-btn" onclick="openArticle('news6')">全文を読む →</button>
+            </div>
+          </div>
+        </article>
+
         <article class="card" data-tags="news copyright">
           <div class="card-band" style="background: var(--c1);"></div>
           <div class="card-body">
             <div>
-              <span class="cat" style="color: var(--c1);">COPYRIGHT &amp; LEGAL <span class="badge-new">COVER</span></span>
+              <span class="cat" style="color: var(--c1);">COPYRIGHT &amp; LEGAL</span>
               <h3>PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く</h3>
               <p>PRSがKodaのSuno訴訟に加わった12月2日の発表と、同じ週に米国で進んだUdioへのログ提出命令。二つの法廷の動きから、制作側が今残すべき記録を整理します。</p>
             </div>
@@ -766,7 +782,7 @@
         <span>著書 全5巻から一部抜粋・再構成して連載</span>
       </div>
 
-      <div class="col-grid">
+      <div class="col-grid is-four">
         <article class="col-card" data-tags="column">
           <div class="col-fig" data-fig="figCol1" data-fig-variant="mobile" aria-hidden="true"></div>
           <div>
@@ -803,6 +819,19 @@
           <div>
             <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
             <span class="side-link" onclick="openArticle('col3')">コラムを読む →</span>
+          </div>
+        </article>
+
+        <article class="col-card" data-tags="column">
+          <div class="col-fig" data-fig="figCol4" data-fig-variant="mobile" aria-hidden="true"></div>
+          <div>
+            <span class="series">第4回 · トゥルーピークとヘッドルーム</span>
+            <h3>トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由</h3>
+            <p>「−14 LUFSに正規化されるから大丈夫」は半分だけ正しい。サンプルピークとトゥルーピークの違い、圧縮符号化後の上振れ、そして−1.0 dBTPという天井の設計を整理します。</p>
+          </div>
+          <div>
+            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <span class="side-link" onclick="openArticle('col4')">コラムを読む →</span>
           </div>
         </article>
       </div>
@@ -1117,8 +1146,197 @@
     </svg>
   </template>
 
+  <template id="figCol4">
+    <svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="サンプル値は0dBFS以下でも、D/A変換後の復元波形が0dBFSを超えるインターサンプルピークと、−1.0dBTPの天井を示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="56" y="26" font-size="12" font-weight="700" fill="#2F5D50">① 波形で見る</text>
+      <text x="470" y="26" font-size="12" font-weight="700" fill="#2F5D50">② 目盛りで見る</text>
+
+      <line x1="56" y1="100" x2="300" y2="100" stroke="#C3A46B" stroke-width="1.2" stroke-dasharray="6 4"/>
+      <line x1="56" y1="132" x2="300" y2="132" stroke="#3F7273" stroke-width="1.2" stroke-dasharray="2 3"/>
+      <line x1="56" y1="200" x2="300" y2="200" stroke="#DCE5DE" stroke-width="1.2"/>
+
+      <path d="M 56 178 C 74 176, 92 166, 110 152 C 128 138, 144 112, 160 104 C 166 92, 170 80, 176 74 C 182 80, 186 92, 192 104 C 208 112, 224 138, 242 152 C 260 166, 278 176, 300 178" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+
+      <circle cx="56" cy="178" r="3" fill="#4F7D6C"/>
+      <circle cx="74" cy="176" r="3" fill="#4F7D6C"/>
+      <circle cx="92" cy="166" r="3" fill="#4F7D6C"/>
+      <circle cx="110" cy="152" r="3" fill="#4F7D6C"/>
+      <circle cx="128" cy="138" r="3" fill="#4F7D6C"/>
+      <circle cx="144" cy="112" r="3" fill="#4F7D6C"/>
+      <circle cx="160" cy="104" r="3" fill="#4F7D6C"/>
+      <circle cx="192" cy="104" r="3" fill="#4F7D6C"/>
+      <circle cx="208" cy="112" r="3" fill="#4F7D6C"/>
+      <circle cx="224" cy="138" r="3" fill="#4F7D6C"/>
+      <circle cx="242" cy="152" r="3" fill="#4F7D6C"/>
+      <circle cx="260" cy="166" r="3" fill="#4F7D6C"/>
+      <circle cx="278" cy="176" r="3" fill="#4F7D6C"/>
+
+      <line x1="176" y1="74" x2="176" y2="60" stroke="#C3A46B" stroke-width="1" stroke-dasharray="2 2"/>
+      <circle cx="176" cy="74" r="3.4" fill="#C3A46B"/>
+
+      <text x="308" y="70" font-size="11.5" font-weight="700" fill="#7E6C4F">ピーク +0.8 dBTP</text>
+      <text x="308" y="97" font-size="11" fill="#68746E">0 dBFS（サンプル上限）</text>
+      <text x="308" y="129" font-size="11" fill="#3F7273">−1.0 dBTP 天井</text>
+
+      <circle cx="62" cy="226" r="3" fill="#2F5D50"/>
+      <text x="72" y="230" font-size="11" fill="#68746E">サンプル値（メーターが示す値）</text>
+
+      <line x1="440" y1="46" x2="440" y2="214" stroke="#DCE5DE" stroke-width="1"/>
+
+      <line x1="640" y1="52" x2="640" y2="196" stroke="#DCE5DE" stroke-width="1.2"/>
+      <line x1="632" y1="68" x2="642" y2="68" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="632" y1="100" x2="642" y2="100" stroke="#C3A46B" stroke-width="1.2"/>
+      <line x1="632" y1="132" x2="642" y2="132" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="632" y1="164" x2="642" y2="164" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="632" y1="196" x2="642" y2="196" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="648" y="72" font-size="9.5" fill="#68746E">+1</text>
+      <text x="648" y="104" font-size="9.5" fill="#7E6C4F">0</text>
+      <text x="648" y="136" font-size="9.5" fill="#68746E">−1</text>
+      <text x="648" y="168" font-size="9.5" fill="#68746E">−2</text>
+      <text x="648" y="200" font-size="9.5" fill="#68746E">−3 dBFS</text>
+
+      <circle cx="640" cy="74" r="5" fill="#C3A46B"/>
+      <text x="624" y="70" font-size="11" font-weight="700" fill="#7E6C4F" text-anchor="end">トゥルーピーク +0.8 dBTP</text>
+      <circle cx="640" cy="103" r="5" fill="#2F5D50"/>
+      <text x="624" y="99" font-size="11" fill="#2F5D50" text-anchor="end">サンプルピーク −0.1 dBFS</text>
+      <line x1="626" y1="132" x2="660" y2="132" stroke="#3F7273" stroke-width="1.2" stroke-dasharray="2 3"/>
+      <text x="624" y="128" font-size="11" fill="#3F7273" text-anchor="end">設計の天井 −1.0 dBTP</text>
+
+      <text x="56" y="246" font-size="10.5" fill="#68746E">※ 模式図です。実際のオーバー量は素材と符号化で変わります。LUFS は平均、dBTP は瞬間の最大値。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="サンプル値は0dBFS以下でも復元波形が0dBFSを超えるインターサンプルピークと−1.0dBTPの天井の模式図" font-family="'Noto Sans JP', sans-serif">
+      <line x1="24" y1="86" x2="300" y2="86" stroke="#C3A46B" stroke-width="1.1" stroke-dasharray="5 4"/>
+      <line x1="24" y1="112" x2="300" y2="112" stroke="#3F7273" stroke-width="1.1" stroke-dasharray="2 3"/>
+      <line x1="24" y1="158" x2="300" y2="158" stroke="#DCE5DE" stroke-width="1"/>
+
+      <path d="M 24 148 C 44 146, 64 138, 84 128 C 104 118, 116 96, 124 90 C 129 78, 132 68, 138 64 C 144 68, 147 78, 152 90 C 160 96, 172 118, 192 128 C 212 138, 240 146, 300 148" fill="none" stroke="#2F5D50" stroke-width="1.5" stroke-linecap="round"/>
+
+      <circle cx="24" cy="148" r="2.2" fill="#4F7D6C"/>
+      <circle cx="44" cy="146" r="2.2" fill="#4F7D6C"/>
+      <circle cx="64" cy="138" r="2.2" fill="#4F7D6C"/>
+      <circle cx="84" cy="128" r="2.2" fill="#4F7D6C"/>
+      <circle cx="104" cy="118" r="2.2" fill="#4F7D6C"/>
+      <circle cx="124" cy="90" r="2.2" fill="#4F7D6C"/>
+      <circle cx="152" cy="90" r="2.2" fill="#4F7D6C"/>
+      <circle cx="172" cy="114" r="2.2" fill="#4F7D6C"/>
+      <circle cx="192" cy="128" r="2.2" fill="#4F7D6C"/>
+      <circle cx="212" cy="137" r="2.2" fill="#4F7D6C"/>
+      <circle cx="240" cy="146" r="2.2" fill="#4F7D6C"/>
+      <circle cx="264" cy="147" r="2.2" fill="#4F7D6C"/>
+      <circle cx="288" cy="148" r="2.2" fill="#4F7D6C"/>
+
+      <circle cx="138" cy="64" r="2.6" fill="#C3A46B"/>
+
+      <text x="24" y="80" font-size="8.5" fill="#7E6C4F">0 dBFS</text>
+      <text x="300" y="120" font-size="8.5" fill="#3F7273" text-anchor="end">−1.0 dBTP 天井</text>
+      <text x="150" y="56" font-size="8.5" font-weight="700" fill="#7E6C4F">ピーク +0.8 dBTP</text>
+      <text x="24" y="178" font-size="9" fill="#68746E">LUFS は平均、dBTP は瞬間の最大値。</text>
+    </svg>
+  </template>
+
   <script>
     const ARTICLES = {
+      news6: {
+        cat: 'platform',
+        tag: 'PLATFORM POLICY · COVER STORY',
+        title: 'YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ',
+        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.05 · 読了 9分',
+        body: `
+          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は欧州と米国で同時に動いた法廷の手続を追いました。今日は、配信の入り口そのものが動いた週を整理します。世界最大の動画プラットフォームが、AIで作った曲への支払いを止めようとしています。</p>
+
+          <div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>米YouTubeが、完全AI生成の楽曲をYouTube Premium / YouTube Musicの購読ロイヤルティプールから外す方針であると、Varietyが2026年12月4日に報じました（関係者2人）。</li>
+              <li>公式発表は週明けの月曜（12月7日）の予定です。YouTube、ユニバーサル、ソニーはコメントを拒否し、ワーナーの広報は応答していません。現時点では報道ベースの情報です。</li>
+              <li>Premium・Musicの購読者は10月時点で1億5,000万人超。外れれば完全AI生成曲に残る収益源は広告だけになりますが、収益化ガイドラインは「オリジナルで真正な（original / authentic）」コンテンツを要件としています。</li>
+              <li>同じ発表では、アーティストが自分の声の無断ディープフェイクを検知するツールも導入されます。ソニー・ユニバーサル・ワーナーの3メジャーが支持を表明しています。</li>
+              <li>逆向きの動きも同じ週にありました。SoniloとSymphonicが、オプトインと収益分配を条件にカタログを学習に使うライセンス契約を12月3日に締結。TIDALの完全AI生成禁止は12月9日に発効します。</li>
+            </ul>
+          </div>
+
+          <h4>1. 何が発表されるのか — 購読プールからの除外</h4>
+          <p>Varietyが12月4日に報じた内容は、大きく2つです。ひとつは、完全AI生成の楽曲をプラットフォームの広い範囲で「収益化しない（demonetize）」という方針。もうひとつは、アーティストが自分の声の無断クローンを検知できるツールの導入です。</p>
+          <p>影響が大きいのは、購読ロイヤルティプールからの除外です。YouTube PremiumとYouTube Musicの購読料は、これまで再生数に応じて権利者とクリエイターに分配されてきました。完全AI生成曲がこのプールから外れると、購読者がその曲をどれだけ聴いても、制作者には分配が発生しません。</p>
+          <p>残る収益源は広告だけになります。ただしYouTubeの収益化ガイドラインは、広告収益の分配を受けるには「オリジナルで真正な（original / authentic）」コンテンツであることを求めています。プロンプトから生成しただけの曲がこの要件を満たすかは、判断が分かれるところです。「禁止」ではなく「支払わない」という形で、実質的に居場所を狭める設計だと読めます。</p>
+          <p>報道によれば、発表は12月7日（月）。YouTubeはコメントを拒否し、ユニバーサルとソニーの担当者も同様、ワーナーの広報は取材に応じていません。対象範囲や金額の詳細は、正式発表を待って確認する必要があります。</p>
+
+          <h4>2. 数字で見る</h4>
+          <div class="stat-row">
+            <div class="stat"><b>1.5億人</b><span>Premium・Musicの購読者数（2026年10月時点）</span></div>
+            <div class="stat"><b>5,000万曲</b><span>Spotifyが2026年にレコメンドから除外したAIの「スロップ」</span></div>
+            <div class="stat"><b>3メジャー</b><span>声のディープフェイク検知ツールへの支持</span></div>
+          </div>
+          <p class="table-src">出典：Variety（2026.12.4）／購読者数はYouTubeが2026年10月に公表した数値、5,000万曲はSpotifyの発表として同記事が引用</p>
+          <p>1億5,000万人という規模は、AI音楽の収益を考えるうえで無視できません。購読プールの総額が変わらないなら、外れる曲が増えるほど、残った曲（＝人の手が入った曲）の1再生あたりの分配は相対的に厚くなります。プラットフォームにとっては、分配の総額を増やさずに「本物」の側へ原資を寄せる措置です。</p>
+          <p>5,000万曲という数字は、Spotifyが今年、レコメンドからAIの「スロップ（粗悪な大量生成物）」を外した規模です。除外・非表示・削除と、各社の動詞は違っても、方向は同じところへ向かっています。</p>
+
+          <h4>3. 声のディープフェイク検知 — Content ID のすき間を埋める</h4>
+          <p>2つ目の柱が、声のディープフェイク検知です。YouTubeはすでに、AIで生成された人物の肖像（見た目）を報告できるツールを持っています。今回報じられたのは、その音声版。アーティストが、自分の許可なく声を模した動画を見つけられるようにするものです。</p>
+          <p>ここで押さえておきたいのは、既存のContent IDとの違いです。Content IDは録音物と楽曲（著作権）を指紋のように照合する仕組みで、声そのものは対象ではありません。声は著作権ではなく、パブリシティ権や肖像、あるいは不正競争の領域にまたがります。だからこそ権利者にとっては、「曲は使われていないのに、声だけが使われている」ケースが長く盲点でした。</p>
+          <p>独立系では、Vermillioのように、名前・声・肖像の無断利用を確認する技術を提供する企業も出ています。プラットフォーム自身がこの機能を持つ意味は大きく、権利者側の申請の手間と、被害の可視化の速度が変わります。</p>
+          <p>3メジャーが支持している点も重要です。レーベルとプラットフォームが、訴訟で争う領域（学習と生成）と、協力する領域（声の無断利用の検知）を分け始めている。この線引きは、制作側の実務にも影響します。</p>
+
+          <h4>4. 比較 — 4つの動きを並べる</h4>
+          <table class="art-table">
+            <tr><th>項目</th><th>YouTube（報道）</th><th>TIDAL</th><th>Spotify</th><th>Sonilo×Symphonic</th></tr>
+            <tr><td>完全AI生成曲</td><td>収益化しない（範囲は未公表）</td><td>納品拒否・既存曲も削除</td><td>禁止しない。レコメンドから除外</td><td>生成AI企業側。学習に使う</td></tr>
+            <tr><td>収益の扱い</td><td>購読プールから除外、広告のみ</td><td>ロイヤルティを支払わない</td><td>一般曲と同じ</td><td>利用に応じて権利者へ分配</td></tr>
+            <tr><td>検知・表示</td><td>声のディープフェイク検知、AI表示</td><td>IRCAM Amplify＋納品メタデータ</td><td>AIペルソナ・AI利用の表示</td><td>アトリビューション・レポート</td></tr>
+            <tr><td>学習データ</td><td>言及なし</td><td>言及なし</td><td>ライセンス契約を推進</td><td>オプトインしたカタログのみ</td></tr>
+            <tr><td>時期</td><td>12月7日に発表予定</td><td>12月9日発効</td><td>2026年に順次</td><td>12月3日 契約発表</td></tr>
+          </table>
+          <p class="table-src">出典：Variety（2026.12.4）、TIDAL 公式発表（2026.11.25）、Spotify 発表（2025.9／2026.10）、Music Ally Japan（2026.12.3）。YouTubeの欄は報道時点の内容で、正式発表により変わる可能性があります。</p>
+          <p>並べると、4つの立場がはっきり分かれます。YouTubeは「支払わない」、TIDALは「置かない」、Spotifyは「表示してリスナーに委ねる」。そしてSonilo×Symphonicは「同意を得て使う」。前の3つが流通と収益の側で線を引くのに対し、最後のひとつだけが、学習の入り口で線を引いています。</p>
+
+          <h4>5. 許諾という道 — Sonilo×Symphonicの契約</h4>
+          <p>12月3日、AI音楽スタートアップのSoniloが、インディペンデント向けディストリビューターのSymphonicとライセンス契約を結んだと発表しました。Symphonicが配信するアーティストやレーベルの音源を、Soniloが自社の生成モデルの学習に使えるという内容です。</p>
+          <p>注目すべきは条件です。楽曲を提供するかどうかは任意で、アーティストと権利者はオプトインできます。使われた場合は権利者に報酬が支払われ、Soniloは利用状況のアトリビューション・レポートを提供します。無断スクレイピングへの対抗策として、同意・透明性・公正な対価の3点を契約に落とした形です。</p>
+          <p>Soniloは元TikTok幹部が設立した企業で、ショート動画やショートドラマを作るクリエイターや企業向けに、テキストや動画素材からAI音楽・効果音を生成する技術を提供しています。これまでMusical AI、SourceAudio、Sureel、Shutterstockと提携し、いずれもオプトイン方式の学習とクレジット表示で契約してきました。</p>
+          <p>Symphonicのホルヘ・ブレアCEOは「AIがアーティストにとって本当の機会になるのは、同意・透明性・公正な支払いに基づいて構築された場合だけだ」と述べています。</p>
+          <p>ただし、分配率、最低保証、契約期間は開示されていません。Soniloは主要な権利管理団体とも、マスターと出版の契約を最終調整中としています。条件の実態は、これから出てくる数字で判断するしかありません。</p>
+
+          <h4>6. エンジニアの視点 — 線は「人の関与」で引かれる</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <p>4つの動きに共通する線は、ひとつです。人の手がどこまで入っているか。YouTubeは「完全AI生成」を外し、TIDALは「AIを道具として使った曲」を残すと明言しています。Soniloの契約も、権利者が「使ってよい」と決めた音源だけを対象にしています。制作側にとっては、AIをどこで使ったかを説明できることが、そのまま収益の条件になります。</p>
+            <p>説明できる状態をつくるのは、技術的には難しくありません。プロンプトとモデルのバージョン、生成日、書き出したステム、DAWのプロジェクト、人の手で行った編集の履歴。マスタリングやDolby Atmos化を外注した場合は、その工程と使用ツールも記録に残します。</p>
+            <p>音の側から補足します。「人の関与」を示す最も強い材料は、最終的な音の判断です。どこでダイナミクスを残し、どの帯域を整え、トゥルーピークをどこに置いたか。この判断と記録があるマスターは、生成物をそのまま出したものとは音の性格が違います。プラットフォームの判定がメタデータと検出技術の両方を見る以上、申告と実物が一致していることが、いちばん強い防御になります。</p>
+            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+          </div>
+
+          <h4>7. 注意したいこと</h4>
+          <ul class="check">
+            <li>YouTubeの内容は匿名の関係者2人による報道で、同社はコメントを拒否しています。12月7日の正式発表と一致するかは未確認です。</li>
+            <li>「プラットフォームの広い範囲で」とされ、全面ではありません。Short、通常動画、YouTube Musicのどこまでが対象かは公表されていません。</li>
+            <li>購読プールから外れても広告収益の道は残りますが、「オリジナルで真正」の判断は個別です。</li>
+            <li>Sonilo×Symphonicの分配率・最低保証・契約期間は非開示です。発表の文言だけで「公正」と結論づけることはできません。</li>
+            <li>TIDALの12月9日禁止は既報のとおりで、誤判定時の異議申し立て手続きはまだ公開されていません。</li>
+          </ul>
+
+          <h4>まとめ</h4>
+          <p>同じ週に、排除（YouTube・TIDAL）、表示（Spotify）、許諾（Sonilo×Symphonic）が並びました。どれが標準になるかは、まだ決まっていません。ただ、どの道を選んでも制作側に求められるのは同じです。AIをどこに使ったかを記録し、人の判断を音に残し、配信先の区分に合わせて正確に申告する。</p>
+          <p>制度が固まるのを待つより、今日の案件から記録を習慣にしておく。それが結局、いちばん安い保険になります。AI音源の仕上げやマスタリングのご相談は、下のリンクからどうぞ。</p>
+
+          <div class="sources">
+            <b>出典（一次資料 → 海外メディア）</b>
+            ・Variety — YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes（2026.12.4） <a href="https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/" target="_blank" rel="noopener">variety.com</a><br>
+            ・Music Ally Japan — アーティストや権利者に収益分配とオプトインを条件に、音楽をAI学習データに活用。AI音楽のSoniloと音楽ディストリビューターSymphonicがライセンス契約で合意（2026.12.3） <a href="https://www.musically.jp/sonilo-and-symphonic-sign-ai-music-training-licensing-deal-with-opt-in-and-revenue-sharing" target="_blank" rel="noopener">musically.jp</a><br>
+            ・TIDAL — AI Music Is Banned（2026.11.25） <a href="https://tidal.com/magazine/article/ai-music-is-banned/1-99745" target="_blank" rel="noopener">tidal.com</a><br>
+            ・Variety — Spotify Removes 50 Million AI 'Slop' Tracks From Recommendations（2026.10） <a href="https://variety.com/2026/music/news/spotify-removes-50-million-ai-slop-tracks-recommendations-1236917108/" target="_blank" rel="noopener">variety.com</a>
+            <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。数値・日付は発表時点のもので、その後変更される可能性があります。</div>
+          </div>
+
+          <div class="mag-cta">
+            <b>オーディオガイからのお知らせ</b><br>
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+          </div>
+
+          <div class="hashtags">#AI音楽 #AImusic #YouTube #AI生成音楽 #ディープフェイク #TIDAL #Spotify #Suno #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUY</div>
+        `
+      },
+
       news5: {
         cat: 'copyright',
         tag: 'COPYRIGHT & LEGAL · COVER STORY',
@@ -1709,8 +1927,47 @@
             <li>スピーカーとヘッドホンで同じ判断になるか。違う場合は、その帯域だけ保留する</li>
           </ul>
           <p>部屋は敵ではありません。性格を知って、判断のクセとして扱えばいい。測って、置き場所を直して、最後に吸音で整える。この順番を守るだけで、モニタリングの信頼度は確実に上がります。</p>
-          <div class="mag-cta">第4回は「モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき」を予定しています。</div>
+          <div class="mag-cta">第5回は「モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき」を予定しています。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第3巻・第5巻より抜粋・再構成。EBU Tech 3276（Listening conditions for the assessment of sound programme material, 1998）。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        `
+      },
+
+      col4: {
+        cat: 'column',
+        figId: 'figCol4',
+        figCaption: '図4　サンプル値はすべて 0 dBFS 以下でも、点と点の間で復元波形が上に膨らむ（インターサンプルピーク）。天井を −1.0 dBTP に置くと、符号化後の上振れまで含めた余裕が残ります（ピーク付近を拡大した模式図）。',
+        tag: '音響コラム · 第4回',
+        title: 'トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由',
+        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        body: `
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>「−14 LUFSに合わせる時代だから、マスターはもう少し上げても大丈夫」。そう説明されることが増えました。けれど、配信の音量基準と、音が歪むかどうかは、別の話です。今日は、ラウドネスの数字の裏側にある「ピーク」の話をします。</p>
+          <h4>ラウドネスとピークは、測っているものが違う</h4>
+          <p>LUFS（LKFS）は、人が感じる音量を表す指標です。周波数による聴感の補正（K特性）をかけ、時間方向に平均し、ゲートをかけて静かな部分を除いた「番組全体の平均的な大きさ」です。一方、ピークは波形の瞬間的な最大値です。平均と最大では、比べる意味がまったく違います。</p>
+          <p>ですから「−14 LUFSに正規化されるから、ピークはいくつでもいい」という説明は、半分だけ正しい。平均が同じでも、波形の詰まり方（クレストファクター）は違います。強くリミッティングした音は、平均が同じでも瞬間的な山が鋭く、再生環境によって歪みやすくなります。</p>
+          <h4>サンプルピークとトゥルーピーク</h4>
+          <p>デジタルの音は、1秒間に44,100回（44.1kHz）の点として記録されます。メーターが示す「サンプルピーク」は、この点のうちいちばん大きい値です。ところが、D/A変換のあとに耳に届く波形は、点と点の間を滑らかにつないだ線です。この線は、点より高くまで盛り上がることがあります。</p>
+          <p>点と点の間で生まれる、この見えない山を「インターサンプルピーク（ISP）」と呼びます。この山まで含めて測った最大値が「トゥルーピーク（dBTP）」です。ITU-R BS.1770-4では、4倍以上のオーバーサンプリングで波形を推定してトゥルーピークを測る方法が示されています。</p>
+          <p>サンプルピークが−0.1 dBFSに収まっていても、トゥルーピークは+0.5〜+1.0 dBTPに届くことがあります。高域が多い素材、強くリミッティングした素材、そして後述する圧縮音源の復号後ほど、この差は広がります。</p>
+          <h4>なぜ−14 LUFSでも歪むのか</h4>
+          <p>理由は3つあります。</p>
+          <p>ひとつは、正規化されない再生経路があること。配信のラウドネス正規化は、対応したアプリでの再生に限られます。動画広告、ショート動画のフィード、ローカルファイル、DJソフト、放送、ゲーム——音量がそのまま出る場所では、マスターのピークがそのままD/A変換に入ります。</p>
+          <p>ふたつめは、圧縮符号化（AAC、MP3など）による波形の変化です。非可逆圧縮は波形を変えるため、復号した音のピークが元のマスターを上回ることがあります。エンコーダとデコーダの内部で振幅が振り切れると、再生前に歪みが確定してしまいます。正規化はその後に音量を下げるだけなので、歪みは消えません。</p>
+          <p>みっつめは、D/A変換そのものの余裕です。0 dBFSに近い信号は、再生機器のアナログ段や内蔵のリミッターで歪むことがあります。機器ごとに余裕は違いますが、納品仕様が−1 dBTPを求めるのは、この余裕を確保するためです。</p>
+          <h4>設計 — −1.0 dBTPの天井をどう使うか</h4>
+          <p>実務では、マスターの天井を−1.0 dBTPに置くのが標準的な考え方です。配信ガイドラインの多くが、この値を上限として推奨しています。−1.0という数字は、圧縮符号化による上振れ（0.3〜0.5 dB程度）と、再生機器の余裕をあらかじめ差し引いた値です。</p>
+          <p>手順は3つです。まず、トゥルーピーク対応のリミッター（4倍以上のオーバーサンプリングで検出するもの）を使い、天井を−1.0 dBTPに設定する。次に、書き出したファイルをトゥルーピーク・メーターで測り直す。最後に、配信に使う形式（AAC 256kbpsなど）へ変換したあとのファイルでもう一度測る。この3段目を飛ばすと、マスターでは−1.0だったものが、配信ファイルで−0.4になることがあります。</p>
+          <p>ラウドネスを上げたいときは、天井を動かすのではなく、リミッターの手前でどれだけ音圧を作るかを調整します。天井を0に近づけて数dB稼ぐのは、歪みを後工程に先送りしているだけで、聴き手の環境では戻ってきません。</p>
+          <p>AIで作った音源は、この点で少し注意が必要です。生成された音は高域の成分が多く、トランジェントが揃いすぎていることがあります。同じラウドネスまで上げても、ISPの出方が人の演奏より大きくなりやすい。マスタリングの段で、天井だけでなく、高域のピークの出方を見ておくと安心です。</p>
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>マスターの天井は−1.0 dBTP。サンプルピークの表示だけで判断しない</li>
+            <li>配信形式（AACなど）に変換したあとのファイルでも、トゥルーピークを測り直す</li>
+            <li>ラウドネスを上げたいときは、天井ではなくリミッター手前の音圧で調整する</li>
+          </ul>
+          <p>「−14 LUFSだから大丈夫」は、平均の話です。耳に届く瞬間の山は、別のメーターで見る。この習慣が、配信先が増えた今の制作では効きます。</p>
+          <div class="mag-cta">次回（第5回）は「モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第4巻・第5巻より抜粋・再構成。ITU-R BS.1770-4（2015）のトゥルーピーク測定法、一般的な配信ガイドラインの推奨値を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         `
       }
     };
