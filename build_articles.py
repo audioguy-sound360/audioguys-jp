@@ -496,7 +496,8 @@ def archive_page(by_section, resolved, modified):
         lis = "".join(
             f'          <li><a href="/articles/{resolved[x["key"]]["slug"]}/">'
             f'<span class="a-title">{x["title"]}</span>'
-            f'<span class="a-meta">{resolved[x["key"]]["date"]} · {x["meta"]}</span></a></li>\n'
+            f'<span class="a-meta">{resolved[x["key"]]["date"]}'
+            f'{(chr(32) + chr(183) + chr(32) + "読了 " + resolved[x["key"]]["read"] + "分") if resolved[x["key"]]["read"] else ""}</span></a></li>\n'
             for x in items)
         groups += f'        <div class="group"><h2>{esc(label)}</h2><ul>\n{lis}        </ul></div>\n'
 
