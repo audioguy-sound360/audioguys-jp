@@ -451,6 +451,7 @@ def article_page(a, r, all_arts, resolved, figs, modified):
       </div>
 
       <div class="article-share">
+        <a href="https://b.hatena.ne.jp/entry/panel/{url}" target="_blank" rel="noopener">はてなブックマーク</a>
         <a href="{share_url}" target="_blank" rel="noopener">Xで共有 ↗</a>
         <a href="/articles/">記事アーカイブ</a>
         <a href="/">トップへ</a>
