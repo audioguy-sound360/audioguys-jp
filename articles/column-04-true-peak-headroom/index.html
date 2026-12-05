@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由 | AUDIOGUYS.JP</title>
+  <meta name="description" content="サンプルピークが0 dBFS以下でも、復元波形は点と点の間で膨らみます。トゥルーピークとインターサンプルピークの理由、−1.0 dBTPの天井とヘッドルームの設計を解説します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-04-true-peak-headroom/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-04-true-peak-headroom/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-04-true-peak-headroom/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-04-true-peak-headroom/" />
+  <meta property="og:title" content="トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由 | AUDIOGUYS.JP" />
+  <meta property="og:description" content="サンプルピークが0 dBFS以下でも、復元波形は点と点の間で膨らみます。トゥルーピークとインターサンプルピークの理由、−1.0 dBTPの天井とヘッドルームの設計を解説します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-04-true-peak-headroom.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由 | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由 | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="サンプルピークが0 dBFS以下でも、復元波形は点と点の間で膨らみます。トゥルーピークとインターサンプルピークの理由、−1.0 dBTPの天井とヘッドルームの設計を解説します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-04-true-peak-headroom.png" />
+  <meta property="article:published_time" content="2026-12-05" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-04-true-peak-headroom/#article",
+        "headline": "トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由",
+        "description": "サンプルピークが0 dBFS以下でも、復元波形は点と点の間で膨らみます。トゥルーピークとインターサンプルピークの理由、−1.0 dBTPの天井とヘッドルームの設計を解説します。",
+        "image": ["https://audioguys.jp/assets/og/column-04-true-peak-headroom.png"],
+        "datePublished": "2026-12-05",
+        "dateModified": "2026-12-06",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-04-true-peak-headroom/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由", "item": "https://audioguys.jp/articles/column-04-true-peak-headroom/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第4回</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">音響コラム · 第4回</span>
+      <h1>トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由</h1>
+      <p class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="サンプル値は0dBFS以下でも、D/A変換後の復元波形が0dBFSを超えるインターサンプルピークと、−1.0dBTPの天井を示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="56" y="26" font-size="12" font-weight="700" fill="#2F5D50">① 波形で見る</text>
+      <text x="470" y="26" font-size="12" font-weight="700" fill="#2F5D50">② 目盛りで見る</text>
+
+      <line x1="56" y1="100" x2="300" y2="100" stroke="#C3A46B" stroke-width="1.2" stroke-dasharray="6 4"/>
+      <line x1="56" y1="132" x2="300" y2="132" stroke="#3F7273" stroke-width="1.2" stroke-dasharray="2 3"/>
+      <line x1="56" y1="200" x2="300" y2="200" stroke="#DCE5DE" stroke-width="1.2"/>
+
+      <path d="M 56 178 C 74 176, 92 166, 110 152 C 128 138, 144 112, 160 104 C 166 92, 170 80, 176 74 C 182 80, 186 92, 192 104 C 208 112, 224 138, 242 152 C 260 166, 278 176, 300 178" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+
+      <circle cx="56" cy="178" r="3" fill="#4F7D6C"/>
+      <circle cx="74" cy="176" r="3" fill="#4F7D6C"/>
+      <circle cx="92" cy="166" r="3" fill="#4F7D6C"/>
+      <circle cx="110" cy="152" r="3" fill="#4F7D6C"/>
+      <circle cx="128" cy="138" r="3" fill="#4F7D6C"/>
+      <circle cx="144" cy="112" r="3" fill="#4F7D6C"/>
+      <circle cx="160" cy="104" r="3" fill="#4F7D6C"/>
+      <circle cx="192" cy="104" r="3" fill="#4F7D6C"/>
+      <circle cx="208" cy="112" r="3" fill="#4F7D6C"/>
+      <circle cx="224" cy="138" r="3" fill="#4F7D6C"/>
+      <circle cx="242" cy="152" r="3" fill="#4F7D6C"/>
+      <circle cx="260" cy="166" r="3" fill="#4F7D6C"/>
+      <circle cx="278" cy="176" r="3" fill="#4F7D6C"/>
+
+      <line x1="176" y1="74" x2="176" y2="60" stroke="#C3A46B" stroke-width="1" stroke-dasharray="2 2"/>
+      <circle cx="176" cy="74" r="3.4" fill="#C3A46B"/>
+
+      <text x="308" y="70" font-size="11.5" font-weight="700" fill="#7E6C4F">ピーク +0.8 dBTP</text>
+      <text x="308" y="97" font-size="11" fill="#68746E">0 dBFS（上限）</text>
+      <text x="308" y="129" font-size="11" fill="#3F7273">−1.0 dBTP 天井</text>
+
+      <circle cx="62" cy="226" r="3" fill="#2F5D50"/>
+      <text x="72" y="230" font-size="11" fill="#68746E">サンプル値（メーターが示す値）</text>
+
+      <line x1="440" y1="46" x2="440" y2="214" stroke="#DCE5DE" stroke-width="1"/>
+
+      <line x1="620" y1="52" x2="620" y2="196" stroke="#DCE5DE" stroke-width="1.2"/>
+      <line x1="612" y1="68" x2="620" y2="68" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="612" y1="100" x2="620" y2="100" stroke="#C3A46B" stroke-width="1.2"/>
+      <line x1="612" y1="132" x2="620" y2="132" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="612" y1="164" x2="620" y2="164" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="612" y1="196" x2="620" y2="196" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="634" y="72" font-size="9.5" fill="#68746E">+1</text>
+      <text x="634" y="104" font-size="9.5" fill="#7E6C4F">0</text>
+      <text x="634" y="136" font-size="9.5" fill="#68746E">−1</text>
+      <text x="634" y="168" font-size="9.5" fill="#68746E">−2</text>
+      <text x="634" y="200" font-size="9.5" fill="#68746E">−3 dBFS</text>
+
+      <circle cx="620" cy="74" r="5" fill="#C3A46B"/>
+      <text x="604" y="70" font-size="11" font-weight="700" fill="#7E6C4F" text-anchor="end">トゥルーピーク +0.8 dBTP</text>
+      <circle cx="620" cy="103" r="5" fill="#2F5D50"/>
+      <text x="604" y="99" font-size="11" fill="#2F5D50" text-anchor="end">サンプルピーク −0.1 dBFS</text>
+      <rect x="615" y="127" width="10" height="10" rx="1.5" fill="none" stroke="#3F7273" stroke-width="1.6" stroke-dasharray="2 2"/>
+      <text x="604" y="135" font-size="11" fill="#3F7273" text-anchor="end">設計の天井 −1.0 dBTP</text>
+
+      <text x="56" y="246" font-size="10.5" fill="#68746E">※ 模式図です。実際のオーバー量は素材と符号化で変わります。LUFS は平均、dBTP は瞬間の最大値。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="サンプル値は0dBFS以下でも復元波形が0dBFSを超えるインターサンプルピークと−1.0dBTPの天井の模式図" font-family="'Noto Sans JP', sans-serif">
+      <line x1="24" y1="86" x2="300" y2="86" stroke="#C3A46B" stroke-width="1.1" stroke-dasharray="5 4"/>
+      <line x1="24" y1="112" x2="300" y2="112" stroke="#3F7273" stroke-width="1.1" stroke-dasharray="2 3"/>
+      <line x1="24" y1="158" x2="300" y2="158" stroke="#DCE5DE" stroke-width="1"/>
+
+      <path d="M 24 148 C 44 146, 64 138, 84 128 C 104 118, 116 96, 124 90 C 129 78, 132 68, 138 64 C 144 68, 147 78, 152 90 C 160 96, 172 118, 192 128 C 212 138, 240 146, 300 148" fill="none" stroke="#2F5D50" stroke-width="1.5" stroke-linecap="round"/>
+
+      <circle cx="24" cy="148" r="2.2" fill="#4F7D6C"/>
+      <circle cx="44" cy="146" r="2.2" fill="#4F7D6C"/>
+      <circle cx="64" cy="138" r="2.2" fill="#4F7D6C"/>
+      <circle cx="84" cy="128" r="2.2" fill="#4F7D6C"/>
+      <circle cx="104" cy="118" r="2.2" fill="#4F7D6C"/>
+      <circle cx="124" cy="90" r="2.2" fill="#4F7D6C"/>
+      <circle cx="152" cy="90" r="2.2" fill="#4F7D6C"/>
+      <circle cx="172" cy="114" r="2.2" fill="#4F7D6C"/>
+      <circle cx="192" cy="128" r="2.2" fill="#4F7D6C"/>
+      <circle cx="212" cy="137" r="2.2" fill="#4F7D6C"/>
+      <circle cx="240" cy="146" r="2.2" fill="#4F7D6C"/>
+      <circle cx="264" cy="147" r="2.2" fill="#4F7D6C"/>
+      <circle cx="288" cy="148" r="2.2" fill="#4F7D6C"/>
+
+      <circle cx="138" cy="64" r="2.6" fill="#C3A46B"/>
+
+      <text x="24" y="80" font-size="8.5" fill="#7E6C4F">0 dBFS</text>
+      <text x="24" y="104" font-size="8.5" fill="#3F7273">−1.0 dBTP 天井</text>
+      <text x="150" y="56" font-size="8.5" font-weight="700" fill="#7E6C4F">ピーク +0.8 dBTP</text>
+      <text x="24" y="178" font-size="9" fill="#68746E">LUFS は平均、dBTP は瞬間の最大値。</text>
+    </svg><figcaption>図4　サンプル値はすべて 0 dBFS 以下でも、点と点の間で復元波形が上に膨らむ（インターサンプルピーク）。天井を −1.0 dBTP に置くと、符号化後の上振れまで含めた余裕が残ります（ピーク付近を拡大した模式図）。</figcaption></figure>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>「−14 LUFSに合わせる時代だから、マスターはもう少し上げても大丈夫」。そう説明されることが増えました。けれど、配信の音量基準と、音が歪むかどうかは、別の話です。今日は、ラウドネスの数字の裏側にある「ピーク」の話をします。</p>
+          <h4>ラウドネスとピークは、測っているものが違う</h4>
+          <p>LUFS（LKFS）は、人が感じる音量を表す指標です。周波数による聴感の補正（K特性）をかけ、時間方向に平均し、ゲートをかけて静かな部分を除いた「番組全体の平均的な大きさ」です。一方、ピークは波形の瞬間的な最大値です。平均と最大では、比べる意味がまったく違います。</p>
+          <p>ですから「−14 LUFSに正規化されるから、ピークはいくつでもいい」という説明は、半分だけ正しい。平均が同じでも、波形の詰まり方（クレストファクター）は違います。強くリミッティングした音は、平均が同じでも瞬間的な山が鋭く、再生環境によって歪みやすくなります。</p>
+          <h4>サンプルピークとトゥルーピーク</h4>
+          <p>デジタルの音は、1秒間に44,100回（44.1kHz）の点として記録されます。メーターが示す「サンプルピーク」は、この点のうちいちばん大きい値です。ところが、D/A変換のあとに耳に届く波形は、点と点の間を滑らかにつないだ線です。この線は、点より高くまで盛り上がることがあります。</p>
+          <p>点と点の間で生まれる、この見えない山を「インターサンプルピーク（ISP）」と呼びます。この山まで含めて測った最大値が「トゥルーピーク（dBTP）」です。ITU-R BS.1770-4では、4倍以上のオーバーサンプリングで波形を推定してトゥルーピークを測る方法が示されています。</p>
+          <p>サンプルピークが−0.1 dBFSに収まっていても、トゥルーピークは+0.5〜+1.0 dBTPに届くことがあります。高域が多い素材、強くリミッティングした素材、そして後述する圧縮音源の復号後ほど、この差は広がります。</p>
+          <h4>なぜ−14 LUFSでも歪むのか</h4>
+          <p>理由は3つあります。</p>
+          <p>ひとつは、正規化されない再生経路があること。配信のラウドネス正規化は、対応したアプリでの再生に限られます。動画広告、ショート動画のフィード、ローカルファイル、DJソフト、放送、ゲーム——音量がそのまま出る場所では、マスターのピークがそのままD/A変換に入ります。</p>
+          <p>ふたつめは、圧縮符号化（AAC、MP3など）による波形の変化です。非可逆圧縮は波形を変えるため、復号した音のピークが元のマスターを上回ることがあります。エンコーダとデコーダの内部で振幅が振り切れると、再生前に歪みが確定してしまいます。正規化はその後に音量を下げるだけなので、歪みは消えません。</p>
+          <p>みっつめは、D/A変換そのものの余裕です。0 dBFSに近い信号は、再生機器のアナログ段や内蔵のリミッターで歪むことがあります。機器ごとに余裕は違いますが、納品仕様が−1 dBTPを求めるのは、この余裕を確保するためです。</p>
+          <h4>設計 — −1.0 dBTPの天井をどう使うか</h4>
+          <p>実務では、マスターの天井を−1.0 dBTPに置くのが標準的な考え方です。配信ガイドラインの多くが、この値を上限として推奨しています。−1.0という数字は、圧縮符号化による上振れ（0.3〜0.5 dB程度）と、再生機器の余裕をあらかじめ差し引いた値です。</p>
+          <p>手順は3つです。まず、トゥルーピーク対応のリミッター（4倍以上のオーバーサンプリングで検出するもの）を使い、天井を−1.0 dBTPに設定する。次に、書き出したファイルをトゥルーピーク・メーターで測り直す。最後に、配信に使う形式（AAC 256kbpsなど）へ変換したあとのファイルでもう一度測る。この3段目を飛ばすと、マスターでは−1.0だったものが、配信ファイルで−0.4になることがあります。</p>
+          <p>ラウドネスを上げたいときは、天井を動かすのではなく、リミッターの手前でどれだけ音圧を作るかを調整します。天井を0に近づけて数dB稼ぐのは、歪みを後工程に先送りしているだけで、聴き手の環境では戻ってきません。</p>
+          <p>AIで作った音源は、この点で少し注意が必要です。生成された音は高域の成分が多く、トランジェントが揃いすぎていることがあります。同じラウドネスまで上げても、ISPの出方が人の演奏より大きくなりやすい。マスタリングの段で、天井だけでなく、高域のピークの出方を見ておくと安心です。</p>
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>マスターの天井は−1.0 dBTP。サンプルピークの表示だけで判断しない</li>
+            <li>配信形式（AACなど）に変換したあとのファイルでも、トゥルーピークを測り直す</li>
+            <li>ラウドネスを上げたいときは、天井ではなくリミッター手前の音圧で調整する</li>
+          </ul>
+          <p>「−14 LUFSだから大丈夫」は、平均の話です。耳に届く瞬間の山は、別のメーターで見る。この習慣が、配信先が増えた今の制作では効きます。</p>
+          <div class="mag-cta">次回（第5回）は「モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第4巻・第5巻より抜粋・再構成。ITU-R BS.1770-4（2015）のトゥルーピーク測定法、一般的な配信ガイドラインの推奨値を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://twitter.com/intent/tweet?text=トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由&url=https://audioguys.jp/articles/column-04-true-peak-headroom/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/column-01-gain-staging-headroom/"><span class="r-cat">音響コラム</span><span class="r-title">音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</span></a></li>
+                <li><a href="/articles/column-02-distance-reverb-depth/"><span class="r-cat">音響コラム</span><span class="r-title">距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</span></a></li>
+                <li><a href="/articles/column-03-room-reflections-monitoring/"><span class="r-cat">音響コラム</span><span class="r-title">部屋の響きを読む — 初期反射と残響がモニタリングを決める</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>

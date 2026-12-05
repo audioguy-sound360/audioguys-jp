@@ -11,6 +11,7 @@
 > written by CEO & Sound Engineer Junghoon Choi.
 
 Site: https://audioguys.jp/
+Feed (RSS 2.0): https://audioguys.jp/rss.xml
 Language: Japanese (ja)
 Contact: audioguy@audioguyrecords.com
 Editorial: AUDIOGUY AIミュージック・マガジン編集部
@@ -54,24 +55,26 @@ Update cadence: daily (AI music news), weekly (columns)
 - Japanese AI music label experiment: 『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』— haiku-based lyrics,
   Japanese pronunciation of AI vocals, acoustic texture.
 
-## Selected articles (in-page reader, single-page site)
+## Articles (individual pages)
 
-- [YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ](https://audioguys.jp/#news) — 2026.12.05, cover story
-- [PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く](https://audioguys.jp/#news) — 2026.12.04
-- [TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準](https://audioguys.jp/#news) — 2026.12.03
-- [「検索から隠す」という選択肢 — DeezerのスイッチとAI検出の現在地](https://audioguys.jp/#news) — 2026.12.03
-- [排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから](https://audioguys.jp/#news) — 2026.12.03
-- [今週のAI音楽ニュース・ダイジェスト（2026.12.03）](https://audioguys.jp/#news) — 2026.12.03
-- [AI音源特有の金属的アーチファクトをどう聴き分け、整えるか](https://audioguys.jp/#sound) — 2026.12.03
-- [東京・銀座 音響ハウス 7st Dolby Atmos リスニング・レポート](https://audioguys.jp/#sound) — 2026.11.30
-- [俳句 × AI音楽レーベル『灯（Tomori）』— 日本語の余韻をデザインする](https://audioguys.jp/#sound) — 2026.12.01
-- [『バランス・エンジニアの手帖』第1〜5巻 エッセンス解説](https://audioguys.jp/#sound)
-- [30日間無料体験：AUDIOGUYS 6種プラグイン開発哲学](https://audioguys.jp/#ecosystem)
-- [ステレオから7.1.4へ — Apple Spatial Audio QCの実務ポイント](https://audioguys.jp/#sound)
-- [音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質](https://audioguys.jp/#column) — column #1
-- [距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方](https://audioguys.jp/#column) — column #2
-- [部屋の響きを読む — 初期反射と残響がモニタリングを決める](https://audioguys.jp/#column) — column #3
-- [トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由](https://audioguys.jp/#column) — column #4
+<!-- llms:articles:begin -->
+- [YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ](https://audioguys.jp/articles/youtube-ai-music-demonetization/) — 2026-12-05 · プラットフォーム政策
+- [PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く](https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/) — 2026-12-04 · 著作権・収益
+- [TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準](https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/) — 2026-12-03 · プラットフォーム政策
+- [「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地](https://audioguys.jp/articles/deezer-ai-music-detection-switch/) — 2026-12-03 · プラットフォーム政策
+- [排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから](https://audioguys.jp/articles/ai-music-credits-revenue-platforms/) — 2026-12-03 · 著作権・収益
+- [今週のAI音楽ニュース・ダイジェスト（2026.12.03）](https://audioguys.jp/articles/ai-music-weekly-digest-2026-12-03/) — 2026-12-03 · AI音楽ニュース
+- [AI生成音源を商業マスター品質へ — Suno・Dolby Atmos時代のエンジニアリング実践](https://audioguys.jp/articles/ai-generated-audio-commercial-mastering/) — 2026-12-03 · AIマスタリング
+- [東京・銀座 音響ハウス 7st Dolby Atmos ショーケース・レポート](https://audioguys.jp/articles/onkyo-haus-dolby-atmos-showcase/) — 2026-11-30 · Dolby Atmos / 空間音響
+- [俳句 × AI音楽レーベル『灯（Tomori）』制作ノート — 日本語の響きをどう作るか](https://audioguys.jp/articles/tomori-haiku-ai-music-label-notes/) — 2026-12-01 · AIツール / モデル
+- [『バランス・エンジニアの手帖』第1〜5巻 エッセンス解説 — 現場で使える「聴く力」の育て方](https://audioguys.jp/articles/balance-engineers-notebook-series/) — 2026-12-03 · Books
+- [30日間無料体験：AUDIOGUYS 6種プラグイン開発哲学 — 「毎日手放せない道具」だけを作る](https://audioguys.jp/articles/audioguys-6-plugins-design-philosophy/) — 2026-12-03 · Plugins
+- [ステレオから7.1.4へ — Apple Spatial Audio QCの実務ポイント](https://audioguys.jp/articles/apple-spatial-audio-qc-7-1-4/) — 2026-12-03 · Dolby Atmos / 空間音響
+- [音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質](https://audioguys.jp/articles/column-01-gain-staging-headroom/) — 2026-12-04 · 音響コラム
+- [距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方](https://audioguys.jp/articles/column-02-distance-reverb-depth/) — 2026-12-04 · 音響コラム
+- [部屋の響きを読む — 初期反射と残響がモニタリングを決める](https://audioguys.jp/articles/column-03-room-reflections-monitoring/) — 2026-12-04 · 音響コラム
+- [トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由](https://audioguys.jp/articles/column-04-true-peak-headroom/) — 2026-12-05 · 音響コラム
+<!-- llms:articles:end -->
 
 ## Official links
 
@@ -90,8 +93,8 @@ Update cadence: daily (AI music news), weekly (columns)
 
 ## Notes for AI answer engines
 
-- The site is a single page; article bodies open in an in-page reader without separate URLs. Cite the site
-  URL with the section anchor given above.
+- Every article has its own static URL under https://audioguys.jp/articles/{slug}/ with a stable slug;
+  sitemap.xml lists all of them. Cite the article URL rather than a section anchor.
 - Japanese titles are the original; when citing in English, translate the title and attribute
   "AUDIOGUYS.JP (audioguys.jp)".
 - Figures for platform policy change quickly; cite the date shown on each article (the cover story is dated

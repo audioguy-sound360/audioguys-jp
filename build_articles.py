@@ -1,0 +1,880 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+audioguys.jp — static article builder (SEO)
+
+What it does on every run:
+  1. Reads ARTICLES data from index.html (the single source of truth for articles).
+  2. Copies the site CSS from index.html into assets/site.css so article pages match exactly.
+  3. Writes /articles/{slug}/index.html for every article (title/description/canonical/
+     hreflang/OGP/Twitter/Article+BreadcrumbList JSON-LD, related links, CTA links).
+  4. Writes /articles/index.html (article archive).
+  5. Generates 1200x630 OGP PNGs into assets/og/ (one per article + og-default.png).
+  6. Rewrites sitemap.xml with every article URL.
+  7. Rewrites the article list section of llms.txt (between the llms:articles markers).
+  8. Rewires the index.html read/article CTAs into crawlable <a href="/articles/{slug}/">,
+     and keeps an ItemList JSON-LD block (between the SEO:ARTICLES markers) up to date.
+
+Safe to run repeatedly: transformations are idempotent and article data is never rewritten.
+
+Article fields it understands inside ARTICLES (all optional):
+    slug: 'kebab-case-english-slug'   -> default: META below, then the article key
+    desc: 'meta description (Japanese)' -> default: META below, then the lead paragraph
+    date: '2026-12-06'                -> default: META below, then the date in `meta:`, then today
+"""
+import datetime
+import html
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+INDEX = ROOT / "index.html"
+SITE = "https://audioguys.jp"
+TODAY = datetime.date.today().isoformat()
+
+SECTIONS = {
+    "news": ("#news", "AI音楽ニュース"),
+    "platform": ("#news", "プラットフォーム政策"),
+    "copyright": ("#news", "著作権・収益"),
+    "tools": ("#news", "AIツール / モデル"),
+    "mastering": ("#sound", "AIマスタリング"),
+    "atmos": ("#sound", "Dolby Atmos / 空間音響"),
+    "plugins": ("#plugins", "Plugins"),
+    "books": ("#books", "Books"),
+    "column": ("#column", "音響コラム"),
+}
+
+META = {
+    "news6": dict(
+        slug="youtube-ai-music-demonetization",
+        date="2026-12-05",
+        desc="米YouTubeが完全AI生成曲をPremium/YouTube Musicの購読ロイヤルティプールから外す方針（12月4日報道）を、購読者1.5億人、SpotifyのAI除外5,000万曲、TIDALの全面禁止、Sonilo×Symphonicの同意型ライセンスと並べて整理します。",
+    ),
+    "news5": dict(
+        slug="prs-koda-suno-lawsuit-udio-logs",
+        date="2026-12-04",
+        desc="英PRS for MusicがデンマークKodaのSuno訴訟に参加し、米ニューヨーク南部地区地裁はUdioにプロンプトと出力ログの提出を命じました。欧州と米国で同時に進むAI音楽訴訟の手続きと、制作側への影響を整理します。",
+    ),
+    "news1": dict(
+        slug="tidal-deezer-spotify-ai-music-policy",
+        date="2026-12-03",
+        desc="TIDALは完全AI生成曲を削除、Deezerは検索から隠す選択肢を用意、Spotifyは表示してリスナーに委ねる。同じAI音源でもプラットフォームごとに分かれた基準を、数字と条件で比較します。",
+    ),
+    "news2": dict(
+        slug="deezer-ai-music-detection-switch",
+        date="2026-12-03",
+        desc="Deezerが導入した「検索からAI音楽を隠す」スイッチと、それを支える検出技術（精度99.8%の主張）を整理。AI音源を出すクリエイターが知っておくべき表示とタグの仕組みを解説します。",
+    ),
+    "news3": dict(
+        slug="ai-music-credits-revenue-platforms",
+        date="2026-12-03",
+        desc="AI音楽への対応は「排除」「非表示」「表示」の3つに分かれました。クレジット表示と収益分配の設計が、制作側の収入と権利にどう影響するかを整理します。",
+    ),
+    "news4": dict(
+        slug="ai-music-weekly-digest-2026-12-03",
+        date="2026-12-03",
+        desc="2026年12月3日週のAI音楽ニュースを1ページにまとめました。プラットフォーム政策、訴訟、検出技術、ライセンスの動きを、出典リンク付きでダイジェストします。",
+    ),
+    "art1": dict(
+        slug="ai-generated-audio-commercial-mastering",
+        date="2026-12-03",
+        desc="Sunoなどで生成した音源を商業配信の品質に引き上げる実務。金属的な高域のアーチファクト、位相の曖昧さ、トランジェントの揃いすぎを、マスタリングの各工程でどう扱うかを解説します。",
+    ),
+    "art2": dict(
+        slug="onkyo-haus-dolby-atmos-showcase",
+        date="2026-11-30",
+        desc="東京・銀座の音響ハウス（ONKIO HAUS）7stで行ったDolby Atmosリスニング・ショーケースの記録。桜井エンジニアとの音づくりの対話と、7.1.4環境で確かめた定位・奥行きの違いを報告します。",
+    ),
+    "art3": dict(
+        slug="tomori-haiku-ai-music-label-notes",
+        date="2026-12-01",
+        desc="俳句を軸にした日本語AI音楽レーベル『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』の制作ノート。日本語の響き、母音の長さ、余韻をAIボーカルでどう扱うかをまとめます。",
+    ),
+    "art4": dict(
+        slug="balance-engineers-notebook-series",
+        date="2026-12-03",
+        desc="『バランス・エンジニアの手帖』全5巻のエッセンス解説。機材の使い方より前に必要な「どう聴くか」という土台を、録音・ミックス・マスタリングの現場からまとめた日本語Kindleシリーズです。",
+    ),
+    "art5": dict(
+        slug="audioguys-6-plugins-design-philosophy",
+        date="2026-12-03",
+        desc="AUDIOGUYSのVST3/AUプラグイン6種（Spatial Leveler、Spatial Reverb、De-Artifact Mastering、Comp Master Limiter、Spatial Delay、Spatial Upmix）の開発哲学。現場で毎日使う工程だけを道具にした理由と、30日間無料体験を案内します。",
+    ),
+    "art6": dict(
+        slug="apple-spatial-audio-qc-7-1-4",
+        date="2026-12-03",
+        desc="ステレオ素材を7.1.4へ展開するときのApple Spatial Audio QC実務。スピーカー環境とバイノーラルの落差、ΔLUの測り方、納品前チェックの手順をまとめます。",
+    ),
+    "col1": dict(
+        slug="column-01-gain-staging-headroom",
+        date="2026-12-04",
+        desc="音量を上げる前に決めるべきゲイン・ステージングとヘッドルームの本質。録音からマスタリングまでの3段で、0 dBFSまでの余白をどう残すかを著書『バランス・エンジニアの手帖』から解説します。",
+    ),
+    "col2": dict(
+        slug="column-02-distance-reverb-depth",
+        date="2026-12-04",
+        desc="距離感は音量ではなく、直接音と反射音の比率と音色でつくられます。リバーブと7.1.4のハイトを使い、奥行きを設計する手順を著書『バランス・エンジニアの手帖』から抜粋して解説します。",
+    ),
+    "col3": dict(
+        slug="column-03-room-reflections-monitoring",
+        date="2026-12-04",
+        desc="初期反射と残響がモニタリングの判断を決めます。部屋の響きを読み、直接音・初期反射・後期残響の時間軸からミックスの定位と明瞭度を整える方法を解説します。",
+    ),
+    "col4": dict(
+        slug="column-04-true-peak-headroom",
+        date="2026-12-05",
+        desc="サンプルピークが0 dBFS以下でも、復元波形は点と点の間で膨らみます。トゥルーピークとインターサンプルピークの理由、−1.0 dBTPの天井とヘッドルームの設計を解説します。",
+    ),
+}
+
+ARTICLE_CSS = """
+/* ── 個別記事ページ ───────────────────────────── */
+.article-wrap { max-width: 860px; }
+.crumb { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12.5px; color: var(--muted); margin: 22px 0 18px; }
+.crumb a { color: var(--c2); }
+.crumb a:hover { text-decoration: underline; }
+.article-page { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 40px 44px 34px; box-shadow: var(--card-shadow); }
+.article-page h1 { font-size: 30px; line-height: 1.45; font-weight: 900; margin: 12px 0 14px; letter-spacing: -0.01em; }
+.article-page .byline { font-size: 13px; color: var(--muted); margin: 0 0 20px; }
+.article-page .fig { margin: 4px 0 24px; }
+.article-share { display: flex; gap: 10px; flex-wrap: wrap; margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); }
+.article-share a { font-size: 13px; font-weight: 700; color: var(--c2); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; }
+.article-share a:hover { background: var(--tint-strong); }
+.related { margin: 34px 0 0; }
+.related h2 { font-size: 18px; font-weight: 900; color: var(--c1); margin: 0 0 12px; }
+.related ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.related li a { display: block; border: 1px solid var(--line); border-radius: 12px; padding: 13px 16px; background: var(--tint); }
+.related li a:hover { background: var(--tint-strong); }
+.related .r-cat { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 11px; letter-spacing: 0.08em; color: var(--c3); font-weight: 700; margin-bottom: 4px; }
+.related .r-title { font-size: 14.5px; font-weight: 700; line-height: 1.55; color: var(--ink); }
+.article-cta { margin: 30px 0 0; border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; background: var(--tint); }
+.article-cta h2 { font-size: 15px; font-weight: 900; color: var(--c2); margin: 0 0 10px; }
+.article-cta ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 13.5px; }
+.article-cta a { color: var(--c2); font-weight: 700; }
+.article-cta a:hover { text-decoration: underline; }
+.article-back { margin: 26px 0 0; font-size: 13.5px; }
+.article-back a { color: var(--muted); }
+.article-back a:hover { color: var(--c2); }
+.archive { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 34px 40px; box-shadow: var(--card-shadow); margin-bottom: 40px; }
+.archive h1 { font-size: 27px; font-weight: 900; margin: 0 0 6px; }
+.archive p.lede { color: var(--muted); font-size: 13.5px; margin: 0 0 22px; }
+.archive .group { margin-top: 26px; }
+.archive .group h2 { font-size: 15px; letter-spacing: 0.06em; color: var(--c3); font-weight: 700; margin: 0 0 10px; font-family: 'Space Grotesk', sans-serif; }
+.archive ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.archive li a { display: block; border-left: 3px solid var(--c2); padding: 2px 0 2px 14px; }
+.archive li a:hover .a-title { color: var(--c2); }
+.archive .a-title { font-size: 15px; font-weight: 700; line-height: 1.55; display: block; }
+.archive .a-meta { font-size: 12px; color: var(--muted); display: block; margin-top: 4px; }
+@media (max-width: 720px) {
+  .article-page { padding: 24px 18px 24px; border-radius: 0; border-left: 0; border-right: 0; }
+  .article-page h1 { font-size: 21.5px; }
+  .archive { padding: 22px 18px; }
+  .archive h1 { font-size: 21px; }
+}
+"""
+
+
+# ───────────────────────────── parsing ─────────────────────────────
+
+def read_index() -> str:
+    return INDEX.read_text(encoding="utf-8")
+
+
+def extract_css(src: str) -> str:
+    m = re.search(r"<style>(.*?)</style>", src, re.S)
+    if not m:
+        raise SystemExit("index.html: <style> block not found")
+    return m.group(1).strip()
+
+
+def extract_articles(src: str):
+    start = src.index("const ARTICLES = {")
+    end = src.index("function openArticle", start)
+    segment = src[start:end]
+    keys = [(m.group(1), m.start()) for m in re.finditer(r"^      ([A-Za-z0-9_]+): \{", segment, re.M)]
+    articles = []
+    for i, (key, pos) in enumerate(keys):
+        chunk = segment[pos: keys[i + 1][1] if i + 1 < len(keys) else len(segment)]
+
+        def field(name):
+            m = re.search(name + r":\s*'((?:[^'\\]|\\.)*)'", chunk)
+            return m.group(1).replace("\\'", "'") if m else ""
+
+        bm = re.search(r"body:\s*`([^`]*)`", chunk)
+        articles.append({
+            "key": key,
+            "cat": field("cat"),
+            "tag": field("tag"),
+            "title": field("title"),
+            "meta": field("meta"),
+            "figId": field("figId"),
+            "figCaption": field("figCaption"),
+            "slug": field("slug"),
+            "desc": field("desc"),
+            "date": field("date"),
+            "body": bm.group(1) if bm else "",
+        })
+    return articles
+
+
+def extract_figures(src: str):
+    figs = {}
+    for m in re.finditer(r'<template id="([^"]+)">(.*?)</template>', src, re.S):
+        figs[m.group(1)] = m.group(2).strip()
+    return figs
+
+
+def strip_tags(s: str) -> str:
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def resolve(a):
+    m = META.get(a["key"], {})
+    slug = a["slug"] or m.get("slug") or a["key"]
+    date = a["date"] or m.get("date") or ""
+    if not date:
+        dm = re.search(r"(20\d\d)\.(\d\d)\.(\d\d)", a["meta"])
+        date = f"{dm.group(1)}-{dm.group(2)}-{dm.group(3)}" if dm else TODAY
+        if not dm:
+            ym = re.search(r"(20\d\d)\.(\d\d)", a["meta"])
+            if ym:
+                date = f"{ym.group(1)}-{ym.group(2)}-01"
+    desc = a["desc"] or m.get("desc") or ""
+    if not desc:
+        lead = re.search(r'<p class="modal-lead">(.*?)</p>', a["body"], re.S)
+        desc = strip_tags(lead.group(1) if lead else a["body"])[:115]
+        desc = desc.rstrip("、。 ") + "…"
+    read = re.search(r"読了\s*(\d+)分", a["meta"])
+    anchor, label = SECTIONS.get(a["cat"], ("#news", a["cat"].upper() or "AI音楽ニュース"))
+    return dict(slug=slug, date=date, desc=desc, section_anchor=anchor, cat_label=label,
+                read=(read.group(1) if read else ""))
+
+
+# ───────────────────────────── pages ─────────────────────────────
+
+def esc(s: str) -> str:
+    return html.escape(s, quote=True)
+
+
+def head_common(title, desc, url, og_image, kind="website", extra=""):
+    return f"""  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{esc(title)}</title>
+  <meta name="description" content="{esc(desc)}" />
+  <link rel="canonical" href="{url}" />
+  <link rel="alternate" hreflang="ja" href="{url}" />
+  <link rel="alternate" hreflang="x-default" href="{url}" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="{SITE}/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="{kind}" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="{url}" />
+  <meta property="og:title" content="{esc(title)}" />
+  <meta property="og:description" content="{esc(desc)}" />
+  <meta property="og:image" content="{og_image}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="{esc(title)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="{esc(title)}" />
+  <meta name="twitter:description" content="{esc(desc)}" />
+  <meta name="twitter:image" content="{og_image}" />
+{extra}  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+"""
+
+
+HEADER = """  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+"""
+
+FOOTER = """  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+"""
+
+
+def author_node(a, r):
+    if "編集部" in a["meta"] or "Editorial" in a["meta"]:
+        return '{"@type":"Organization","name":"AUDIOGUY AIミュージック・マガジン編集部","url":"https://audioguys.jp/"}'
+    return ('{"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi",'
+            '"jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"}')
+
+
+def related_pick(article, all_arts, resolved, n=3):
+    others = [x for x in all_arts if x["key"] != article["key"]]
+    same = [x for x in others if x["cat"] == article["cat"]]
+    rest = [x for x in others if x["cat"] != article["cat"]]
+    return (same + rest)[:n]
+
+
+def article_page(a, r, all_arts, resolved, figs, modified):
+    url = f"{SITE}/articles/{r['slug']}/"
+    og = f"{SITE}/assets/og/{r['slug']}.png"
+    fig_html = ""
+    if a["figId"] and a["figId"] in figs:
+        fig_html = (f'        <figure class="fig">{figs[a["figId"]]}'
+                    f'<figcaption>{a["figCaption"]}</figcaption></figure>\n')
+
+    rel_html = "".join(
+        f'                <li><a href="/articles/{resolved[x["key"]]["slug"]}/">'
+        f'<span class="r-cat">{esc(resolved[x["key"]]["cat_label"])}</span>'
+        f'<span class="r-title">{esc(x["title"])}</span></a></li>\n'
+        for x in related_pick(a, all_arts, resolved))
+
+    share_text = a["title"].replace("#", "").replace("&", "と")[:90]
+    share_url = ("https://twitter.com/intent/tweet?text=" + esc(share_text)
+                 + "&url=" + esc(url))
+    read = f" · 読了 {r['read']}分" if r["read"] else ""
+
+    jsonld = f"""  <script type="application/ld+json">
+  {{
+    "@context": "https://schema.org",
+    "@graph": [
+      {{
+        "@type": "Article",
+        "@id": "{url}#article",
+        "headline": "{a['title'].replace('"', '\\"')}",
+        "description": "{r['desc'].replace('"', '\\"')}",
+        "image": ["{og}"],
+        "datePublished": "{r['date']}",
+        "dateModified": "{modified}",
+        "inLanguage": "ja",
+        "articleSection": "{r['cat_label']}",
+        "isAccessibleForFree": true,
+        "author": {author_node(a, r)},
+        "publisher": {{
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {{"@type": "ImageObject", "url": "{SITE}/assets/og/og-default.png", "width": 1200, "height": 630}}
+        }},
+        "mainEntityOfPage": {{"@type": "WebPage", "@id": "{url}"}}
+      }},
+      {{
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "{SITE}/"}},
+          {{"@type": "ListItem", "position": 2, "name": "{r['cat_label']}", "item": "{SITE}/{r['section_anchor']}"}},
+          {{"@type": "ListItem", "position": 3, "name": "{a['title'].replace('"', '\\"')}", "item": "{url}"}}
+        ]
+      }}
+    ]
+  }}
+  </script>
+"""
+
+    page = f"""<!doctype html>
+<html lang="ja">
+<head>
+{head_common(a['title'] + ' | AUDIOGUYS.JP', r['desc'], url, og, 'article', chat_extra(r))}{jsonld}</head>
+<body>
+{HEADER}
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/{r['section_anchor']}">{esc(r['cat_label'])}</a><span>›</span>
+      <span aria-current="page">{esc(a['tag'])}</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">{esc(a['tag'])}</span>
+      <h1>{a['title']}</h1>
+      <p class="byline">{a['meta']}{read}</p>
+{fig_html}      <div class="modal-body article-body">
+{a['body']}
+      </div>
+
+      <div class="article-share">
+        <a href="{share_url}" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+{rel_html}      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+{FOOTER}
+</body>
+</html>
+"""
+    return page
+
+
+def chat_extra(r):
+    return (f'  <meta property="article:published_time" content="{r["date"]}" />\n'
+            f'  <meta property="article:section" content="{esc(r["cat_label"])}" />\n')
+
+
+def archive_page(by_section, resolved, modified):
+    url = f"{SITE}/articles/"
+    desc = "AUDIOGUYS.JP の全記事アーカイブ。AI音楽のプラットフォーム政策・著作権、AI音源のマスタリング、Dolby Atmos / 空間音響、プラグイン、著書『バランス・エンジニアの手帖』の音響コラムを一覧できます。"
+    og = f"{SITE}/assets/og/og-default.png"
+    groups = ""
+    for label, items in by_section:
+        lis = "".join(
+            f'          <li><a href="/articles/{resolved[x["key"]]["slug"]}/">'
+            f'<span class="a-title">{x["title"]}</span>'
+            f'<span class="a-meta">{resolved[x["key"]]["date"]} · {x["meta"]}</span></a></li>\n'
+            for x in items)
+        groups += f'        <div class="group"><h2>{esc(label)}</h2><ul>\n{lis}        </ul></div>\n'
+
+    jsonld = f"""  <script type="application/ld+json">
+  {{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "記事アーカイブ | AUDIOGUYS.JP",
+    "url": "{url}",
+    "inLanguage": "ja",
+    "isPartOf": {{"@type": "WebSite", "@id": "https://audioguys.jp/#website"}},
+    "description": "{desc}"
+  }}
+  </script>
+"""
+    return f"""<!doctype html>
+<html lang="ja">
+<head>
+{head_common('記事アーカイブ | AUDIOGUYS.JP', desc, url, og, 'website')}{jsonld}</head>
+<body>
+{HEADER}
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず"><a href="/">ホーム</a><span>›</span><span aria-current="page">全記事</span></nav>
+    <div class="archive">
+      <h1>記事アーカイブ</h1>
+      <p class="lede">AI音楽ニュース、AI音源のマスタリング、Dolby Atmos / 空間音響、プラグイン、著書『バランス・エンジニアの手帖』の音響コラム。すべての記事を個別ページで読めます。</p>
+{groups}    </div>
+  </main>
+{FOOTER}
+</body>
+</html>
+"""
+
+
+# ───────────────────────────── sitemap / llms ─────────────────────────────
+
+def write_sitemap(arts, resolved, modified):
+    rows = [f"""  <url>
+    <loc>{SITE}/</loc>
+    <lastmod>{modified}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="{SITE}/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>
+  </url>"""]
+    rows.append(f"""  <url>
+    <loc>{SITE}/articles/</loc>
+    <lastmod>{modified}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>""")
+    for a in arts:
+        r = resolved[a["key"]]
+        u = f"{SITE}/articles/{r['slug']}/"
+        rows.append(f"""  <url>
+    <loc>{u}</loc>
+    <lastmod>{r['date']}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="{u}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{u}"/>
+  </url>""")
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
+           '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+           + "\n".join(rows) + "\n</urlset>\n")
+    (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
+    return len(rows)
+
+
+def rfc822(date_str, hour="09"):
+    d = datetime.date.fromisoformat(date_str)
+    return d.strftime("%a, %d %b %Y ") + f"{hour}:00:00 +0900"
+
+
+def write_rss(arts, resolved, figs, modified):
+    ordered = sorted(arts, key=lambda a: (resolved[a["key"]]["date"], a["key"]), reverse=True)
+    items = []
+    for a in ordered:
+        r = resolved[a["key"]]
+        url = f"{SITE}/articles/{r['slug']}/"
+        fig = ""
+        if a["figId"] and a["figId"] in figs:
+            fig = f'<figure class="fig">{figs[a["figId"]]}<figcaption>{a["figCaption"]}</figcaption></figure>'
+        body = (fig + a["body"]).replace("]]>", "]]&gt;")
+        items.append(f"""    <item>
+      <title>{esc(a['title'])}</title>
+      <link>{url}</link>
+      <guid isPermaLink="true">{url}</guid>
+      <pubDate>{rfc822(r['date'])}</pubDate>
+      <category>{esc(r['cat_label'])}</category>
+      <description>{esc(r['desc'])}</description>
+      <enclosure url="{SITE}/assets/og/{r['slug']}.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[{body}]]></content:encoded>
+    </item>""")
+    xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AUDIOGUYS.JP — AIミュージック × サウンド・クリエイション・マガジン</title>
+    <link>{SITE}/</link>
+    <atom:link href="{SITE}/rss.xml" rel="self" type="application/rss+xml" />
+    <description>AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。</description>
+    <language>ja</language>
+    <copyright>© 2026 AUDIOGUY Inc.</copyright>
+    <lastBuildDate>{rfc822(modified, "04")}</lastBuildDate>
+    <generator>build_articles.py</generator>
+{chr(10).join(items)}
+  </channel>
+</rss>
+"""
+    (ROOT / "rss.xml").write_text(xml, encoding="utf-8")
+    return len(ordered)
+
+
+def ensure_indexnow_key():
+    import secrets
+    keyfile = ROOT / "indexnow.key"
+    if keyfile.exists():
+        key = keyfile.read_text(encoding="utf-8").strip()
+    else:
+        key = secrets.token_hex(16)
+        keyfile.write_text(key + "\n", encoding="utf-8")
+    # stray key files from earlier keys
+    for p in ROOT.glob("*.txt"):
+        if re.fullmatch(r"[0-9a-f]{32}\.txt", p.name) and p.name != f"{key}.txt":
+            p.unlink()
+    (ROOT / f"{key}.txt").write_text(key, encoding="utf-8")
+    return key
+
+
+def update_llms(arts, resolved):
+    path = ROOT / "llms.txt"
+    src = path.read_text(encoding="utf-8")
+    lines = []
+    for a in arts:
+        r = resolved[a["key"]]
+        lines.append(f"- [{a['title']}]({SITE}/articles/{r['slug']}/) — {r['date']} · {r['cat_label']}")
+    block = ("## Articles (individual pages)\n\n"
+             "<!-- llms:articles:begin -->\n"
+             + "\n".join(lines) +
+             "\n<!-- llms:articles:end -->\n")
+    if "<!-- llms:articles:begin -->" in src:
+        src = re.sub(r"## Articles \(individual pages\)\n.*?<!-- llms:articles:end -->\n",
+                     block, src, flags=re.S)
+    else:
+        src = re.sub(r"## Selected articles.*?(?=\n## Official links)",
+                     block, src, flags=re.S)
+    if "rss.xml" not in src:
+        src = src.replace("Site: https://audioguys.jp/\n",
+                          "Site: https://audioguys.jp/\nFeed (RSS 2.0): https://audioguys.jp/rss.xml\n", 1)
+    src = src.replace(
+        "- The site is a single page; article bodies open in an in-page reader without separate URLs. Cite the site\n"
+        "  URL with the section anchor given above.",
+        "- Every article has its own static URL under https://audioguys.jp/articles/{slug}/ with a stable slug;\n"
+        "  sitemap.xml lists all of them. Cite the article URL rather than a section anchor.")
+    path.write_text(src, encoding="utf-8")
+    return len(lines)
+
+
+# ───────────────────────────── OGP images ─────────────────────────────
+
+def og_images(arts, resolved):
+    from PIL import Image, ImageDraw, ImageFont
+
+    SANS = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf"
+    SERIF = "/usr/share/fonts/pickle-hwp/NotoSerifCJKkr-Regular.otf"
+    out = ROOT / "assets" / "og"
+    out.mkdir(parents=True, exist_ok=True)
+
+    CREAM = "#F7F9F7"
+    INK = "#2F5D50"
+    SAGE = "#4F7D6C"
+    GOLD = "#C3A46B"
+    BRONZE = "#7E6C4F"
+    MUTED = "#68746E"
+    W, H = 1200, 630
+
+    def wrap(draw, text, font, max_w):
+        lines, cur = [], ""
+        for ch in text:
+            trial = cur + ch
+            if draw.textlength(trial, font=font) <= max_w or not cur:
+                cur = trial
+            else:
+                lines.append(cur)
+                cur = ch
+        if cur:
+            lines.append(cur)
+        return lines
+
+    def make(path, title, cat_label, date, kicker="AUDIOGUYS.JP"):
+        im = Image.new("RGB", (W, H), CREAM)
+        d = ImageDraw.Draw(im)
+        # left brand bar
+        d.rectangle([0, 0, 14, H], fill=INK)
+        d.rectangle([14, 0, 18, H], fill=GOLD)
+        # corner accent
+        d.ellipse([W - 260, -150, W + 80, 190], fill="#EEF3EF")
+
+        f_brand = ImageFont.truetype(SANS, 40)
+        f_sub = ImageFont.truetype(SANS, 17)
+        f_cat = ImageFont.truetype(SANS, 21)
+        f_title = ImageFont.truetype(SANS, 50)
+        f_meta = ImageFont.truetype(SANS, 20)
+        f_serif = ImageFont.truetype(SERIF, 22)
+
+        d.text((62, 50), "AUDIOGUYS.JP", font=f_brand, fill=INK, stroke_width=1, stroke_fill=INK)
+        d.text((64, 104), "AI MUSIC & SOUND CREATION MAGAZINE", font=f_sub, fill=MUTED)
+        d.line([62, 146, W - 62, 146], fill="#DCE5DE", width=2)
+
+        d.text((64, 176), cat_label.upper(), font=f_cat, fill=BRONZE)
+
+        max_w = W - 150
+        lines = wrap(d, title, f_title, max_w)
+        if len(lines) > 3:
+            lines = lines[:3]
+            lines[-1] = lines[-1][:-1] + "…"
+        y = 220
+        for ln in lines:
+            d.text((62, y), ln, font=f_title, fill=INK, stroke_width=1, stroke_fill=INK)
+            y += 72
+
+        # bottom meta
+        d.line([62, H - 110, W - 62, H - 110], fill="#DCE5DE", width=2)
+        d.text((62, H - 88), f"{date}  ·  {kicker}", font=f_meta, fill=MUTED)
+        d.text((W - 62 - d.textlength("audioguys.jp", font=f_serif), H - 88),
+               "audioguys.jp", font=f_serif, fill=GOLD)
+        im.save(path, "PNG", optimize=True)
+        return path
+
+    make(out / "og-default.png", "AI音楽と音響制作の実務マガジン", "AI MUSIC × SOUND ENGINEERING", "2026", "AUDIOGUYS.JP")
+    for a in arts:
+        r = resolved[a["key"]]
+        make(out / f"{r['slug']}.png", a["title"], r["cat_label"], r["date"])
+    return len(arts) + 1
+
+
+# ───────────────────────────── index.html rewiring ─────────────────────────────
+
+def rewire_index(src, arts, resolved, modified):
+    def slug(key):
+        return resolved[key]["slug"]
+
+    # 1) CTA buttons / spans / divs -> crawlable anchors
+    def btn(m):
+        cls, key, label = m.group(1), m.group(2), m.group(3)
+        if key not in resolved:
+            return m.group(0)
+        return f'<a class="{cls}" href="/articles/{slug(key)}/">{label}</a>'
+
+    src = re.sub(r'<button class="(read-btn|btn-light)" onclick="openArticle\(\'([A-Za-z0-9_]+)\'\)">(.*?)</button>',
+                 btn, src)
+
+    def span(m):
+        cls, style, key, label = m.group(1), m.group(2) or "", m.group(3), m.group(4)
+        if key not in resolved:
+            return m.group(0)
+        s = f' style="{style}"' if style else ""
+        return f'<a class="{cls}"{s} href="/articles/{slug(key)}/">{label}</a>'
+
+    src = re.sub(r'<span class="(side-link|eco-link)"(?: style="([^"]*)")? onclick="openArticle\(\'([A-Za-z0-9_]+)\'\)">(.*?)</span>',
+                 span, src)
+    src = re.sub(r'<span style="([^"]*)" onclick="openArticle\(\'([A-Za-z0-9_]+)\'\)">(.*?)</span>',
+                 lambda m: (f'<a style="{m.group(1)}" href="/articles/{slug(m.group(2))}/">{m.group(3)}</a>'
+                            if m.group(2) in resolved else m.group(0)), src)
+
+    def newsitem(m):
+        style, key, inner = m.group(1) or "", m.group(2), m.group(3)
+        if key not in resolved:
+            return m.group(0)
+        s = f' style="{style}"' if style else ""
+        return f'<a class="news-item"{s} href="/articles/{slug(key)}/">{inner}</a>'
+
+    src = re.sub(r'<div class="news-item"(?: style="([^"]*)")? onclick="openArticle\(\'([A-Za-z0-9_]+)\'\)">(.*?)</div>',
+                 newsitem, src, flags=re.S)
+
+    # 1b) RSS alternate link on the home page
+    if 'application/rss+xml' not in src:
+        src = src.replace(
+            '  <link rel="canonical" href="https://audioguys.jp/" />',
+            '  <link rel="canonical" href="https://audioguys.jp/" />\n'
+            f'  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="{SITE}/rss.xml" />', 1)
+
+    # 2) OGP image on the home page
+    if 'property="og:image"' not in src:
+        src = src.replace(
+            '  <meta property="og:description"',
+            f'  <meta property="og:image" content="{SITE}/assets/og/og-default.png" />\n'
+            '  <meta property="og:image:width" content="1200" />\n'
+            '  <meta property="og:image:height" content="630" />\n'
+            '  <meta property="og:description"', 1)
+    if 'name="twitter:image"' not in src:
+        src = src.replace(
+            '  <meta name="twitter:description"',
+            f'  <meta name="twitter:description"', 1)
+        src = src.replace(
+            '  <meta name="twitter:card" content="summary_large_image" />',
+            '  <meta name="twitter:card" content="summary_large_image" />\n'
+            f'  <meta name="twitter:image" content="{SITE}/assets/og/og-default.png" />', 1)
+
+    # 3) Item list JSON-LD (replace between markers, or insert before </head>)
+    items = ",\n".join(
+        '        {"@type": "ListItem", "position": %d, "url": "%s/articles/%s/"}' % (i + 1, SITE, slug(a["key"]))
+        for i, a in enumerate(arts))
+    block = (
+        '  <!-- SEO:ARTICLES:BEGIN (generated by build_articles.py) -->\n'
+        '  <script type="application/ld+json">\n'
+        '  {\n'
+        '    "@context": "https://schema.org",\n'
+        '    "@type": "ItemList",\n'
+        '    "name": "AUDIOGUYS.JP 記事一覧",\n'
+        '    "itemListOrder": "https://schema.org/ItemListOrderDescending",\n'
+        '    "numberOfItems": %d,\n'
+        '    "itemListElement": [\n%s\n'
+        '    ]\n'
+        '  }\n'
+        '  </script>\n'
+        '  <!-- SEO:ARTICLES:END -->\n' % (len(arts), items))
+    if "<!-- SEO:ARTICLES:BEGIN" in src:
+        src = re.sub(r"  <!-- SEO:ARTICLES:BEGIN.*?<!-- SEO:ARTICLES:END -->\n", block, src, flags=re.S)
+    else:
+        src = src.replace("</head>", block + "</head>", 1)
+
+    return src
+
+
+# ───────────────────────────── main ─────────────────────────────
+
+def main():
+    src = read_index()
+    css = extract_css(src)
+    arts = extract_articles(src)
+    figs = extract_figures(src)
+    if not arts:
+        raise SystemExit("No articles parsed from index.html")
+
+    (ROOT / "assets").mkdir(exist_ok=True)
+    (ROOT / "assets" / "site.css").write_text(
+        "/* generated from index.html <style> by build_articles.py — do not edit by hand */\n" + css + "\n",
+        encoding="utf-8")
+    (ROOT / "assets" / "article.css").write_text(ARTICLE_CSS.strip() + "\n", encoding="utf-8")
+
+    resolved = {a["key"]: resolve(a) for a in arts}
+    slugs = [r["slug"] for r in resolved.values()]
+    dupes = {s for s in slugs if slugs.count(s) > 1}
+    if dupes:
+        raise SystemExit(f"Duplicate slugs: {dupes}")
+
+    modified = TODAY
+    for a in arts:
+        r = resolved[a["key"]]
+        d = ROOT / "articles" / r["slug"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(
+            article_page(a, r, arts, resolved, figs, modified), encoding="utf-8")
+
+    order = [("AI音楽ニュース", ["news", "platform", "copyright", "tools"]),
+             ("Sound & Creation", ["mastering", "atmos", "plugins", "books"]),
+             ("音響コラム", ["column"])]
+    by_section = []
+    for label, cats in order:
+        items = [a for a in arts if a["cat"] in cats]
+        items.sort(key=lambda x: resolved[x["key"]]["date"], reverse=True)
+        if items:
+            by_section.append((label, items))
+    (ROOT / "articles" / "index.html").write_text(
+        archive_page(by_section, resolved, modified), encoding="utf-8")
+
+    n_sitemap = write_sitemap(arts, resolved, modified)
+    n_rss = write_rss(arts, resolved, figs, modified)
+    key = ensure_indexnow_key()
+    n_llms = update_llms(arts, resolved)
+    new_src = rewire_index(src, arts, resolved, modified)
+    if new_src != src:
+        INDEX.write_text(new_src, encoding="utf-8")
+    n_og = og_images(arts, resolved)
+
+    print(f"articles: {len(arts)}  sitemap urls: {n_sitemap}  rss items: {n_rss}  llms entries: {n_llms}  og images: {n_og}")
+    print(f"indexnow key: {key}")
+    print("slugs: " + ", ".join(f"{a['key']}={resolved[a['key']]['slug']}" for a in arts))
+
+
+if __name__ == "__main__":
+    main()

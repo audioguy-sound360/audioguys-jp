@@ -3,10 +3,144 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://audioguys.jp/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/youtube-ai-music-demonetization/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/youtube-ai-music-demonetization/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/youtube-ai-music-demonetization/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/deezer-ai-music-detection-switch/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/deezer-ai-music-detection-switch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/deezer-ai-music-detection-switch/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/ai-music-credits-revenue-platforms/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/ai-music-credits-revenue-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/ai-music-credits-revenue-platforms/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/ai-music-weekly-digest-2026-12-03/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/ai-music-weekly-digest-2026-12-03/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/ai-music-weekly-digest-2026-12-03/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/ai-generated-audio-commercial-mastering/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/ai-generated-audio-commercial-mastering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/ai-generated-audio-commercial-mastering/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/onkyo-haus-dolby-atmos-showcase/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/onkyo-haus-dolby-atmos-showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/onkyo-haus-dolby-atmos-showcase/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/tomori-haiku-ai-music-label-notes/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/tomori-haiku-ai-music-label-notes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/tomori-haiku-ai-music-label-notes/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/balance-engineers-notebook-series/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/balance-engineers-notebook-series/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/balance-engineers-notebook-series/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/audioguys-6-plugins-design-philosophy/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/audioguys-6-plugins-design-philosophy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/audioguys-6-plugins-design-philosophy/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/apple-spatial-audio-qc-7-1-4/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/apple-spatial-audio-qc-7-1-4/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/apple-spatial-audio-qc-7-1-4/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-01-gain-staging-headroom/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-01-gain-staging-headroom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-01-gain-staging-headroom/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-02-distance-reverb-depth/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-02-distance-reverb-depth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-02-distance-reverb-depth/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-03-room-reflections-monitoring/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-03-room-reflections-monitoring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-03-room-reflections-monitoring/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-04-true-peak-headroom/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-04-true-peak-headroom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-04-true-peak-headroom/"/>
   </url>
 </urlset>

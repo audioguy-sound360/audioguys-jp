@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地 | AUDIOGUYS.JP</title>
+  <meta name="description" content="Deezerが導入した「検索からAI音楽を隠す」スイッチと、それを支える検出技術（精度99.8%の主張）を整理。AI音源を出すクリエイターが知っておくべき表示とタグの仕組みを解説します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/deezer-ai-music-detection-switch/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/deezer-ai-music-detection-switch/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/deezer-ai-music-detection-switch/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/deezer-ai-music-detection-switch/" />
+  <meta property="og:title" content="「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地 | AUDIOGUYS.JP" />
+  <meta property="og:description" content="Deezerが導入した「検索からAI音楽を隠す」スイッチと、それを支える検出技術（精度99.8%の主張）を整理。AI音源を出すクリエイターが知っておくべき表示とタグの仕組みを解説します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/deezer-ai-music-detection-switch.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地 | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地 | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="Deezerが導入した「検索からAI音楽を隠す」スイッチと、それを支える検出技術（精度99.8%の主張）を整理。AI音源を出すクリエイターが知っておくべき表示とタグの仕組みを解説します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/deezer-ai-music-detection-switch.png" />
+  <meta property="article:published_time" content="2026-12-03" />
+  <meta property="article:section" content="プラットフォーム政策" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/deezer-ai-music-detection-switch/#article",
+        "headline": "「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地",
+        "description": "Deezerが導入した「検索からAI音楽を隠す」スイッチと、それを支える検出技術（精度99.8%の主張）を整理。AI音源を出すクリエイターが知っておくべき表示とタグの仕組みを解説します。",
+        "image": ["https://audioguys.jp/assets/og/deezer-ai-music-detection-switch.png"],
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-06",
+        "inLanguage": "ja",
+        "articleSection": "プラットフォーム政策",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Organization","name":"AUDIOGUY AIミュージック・マガジン編集部","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/deezer-ai-music-detection-switch/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "プラットフォーム政策", "item": "https://audioguys.jp/#news"},
+          {"@type": "ListItem", "position": 3, "name": "「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地", "item": "https://audioguys.jp/articles/deezer-ai-music-detection-switch/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#news">プラットフォーム政策</a><span>›</span>
+      <span aria-current="page">PLATFORM · 検出技術</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">PLATFORM · 検出技術</span>
+      <h1>「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地</h1>
+      <p class="byline">AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 6分 · 読了 6分</p>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">AI音楽をめぐる議論は「禁止するかどうか」から、「どう見せるか」へ移ってきました。Deezerが導入したリスナー向けのスイッチと、それを支える検出技術を整理します。</p>
+
+          <div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>Deezerはアップロード時にAI生成音源を自動でタグ付けし、推薦と編集プレイリストから外しています。</li>
+              <li>リスナーが検索結果からAI音楽を隠せるスイッチを提供し、年内に全世界へ広げる予定です（2026年10月発表）。</li>
+              <li>検出自体の精度は99.8%と主張されていますが、新しいモデルや人の手が入った編集音源では誤認が増えることが研究で示されています。</li>
+              <li>誤ってタグ付けされた場合の異議申し立ては配信業者経由。5営業日以内に回答がなければDeezerへ直接問い合わせる流れです。</li>
+            </ul>
+          </div>
+
+          <h4>1. 何ができるようになったのか</h4>
+          <p>Deezerは、アップロードされた音源にAI生成の疑いがあるかを自動で判定し、タグを付けます。タグが付いた音源は、レコメンドや編集部が選ぶプレイリストから外れる仕組みです。加えて、リスナー側が検索結果からAI音楽を隠せるスイッチを提供しています。</p>
+          <table class="art-table">
+            <tr><th>項目</th><th>Deezerでの扱い</th></tr>
+            <tr><td>アップロード</td><td>自動判定し、AI生成のタグを付与</td></tr>
+            <tr><td>検索</td><td>リスナーがAI音楽を隠せる（年内に全世界へ適用予定）</td></tr>
+            <tr><td>推薦・プレイリスト</td><td>タグ付き音源は推薦・編集プレイリストから除外</td></tr>
+            <tr><td>ロイヤルティ</td><td>不正再生分は精算から除外（AIという理由だけでは停止しない）</td></tr>
+            <tr><td>異議申し立て</td><td>配信業者経由。5営業日で回答がなければDeezerへ直接</td></tr>
+          </table>
+          <p class="table-src">出典：Music Business Worldwide（2026.10.19）ほか、Deezer発表内容</p>
+
+          <h4>2. 数字で見る</h4>
+          <div class="stat-row">
+            <div class="stat"><b>約9万</b><span>1日に届く合成音源の数（報道）</span></div>
+            <div class="stat"><b>99.8%</b><span>Deezerが主張する検出精度</span></div>
+            <div class="stat"><b>5営業日</b><span>異議申し立てへの回答目安</span></div>
+          </div>
+          <p>1日に届く音源のうち合成音源が約9万曲——これはDeezerが検出とタグ付けを自動化せざるを得なかった理由でもあります。人手で一件ずつ確認する規模ではありません。</p>
+
+          <h4>3. クリエイターが最も迷う質問</h4>
+          <div class="qna">
+            <p class="q"><span class="mark">Q.</span> 検索から隠されると、収益はゼロになりますか。</p>
+            <p class="a"><span class="mark">A.</span> いいえ。検索での非表示とロイヤルティの支払いは別の仕組みです。すでに再生されている音源や、プレイリスト外のリンク経由の再生は残ります。ただし、新しく聴く人との接点は確実に減るため、長期的な発見性には影響します。</p>
+            <p class="q"><span class="mark">Q.</span> 誤ってAIと判定されたらどうすればいいですか。</p>
+            <p class="a"><span class="mark">A.</span> 配信業者を通じて異議を申し立てます。5営業日以内に回答がなければ、Deezerへ直接問い合わせる流れが案内されています。日頃から、制作に使ったツールと人の作業範囲を記録しておくことが、申し立ての材料になります。</p>
+            <p class="q"><span class="mark">Q.</span> AIを一部だけ使った場合はどうなりますか。</p>
+            <p class="a"><span class="mark">A.</span> 各社の説明では、AIを道具として使った楽曲は許容されます。問題になるのは「完全AI生成」の判定です。ただし判定基準は公開されておらず、今後「相当部分をAIで作った音楽」へ対象が広がる可能性も示されています。</p>
+          </div>
+
+          <h4>4. エンジニアの視点 — 検出は「痕跡」を見ている</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <p>Deezerの研究チームが2025年に発表した論文（ISMIR 2025）は、生成モデルが音を合成する最終段で行うアップサンプリングが、周波数軸に一定間隔の微小なピークを残すと指摘しています。検出器はこの「痕跡」を見ている可能性が高いと考えられます。</p>
+            <p>実務では、この痕跡を消すために過度な処理を重ねるより、人の作業を記録として残すほうが安全です。マスタリングで帯域を整えた場合も、その工程と使用ツールを残しておけば、誤判定時の説明材料になります。検出技術は進化しますが、記録は残ります。</p>
+            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+          </div>
+
+          <h4>5. まだ決まっていないこと</h4>
+          <ul class="check">
+            <li>検索から隠す対象に含まれる「関連アーティスト」の範囲は、まだ定義されていません。</li>
+            <li>韓国での適用時期は未確認です（グローバル展開は年内予定とされています）。</li>
+            <li>タグをアーティスト側が外せるかどうかは、明確にされていません。</li>
+          </ul>
+
+          <h4>まとめ</h4>
+          <p>「禁止」ではなく「見えなくする」という中間的な選択肢は、プラットフォームとリスナーの負担を分け合う設計です。制作側にできることは変わらず、AIを使った範囲を正確に知らせ、人の作業を記録しておくことです。</p>
+
+          <div class="sources">
+            <b>出典</b>
+            ・Music Business Worldwide — Deezer AI search toggle（2026.10.19） <a href="https://www.musicbusinessworldwide.com/90000-synthetic-tracks-a-day-why-deezer-is-handing-users-the-ultimate-ai-kill-switch/" target="_blank" rel="noopener">musicbusinessworldwide.com</a><br>
+            ・A Fourier Explanation of AI-music Artifacts（Deezer Research, ISMIR 2025） <a href="https://arxiv.org/html/2506.19108v1" target="_blank" rel="noopener">arxiv.org/html/2506.19108v1</a><br>
+            ・TIDAL — AI Music Is Banned（2026.11.25） <a href="https://tidal.com/magazine/article/ai-music-is-banned/1-99745" target="_blank" rel="noopener">tidal.com</a>
+            <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。</div>
+          </div>
+          <div class="hashtags">#AI音楽 #AImusic #Deezer #AI音楽検出 #音楽配信 #AI作曲 #音楽ニュース #AUDIOGUY</div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://twitter.com/intent/tweet?text=「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地&url=https://audioguys.jp/articles/deezer-ai-music-detection-switch/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/youtube-ai-music-demonetization/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ</span></a></li>
+                <li><a href="/articles/tidal-deezer-spotify-ai-music-policy/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準</span></a></li>
+                <li><a href="/articles/prs-koda-suno-lawsuit-udio-logs/"><span class="r-cat">著作権・収益</span><span class="r-title">PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>

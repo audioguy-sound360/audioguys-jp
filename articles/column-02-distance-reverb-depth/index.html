@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方 | AUDIOGUYS.JP</title>
+  <meta name="description" content="距離感は音量ではなく、直接音と反射音の比率と音色でつくられます。リバーブと7.1.4のハイトを使い、奥行きを設計する手順を著書『バランス・エンジニアの手帖』から抜粋して解説します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-02-distance-reverb-depth/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-02-distance-reverb-depth/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-02-distance-reverb-depth/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-02-distance-reverb-depth/" />
+  <meta property="og:title" content="距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方 | AUDIOGUYS.JP" />
+  <meta property="og:description" content="距離感は音量ではなく、直接音と反射音の比率と音色でつくられます。リバーブと7.1.4のハイトを使い、奥行きを設計する手順を著書『バランス・エンジニアの手帖』から抜粋して解説します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-02-distance-reverb-depth.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方 | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方 | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="距離感は音量ではなく、直接音と反射音の比率と音色でつくられます。リバーブと7.1.4のハイトを使い、奥行きを設計する手順を著書『バランス・エンジニアの手帖』から抜粋して解説します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-02-distance-reverb-depth.png" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-02-distance-reverb-depth/#article",
+        "headline": "距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方",
+        "description": "距離感は音量ではなく、直接音と反射音の比率と音色でつくられます。リバーブと7.1.4のハイトを使い、奥行きを設計する手順を著書『バランス・エンジニアの手帖』から抜粋して解説します。",
+        "image": ["https://audioguys.jp/assets/og/column-02-distance-reverb-depth.png"],
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-06",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-02-distance-reverb-depth/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方", "item": "https://audioguys.jp/articles/column-02-distance-reverb-depth/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第2回</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">音響コラム · 第2回</span>
+      <h1>距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</h1>
+      <p class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="距離感をつくる3つの手がかり（音量・直接音と反射音の比率・音色）と天井反射の模式図" font-family="'Noto Sans JP', sans-serif">
+      <line x1="36" y1="84" x2="434" y2="84" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="36" y1="200" x2="434" y2="200" stroke="#DCE5DE" stroke-width="1.2"/>
+
+      <path d="M 326 118 L 236 84 L 104 166" fill="none" stroke="#C3A46B" stroke-width="1.4" stroke-dasharray="5 4"/>
+      <path d="M 108 159 L 103 169 L 113 166" fill="none" stroke="#C3A46B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="272" y="74" font-size="12" fill="#7E6C4F" text-anchor="middle">天井反射</text>
+
+      <line x1="338" y1="131" x2="107" y2="170" stroke="#2F5D50" stroke-width="1.8"/>
+      <path d="M 111 164 L 104 172 L 114 171" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="224" y="143" font-size="12.5" fill="#2F5D50" text-anchor="middle" transform="rotate(-9.7 224 143)">直接音</text>
+
+      <circle cx="92" cy="178" r="10" fill="#2F5D50"/>
+      <text x="92" y="156" font-size="12" fill="#68746E" text-anchor="middle">聴き手</text>
+      <circle cx="330" cy="126" r="8" fill="#C3A46B"/>
+      <text x="330" y="109" font-size="12" fill="#68746E" text-anchor="middle">音源</text>
+
+      <line x1="76" y1="222" x2="384" y2="222" stroke="#C3A46B" stroke-width="1" stroke-dasharray="1 3"/>
+      <path d="M 380 218 L 388 222 L 380 226" fill="none" stroke="#C3A46B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="68" y="226" font-size="12" fill="#68746E" text-anchor="end">近い</text>
+      <text x="396" y="226" font-size="12" fill="#68746E">遠い</text>
+
+      <line x1="452" y1="62" x2="452" y2="234" stroke="#DCE5DE" stroke-width="1"/>
+
+      <rect x="464" y="74" width="9" height="24" rx="2" fill="#4F7D6C"/>
+      <rect x="478" y="82" width="9" height="16" rx="2" fill="#4F7D6C"/>
+      <rect x="492" y="89" width="9" height="9" rx="2" fill="#4F7D6C"/>
+      <text x="512" y="86" font-size="13" font-weight="700" fill="#2F5D50">① 音量</text>
+      <text x="512" y="101" font-size="12" fill="#68746E">離れるほど小さく</text>
+
+      <line x1="464" y1="140" x2="500" y2="140" stroke="#2F5D50" stroke-width="2"/>
+      <line x1="464" y1="150" x2="500" y2="150" stroke="#C3A46B" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <text x="512" y="150" font-size="13" font-weight="700" fill="#2F5D50">② 直接音と反射音の比率</text>
+      <text x="512" y="165" font-size="12" fill="#68746E">比率で距離が決まる</text>
+
+      <path d="M 464 204 C 476 206 488 212 500 220" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="512" y="214" font-size="13" font-weight="700" fill="#2F5D50">③ 音色（高域の減衰）</text>
+      <text x="512" y="229" font-size="12" fill="#68746E">遠い音ほど柔らかい</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="直接音と天井反射、距離による音量・音色の変化の模式図" font-family="'Noto Sans JP', sans-serif">
+      <line x1="16" y1="40" x2="324" y2="40" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="16" y1="134" x2="324" y2="134" stroke="#DCE5DE" stroke-width="1"/>
+
+      <path d="M 244 74 L 180 40 L 72 112" fill="none" stroke="#C3A46B" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <path d="M 76 106 L 71 115 L 80 113" fill="none" stroke="#C3A46B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="206" y="32" font-size="9" fill="#7E6C4F" text-anchor="middle">天井反射</text>
+
+      <line x1="246" y1="83" x2="75" y2="114" stroke="#2F5D50" stroke-width="1.6"/>
+      <path d="M 79 109 L 72 116 L 81 116" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="150" y="96" font-size="9.5" fill="#2F5D50" text-anchor="middle" transform="rotate(-10.7 150 96)">直接音</text>
+
+      <circle cx="66" cy="120" r="8" fill="#2F5D50"/>
+      <text x="66" y="148" font-size="9.5" fill="#68746E" text-anchor="middle">聴き手</text>
+      <circle cx="252" cy="80" r="7" fill="#C3A46B"/>
+      <text x="252" y="68" font-size="9.5" fill="#68746E" text-anchor="middle">音源</text>
+
+      <line x1="60" y1="166" x2="256" y2="166" stroke="#C3A46B" stroke-width="1" stroke-dasharray="1 3"/>
+      <path d="M 252 163 L 259 166 L 252 169" fill="none" stroke="#C3A46B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="54" y="170" font-size="9.5" fill="#68746E" text-anchor="end">近い</text>
+      <text x="266" y="170" font-size="9.5" fill="#68746E">遠い</text>
+    </svg><figcaption>図2　距離感をつくる3つの手がかり（音量・直接音と反射音の比率・音色）と、天井反射が生む奥行き。</figcaption></figure>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>「奥行きが出ない」「音が前に出てこない」。ミックスの相談で多いこの言葉は、たいていリバーブの量の問題として扱われます。ですが、距離感はリバーブだけで決まるものではありません。</p>
+          <h4>距離感をつくる3つの手がかり</h4>
+          <p>人が音の遠近を判断する手がかりは、大きく3つあります。ひとつは音量。ふたつめは直接音と反射音の比率。そして三つめは、距離による音色の変化——空気と空間が高い周波数を先に吸収するため、遠くの音ほど柔らかく聴こえます。</p>
+          <p>ステレオのリバーブは、このうち主に2番目だけを使っています。だからリバーブをいくら足しても「奥に下がる」感じが出ず、音が濁るだけになることがあります。逆に、音量と音色だけで距離を作ると、リバーブをほとんど使わなくても奥行きが出ます。</p>
+          <h4>7.1.4では「深さ」の材料が増える</h4>
+          <p>空間音響では、前後の反射と高さの情報が加わります。オブジェクトを後方に置くだけでは足りず、その音にどの空間の響きを乗せるかで距離の説得力が変わります。前方のオブジェクトに後方のリバーブを深く送ると、聴き手は「奥にいる音が前から届いている」と感じ、位置の整合が崩れます。</p>
+          <p>当スタジオでは、リバーブを「距離を作る機材」ではなく「空間に配置する道具」として扱います。まずオブジェクトをどこに置くかを決め、その位置から見た反射を設計し、最後に音量と音色で微調整する。順番を逆にすると、どれだけ良いリバーブを使っても定位は安定しません。</p>
+          <h4>バイノーラルで気をつけること</h4>
+          <p>ヘッドホン再生では、リバーブを深くかけすぎるとマスキングが起き、声や主旋律の輪郭が消えます。C80（明瞭度）を指標に、リバーブのリターン側で高域を少しずつ落としながら、直接音の明瞭さが残る点を探します。プリディレイを20〜40msの範囲で動かすと、同じリバーブでも前後の位置がはっきり変わります。</p>
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>リバーブを足す前に、音量と音色だけでどこまで距離を作れるか試す</li>
+            <li>オブジェクトの位置とリバーブの送り先（前方／後方）が一致しているか確認する</li>
+            <li>バイノーラルで聴き、C80と声の輪郭が残っているかを確認してから量を決める</li>
+          </ul>
+          <p>深さは「足すもの」ではなく「置き方」で決まります。この順番を意識するだけで、空間音響の判断は驚くほど整理されます。</p>
+          <div class="mag-cta">第3回は「部屋の響きを読む — スタジオ選びと残響の扱い」を予定しています。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第3巻・第4巻より抜粋・再構成。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://twitter.com/intent/tweet?text=距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方&url=https://audioguys.jp/articles/column-02-distance-reverb-depth/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/column-01-gain-staging-headroom/"><span class="r-cat">音響コラム</span><span class="r-title">音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</span></a></li>
+                <li><a href="/articles/column-03-room-reflections-monitoring/"><span class="r-cat">音響コラム</span><span class="r-title">部屋の響きを読む — 初期反射と残響がモニタリングを決める</span></a></li>
+                <li><a href="/articles/column-04-true-peak-headroom/"><span class="r-cat">音響コラム</span><span class="r-title">トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>
