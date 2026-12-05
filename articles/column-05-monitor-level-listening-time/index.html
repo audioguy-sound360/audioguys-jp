@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき | AUDIOGUYS.JP</title>
+  <meta name="description" content="大きい音で聴くと良い音に聴こえる理由を等ラウドネス曲線から整理し、モニターの基準音量、聴取時間と休憩の設計、小音量チェックの手順を著書『バランス・エンジニアの手帖』から解説します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-05-monitor-level-listening-time/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-05-monitor-level-listening-time/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-05-monitor-level-listening-time/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-05-monitor-level-listening-time/" />
+  <meta property="og:title" content="モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき | AUDIOGUYS.JP" />
+  <meta property="og:description" content="大きい音で聴くと良い音に聴こえる理由を等ラウドネス曲線から整理し、モニターの基準音量、聴取時間と休憩の設計、小音量チェックの手順を著書『バランス・エンジニアの手帖』から解説します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-05-monitor-level-listening-time.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="大きい音で聴くと良い音に聴こえる理由を等ラウドネス曲線から整理し、モニターの基準音量、聴取時間と休憩の設計、小音量チェックの手順を著書『バランス・エンジニアの手帖』から解説します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-05-monitor-level-listening-time.png" />
+  <meta property="article:published_time" content="2026-12-06" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-05-monitor-level-listening-time/#article",
+        "headline": "モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき",
+        "description": "大きい音で聴くと良い音に聴こえる理由を等ラウドネス曲線から整理し、モニターの基準音量、聴取時間と休憩の設計、小音量チェックの手順を著書『バランス・エンジニアの手帖』から解説します。",
+        "image": ["https://audioguys.jp/assets/og/column-05-monitor-level-listening-time.png"],
+        "datePublished": "2026-12-06",
+        "dateModified": "2026-12-06",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-05-monitor-level-listening-time/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき", "item": "https://audioguys.jp/articles/column-05-monitor-level-listening-time/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第5回</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">音響コラム · 第5回</span>
+      <h1>モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき</h1>
+      <p class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左：等ラウドネス曲線。小音量では低域と高域の感度が下がる。右：85dBで8時間を基準に、3dBごとに許容時間が半分になることを示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="24" font-size="12" font-weight="700" fill="#2F5D50">① 等ラウドネス曲線 — 同じ大きさに聴こえる音圧</text>
+      <text x="400" y="24" font-size="12" font-weight="700" fill="#2F5D50">② 許容時間 — 3 dBごとに半分</text>
+
+      <line x1="56" y1="46" x2="56" y2="186" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="56" y1="186" x2="332" y2="186" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="228" y1="50" x2="228" y2="186" stroke="#C3A46B" stroke-width="1" stroke-dasharray="2 3"/>
+
+      <path d="M 64 100 C 76 106, 88 111, 100 113 C 112 118, 124 124, 136 125 C 148 127, 156 128, 164 128 C 176 126, 188 124, 196 123 C 208 120, 218 119, 228 118 C 238 117, 246 116, 252 116 C 262 116, 272 117, 282 118 C 292 117, 300 116, 304 116 C 312 110, 320 103, 326 100" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 64 120 C 76 132, 88 141, 100 145 C 112 150, 124 158, 136 161 C 148 165, 156 167, 164 168 C 176 169, 188 169, 196 169 C 208 168, 218 167, 228 166 C 238 165, 246 165, 252 165 C 262 162, 272 158, 282 154 C 292 150, 300 146, 304 142 C 312 133, 320 127, 326 120" fill="none" stroke="#C3A46B" stroke-width="1.8" stroke-linecap="round"/>
+
+      <text x="68" y="94" font-size="11" font-weight="700" fill="#2F5D50">80ホン（大きめ）</text>
+      <text x="240" y="180" font-size="11" font-weight="700" fill="#7E6C4F">40ホン（小さめ）</text>
+
+      <text x="228" y="204" font-size="9.5" fill="#68746E" text-anchor="middle">1k</text>
+      <text x="64" y="204" font-size="9.5" fill="#68746E" text-anchor="middle">20</text>
+      <text x="136" y="204" font-size="9.5" fill="#68746E" text-anchor="middle">100</text>
+      <text x="304" y="204" font-size="9.5" fill="#68746E" text-anchor="middle">10k</text>
+      <text x="332" y="204" font-size="9.5" fill="#68746E">Hz</text>
+      <text x="56" y="42" font-size="9.5" fill="#68746E">dB SPL</text>
+
+      <text x="40" y="230" font-size="10.5" fill="#68746E">小音量ほど低域・高域に大きな音圧が要る。小音量で低域を足すと、大きい音で膨らむ。</text>
+
+      <line x1="400" y1="46" x2="400" y2="188" stroke="#DCE5DE" stroke-width="1"/>
+
+      <rect x="470" y="58" width="190" height="16" rx="2" fill="#C3A46B"/>
+      <rect x="470" y="92" width="133" height="16" rx="2" fill="#4F7D6C"/>
+      <rect x="470" y="126" width="90" height="16" rx="2" fill="#4F7D6C"/>
+      <rect x="470" y="160" width="52" height="16" rx="2" fill="#4F7D6C"/>
+
+      <text x="462" y="70" font-size="10.5" fill="#2F5D50" text-anchor="end">85 dB(A)</text>
+      <text x="462" y="104" font-size="10.5" fill="#68746E" text-anchor="end">88 dB</text>
+      <text x="462" y="138" font-size="10.5" fill="#68746E" text-anchor="end">91 dB</text>
+      <text x="462" y="172" font-size="10.5" fill="#68746E" text-anchor="end">94 dB</text>
+
+      <text x="668" y="70" font-size="10.5" font-weight="700" fill="#7E6C4F">8時間</text>
+      <text x="611" y="104" font-size="10.5" fill="#68746E">4時間</text>
+      <text x="568" y="138" font-size="10.5" fill="#68746E">2時間</text>
+      <text x="530" y="172" font-size="10.5" fill="#68746E">1時間</text>
+
+      <text x="400" y="212" font-size="10.5" fill="#68746E">85 dB(A)・8時間を基準にした目安。60分ごとに10分の休憩を。</text>
+      <text x="400" y="230" font-size="10.5" fill="#68746E">聴覚の疲れは痛みの前に進む（一時的閾値移動）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="等ラウドネス曲線と、85dBで8時間を基準に3dBごとに許容時間が半分になる模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="22" font-size="9" font-weight="700" fill="#2F5D50">① 等ラウドネス曲線</text>
+      <text x="190" y="22" font-size="9" font-weight="700" fill="#2F5D50">② 許容時間</text>
+
+      <line x1="20" y1="142" x2="152" y2="142" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 24 74 C 32 83, 40 90, 47 92 C 58 94, 72 95, 84 94 C 96 92, 108 88, 118 84 C 128 79, 138 76, 146 74" fill="none" stroke="#2F5D50" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 24 90 C 32 100, 40 116, 47 124 C 58 128, 72 129, 84 128 C 96 126, 108 116, 118 104 C 128 96, 138 92, 146 90" fill="none" stroke="#C3A46B" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="26" y="68" font-size="8" font-weight="700" fill="#2F5D50">80ホン</text>
+      <text x="26" y="112" font-size="8" font-weight="700" fill="#7E6C4F">40ホン</text>
+      <text x="24" y="154" font-size="7.5" fill="#68746E">小音量では低域が弱く聴こえる</text>
+
+      <rect x="212" y="46" width="108" height="11" rx="2" fill="#C3A46B"/>
+      <rect x="212" y="72" width="76" height="11" rx="2" fill="#4F7D6C"/>
+      <rect x="212" y="98" width="52" height="11" rx="2" fill="#4F7D6C"/>
+      <rect x="212" y="124" width="30" height="11" rx="2" fill="#4F7D6C"/>
+      <text x="208" y="55" font-size="7.5" fill="#2F5D50" text-anchor="end">85</text>
+      <text x="208" y="81" font-size="7.5" fill="#68746E" text-anchor="end">88</text>
+      <text x="208" y="107" font-size="7.5" fill="#68746E" text-anchor="end">91</text>
+      <text x="208" y="133" font-size="7.5" fill="#68746E" text-anchor="end">94 dB</text>
+      <text x="324" y="55" font-size="7.5" font-weight="700" fill="#7E6C4F" text-anchor="end">8時間</text>
+      <text x="292" y="81" font-size="7.5" fill="#68746E">4時間</text>
+      <text x="268" y="107" font-size="7.5" fill="#68746E">2時間</text>
+      <text x="246" y="133" font-size="7.5" fill="#68746E">1時間</text>
+
+      <text x="20" y="176" font-size="8" fill="#68746E">85 dB(A)・8時間が基準。3 dBで半分に。</text>
+      <text x="190" y="176" font-size="8" fill="#68746E">60分ごとに10分の休憩。</text>
+    </svg><figcaption>図5　左：同じ「大きさ」に聴こえる音圧の線（等ラウドネス曲線）。小音量では低域と高域が持ち上がらないため、低域を上げすぎたミックスは大音量で膨らみます。右：85 dBを8時間とした場合の許容時間。3 dB上がるごとに半分になります（模式図）。</figcaption></figure>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>ミックスが翌朝ちがって聴こえる、という経験は誰にでもあります。原因はプラグインの設定ではなく、聴いていた音量と時間であることが少なくありません。今日は、耳の側の条件を先に決める話をします。</p>
+
+          <h4>大きい音で聴くと、いい音に聴こえる理由</h4>
+          <p>人の聴感は、周波数によって感度が違います。2〜5kHzのあたりがいちばん敏感で、低域と高域は鈍い。しかもこの曲線は、音量によって形が変わります。小さい音では低域と高域がぐっと鈍くなり、大きい音では平坦に近づく。これを等ラウドネス曲線（ISO 226）と呼びます。</p>
+          <p>実務で効くのは、この非対称です。小さい音でミックスすると、低域が実際より弱く聴こえる。だから低域を足す。ところが大きい音で聴くと、その低域は足しすぎになっている。逆に、大きい音で作ったミックスは、スマートフォンのスピーカーでは低域も高域も消えて、中域だけが残ります。</p>
+          <p>「大きい音のほうが気持ちいい」のは、単に迫力が出るからではありません。聴感のバランスが平坦に近づき、判断が甘くなるからです。ここが落とし穴になります。</p>
+
+          <h4>基準音量を決める — まず85 dBを一度作る</h4>
+          <p>最初にやることは、部屋ごとに基準の音量を決めることです。方法は単純です。モニター1本からピンクノイズを出し、DAWのメーターで−20 dBFSに合わせ、聴取位置で音圧計が83〜85 dB SPL（A特性なら85 dB(A)前後）になるようにアンプのボリュームを合わせます。これを基準点として、つまみに印を付けます。</p>
+          <p>数字そのものより、毎日同じ場所で同じ音量から始められることが大事です。前日の続きを、同じ条件で聴ける。それだけで判断のぶれが減ります。部屋が狭い、距離が近い、スピーカーが小さい場合は、85 dBだと低域が出すぎることがあります。その場合は80 dB前後を基準にして、低域の量は別の手段で確認します。</p>
+          <p>ヘッドホンの場合は、85 dBを基準にすると長時間の聴取で疲れます。75〜80 dB程度を基準にして、こまめに休む前提で使うほうが現実的です。</p>
+
+          <h4>聴取時間の設計 — 3 dB上がれば半分</h4>
+          <p>音量の許容時間は、3 dB上がるごとに半分になります。85 dB(A)で8時間が目安なら、88 dBで4時間、91 dBで2時間、94 dBで1時間。作業中の平均が90 dBを超えると、1日の許容量は2時間を切ります。</p>
+          <p>ここで注意したいのは、聴覚の疲労は「痛い」と感じる前に進むことです。大きい音に晒されると、一時的に聴覚の閾値が上がります（一時的閾値移動、TTS）。本人は慣れたと感じますが、それは感度が下がっただけで、判断は確実に鈍っています。回復には静かな環境で十数時間かかります。</p>
+          <p>だから、長いセッションでは時間を区切ります。60分作業したら10分休む、少なくとも2時間に一度は耳を休める。休憩中に別の大きい音（交通、音楽、通話）を聴かないことも、同じくらい大事です。</p>
+
+          <h4>3つの確認 — 基準、小音量、時間差</h4>
+          <p>基準音量での作業に加えて、判断の場面を3つに分けます。</p>
+          <p>ひとつは、基準音量でのバランス確認。低域から高域までの量感、ボーカルの位置、キックとベースの重なりを、決めた音量で聴きます。</p>
+          <p>ふたつめは、小音量チェック。基準から10〜15 dB下げて聴くと、耳の感度が低い帯域が落ち、中域の情報だけが残ります。ここでボーカルが消える、ギターが埋もれるなら、バランスが音量に依存しています。逆に、小音量で低域が足りなく感じるのは自然なことで、そこで低域を足す必要はありません。</p>
+          <p>みっつめは、時間差チェック。同じ曲を翌朝、作業前の耳で聴く。前夜に「ちょうどいい」と感じた高域が、朝には硬く聴こえることがあります。これは耳が回復した証拠で、ミックスの問題ではありません。日をまたぐ判断は、この朝の耳を基準にします。</p>
+
+          <h4>AI音源で、とくに気をつけたいこと</h4>
+          <p>AIで生成した音源は、高域の密度が高く、トランジェントが揃っていることがあります。人が演奏した音より、同じ音量でも疲れやすい。長時間かけていると、耳が先に慣れて、硬さに気づかなくなります。AI音源を仕上げるときは、作業時間を短く区切り、小音量チェックの回数を増やすのが安全です。</p>
+          <p>もう一つ、聴取時間はマスタリングの判断にも影響します。最後の詰めを、疲れた耳でやらない。これは機材より効く原則です。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>モニターの基準音量を一度測って決める（1本、−20 dBFSのピンクノイズ、83〜85 dB SPL）</li>
+            <li>60分ごとに10分の休憩。大きい音に晒された日は、翌朝の耳で最終判断をする</li>
+            <li>基準音量・小音量・モノラルの3条件で、同じ箇所を聴き直す</li>
+          </ul>
+          <p>音量と時間は、機材の外にある変数です。ここを固定すると、プラグインの違いやマイクの違いが、初めて正しく聴こえてきます。</p>
+          <div class="mag-cta">次回（第6回）は「モノラル互換と位相 — スマートスピーカーで消える音」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第5巻より抜粋・再構成。ISO 226:2023（等ラウドネス曲線）、NIOSH の騒音曝露基準（85 dB(A)・8時間、3 dB交換則）を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-05-monitor-level-listening-time/" target="_blank" rel="noopener">はてなブックマーク</a>
+        <a href="https://twitter.com/intent/tweet?text=モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき&url=https://audioguys.jp/articles/column-05-monitor-level-listening-time/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/column-01-gain-staging-headroom/"><span class="r-cat">音響コラム</span><span class="r-title">音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</span></a></li>
+                <li><a href="/articles/column-02-distance-reverb-depth/"><span class="r-cat">音響コラム</span><span class="r-title">距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</span></a></li>
+                <li><a href="/articles/column-03-room-reflections-monitoring/"><span class="r-cat">音響コラム</span><span class="r-title">部屋の響きを読む — 初期反射と残響がモニタリングを決める</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>

@@ -58,6 +58,7 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」](https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/) — 2026-12-06 · プラットフォーム政策
 - [YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ](https://audioguys.jp/articles/youtube-ai-music-demonetization/) — 2026-12-05 · プラットフォーム政策
 - [PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く](https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/) — 2026-12-04 · 著作権・収益
 - [TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準](https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/) — 2026-12-03 · プラットフォーム政策
@@ -74,6 +75,7 @@ Update cadence: daily (AI music news), weekly (columns)
 - [距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方](https://audioguys.jp/articles/column-02-distance-reverb-depth/) — 2026-12-04 · 音響コラム
 - [部屋の響きを読む — 初期反射と残響がモニタリングを決める](https://audioguys.jp/articles/column-03-room-reflections-monitoring/) — 2026-12-04 · 音響コラム
 - [トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由](https://audioguys.jp/articles/column-04-true-peak-headroom/) — 2026-12-05 · 音響コラム
+- [モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき](https://audioguys.jp/articles/column-05-monitor-level-listening-time/) — 2026-12-06 · 音響コラム
 <!-- llms:articles:end -->
 
 ## Official links

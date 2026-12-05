@@ -16,6 +16,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/"/>
+  </url>
+  <url>
     <loc>https://audioguys.jp/articles/youtube-ai-music-demonetization/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -142,5 +150,13 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-04-true-peak-headroom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-04-true-peak-headroom/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-05-monitor-level-listening-time/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-05-monitor-level-listening-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-05-monitor-level-listening-time/"/>
   </url>
 </urlset>
