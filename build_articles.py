@@ -167,10 +167,12 @@ ARTICLE_CSS = """
 .archive .a-title { font-size: 15px; font-weight: 700; line-height: 1.55; display: block; }
 .archive .a-meta { font-size: 12px; color: var(--muted); display: block; margin-top: 4px; }
 @media (max-width: 720px) {
+  .article-wrap { padding: 0; }
   .article-page { padding: 24px 18px 24px; border-radius: 0; border-left: 0; border-right: 0; }
   .article-page h1 { font-size: 21.5px; }
-  .archive { padding: 22px 18px; }
+  .archive { padding: 22px 18px; margin: 0 14px 30px; }
   .archive h1 { font-size: 21px; }
+  .crumb { padding: 0 18px; }
 }
 """
 
@@ -387,7 +389,7 @@ def article_page(a, r, all_arts, resolved, figs, modified):
     share_text = a["title"].replace("#", "").replace("&", "と")[:90]
     share_url = ("https://twitter.com/intent/tweet?text=" + esc(share_text)
                  + "&url=" + esc(url))
-    read = f" · 読了 {r['read']}分" if r["read"] else ""
+    read = f" · 読了 {r['read']}分" if (r['read'] and '読了' not in a['meta']) else ""
 
     jsonld = f"""  <script type="application/ld+json">
   {{

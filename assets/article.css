@@ -36,8 +36,10 @@
 .archive .a-title { font-size: 15px; font-weight: 700; line-height: 1.55; display: block; }
 .archive .a-meta { font-size: 12px; color: var(--muted); display: block; margin-top: 4px; }
 @media (max-width: 720px) {
+  .article-wrap { padding: 0; }
   .article-page { padding: 24px 18px 24px; border-radius: 0; border-left: 0; border-right: 0; }
   .article-page h1 { font-size: 21.5px; }
-  .archive { padding: 22px 18px; }
+  .archive { padding: 22px 18px; margin: 0 14px 30px; }
   .archive h1 { font-size: 21px; }
+  .crumb { padding: 0 18px; }
 }
