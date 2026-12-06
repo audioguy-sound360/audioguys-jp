@@ -87,7 +87,7 @@ Update cadence: daily (AI music news), weekly (columns)
 
 ## About the author / entity
 
-- チェ・ジョンフン (Choi Jeonghun / Junghoon Choi) — CEO & Sound Engineer, AUDIOGUY Inc.; founder of SOUND360.
+- チェ・ジョンフン (Junghoon Choi) — CEO & Sound Engineer, AUDIOGUY Inc.; founder of SOUND360.
   Dolby Atmos / immersive mixing and mastering, 1,500+ records and 6,000+ tracks.
 - AUDIOGUY Inc. — Seoul, Korea (Seocho-gu; studio in Tongui-dong, Jongno-gu). Businesses: studio production,
   in-house plug-in development, AI music label, publishing.
