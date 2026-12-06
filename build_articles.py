@@ -742,6 +742,13 @@ def og_images(arts, resolved):
 
 # ───────────────────────────── index.html rewiring ─────────────────────────────
 
+def ensure_ga(text: str) -> str:
+    """index.html을 밖에서 다시 써도 GA4 태그가 빠지지 않게 보장(멱등)."""
+    if "googletagmanager.com/gtag/js" in text:
+        return text
+    return text.replace("</head>", GA_SNIPPET + "</head>", 1)
+
+
 def rewire_index(src, arts, resolved, modified):
     def slug(key):
         return resolved[key]["slug"]
@@ -876,6 +883,7 @@ def main():
     key = ensure_indexnow_key()
     n_llms = update_llms(arts, resolved)
     new_src = rewire_index(src, arts, resolved, modified)
+    new_src = ensure_ga(new_src)
     if new_src != src:
         INDEX.write_text(new_src, encoding="utf-8")
     n_og = og_images(arts, resolved)
