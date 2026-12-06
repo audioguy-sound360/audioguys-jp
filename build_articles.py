@@ -33,6 +33,11 @@ INDEX = ROOT / "index.html"
 SITE = "https://audioguys.jp"
 TODAY = datetime.date.today().isoformat()
 
+GA_SNIPPET = """  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+"""
+
 SECTIONS = {
     "news": ("#news", "AI音楽ニュース"),
     "platform": ("#news", "プラットフォーム政策"),
@@ -264,7 +269,7 @@ def esc(s: str) -> str:
 def head_common(title, desc, url, og_image, kind="website", extra=""):
     return f"""  <meta charset="utf-8" />
   <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+{GA_SNIPPET}  <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}" />
   <link rel="canonical" href="{url}" />
