@@ -44,8 +44,8 @@
 
           <div class="stat-row">
             <div class="stat"><b>0.56 → 0.11</b><span>公開されている唯一の比較研究における、帰属手法どうしの相関の幅</span></div>
-            <div class="stat"><b>1,000〜10,000倍</b><span>1曲を帰属する計算コスト（その曲の収益に対する倍率）</span></div>
-            <div class="stat"><b>6,000万〜7.5億ドル</b><span>2027年のAI収益プールの推計</span></div>
+            <div class="stat"><b style="font-size:16px;">1,000〜10,000倍</b><span>1曲を帰属する計算コスト（その曲の収益に対する倍率）</span></div>
+            <div class="stat"><b style="font-size:18.5px;">6,000万〜7.5億ドル</b><span>2027年のAI収益プールの推計</span></div>
           </div>
           <p class="table-src">出典：Music Zone『The Measure of Influence』（2026.12.5）</p>
 
