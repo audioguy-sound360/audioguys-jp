@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>パンニングとステレオ音像 — センターの余白が奥行きをつくる | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第6回。すべてをセンターに寄せると音像は平らになります。LCRの考え方、左右15〜30%の余白の使い方、パンニング直後のモノラル・チェックまでを、現場の手順として整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-06-panning-stereo-depth/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-06-panning-stereo-depth/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-06-panning-stereo-depth/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-06-panning-stereo-depth/" />
+  <meta property="og:title" content="パンニングとステレオ音像 — センターの余白が奥行きをつくる | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第6回。すべてをセンターに寄せると音像は平らになります。LCRの考え方、左右15〜30%の余白の使い方、パンニング直後のモノラル・チェックまでを、現場の手順として整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-06-panning-stereo-depth.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="パンニングとステレオ音像 — センターの余白が奥行きをつくる | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="パンニングとステレオ音像 — センターの余白が奥行きをつくる | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第6回。すべてをセンターに寄せると音像は平らになります。LCRの考え方、左右15〜30%の余白の使い方、パンニング直後のモノラル・チェックまでを、現場の手順として整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-06-panning-stereo-depth.png" />
+  <meta property="article:published_time" content="2026-12-07" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-06-panning-stereo-depth/#article",
+        "headline": "パンニングとステレオ音像 — センターの余白が奥行きをつくる",
+        "description": "『バランス・エンジニアの手帖』第6回。すべてをセンターに寄せると音像は平らになります。LCRの考え方、左右15〜30%の余白の使い方、パンニング直後のモノラル・チェックまでを、現場の手順として整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-06-panning-stereo-depth.png"],
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-06-panning-stereo-depth/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "パンニングとステレオ音像 — センターの余白が奥行きをつくる", "item": "https://audioguys.jp/articles/column-06-panning-stereo-depth/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第6回</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">音響コラム · 第6回</span>
+      <h1>パンニングとステレオ音像 — センターの余白が奥行きをつくる</h1>
+      <p class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ステレオ・フィールドの模式図。中央の軸にボーカル・キック・ベースを置き、軸の左右15〜30%を余白として空け、ギターとキーボードを左右35〜45%、アンビエンスを左右80%前後に配置する" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">ステレオ・フィールドとセンターの余白</text>
+
+      <text x="100" y="50" font-size="9.5" fill="#68746E">L</text>
+      <text x="360" y="50" font-size="9.5" font-weight="700" fill="#2F5D50" text-anchor="middle">C</text>
+      <text x="620" y="50" font-size="9.5" fill="#68746E" text-anchor="end">R</text>
+
+      <rect x="100" y="56" width="520" height="112" fill="#FFFFFF" stroke="#DCE5DE" stroke-width="1"/>
+      <rect x="321" y="56" width="78" height="112" fill="#EEF3EF"/>
+      <rect x="282" y="56" width="39" height="112" fill="#FBF4E4" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <rect x="399" y="56" width="39" height="112" fill="#FBF4E4" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="360" y1="56" x2="360" y2="168" stroke="#2F5D50" stroke-width="1.1" opacity="0.45"/>
+
+      <circle cx="360" cy="86" r="4.6" fill="#2F5D50"/>
+      <text x="368" y="90" font-size="10" font-weight="700" fill="#2F5D50">Vocal</text>
+      <circle cx="360" cy="112" r="3.6" fill="#2F5D50"/>
+      <text x="368" y="116" font-size="10" fill="#2F5D50">Kick</text>
+      <circle cx="360" cy="136" r="3.6" fill="#2F5D50"/>
+      <text x="368" y="140" font-size="10" fill="#2F5D50">Bass</text>
+
+      <circle cx="256" cy="100" r="3.6" fill="#4F7D6C"/>
+      <text x="248" y="104" font-size="10" fill="#4F7D6C" text-anchor="end">Guitar</text>
+      <circle cx="464" cy="100" r="3.6" fill="#4F7D6C"/>
+      <text x="472" y="104" font-size="10" fill="#4F7D6C">Keys</text>
+
+      <circle cx="147" cy="132" r="3.2" fill="#3F7273"/>
+      <text x="147" y="150" font-size="8.5" fill="#3F7273" text-anchor="middle">Ambience</text>
+      <circle cx="573" cy="132" r="3.2" fill="#3F7273"/>
+      <text x="573" y="150" font-size="8.5" fill="#3F7273" text-anchor="middle">Ambience</text>
+
+      <text x="301" y="164" font-size="8.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">余白</text>
+      <text x="418" y="164" font-size="8.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">余白</text>
+
+      <text x="100" y="186" font-size="9" fill="#68746E">L 100%</text>
+      <text x="230" y="186" font-size="9" fill="#68746E" text-anchor="middle">50%</text>
+      <text x="360" y="186" font-size="9" fill="#68746E" text-anchor="middle">0</text>
+      <text x="490" y="186" font-size="9" fill="#68746E" text-anchor="middle">50%</text>
+      <text x="620" y="186" font-size="9" fill="#68746E" text-anchor="end">R 100%</text>
+
+      <text x="40" y="214" font-size="10.5" fill="#68746E">センター軸のすぐ外側（15〜30%）を空けると、音量を上げずに前後の距離感が生まれます。</text>
+      <text x="40" y="232" font-size="10.5" fill="#68746E">Guitar・Keysは35〜45%、Ambienceは80%前後。広げすぎた音はモノラルで弱くなります。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="楽器ごとのパン位置の模式図。ボーカル・キック・ベースはセンター、ギターとキーボードは左右40%、アンビエンスは左右80%前後。センターの左右15〜30%は余白として空ける" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="20" font-size="9.5" font-weight="700" fill="#2F5D50">パン位置とセンターの余白</text>
+      <text x="173" y="30" font-size="7" fill="#7E6C4F" text-anchor="middle">余白</text>
+      <text x="227" y="30" font-size="7" fill="#7E6C4F" text-anchor="middle">余白</text>
+
+      <rect x="164" y="32" width="18" height="112" fill="#FBF4E4" stroke="#C3A46B" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <rect x="218" y="32" width="18" height="112" fill="#FBF4E4" stroke="#C3A46B" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <line x1="200" y1="32" x2="200" y2="144" stroke="#2F5D50" stroke-width="1" opacity="0.4"/>
+
+      <line x1="80" y1="44" x2="320" y2="44" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="80" y1="66" x2="320" y2="66" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="80" y1="88" x2="320" y2="88" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="80" y1="110" x2="320" y2="110" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="80" y1="132" x2="320" y2="132" stroke="#DCE5DE" stroke-width="1"/>
+
+      <text x="74" y="47" font-size="7.5" fill="#68746E" text-anchor="end">Vocal</text>
+      <text x="74" y="69" font-size="7.5" fill="#68746E" text-anchor="end">Kick/Bass</text>
+      <text x="74" y="91" font-size="7.5" fill="#68746E" text-anchor="end">Guitar</text>
+      <text x="74" y="113" font-size="7.5" fill="#68746E" text-anchor="end">Keys</text>
+      <text x="74" y="135" font-size="7.5" fill="#68746E" text-anchor="end">Ambience</text>
+
+      <circle cx="200" cy="44" r="3.2" fill="#2F5D50"/>
+      <circle cx="200" cy="66" r="3.2" fill="#2F5D50"/>
+      <circle cx="152" cy="88" r="2.8" fill="#4F7D6C"/>
+      <circle cx="248" cy="110" r="2.8" fill="#4F7D6C"/>
+      <circle cx="98" cy="132" r="2.6" fill="#3F7273"/>
+      <circle cx="302" cy="132" r="2.6" fill="#3F7273"/>
+
+      <text x="20" y="162" font-size="8" fill="#68746E">センターの左右15〜30%を空けると、前後の差が出ます。</text>
+      <text x="20" y="178" font-size="8" fill="#68746E">Guitar・Keysは35〜45%、Ambienceは80%前後へ。</text>
+    </svg><figcaption>図6　ステレオ・フィールドの考え方。中心軸にはボーカル・キック・ベースを置き、そのすぐ外側の15〜30%は空けておきます。ギターやキーボードは35〜45%、アンビエンスは80%前後へ。余白が、リバーブを足さずに前後の距離感をつくります（模式図）。</figcaption></figure>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>ミックスがどうも窮屈に聴こえる、音が前に出てこない。プラグインを足しても変わらない、というとき、原因は帯域や音量ではなく、置き場所であることがよくあります。今日はパンニングの話、とくに「空ける」という判断について書きます。</p>
+
+          <h4>すべてがセンターに集まると、音像は平らになる</h4>
+          <p>ミックスが窮屈に聴こえる最も多い原因は、すべての楽器をセンター（ファントム・センター）の近くに集めてしまうことです。DAWのパンを動かすのが面倒で、あるいはモノラル再生を心配するあまり、全部を中央に置く。すると何が起きるか。音は重なり、同じ帯域を取り合い、音量を上げても分離は良くなりません。</p>
+          <p>センターというのは、左右のスピーカーから同じ音を同じレベルで出すことで、その中間に像をつくる仕組みです。二つのスピーカーが同じ帯域を同時に鳴らすので、センターに置いた音が増えるほど、その帯域は混みます。ボーカル、キック、ベース、スネア。この4つだけで、センターの低域と中域はかなり埋まります。そこにギターもキーボードもコーラスも重なれば、いくらEQで削っても、聴き手には「何かが鳴っている」以上の情報が届きません。</p>
+
+          <h4>まず、センターを決める</h4>
+          <p>パンニングの第一歩は、左右に振ることではなく、センターに残すものを決めることです。基準は「その曲の骨格かどうか」。ボーカル（または主役の楽器）、キック、ベース、そしてスネア。この4つはセンターに置きます。理由は定位の安定です。センターにある音は、聴き手がどこにいても同じ位置に聴こえます。骨格が動かないから、その上に置いた他の音が動いて見える。</p>
+          <p>ここで大事なのは、センターに置く音を「太く」することではなく、「重ならない」ようにすることです。キックとベースが同じ帯域でぶつかるなら、パンではなく帯域か時間で分けます。ボーカルとスネアが同じ帯域で競るなら、側圧（コンプ）の使い方か、スネアの定位を数%ずらす。センターは、置く場所であると同時に、整理する場所です。</p>
+
+          <h4>センターのすぐ外側を、空けておく</h4>
+          <p>ここが今日の主題です。センター軸の左右、おおよそ15〜30%の区間を、意図的に空けておきます。何も置かない。これを「ポケット」と呼ぶことにします。</p>
+          <p>なぜ空けると奥行きが出るのか。音像の前後感は、音量、帯域、残響、そして左右の広がりの組み合わせで決まります。センターに骨格が密集していると、その外側に何もない状態になります。逆に、外側に少し空間があると、センターの音は「手前の塊」として認識され、外側に置いた音は「少し後ろ」に聴こえます。リバーブを足さなくても、距離の手がかりが一つ増えるわけです。</p>
+          <p>実務では、15〜30%という幅を厳密に守る必要はありません。要は、センターの塊のすぐ隣に音を置かないこと。コード楽器やコーラスを「少しだけ」左右に振ると、たいていこのポケットを埋めてしまいます。10%や20%という中途半端な位置は、センターの塊と区別がつきにくく、分離にも広がりにも貢献しません。</p>
+
+          <h4>LCRと、中間の使い分け</h4>
+          <p>パンニングの設計には、大きく二つの考え方があります。ひとつはLCR（Left・Center・Right）で、思い切って3点に置く。もうひとつは中間の位置を積極的に使う方法です。どちらが正しいということはなく、曲と編成で選びます。</p>
+          <p>LCRの利点は、定位がはっきりすることと、モノラルにしたときの変化が読みやすいことです。左・中央・右の3点なら、センターに置いたものが残り、左右に置いたものはモノラルで半分ずつ混ざる。何がどうなるかが予測できます。ロックやバンド編成で、楽器の数を絞って空間を活かしたいときに効きます。</p>
+          <p>中間（おおよそ15〜45%）を使うのは、もっと細かい配置が必要なときです。オーケストラ、映画音楽、あるいは多くの要素を重ねるポップス。弦のセクションを左右に広げ、管を少し内側に、パーカッションを外側に。この中間の使い方は、LCRだけでは埋まらない密度をつくれます。ただし、中途半端な位置は先ほどのポケットと競合するので、「センターのすぐ隣」だけは避けます。</p>
+
+          <h4>パンニングの直後にやる、モノラル・チェック</h4>
+          <p>パンを動かしたら、その場でモノラルにします。これは面倒ですが、省くと後で必ず戻ってきます。理由は、左右に同じ素材を少しずらして置くと、モノラルで打ち消し合うことがあるからです。ダブリングしたギター、ステレオに広げたシンセ、位相の違う二本のマイク。左右に振ったときは気持ちよく聴こえても、モノラルにすると特定の帯域が消えたり、レベルが大きく落ちたりします。</p>
+          <p>確認するのは3点です。ひとつは、モノラルにしたときのレベル低下が極端でないこと。ふたつめは、特定の帯域（とくに中低域）が消えていないこと。みっつめは、センターに置いたボーカルやキックが、モノラルでも同じ位置に聴こえること。スマートフォンのスピーカー、時計、ポータブルスピーカー。多くの聴き手は、実質モノラルに近い環境で聴いています。</p>
+          <p>位相が疑わしいときは、片側のトラックの極性を反転して確認します。反転して音量が増えるなら、元の状態で何かが打ち消されています。コーラスのダブリングやアンビエンスで起きやすいので、広げた直後に一度試す習慣をつけると、後工程が楽になります。</p>
+
+          <h4>AI音源で、とくに気をつけたいこと</h4>
+          <p>生成した音源は、ステレオの広がりがあらかじめ作り込まれていることがあります。ステムに分かれていない場合、パンニングをやり直すことはできません。だから、生成の段階で「センターに置きたいもの」を意識してプロンプトに入れるか、ステム分離してから配置を組み直すことになります。</p>
+          <p>また、生成物は位相の関係が不自然なことがあります。左右の広がりが過剰で、モノラルにすると急に痩せる。これは検出ツールが見る「AIらしさ」の一つでもあります。仕上げの段階でモノラル・チェックを通し、必要ならサイド成分を抑えて、センターの密度を戻す。配信の審査でも、モノラルでの破綻は音声検査の対象になります。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>センターに残すのは骨格だけ（ボーカル・キック・ベース・スネア）。それ以外は必ず外へ出す</li>
+            <li>センター軸の左右15〜30%は空ける。コード楽器は35〜45%、アンビエンスは80%前後へ</li>
+            <li>パンを動かしたら、その場でモノラル。レベル低下・帯域の消失・定位の移動を確認する</li>
+          </ul>
+          <p>パンニングは、音を置く作業ではなく、空間を残す作業です。何を中央に残し、どこを空けるか。この2つを決めると、リバーブやEQを足す前に、ミックスの奥行きが変わります。</p>
+          <div class="mag-cta">次回（第7回）は「モノラル互換と位相 — スマートスピーカーで消える音」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第1巻・第3巻より抜粋・再構成。ファントム・センターとLCR配置、モノラル・サミング時の位相干渉についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-06-panning-stereo-depth/" target="_blank" rel="noopener">はてなブックマーク</a>
+        <a href="https://twitter.com/intent/tweet?text=パンニングとステレオ音像 — センターの余白が奥行きをつくる&url=https://audioguys.jp/articles/column-06-panning-stereo-depth/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/column-01-gain-staging-headroom/"><span class="r-cat">音響コラム</span><span class="r-title">音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</span></a></li>
+                <li><a href="/articles/column-02-distance-reverb-depth/"><span class="r-cat">音響コラム</span><span class="r-title">距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</span></a></li>
+                <li><a href="/articles/column-03-room-reflections-monitoring/"><span class="r-cat">音響コラム</span><span class="r-title">部屋の響きを読む — 初期反射と残響がモニタリングを決める</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>

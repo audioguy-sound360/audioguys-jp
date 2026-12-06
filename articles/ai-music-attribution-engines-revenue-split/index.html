@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実 | AUDIOGUYS.JP</title>
+  <meta name="description" content="生成AI音楽の収益分配は機能するのか。167ページの報告『The Measure of Influence』が示した類似性判定の限界、帰属コスト1,000〜10,000倍、非西洋レパートリーの排除リスクを、YouTubeとTIDALの発表と並べて読み解きます。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/" />
+  <meta property="og:title" content="測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実 | AUDIOGUYS.JP" />
+  <meta property="og:description" content="生成AI音楽の収益分配は機能するのか。167ページの報告『The Measure of Influence』が示した類似性判定の限界、帰属コスト1,000〜10,000倍、非西洋レパートリーの排除リスクを、YouTubeとTIDALの発表と並べて読み解きます。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/ai-music-attribution-engines-revenue-split.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実 | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実 | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="生成AI音楽の収益分配は機能するのか。167ページの報告『The Measure of Influence』が示した類似性判定の限界、帰属コスト1,000〜10,000倍、非西洋レパートリーの排除リスクを、YouTubeとTIDALの発表と並べて読み解きます。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/ai-music-attribution-engines-revenue-split.png" />
+  <meta property="article:published_time" content="2026-12-07" />
+  <meta property="article:section" content="著作権・収益" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/#article",
+        "headline": "測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実",
+        "description": "生成AI音楽の収益分配は機能するのか。167ページの報告『The Measure of Influence』が示した類似性判定の限界、帰属コスト1,000〜10,000倍、非西洋レパートリーの排除リスクを、YouTubeとTIDALの発表と並べて読み解きます。",
+        "image": ["https://audioguys.jp/assets/og/ai-music-attribution-engines-revenue-split.png"],
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "inLanguage": "ja",
+        "articleSection": "著作権・収益",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Organization","name":"AUDIOGUY AIミュージック・マガジン編集部","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "著作権・収益", "item": "https://audioguys.jp/#news"},
+          {"@type": "ListItem", "position": 3, "name": "測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実", "item": "https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#news">著作権・収益</a><span>›</span>
+      <span aria-current="page">COPYRIGHT &amp; REVENUE · COVER STORY</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">COPYRIGHT &amp; REVENUE · COVER STORY</span>
+      <h1>測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実</h1>
+      <p class="byline">AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.07 · 読了 9分</p>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。先週は「置くか置かないか」「審査を通すかどうか」という線の話を追いました。今日はその先にある、いちばん地味で、いちばん難しい工程です。集めたお金を、どの曲に、いくら分けるのか。</p>
+
+          <div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>2026年12月5日、音楽産業の独立研究者フィリップ・アストール氏が、生成AI音楽の帰属（アトリビューション）技術と按分型の支払いモデルを実測した報告『The Measure of Influence』の英語版（167ページ）を公開しました。調査は2026年8〜11月、事実は11月21日時点で止めています。</li>
+              <li>STIM・SACEM・Deezer・Sony AIの研究者など、声をかけた28の関係先のうち9件が回答。各事実には「確認済み・報道・推計」の信頼度マーカーが付き、分析対象の当事者からは依頼も資金提供も受けていないと明記されています。</li>
+              <li>最大の知見は、権利者が使える方法がすべて「出力とカタログの類似性（resemblance）」の測定だということ。学習への影響力（influence）そのものを測る手段は、第三者モデルに対しては存在しません。</li>
+              <li>公開されている唯一の比較研究では、帰属手法どうしの相関が0.56から0.11まで散らばり、商用規模でどれが正しいかを決める基準がありません。</li>
+              <li>機械の忘却（アンラーニング）で1曲を帰属するコストは、その曲が稼ぐ額の1,000〜10,000倍。測定の道具も当事者の所有です（WMGはSureel、UMGはMusic IP Holdingsを設立、Sony MusicはVermillioに出資）。</li>
+              <li>2027年のAI収益プールは6,000万〜7億5,000万ドルと推計されますが、調査締切（11月21日）時点でAI収益を実際に分配した集中管理団体はゼロでした。非西洋のレパートリーほど、閾値割れや取り違えのリスクが大きくなります。</li>
+            </ul>
+          </div>
+
+          <h4>1. 12月5日に公開された、167ページ</h4>
+          <p>2026年12月5日、音楽産業の独立研究者フィリップ・アストール氏が、報告『The Measure of Influence — Attribution technologies and fractional payment in generative music AI』の英語版を公開しました。フランス語版『La mesure de l'influence』は12月2日に出ており、英語版は167ページ、フランス語版は187ページ。16の知見の要約、方法論の注記、そして「証明の問題」から2027〜2030年の4つのシナリオまでを13部で構成しています。</p>
+          <p>調査期間は2026年8月から11月、事実は11月21日時点で止めています。書き回答とインタビューをもとに、スウェーデンのSTIM、フランスのSACEM、Deezer、Sony AIの研究者などに接触しました。声をかけたのは28の関係先で、9件が回答、4件が理由付きの部分回答、3件が理由なく拒否、12件が無回答。引用部分はすべて本人に確認を求め、各事実には信頼度のマーカーが付いています。報告は、分析対象のどの当事者からも依頼も資金提供も受けていないと明記しました。</p>
+          <p>問いはひとつです。「これらの道具は、実際に何を測っているのか。そして、道具があってもなくても、お金は何を根拠に流れるのか」。</p>
+
+          <h4>2. 売られているのは「影響」ではなく「類似」</h4>
+          <p>最初の知見が、いちばん重いものです。第三者のモデルに対して、権利者が使える方法は、すべて「出力物とカタログの間の類似性」を測っています。学習への影響力ではありません。報告はこれを「類似性が影響力の名前で売られている（Resemblance is being sold as influence）」と表現しました。</p>
+          <p>理由は構造的です。学習に何が使われたかを外から確かめる手段はなく、確かめられるのは「出てきた曲が、手持ちのカタログのどれに似ているか」だけ。似ていることと、その曲が学習に寄与したことは、別の命題です。報告はこの二つを混ぜたまま、按分（フラクショナル）支払いの設計が進んでいると指摘します。</p>
+          <p>「似ている」を「寄与した」と読み替えると、何が起きるか。似ていない曲は、実際に学習に使われていてもゼロになります。似ている曲は、使われていなくても取り分を持ちます。分配の精度は、モデルの内部ではなく、類似度スコアの設計で決まる。ここが実務の出発点です。</p>
+
+          <div class="stat-row">
+            <div class="stat"><b>0.56 → 0.11</b><span>公開されている唯一の比較研究における、帰属手法どうしの相関の幅</span></div>
+            <div class="stat"><b>1,000〜10,000倍</b><span>1曲を帰属する計算コスト（その曲の収益に対する倍率）</span></div>
+            <div class="stat"><b>6,000万〜7.5億ドル</b><span>2027年のAI収益プールの推計</span></div>
+          </div>
+          <p class="table-src">出典：Music Zone『The Measure of Influence』（2026.12.5）</p>
+
+          <h4>3. 手法が一致しない。正解を決める基準もない</h4>
+          <p>二つ目の知見は、手法間の不一致です。音楽について公開されている比較研究は一つだけで、帰属アルゴリズム同士の相関は0.56から0.11の間に散らばっています。0.56なら「同じ方向を半分ほど見ている」、0.11なら「ほとんど別のものを見ている」。同じ曲を、道具を替えて測るだけで、答えがここまで変わります。</p>
+          <p>しかも、どれが正しいかを決める基準（リファレンス）がありません。商用規模の正解データがないので、ベンダーは自分のスコアを提示できても、他のスコアとの優劣を証明できません。報告は、契約前にベンダーへ尋ねるべき7つの質問も用意しています。</p>
+          <p>三つ目が、コストです。機械の忘却（machine unlearning）で1曲の帰属を計算すると、その曲が稼ぐ額の1,000倍から10,000倍のコストがかかる。1曲あたりの収益が数セントなら、帰属の計算だけで数十ドルから数百ドルになります。この比率では、全曲を毎回測る運用は成立しません。</p>
+
+          <h4>4. 測る道具を、測られる側が持っている</h4>
+          <p>四つ目の知見は、所有の問題です。ワーナー・ミュージック・グループはSureelを所有し、ユニバーサル・ミュージック・グループはMusic IP Holdingsを設立、ソニー・ミュージックはVermillioに出資しています。SoundPatrolやNeutuneといったスタートアップも、同じ市場にいます。</p>
+          <p>測定の道具を、測定される当事者が持つ。それ自体が直ちに不正を意味するわけではありませんが、分配率を決める立場と、分配の根拠を測る立場が同じになる構造は、第三者検証の設計を難しくします。報告が「道具は測られる側に属している（The instruments belong to the parties they measure）」と書いた所以です。</p>
+          <p>五つ目は、分ける元手がまだ小さいこと。2027年のAI収益プールは6,000万〜7億5,000万ドルと推計されています。そして調査を締めた11月21日時点で、AI収益を実際に分配した集中管理団体はゼロでした。発表と試験運用はあっても、支払いはまだ始まっていない。</p>
+
+          <h4>5. いちばん危ないのは、非西洋のカタログ</h4>
+          <p>六つ目の知見が、日本の読者にいちばん関係します。非西洋のレパートリーは二重に不利だと、報告は指摘します。一つは、類似度が閾値に届かず「寄与なし」として落ちるケース。もう一つは、閾値は超えても、クレジットが別の西欧の作品に移るケースです。</p>
+          <p>理由は、学習データと比較用カタログの偏りです。類似性で測る以上、比較対象のカタログが西欧ポップスに厚く、日本語・韓国語・アジアのレパートリーに薄ければ、非西洋の曲は「似ている相手」を見つけにくくなります。結果として、実際に学習に使われていても分配から漏れる。閾値をどこに置くかという技術的なパラメータが、そのまま文化ごとの取り分になります。</p>
+          <p>ここは、制作側の記録で半分は防げます。ISRC、作曲・作詞のクレジット、レコーディングのメタデータ、言語、編曲、使用したモデルとバージョン。これらが揃っていれば、少なくとも「存在しない曲」として扱われることは避けられます。逆に、メタデータが空のカタログは、どれだけ演奏が良くても、この分配の土俵に上がれません。</p>
+
+          <h4>6. 同じ週、入口では線が引かれた</h4>
+          <p>報告が出たのと同じ週、プラットフォーム側は別の動きを見せていました。</p>
+          <p>YouTubeは12月4日（現地時間）、完全にAIで生成された楽曲をサブスクリプション収益の分配対象から外す方針を発表しました。日本語版の公式ブログは12月6日に公開されています（Waleed Diab、レコーデッド・ミュージック事業開発グローバル責任者）。あわせて、アーティストの歌声を模したAI生成コンテンツを検出するツールの提供、人間が手がけた音楽を優先する推薦、AIの関与が大きい楽曲へのラベル表示が示されました。楽曲の公開自体は禁止されず、外れるのは購読料を原資とする分配の枠です。</p>
+          <p>TIDALは12月9日から、完全AI生成と判定した楽曲の削除を始めます。対象は約2,900万曲。直近90日の納品の43%が完全AI生成で、その96%は再生ゼロ、1日8万〜8万5,000曲を拒否する見込みです。検出はIrcam Amplify、誤判定の申し立て窓口も用意されています（WIRED、12月6日）。</p>
+          <p>二つを並べると、分担が見えます。プラットフォームは「入口で止める」ことを始めた。けれど、いったん分配の対象になったお金を、どの曲にいくら振るかという「事後の按分」は、まだ道具も基準も揃っていません。報告が測ったのは、まさにその空白です。</p>
+
+          <div class="table-scroll">
+          <table class="art-table">
+            <tr><th>項目</th><th>TIDAL</th><th>YouTube</th><th>集中管理団体（STIM・SACEM等）</th><th>帰属ツール（Sureel等）</th></tr>
+            <tr><td>決めること</td><td>置くか、置かないか</td><td>分配するか、しないか</td><td>誰に、いくら分けるか</td><td>どの曲が、どれだけ寄与したか</td></tr>
+            <tr><td>方法</td><td>Ircam Amplifyの検出＋メタデータ</td><td>完全AI生成の判定＋歌声の類似性検出</td><td>帰属。信頼できない場合は訓練時の使用実績で按分</td><td>出力とカタログの類似度スコア</td></tr>
+            <tr><td>数字</td><td>約2,900万曲を削除、1日8万〜8万5,000曲を拒否</td><td>購読プールから除外（対象範囲は未公表）</td><td>2027年のAI収益プールは6,000万〜7億5,000万ドル（推計）</td><td>手法間の相関0.56〜0.11、共通の基準なし</td></tr>
+            <tr><td>開始</td><td>2026年12月9日</td><td>2026年12月から順次</td><td>分配の実績はまだゼロ</td><td>商用規模の検証はこれから</td></tr>
+            <tr><td>残る問題</td><td>AI補助（部分利用）の扱い</td><td>「完全AI」の定義が未公表</td><td>測る道具が当事者の所有</td><td>1曲あたりの計算コスト</td></tr>
+          </table>
+          </div>
+          <p class="table-hint">表は横にスクロールできます →</p>
+          <p class="table-src">出典：WIRED（2026.12.6）、TIDALの発表（2026.11.24）、YouTube公式ブログ（2026.12.6）、Music Zone『The Measure of Influence』（2026.12.5）</p>
+          <p>左の二つは「入口で止める」、右の二つは「事後に分ける」側です。入口の判断は、いまのところ検出ツールの精度とメタデータで足ります。難しいのは右側で、類似度を影響力と読み替えた按分が、まだ正解を持っていない。入口の線が先に引かれ、分配の基準が後から追う、という順番になっています。</p>
+
+          <h4>7. エンジニアの視点 — 分配の精度は、記録の精度に追いつかない</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <p>帰属の話を読むと、「では何を残せばいいのか」が気になります。結論は地味です。分配の側が不完全でも、記録の側は今日から完全にできます。プロンプト、モデル名とバージョン、生成日、書き出したステム、DAWのセッション、人の手で加えた編集（歌詞・歌・演奏・編曲・ミックス）、そして最終マスターの判断。これをリリース単位で残す。手間はかかりますが、後から作ることはできません。</p>
+            <p>按分の議論はメタデータの話に見えますが、実際に争点になるのは「人の手が入った証拠」です。ミックスの判断、マスタリングの天井、Dolby Atmos化の工程。これらは波形とメタデータの両方に痕跡を残します。逆に、生成物をそのまま出した音は、高域の密度とトランジェントの揃い方で説明がついてしまう。説明できる音をつくることが、そのまま権利の説明になります。</p>
+            <p>音の側からもう一つ。非西洋のカタログが不利になる理由は、比較用カタログの偏りでした。だとすれば、日本語の曲は「似ている相手が見つからない」だけで損をします。だからこそ、言語・編曲・演奏のクレジットを丁寧に付け、同じ曲の別バージョン（インスト、別ミックス、Atmos）をひも付けておく。似ているかどうかの前に、存在を認識させる作業です。</p>
+            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+          </div>
+
+          <h4>8. 注意したいこと</h4>
+          <ul class="check">
+            <li>報告は独立研究で、査読を経た学術論文ではありません。各事実には信頼度マーカーが付いていますが、数値は推計を含みます。</li>
+            <li>「AI収益を分配した団体はゼロ」は2026年11月21日時点の状況です。12月以降、試験分配が始まる可能性があります。</li>
+            <li>2027年のプール推計（6,000万〜7億5,000万ドル）は幅が大きく、契約条件の開示が進めば変わります。</li>
+            <li>相関0.56〜0.11は音楽分野で公開されている唯一の比較の結果で、すべての手法を網羅したものではありません。</li>
+            <li>YouTubeの「完全AI生成」の判定基準、対象範囲、金額は公表されていません。TIDALの検出精度もベンダーの主張です。</li>
+          </ul>
+
+          <h4>まとめ</h4>
+          <p>今週わかったのは、分配の議論が「分ける額」より前の段階にあるということでした。測る道具は似ていることしか測れず、手法は互いに一致せず、計算コストは収益を上回り、道具は当事者の手にある。この状態で按分を始めれば、似ている曲と、記録が揃っている曲が勝ちます。音楽的な寄与とは、別の基準で。</p>
+          <p>制作側にできることは、その基準に耐える記録を残すことです。何を使い、どこを人が決め、どんな音で仕上げたか。地味ですが、入口の審査でも、事後の分配でも、同じ記録が効きます。AI音源の仕上げや配信前のチェック、メタデータの整備のご相談は、下のリンクからどうぞ。</p>
+
+          <div class="sources">
+            <b>出典（一次資料 → 海外メディア）</b>
+            ・Music Zone（Philippe Astor）— Investigating the attribution engines of generative music AI（2026.12.5） <a href="https://musiczone.substack.com/p/investigating-the-attribution-engines" target="_blank" rel="noopener">musiczone.substack.com</a><br>
+            ・Music Zone — 『The Measure of Influence: Attribution technologies and fractional payment in generative music AI』英語版167ページ（2026.12.5、報告本文はPayhipで販売） <a href="https://musiczone.substack.com/p/enquete-sur-les-moteurs-dattribution" target="_blank" rel="noopener">musiczone.substack.com（フランス語版）</a><br>
+            ・YouTube Blog（Waleed Diab）— AI時代のアーティスト保護と収益還元に向けたYouTubeの取り組み（2026.12.6） <a href="https://blog.youtube/intl/ja-jp/news-and-events/youtube-ai-music-artist-protections/" target="_blank" rel="noopener">blog.youtube</a><br>
+            ・WIRED（Reece Rogers）— Tidal Is Building a Safe Haven From AI Music Slop（2026.12.6） <a href="https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/" target="_blank" rel="noopener">wired.com</a><br>
+            ・TIDAL（Robert Andersen）— 完全AI生成曲の削除方針発表（2026.11.24） <a href="https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban" target="_blank" rel="noopener">theverge.com</a>
+            <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。数値・日付は発表時点のもので、その後変更される可能性があります。</div>
+          </div>
+
+          <div class="mag-cta">
+            <b>オーディオガイからのお知らせ</b><br>
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+          </div>
+
+          <div class="hashtags">#AI音楽 #AImusic #帰属 #アトリビューション #著作権 #収益分配 #YouTube #TIDAL #生成AI #音楽ニュース #AUDIOGUY</div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/" target="_blank" rel="noopener">はてなブックマーク</a>
+        <a href="https://twitter.com/intent/tweet?text=測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実&url=https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/prs-koda-suno-lawsuit-udio-logs/"><span class="r-cat">著作権・収益</span><span class="r-title">PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く</span></a></li>
+                <li><a href="/articles/ai-music-credits-revenue-platforms/"><span class="r-cat">著作権・収益</span><span class="r-title">排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから</span></a></li>
+                <li><a href="/articles/cd-baby-distrokid-ai-distribution-review/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>

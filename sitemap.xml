@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://audioguys.jp/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://audioguys.jp/articles/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -158,5 +158,21 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-05-monitor-level-listening-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-05-monitor-level-listening-time/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-06-panning-stereo-depth/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-06-panning-stereo-depth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-06-panning-stereo-depth/"/>
   </url>
 </urlset>

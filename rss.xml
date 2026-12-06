@@ -7,8 +7,246 @@
     <description>AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。</description>
     <language>ja</language>
     <copyright>© 2026 AUDIOGUY Inc.</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:00:00 +0900</lastBuildDate>
     <generator>build_articles.py</generator>
+    <item>
+      <title>測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実</title>
+      <link>https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <category>著作権・収益</category>
+      <description>生成AI音楽の収益分配は機能するのか。167ページの報告『The Measure of Influence』が示した類似性判定の限界、帰属コスト1,000〜10,000倍、非西洋レパートリーの排除リスクを、YouTubeとTIDALの発表と並べて読み解きます。</description>
+      <enclosure url="https://audioguys.jp/assets/og/ai-music-attribution-engines-revenue-split.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[
+          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。先週は「置くか置かないか」「審査を通すかどうか」という線の話を追いました。今日はその先にある、いちばん地味で、いちばん難しい工程です。集めたお金を、どの曲に、いくら分けるのか。</p>
+
+          <div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>2026年12月5日、音楽産業の独立研究者フィリップ・アストール氏が、生成AI音楽の帰属（アトリビューション）技術と按分型の支払いモデルを実測した報告『The Measure of Influence』の英語版（167ページ）を公開しました。調査は2026年8〜11月、事実は11月21日時点で止めています。</li>
+              <li>STIM・SACEM・Deezer・Sony AIの研究者など、声をかけた28の関係先のうち9件が回答。各事実には「確認済み・報道・推計」の信頼度マーカーが付き、分析対象の当事者からは依頼も資金提供も受けていないと明記されています。</li>
+              <li>最大の知見は、権利者が使える方法がすべて「出力とカタログの類似性（resemblance）」の測定だということ。学習への影響力（influence）そのものを測る手段は、第三者モデルに対しては存在しません。</li>
+              <li>公開されている唯一の比較研究では、帰属手法どうしの相関が0.56から0.11まで散らばり、商用規模でどれが正しいかを決める基準がありません。</li>
+              <li>機械の忘却（アンラーニング）で1曲を帰属するコストは、その曲が稼ぐ額の1,000〜10,000倍。測定の道具も当事者の所有です（WMGはSureel、UMGはMusic IP Holdingsを設立、Sony MusicはVermillioに出資）。</li>
+              <li>2027年のAI収益プールは6,000万〜7億5,000万ドルと推計されますが、調査締切（11月21日）時点でAI収益を実際に分配した集中管理団体はゼロでした。非西洋のレパートリーほど、閾値割れや取り違えのリスクが大きくなります。</li>
+            </ul>
+          </div>
+
+          <h4>1. 12月5日に公開された、167ページ</h4>
+          <p>2026年12月5日、音楽産業の独立研究者フィリップ・アストール氏が、報告『The Measure of Influence — Attribution technologies and fractional payment in generative music AI』の英語版を公開しました。フランス語版『La mesure de l'influence』は12月2日に出ており、英語版は167ページ、フランス語版は187ページ。16の知見の要約、方法論の注記、そして「証明の問題」から2027〜2030年の4つのシナリオまでを13部で構成しています。</p>
+          <p>調査期間は2026年8月から11月、事実は11月21日時点で止めています。書き回答とインタビューをもとに、スウェーデンのSTIM、フランスのSACEM、Deezer、Sony AIの研究者などに接触しました。声をかけたのは28の関係先で、9件が回答、4件が理由付きの部分回答、3件が理由なく拒否、12件が無回答。引用部分はすべて本人に確認を求め、各事実には信頼度のマーカーが付いています。報告は、分析対象のどの当事者からも依頼も資金提供も受けていないと明記しました。</p>
+          <p>問いはひとつです。「これらの道具は、実際に何を測っているのか。そして、道具があってもなくても、お金は何を根拠に流れるのか」。</p>
+
+          <h4>2. 売られているのは「影響」ではなく「類似」</h4>
+          <p>最初の知見が、いちばん重いものです。第三者のモデルに対して、権利者が使える方法は、すべて「出力物とカタログの間の類似性」を測っています。学習への影響力ではありません。報告はこれを「類似性が影響力の名前で売られている（Resemblance is being sold as influence）」と表現しました。</p>
+          <p>理由は構造的です。学習に何が使われたかを外から確かめる手段はなく、確かめられるのは「出てきた曲が、手持ちのカタログのどれに似ているか」だけ。似ていることと、その曲が学習に寄与したことは、別の命題です。報告はこの二つを混ぜたまま、按分（フラクショナル）支払いの設計が進んでいると指摘します。</p>
+          <p>「似ている」を「寄与した」と読み替えると、何が起きるか。似ていない曲は、実際に学習に使われていてもゼロになります。似ている曲は、使われていなくても取り分を持ちます。分配の精度は、モデルの内部ではなく、類似度スコアの設計で決まる。ここが実務の出発点です。</p>
+
+          <div class="stat-row">
+            <div class="stat"><b>0.56 → 0.11</b><span>公開されている唯一の比較研究における、帰属手法どうしの相関の幅</span></div>
+            <div class="stat"><b>1,000〜10,000倍</b><span>1曲を帰属する計算コスト（その曲の収益に対する倍率）</span></div>
+            <div class="stat"><b>6,000万〜7.5億ドル</b><span>2027年のAI収益プールの推計</span></div>
+          </div>
+          <p class="table-src">出典：Music Zone『The Measure of Influence』（2026.12.5）</p>
+
+          <h4>3. 手法が一致しない。正解を決める基準もない</h4>
+          <p>二つ目の知見は、手法間の不一致です。音楽について公開されている比較研究は一つだけで、帰属アルゴリズム同士の相関は0.56から0.11の間に散らばっています。0.56なら「同じ方向を半分ほど見ている」、0.11なら「ほとんど別のものを見ている」。同じ曲を、道具を替えて測るだけで、答えがここまで変わります。</p>
+          <p>しかも、どれが正しいかを決める基準（リファレンス）がありません。商用規模の正解データがないので、ベンダーは自分のスコアを提示できても、他のスコアとの優劣を証明できません。報告は、契約前にベンダーへ尋ねるべき7つの質問も用意しています。</p>
+          <p>三つ目が、コストです。機械の忘却（machine unlearning）で1曲の帰属を計算すると、その曲が稼ぐ額の1,000倍から10,000倍のコストがかかる。1曲あたりの収益が数セントなら、帰属の計算だけで数十ドルから数百ドルになります。この比率では、全曲を毎回測る運用は成立しません。</p>
+
+          <h4>4. 測る道具を、測られる側が持っている</h4>
+          <p>四つ目の知見は、所有の問題です。ワーナー・ミュージック・グループはSureelを所有し、ユニバーサル・ミュージック・グループはMusic IP Holdingsを設立、ソニー・ミュージックはVermillioに出資しています。SoundPatrolやNeutuneといったスタートアップも、同じ市場にいます。</p>
+          <p>測定の道具を、測定される当事者が持つ。それ自体が直ちに不正を意味するわけではありませんが、分配率を決める立場と、分配の根拠を測る立場が同じになる構造は、第三者検証の設計を難しくします。報告が「道具は測られる側に属している（The instruments belong to the parties they measure）」と書いた所以です。</p>
+          <p>五つ目は、分ける元手がまだ小さいこと。2027年のAI収益プールは6,000万〜7億5,000万ドルと推計されています。そして調査を締めた11月21日時点で、AI収益を実際に分配した集中管理団体はゼロでした。発表と試験運用はあっても、支払いはまだ始まっていない。</p>
+
+          <h4>5. いちばん危ないのは、非西洋のカタログ</h4>
+          <p>六つ目の知見が、日本の読者にいちばん関係します。非西洋のレパートリーは二重に不利だと、報告は指摘します。一つは、類似度が閾値に届かず「寄与なし」として落ちるケース。もう一つは、閾値は超えても、クレジットが別の西欧の作品に移るケースです。</p>
+          <p>理由は、学習データと比較用カタログの偏りです。類似性で測る以上、比較対象のカタログが西欧ポップスに厚く、日本語・韓国語・アジアのレパートリーに薄ければ、非西洋の曲は「似ている相手」を見つけにくくなります。結果として、実際に学習に使われていても分配から漏れる。閾値をどこに置くかという技術的なパラメータが、そのまま文化ごとの取り分になります。</p>
+          <p>ここは、制作側の記録で半分は防げます。ISRC、作曲・作詞のクレジット、レコーディングのメタデータ、言語、編曲、使用したモデルとバージョン。これらが揃っていれば、少なくとも「存在しない曲」として扱われることは避けられます。逆に、メタデータが空のカタログは、どれだけ演奏が良くても、この分配の土俵に上がれません。</p>
+
+          <h4>6. 同じ週、入口では線が引かれた</h4>
+          <p>報告が出たのと同じ週、プラットフォーム側は別の動きを見せていました。</p>
+          <p>YouTubeは12月4日（現地時間）、完全にAIで生成された楽曲をサブスクリプション収益の分配対象から外す方針を発表しました。日本語版の公式ブログは12月6日に公開されています（Waleed Diab、レコーデッド・ミュージック事業開発グローバル責任者）。あわせて、アーティストの歌声を模したAI生成コンテンツを検出するツールの提供、人間が手がけた音楽を優先する推薦、AIの関与が大きい楽曲へのラベル表示が示されました。楽曲の公開自体は禁止されず、外れるのは購読料を原資とする分配の枠です。</p>
+          <p>TIDALは12月9日から、完全AI生成と判定した楽曲の削除を始めます。対象は約2,900万曲。直近90日の納品の43%が完全AI生成で、その96%は再生ゼロ、1日8万〜8万5,000曲を拒否する見込みです。検出はIrcam Amplify、誤判定の申し立て窓口も用意されています（WIRED、12月6日）。</p>
+          <p>二つを並べると、分担が見えます。プラットフォームは「入口で止める」ことを始めた。けれど、いったん分配の対象になったお金を、どの曲にいくら振るかという「事後の按分」は、まだ道具も基準も揃っていません。報告が測ったのは、まさにその空白です。</p>
+
+          <div class="table-scroll">
+          <table class="art-table">
+            <tr><th>項目</th><th>TIDAL</th><th>YouTube</th><th>集中管理団体（STIM・SACEM等）</th><th>帰属ツール（Sureel等）</th></tr>
+            <tr><td>決めること</td><td>置くか、置かないか</td><td>分配するか、しないか</td><td>誰に、いくら分けるか</td><td>どの曲が、どれだけ寄与したか</td></tr>
+            <tr><td>方法</td><td>Ircam Amplifyの検出＋メタデータ</td><td>完全AI生成の判定＋歌声の類似性検出</td><td>帰属。信頼できない場合は訓練時の使用実績で按分</td><td>出力とカタログの類似度スコア</td></tr>
+            <tr><td>数字</td><td>約2,900万曲を削除、1日8万〜8万5,000曲を拒否</td><td>購読プールから除外（対象範囲は未公表）</td><td>2027年のAI収益プールは6,000万〜7億5,000万ドル（推計）</td><td>手法間の相関0.56〜0.11、共通の基準なし</td></tr>
+            <tr><td>開始</td><td>2026年12月9日</td><td>2026年12月から順次</td><td>分配の実績はまだゼロ</td><td>商用規模の検証はこれから</td></tr>
+            <tr><td>残る問題</td><td>AI補助（部分利用）の扱い</td><td>「完全AI」の定義が未公表</td><td>測る道具が当事者の所有</td><td>1曲あたりの計算コスト</td></tr>
+          </table>
+          </div>
+          <p class="table-hint">表は横にスクロールできます →</p>
+          <p class="table-src">出典：WIRED（2026.12.6）、TIDALの発表（2026.11.24）、YouTube公式ブログ（2026.12.6）、Music Zone『The Measure of Influence』（2026.12.5）</p>
+          <p>左の二つは「入口で止める」、右の二つは「事後に分ける」側です。入口の判断は、いまのところ検出ツールの精度とメタデータで足ります。難しいのは右側で、類似度を影響力と読み替えた按分が、まだ正解を持っていない。入口の線が先に引かれ、分配の基準が後から追う、という順番になっています。</p>
+
+          <h4>7. エンジニアの視点 — 分配の精度は、記録の精度に追いつかない</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <p>帰属の話を読むと、「では何を残せばいいのか」が気になります。結論は地味です。分配の側が不完全でも、記録の側は今日から完全にできます。プロンプト、モデル名とバージョン、生成日、書き出したステム、DAWのセッション、人の手で加えた編集（歌詞・歌・演奏・編曲・ミックス）、そして最終マスターの判断。これをリリース単位で残す。手間はかかりますが、後から作ることはできません。</p>
+            <p>按分の議論はメタデータの話に見えますが、実際に争点になるのは「人の手が入った証拠」です。ミックスの判断、マスタリングの天井、Dolby Atmos化の工程。これらは波形とメタデータの両方に痕跡を残します。逆に、生成物をそのまま出した音は、高域の密度とトランジェントの揃い方で説明がついてしまう。説明できる音をつくることが、そのまま権利の説明になります。</p>
+            <p>音の側からもう一つ。非西洋のカタログが不利になる理由は、比較用カタログの偏りでした。だとすれば、日本語の曲は「似ている相手が見つからない」だけで損をします。だからこそ、言語・編曲・演奏のクレジットを丁寧に付け、同じ曲の別バージョン（インスト、別ミックス、Atmos）をひも付けておく。似ているかどうかの前に、存在を認識させる作業です。</p>
+            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+          </div>
+
+          <h4>8. 注意したいこと</h4>
+          <ul class="check">
+            <li>報告は独立研究で、査読を経た学術論文ではありません。各事実には信頼度マーカーが付いていますが、数値は推計を含みます。</li>
+            <li>「AI収益を分配した団体はゼロ」は2026年11月21日時点の状況です。12月以降、試験分配が始まる可能性があります。</li>
+            <li>2027年のプール推計（6,000万〜7億5,000万ドル）は幅が大きく、契約条件の開示が進めば変わります。</li>
+            <li>相関0.56〜0.11は音楽分野で公開されている唯一の比較の結果で、すべての手法を網羅したものではありません。</li>
+            <li>YouTubeの「完全AI生成」の判定基準、対象範囲、金額は公表されていません。TIDALの検出精度もベンダーの主張です。</li>
+          </ul>
+
+          <h4>まとめ</h4>
+          <p>今週わかったのは、分配の議論が「分ける額」より前の段階にあるということでした。測る道具は似ていることしか測れず、手法は互いに一致せず、計算コストは収益を上回り、道具は当事者の手にある。この状態で按分を始めれば、似ている曲と、記録が揃っている曲が勝ちます。音楽的な寄与とは、別の基準で。</p>
+          <p>制作側にできることは、その基準に耐える記録を残すことです。何を使い、どこを人が決め、どんな音で仕上げたか。地味ですが、入口の審査でも、事後の分配でも、同じ記録が効きます。AI音源の仕上げや配信前のチェック、メタデータの整備のご相談は、下のリンクからどうぞ。</p>
+
+          <div class="sources">
+            <b>出典（一次資料 → 海外メディア）</b>
+            ・Music Zone（Philippe Astor）— Investigating the attribution engines of generative music AI（2026.12.5） <a href="https://musiczone.substack.com/p/investigating-the-attribution-engines" target="_blank" rel="noopener">musiczone.substack.com</a><br>
+            ・Music Zone — 『The Measure of Influence: Attribution technologies and fractional payment in generative music AI』英語版167ページ（2026.12.5、報告本文はPayhipで販売） <a href="https://musiczone.substack.com/p/enquete-sur-les-moteurs-dattribution" target="_blank" rel="noopener">musiczone.substack.com（フランス語版）</a><br>
+            ・YouTube Blog（Waleed Diab）— AI時代のアーティスト保護と収益還元に向けたYouTubeの取り組み（2026.12.6） <a href="https://blog.youtube/intl/ja-jp/news-and-events/youtube-ai-music-artist-protections/" target="_blank" rel="noopener">blog.youtube</a><br>
+            ・WIRED（Reece Rogers）— Tidal Is Building a Safe Haven From AI Music Slop（2026.12.6） <a href="https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/" target="_blank" rel="noopener">wired.com</a><br>
+            ・TIDAL（Robert Andersen）— 完全AI生成曲の削除方針発表（2026.11.24） <a href="https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban" target="_blank" rel="noopener">theverge.com</a>
+            <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。数値・日付は発表時点のもので、その後変更される可能性があります。</div>
+          </div>
+
+          <div class="mag-cta">
+            <b>オーディオガイからのお知らせ</b><br>
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+          </div>
+
+          <div class="hashtags">#AI音楽 #AImusic #帰属 #アトリビューション #著作権 #収益分配 #YouTube #TIDAL #生成AI #音楽ニュース #AUDIOGUY</div>
+        ]]></content:encoded>
+    </item>
+    <item>
+      <title>パンニングとステレオ音像 — センターの余白が奥行きをつくる</title>
+      <link>https://audioguys.jp/articles/column-06-panning-stereo-depth/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/column-06-panning-stereo-depth/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <category>音響コラム</category>
+      <description>『バランス・エンジニアの手帖』第6回。すべてをセンターに寄せると音像は平らになります。LCRの考え方、左右15〜30%の余白の使い方、パンニング直後のモノラル・チェックまでを、現場の手順として整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/column-06-panning-stereo-depth.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[<figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ステレオ・フィールドの模式図。中央の軸にボーカル・キック・ベースを置き、軸の左右15〜30%を余白として空け、ギターとキーボードを左右35〜45%、アンビエンスを左右80%前後に配置する" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">ステレオ・フィールドとセンターの余白</text>
+
+      <text x="100" y="50" font-size="9.5" fill="#68746E">L</text>
+      <text x="360" y="50" font-size="9.5" font-weight="700" fill="#2F5D50" text-anchor="middle">C</text>
+      <text x="620" y="50" font-size="9.5" fill="#68746E" text-anchor="end">R</text>
+
+      <rect x="100" y="56" width="520" height="112" fill="#FFFFFF" stroke="#DCE5DE" stroke-width="1"/>
+      <rect x="321" y="56" width="78" height="112" fill="#EEF3EF"/>
+      <rect x="282" y="56" width="39" height="112" fill="#FBF4E4" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <rect x="399" y="56" width="39" height="112" fill="#FBF4E4" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="360" y1="56" x2="360" y2="168" stroke="#2F5D50" stroke-width="1.1" opacity="0.45"/>
+
+      <circle cx="360" cy="86" r="4.6" fill="#2F5D50"/>
+      <text x="368" y="90" font-size="10" font-weight="700" fill="#2F5D50">Vocal</text>
+      <circle cx="360" cy="112" r="3.6" fill="#2F5D50"/>
+      <text x="368" y="116" font-size="10" fill="#2F5D50">Kick</text>
+      <circle cx="360" cy="136" r="3.6" fill="#2F5D50"/>
+      <text x="368" y="140" font-size="10" fill="#2F5D50">Bass</text>
+
+      <circle cx="256" cy="100" r="3.6" fill="#4F7D6C"/>
+      <text x="248" y="104" font-size="10" fill="#4F7D6C" text-anchor="end">Guitar</text>
+      <circle cx="464" cy="100" r="3.6" fill="#4F7D6C"/>
+      <text x="472" y="104" font-size="10" fill="#4F7D6C">Keys</text>
+
+      <circle cx="147" cy="132" r="3.2" fill="#3F7273"/>
+      <text x="147" y="150" font-size="8.5" fill="#3F7273" text-anchor="middle">Ambience</text>
+      <circle cx="573" cy="132" r="3.2" fill="#3F7273"/>
+      <text x="573" y="150" font-size="8.5" fill="#3F7273" text-anchor="middle">Ambience</text>
+
+      <text x="301" y="164" font-size="8.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">余白</text>
+      <text x="418" y="164" font-size="8.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">余白</text>
+
+      <text x="100" y="186" font-size="9" fill="#68746E">L 100%</text>
+      <text x="230" y="186" font-size="9" fill="#68746E" text-anchor="middle">50%</text>
+      <text x="360" y="186" font-size="9" fill="#68746E" text-anchor="middle">0</text>
+      <text x="490" y="186" font-size="9" fill="#68746E" text-anchor="middle">50%</text>
+      <text x="620" y="186" font-size="9" fill="#68746E" text-anchor="end">R 100%</text>
+
+      <text x="40" y="214" font-size="10.5" fill="#68746E">センター軸のすぐ外側（15〜30%）を空けると、音量を上げずに前後の距離感が生まれます。</text>
+      <text x="40" y="232" font-size="10.5" fill="#68746E">Guitar・Keysは35〜45%、Ambienceは80%前後。広げすぎた音はモノラルで弱くなります。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="楽器ごとのパン位置の模式図。ボーカル・キック・ベースはセンター、ギターとキーボードは左右40%、アンビエンスは左右80%前後。センターの左右15〜30%は余白として空ける" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="20" font-size="9.5" font-weight="700" fill="#2F5D50">パン位置とセンターの余白</text>
+      <text x="173" y="30" font-size="7" fill="#7E6C4F" text-anchor="middle">余白</text>
+      <text x="227" y="30" font-size="7" fill="#7E6C4F" text-anchor="middle">余白</text>
+
+      <rect x="164" y="32" width="18" height="112" fill="#FBF4E4" stroke="#C3A46B" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <rect x="218" y="32" width="18" height="112" fill="#FBF4E4" stroke="#C3A46B" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <line x1="200" y1="32" x2="200" y2="144" stroke="#2F5D50" stroke-width="1" opacity="0.4"/>
+
+      <line x1="80" y1="44" x2="320" y2="44" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="80" y1="66" x2="320" y2="66" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="80" y1="88" x2="320" y2="88" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="80" y1="110" x2="320" y2="110" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="80" y1="132" x2="320" y2="132" stroke="#DCE5DE" stroke-width="1"/>
+
+      <text x="74" y="47" font-size="7.5" fill="#68746E" text-anchor="end">Vocal</text>
+      <text x="74" y="69" font-size="7.5" fill="#68746E" text-anchor="end">Kick/Bass</text>
+      <text x="74" y="91" font-size="7.5" fill="#68746E" text-anchor="end">Guitar</text>
+      <text x="74" y="113" font-size="7.5" fill="#68746E" text-anchor="end">Keys</text>
+      <text x="74" y="135" font-size="7.5" fill="#68746E" text-anchor="end">Ambience</text>
+
+      <circle cx="200" cy="44" r="3.2" fill="#2F5D50"/>
+      <circle cx="200" cy="66" r="3.2" fill="#2F5D50"/>
+      <circle cx="152" cy="88" r="2.8" fill="#4F7D6C"/>
+      <circle cx="248" cy="110" r="2.8" fill="#4F7D6C"/>
+      <circle cx="98" cy="132" r="2.6" fill="#3F7273"/>
+      <circle cx="302" cy="132" r="2.6" fill="#3F7273"/>
+
+      <text x="20" y="162" font-size="8" fill="#68746E">センターの左右15〜30%を空けると、前後の差が出ます。</text>
+      <text x="20" y="178" font-size="8" fill="#68746E">Guitar・Keysは35〜45%、Ambienceは80%前後へ。</text>
+    </svg><figcaption>図6　ステレオ・フィールドの考え方。中心軸にはボーカル・キック・ベースを置き、そのすぐ外側の15〜30%は空けておきます。ギターやキーボードは35〜45%、アンビエンスは80%前後へ。余白が、リバーブを足さずに前後の距離感をつくります（模式図）。</figcaption></figure>
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>ミックスがどうも窮屈に聴こえる、音が前に出てこない。プラグインを足しても変わらない、というとき、原因は帯域や音量ではなく、置き場所であることがよくあります。今日はパンニングの話、とくに「空ける」という判断について書きます。</p>
+
+          <h4>すべてがセンターに集まると、音像は平らになる</h4>
+          <p>ミックスが窮屈に聴こえる最も多い原因は、すべての楽器をセンター（ファントム・センター）の近くに集めてしまうことです。DAWのパンを動かすのが面倒で、あるいはモノラル再生を心配するあまり、全部を中央に置く。すると何が起きるか。音は重なり、同じ帯域を取り合い、音量を上げても分離は良くなりません。</p>
+          <p>センターというのは、左右のスピーカーから同じ音を同じレベルで出すことで、その中間に像をつくる仕組みです。二つのスピーカーが同じ帯域を同時に鳴らすので、センターに置いた音が増えるほど、その帯域は混みます。ボーカル、キック、ベース、スネア。この4つだけで、センターの低域と中域はかなり埋まります。そこにギターもキーボードもコーラスも重なれば、いくらEQで削っても、聴き手には「何かが鳴っている」以上の情報が届きません。</p>
+
+          <h4>まず、センターを決める</h4>
+          <p>パンニングの第一歩は、左右に振ることではなく、センターに残すものを決めることです。基準は「その曲の骨格かどうか」。ボーカル（または主役の楽器）、キック、ベース、そしてスネア。この4つはセンターに置きます。理由は定位の安定です。センターにある音は、聴き手がどこにいても同じ位置に聴こえます。骨格が動かないから、その上に置いた他の音が動いて見える。</p>
+          <p>ここで大事なのは、センターに置く音を「太く」することではなく、「重ならない」ようにすることです。キックとベースが同じ帯域でぶつかるなら、パンではなく帯域か時間で分けます。ボーカルとスネアが同じ帯域で競るなら、側圧（コンプ）の使い方か、スネアの定位を数%ずらす。センターは、置く場所であると同時に、整理する場所です。</p>
+
+          <h4>センターのすぐ外側を、空けておく</h4>
+          <p>ここが今日の主題です。センター軸の左右、おおよそ15〜30%の区間を、意図的に空けておきます。何も置かない。これを「ポケット」と呼ぶことにします。</p>
+          <p>なぜ空けると奥行きが出るのか。音像の前後感は、音量、帯域、残響、そして左右の広がりの組み合わせで決まります。センターに骨格が密集していると、その外側に何もない状態になります。逆に、外側に少し空間があると、センターの音は「手前の塊」として認識され、外側に置いた音は「少し後ろ」に聴こえます。リバーブを足さなくても、距離の手がかりが一つ増えるわけです。</p>
+          <p>実務では、15〜30%という幅を厳密に守る必要はありません。要は、センターの塊のすぐ隣に音を置かないこと。コード楽器やコーラスを「少しだけ」左右に振ると、たいていこのポケットを埋めてしまいます。10%や20%という中途半端な位置は、センターの塊と区別がつきにくく、分離にも広がりにも貢献しません。</p>
+
+          <h4>LCRと、中間の使い分け</h4>
+          <p>パンニングの設計には、大きく二つの考え方があります。ひとつはLCR（Left・Center・Right）で、思い切って3点に置く。もうひとつは中間の位置を積極的に使う方法です。どちらが正しいということはなく、曲と編成で選びます。</p>
+          <p>LCRの利点は、定位がはっきりすることと、モノラルにしたときの変化が読みやすいことです。左・中央・右の3点なら、センターに置いたものが残り、左右に置いたものはモノラルで半分ずつ混ざる。何がどうなるかが予測できます。ロックやバンド編成で、楽器の数を絞って空間を活かしたいときに効きます。</p>
+          <p>中間（おおよそ15〜45%）を使うのは、もっと細かい配置が必要なときです。オーケストラ、映画音楽、あるいは多くの要素を重ねるポップス。弦のセクションを左右に広げ、管を少し内側に、パーカッションを外側に。この中間の使い方は、LCRだけでは埋まらない密度をつくれます。ただし、中途半端な位置は先ほどのポケットと競合するので、「センターのすぐ隣」だけは避けます。</p>
+
+          <h4>パンニングの直後にやる、モノラル・チェック</h4>
+          <p>パンを動かしたら、その場でモノラルにします。これは面倒ですが、省くと後で必ず戻ってきます。理由は、左右に同じ素材を少しずらして置くと、モノラルで打ち消し合うことがあるからです。ダブリングしたギター、ステレオに広げたシンセ、位相の違う二本のマイク。左右に振ったときは気持ちよく聴こえても、モノラルにすると特定の帯域が消えたり、レベルが大きく落ちたりします。</p>
+          <p>確認するのは3点です。ひとつは、モノラルにしたときのレベル低下が極端でないこと。ふたつめは、特定の帯域（とくに中低域）が消えていないこと。みっつめは、センターに置いたボーカルやキックが、モノラルでも同じ位置に聴こえること。スマートフォンのスピーカー、時計、ポータブルスピーカー。多くの聴き手は、実質モノラルに近い環境で聴いています。</p>
+          <p>位相が疑わしいときは、片側のトラックの極性を反転して確認します。反転して音量が増えるなら、元の状態で何かが打ち消されています。コーラスのダブリングやアンビエンスで起きやすいので、広げた直後に一度試す習慣をつけると、後工程が楽になります。</p>
+
+          <h4>AI音源で、とくに気をつけたいこと</h4>
+          <p>生成した音源は、ステレオの広がりがあらかじめ作り込まれていることがあります。ステムに分かれていない場合、パンニングをやり直すことはできません。だから、生成の段階で「センターに置きたいもの」を意識してプロンプトに入れるか、ステム分離してから配置を組み直すことになります。</p>
+          <p>また、生成物は位相の関係が不自然なことがあります。左右の広がりが過剰で、モノラルにすると急に痩せる。これは検出ツールが見る「AIらしさ」の一つでもあります。仕上げの段階でモノラル・チェックを通し、必要ならサイド成分を抑えて、センターの密度を戻す。配信の審査でも、モノラルでの破綻は音声検査の対象になります。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>センターに残すのは骨格だけ（ボーカル・キック・ベース・スネア）。それ以外は必ず外へ出す</li>
+            <li>センター軸の左右15〜30%は空ける。コード楽器は35〜45%、アンビエンスは80%前後へ</li>
+            <li>パンを動かしたら、その場でモノラル。レベル低下・帯域の消失・定位の移動を確認する</li>
+          </ul>
+          <p>パンニングは、音を置く作業ではなく、空間を残す作業です。何を中央に残し、どこを空けるか。この2つを決めると、リバーブやEQを足す前に、ミックスの奥行きが変わります。</p>
+          <div class="mag-cta">次回（第7回）は「モノラル互換と位相 — スマートスピーカーで消える音」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第1巻・第3巻より抜粋・再構成。ファントム・センターとLCR配置、モノラル・サミング時の位相干渉についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        ]]></content:encoded>
+    </item>
     <item>
       <title>配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」</title>
       <link>https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/</link>
@@ -236,7 +474,7 @@
             <li>基準音量・小音量・モノラルの3条件で、同じ箇所を聴き直す</li>
           </ul>
           <p>音量と時間は、機材の外にある変数です。ここを固定すると、プラグインの違いやマイクの違いが、初めて正しく聴こえてきます。</p>
-          <div class="mag-cta">次回（第6回）は「モノラル互換と位相 — スマートスピーカーで消える音」をお届けします。</div>
+          <div class="mag-cta">次回（第6回）は「パンニングとステレオ音像 — センターの余白が奥行きをつくる」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第5巻より抜粋・再構成。ISO 226:2023（等ラウドネス曲線）、NIOSH の騒音曝露基準（85 dB(A)・8時間、3 dB交換則）を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         ]]></content:encoded>
     </item>

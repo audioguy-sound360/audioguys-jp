@@ -76,6 +76,8 @@ Update cadence: daily (AI music news), weekly (columns)
 - [部屋の響きを読む — 初期反射と残響がモニタリングを決める](https://audioguys.jp/articles/column-03-room-reflections-monitoring/) — 2026-12-04 · 音響コラム
 - [トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由](https://audioguys.jp/articles/column-04-true-peak-headroom/) — 2026-12-05 · 音響コラム
 - [モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき](https://audioguys.jp/articles/column-05-monitor-level-listening-time/) — 2026-12-06 · 音響コラム
+- [測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実](https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/) — 2026-12-07 · 著作権・収益
+- [パンニングとステレオ音像 — センターの余白が奥行きをつくる](https://audioguys.jp/articles/column-06-panning-stereo-depth/) — 2026-12-07 · 音響コラム
 <!-- llms:articles:end -->
 
 ## Official links
