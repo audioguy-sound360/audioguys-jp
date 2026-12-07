@@ -7,8 +7,251 @@
     <description>AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。</description>
     <language>ja</language>
     <copyright>© 2026 AUDIOGUY Inc.</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:00:00 +0900</lastBuildDate>
     <generator>build_articles.py</generator>
+    <item>
+      <title>「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位</title>
+      <link>https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+      <category>著作権・収益</category>
+      <description>12月7日、Sunoが低労力プロンプト曲の開示義務と人間関与バッジを発表し、Vobile JapanはAI生成を判定する検出サービスを公表しました。ラベル未表示の実態と韓国の「印税ゼロの1位」から、判定と申告の設計を整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/ai-music-labeling-disclosure-detection.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[
+          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は、集めたお金をどう分けるかという話を追いました。今日はその手前の工程です。そもそも「この曲はAI製なのか、そうでないのか」を、誰が、何を根拠に決めるのか。12月7日、その答えの出し方が三方向から同時に示されました。</p>
+
+          <div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>12月7日、Sunoのマイキー・シュルマンCEOが「AI、人間の創造性、収益化」に関する4原則をブログで発表しました。YouTubeの完全AI生成曲の収益除外に「趣旨に賛同する」とし、単一の低労力プロンプトで1曲を作った場合には簡易な開示を義務づけるべきだと述べています。</li>
+              <li>具体策は3つ。「Suno Liner Notes」（制作過程を示す読み取り専用リンク）、一定以上の人間の創造性がある曲に付ける任意の「human-authoredバッジ」、DSPとの協働拡大。数週間以内とされていますが、検証方法と開始日、対象プランは未公表です。</li>
+              <li>同じ日の午前11時、Vobile Japanが「AI Song Detection Service」を発表しました。配信プラットフォーム・ディストリビューター・著作権管理団体向けで、2027年1月から試験受け付け。判定の信頼度と、使われた生成モデルの推定まで出しますが、精度は公表していません。</li>
+              <li>同じ日、英ガーディアンがメジャー系レーベルの内部報告を報道しました。Spotify・YouTube・Apple Music・Deezer・TIDALで、AI生成の曲がラベルなしで数百万回再生されている実態です。ラベルの有無は、検出だけでなくアップロード時の申告に大きく依存しています。</li>
+              <li>韓国では、AIを使って制作されたMEOMURU「The Adult I Dreamed Of」が11月13日にMelonのTop 100で1位、11月29日には音楽番組でも1位になりました。それでも著作権料は1ウォンも発生していません。KOMCAにAI利用作品の登録基準がないためです。</li>
+              <li>TIDALは12月9日から完全AI生成曲の削除を始めます（約2,900万曲）。申告・検出・表示・登録という4つの工程が、別々の基準で動き始めたのが今週です。</li>
+            </ul>
+          </div>
+
+          <h4>1. 同じ日に、三つの場所で</h4>
+          <p>12月7日は、判定の設計が一斉に動いた日でした。米Sunoは自社ブログで、人間の芸術性と健全な音楽エコシステムに関する原則を発表し、生成する側から線の引き方を提案しました。同じ日の午前11時（日本時間）、Vobile JapanがAI生成音楽の識別サービスを公表。そして英ガーディアンは、大手レコード会社がまとめた内部報告をもとに、主要配信サービスでAI生成曲がラベルなしで流れている実態を報じました。</p>
+          <p>翌12月9日には、TIDALが完全AI生成曲の削除を始めます。対象は約2,900万曲。WIREDによれば、作業には数週間かかる見込みです。削除の判定はフランスのIrcam Amplifyが担い、誤判定率は0.02%未満と主張されています。</p>
+          <p>並べると、4つの異なる動詞が見えます。申告する（Suno）、検出する（Vobile・TIDAL）、表示する（各DSP）、登録する（著作権管理団体）。同じ曲が、この4つで別々の答えをもらい得るということです。制作側にとっては、どれか一つに合わせるのではなく、すべてに説明できる状態をつくる必要があります。</p>
+
+          <h4>2. Sunoの答え — 開示は義務、バッジは任意</h4>
+          <p>シュルマンCEOが挙げた原則は4つです。人間の芸術性を何より上位に置くこと。新しい道具に合わせて評価の枠組みを変えること。透明性とアーティストの選択のバランスを取ること。業界全体で協働して決めること。</p>
+          <p>いちばん具体的なのは3つ目です。「単一の低労力プロンプトで1曲まるごと作った場合のように、人間の関与がごくわずかなときは、プラットフォームとファンが知るべき理由がある。その場合は簡単な開示を義務づけるべきだ」。一方で「アーティストは、自分の制作過程を明かすかどうか、どこまで明かすかを自分で決められるべきだ」とも書いています。開示は義務、詳細は任意。この2段構えが今回の立場です。</p>
+          <p>「音楽を収益化できるかどうかは、使った道具ではなく、人間の努力と意図で決まるべきだ」という一文も、今回の主張をよく表しています。YouTubeの決定については、ブログの冒頭で「趣旨に賛同する」と明言しました。</p>
+          <p>具体策は3つ、いずれも「数週間以内」とされています。制作過程での人間の関与を示す読み取り専用リンク「Suno Liner Notes」（任意で共有）、一定以上の人間の創造性がある曲に付ける任意の「human-authoredバッジ」、そしてDSPや他のプラットフォームとの協働の拡大です。</p>
+          <p>ここで一度、立ち止まる必要があります。TechCrunchは、Sunoの説明では「複数のプロンプトで作った曲は、音楽そのものが完全にAI生成でも、人間の関与があると見なされる」と指摘しました。Sunoによれば、プラットフォーム上の曲の80%以上がカスタムモード（歌詞・スタイル・曲名を別々の欄で指定する方式）で作られています。つまり、バッジの対象は大多数になり得る。単一の長いプロンプトと、2つの短いプロンプトの違いは何か。そこはまだ示されていません。</p>
+          <p>バッジの検証方法も、開始日も、対象プランも公表されていません。そしてTechCrunchが書いたとおり、DSPがこのバッジやリンクを「完全AI生成ではない証拠」として受け入れる保証は、どこにもありません。TIDALは、自社がAIと判定した曲の94%がSuno由来だとしています。生成側が線を引く動機は、ここにあります。</p>
+
+          <h4>3. 数字で見る</h4>
+          <div class="stat-row">
+            <div class="stat"><b>80%超</b><span>Suno上の曲のうち、カスタムモードで作られた割合</span></div>
+            <div class="stat"><b>43%</b><span>TIDALが直近3か月の納品で完全AI生成と判定した割合</span></div>
+            <div class="stat"><b>73.2%</b><span>KOMCA会員調査（572人）でAIを使った／使う予定と答えた割合</span></div>
+          </div>
+          <p class="table-src">出典：Suno／Music Business Worldwide（2026.12.7）、WIRED（2026.12.7）、The Korea Times（2026.12.8）</p>
+          <p>80%という数字は、バッジの意味を考えるうえで重いものです。大多数の曲が「人間の関与あり」と自己申告できるなら、バッジは希少性ではなく、標準装備に近づきます。逆に、単一プロンプトで作る層だけが開示を求められるなら、それは「手間をかけたかどうか」を可視化する仕組みになります。どちらに転ぶかは、検証の設計次第です。</p>
+          <p>43%は、TIDALが直近3か月に受け取った納品のうち、完全AI生成と判定した割合です。1日あたり約8万5,000曲。その96%は再生がほぼゼロでした。入口に積まれた曲の大半は、聴かれないまま棚に並んでいる。この非対称が、プラットフォームが「検出して止める」側に動いた理由です。</p>
+
+          <h4>4. 日本 — 検出を買うという選択</h4>
+          <p>12月7日午前11時、Vobile Japanが「AI Song Detection Service」を発表しました。対象は音楽配信プラットフォーム、音楽ディストリビューター、著作権管理団体。2027年1月から、提供された楽曲で試せる「お試しテスト」の受け付けを始めます。</p>
+          <p>中身は2段階です。音源がAI生成か人間制作かを判定し、その信頼度を出します。AI生成と判定した場合は、どの生成モデルで作られたかまで推定します。ファイル名や投稿時の説明を見るのではなく、音声の特徴を学習したニューラルネットワークで判定する方式です。大藤健社長は「AIが人間の創造性に新たな可能性をもたらす一方で、その発展には公正さと信頼が不可欠だ。客観的なデータを提供するサービスだ」とコメントしています。</p>
+          <p>ただし、精度は公表されていません。評価データの構成も、誤判定率も、処理時間も出ていません。PR-CASTの解説も、判定結果は制作過程の証明ではないと釘を刺しています。人が演奏した部分とAI生成部分が混ざった曲、生成後に録音・編集・ミックスを重ねた曲をどう扱うかも、資料には書かれていません。</p>
+          <p>それでも日本でこの種のサービスが必要とされる理由は、制度の側にあります。JASRACは6月のガイドラインで、AIが自律的に生成した楽曲は管理対象にしない一方、人の創作的寄与が認められる作品は管理すると決めました。10月から検出技術の実証を始め、12月からクリエイター支援サービス「KENDRIX」で無料提供しています。米国のASCAP・BMI、カナダのSOCANも2025年10月に、完全AI生成作品は登録しない、人間とAIの混成は登録するという共同方針を示しました。</p>
+          <p>登録するかどうかを決めるには、判定する手段が要ります。検出サービスは、その運用上の答えです。ただし判定はあくまで参考情報で、申告を否定する根拠にはなりません。制度側も、そこはまだ整理できていません。日本で制作する以上、作品届の申告内容と、検出結果が食い違わないようにしておくことが実務になります。</p>
+
+          <h4>5. ラベルは、貼られていなかった</h4>
+          <p>同じ日、ガーディアンが報じたのは、制度の外側の現実でした。ある大手レコード会社がまとめた内部報告を入手したもので、Spotify、YouTube、Apple Music、Deezer、TIDALの5社で、AI生成の曲がラベルなしで数百万回再生されている実態が示されています。よく知られたAIアーティスト、シエナ・ローズやエンリ・ブルーの作品も、サービスによってはラベルがありませんでした。</p>
+          <p>各社の反応も分かれました。Spotifyは「ユーザーが人間のアーティストだと誤解する可能性がある場合を除き、AIペルソナにはラベルを付けない」と説明し、指摘された事例は記事執筆時点でも未表示のままでした。Appleは「影響を受けるパートナーにレビューとAIタグでの更新を通知している」と回答。YouTubeは指摘されたトラックを更新し、Deezerは「AIの痕跡を消すツールで加工されると自動検出をすり抜けることがある」としつつ、報告では最も一貫してラベルが付いていたとされます。TIDALは回答しませんでした。</p>
+          <p>数字を並べると、TIDALは直近3か月の納品の43%が完全AI生成、Deezerは2025年にカタログへ追加された曲の44%がAI生成、Spotifyは10月に7,500万曲の「スパム的なトラック」を削除したとしています。</p>
+          <p>問題は、ラベルの付け方が各社で違うことです。検出だけで決まるのではなく、配信時の申告やパートナーからのタグに大きく依存している。だから「申告しない方が得」という構造が残ります。著作権の公正利用を訴えるエド・ニュートン＝レックス氏は、各社の姿勢を「とても寛容」と評し、「検出の一部がアップロードする側の申告に頼っていることが最大の問題だ」と語りました。Sunoが単一プロンプト曲の開示を義務にしようとしているのは、この穴を生成側から塞ぐ試みだと読めます。</p>
+
+          <h4>6. 韓国 — 1位を取った曲に、印税が1ウォンもない</h4>
+          <p>韓国では、議論がもうチャートの上まで来ています。MEOMURUの「The Adult I Dreamed Of」は11月13日、韓国最大の配信サービスMelonのTop 100で1位になりました。AIを使って制作された曲としては初めてです。11月29日にはSBSの音楽番組「人気歌謡」で1位。アルバム販売、SNS、リアルタイム投票のスコアがゼロでも、TOMORROW X TOGETHERとILLITを抑えました。</p>
+          <p>それでも、この曲には著作権料が1ウォンも発生していません。KOMCA（韓国音楽著作権協会）に登録されていないからです。KOMCAは8月にAI利用作品の受け入れ基準を導入しましたが、文化体育観光部が「意見聴取が足りない」として数週間で撤回しました。</p>
+          <p>11月30日の会員説明会で、KOMCAは会員572人への調査で73.2%がAIを使った、または使う予定だと回答したと発表しています。イ・シハ会長は、プロンプトだけで生成した音楽は登録対象にしない一方、AIを道具として使った人間主導の作品は受け入れると説明しました。判断の基準は「AIを使ったかどうか」ではなく「実質的で主導的な人間の寄与があるかどうか」だと。</p>
+          <p>日本と韓国で、起きていることは同じではありません。JASRACには基準があり、KOMCAにはいま基準がありません。ただ、どちらも「申告」と「判定」の間に挟まれている点は共通です。チャート1位という市場の評価と、登録できないという権利の判断が、これほどはっきり分かれた例は、これまでありませんでした。日本でも、AIをどこまで使ったかを申告せずに登録すれば、後から取り消されるリスクが残ります。</p>
+
+          <h4>7. 比較 — 5つの判定を並べる</h4>
+          <div class="table-scroll">
+          <table class="art-table" style="min-width:760px;">
+            <tr><th>項目</th><th>YouTube</th><th>Suno</th><th>TIDAL</th><th>Deezer</th><th>JASRAC・KOMCA</th></tr>
+            <tr><td>判定する主体</td><td>YouTube（自社検出＋パートナーのタグ）</td><td>Suno（制作ツール側）</td><td>TIDAL＋Ircam Amplify</td><td>Deezer（自社検出）</td><td>管理団体（作品届と検証）</td></tr>
+            <tr><td>判定の材料</td><td>3段階区分（完全AI・一部AI・AIなし）と音声・メタデータ</td><td>プロンプト数、制作モード、Liner Notes</td><td>音源の検出結果と納品メタデータ</td><td>音源の検出（精度99.8%と主張）</td><td>申告内容＋検出技術（JASRACはKENDRIXで試験提供）</td></tr>
+            <tr><td>クリエイターの申告</td><td>パートナーが区分を申告</td><td>単一プロンプト曲は開示、バッジは任意</td><td>不要（異議申し立ては可能）</td><td>不要</td><td>必須（人の創作的寄与を保証）</td></tr>
+            <tr><td>判定の結果</td><td>購読プールから除外。広告収益は可</td><td>他社の判断材料。受け入れの保証なし</td><td>受け付け拒否・既存曲を削除（約2,900万曲）</td><td>ラベル表示・推薦除外・不正再生は分配対象外</td><td>登録・分配の可否（KOMCAは基準撤回で未整備）</td></tr>
+            <tr><td>時期</td><td>12月4日発表、順次適用</td><td>数週間以内（開始日未公表）</td><td>12月9日開始</td><td>2025年から</td><td>JASRACは6月指針、KOMCAは8月導入→撤回</td></tr>
+          </table>
+          </div>
+          <p class="table-hint">表は横にスクロールできます →</p>
+          <p class="table-src">出典：YouTube Blog（2026.12.4）、Suno（2026.12.7）、WIRED（2026.12.7）、The Guardian（2026.12.7）、JASRAC公式（AI利用作品の取り扱い）、The Korea Times（2026.12.8）。Sunoの欄は発表時点の計画で、DSP側の受け入れは未確定です。</p>
+          <p>並べると、線の引き方が3種類あることがわかります。入口で作る側に申告させる（Suno、管理団体）、出口で検出して止める（TIDAL、Deezer）、その間で表示し、収益や推薦で線を引く（YouTube、Spotify）。どの方式も、単独では完結しません。申告は嘘をつける。検出は外れる。表示は見られないことがある。だから各社は、複数を組み合わせています。</p>
+
+          <h4>8. エンジニアの視点 — 説明を1回書いて、4回使う</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <p>同じ曲が、4つの審査を通ります。YouTubeは区分、Sunoはバッジ、TIDALは検出、管理団体は登録。必要とされる証拠はどれも同じで、聞き方が違うだけです。だから記録は1セットで足ります。制作工程を、工程ごとに「人」「AI」「混在」で分けて書く。プロンプトの数とモード、モデル名とバージョン、生成日、書き出したステム、DAWのセッション、人の手で加えた編集、そしてマスターの数値。</p>
+            <p>この1枚があると、申告は変換できます。YouTube向けには3区分に、Suno向けにはLiner Notesに、管理団体向けには作品届の保証に。逆に記録がなければ、正しい申告すらできません。誤申告は後から直せますが、記録のない申告は直せません。韓国の事例が示したのは、市場の評価と権利の判断が別物になり得るということでした。だったら、権利の側に説明できる材料を先に用意しておく。</p>
+            <p>音の側から一つ補足します。検出器が見る特徴は、高域のリンギング、揃いすぎたトランジェント、過剰なステレオの広がりです。仕上げでこれを整えると、判定の信頼度は下がります。ただし、それは「AIらしさを消す」ためではなく、人が判断した音にするためです。処理を重ねた音は、定義上ハイブリッドです。であれば、何をどう処理したかを書いておく。バッジの「検証できる最小限の創造性」という曖昧な条件にも、材料を出せる状態にしておくのが、いまのところ一番確実な備えです。</p>
+            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+          </div>
+
+          <h4>9. 注意したいこと</h4>
+          <ul class="check">
+            <li>Sunoのバッジは、検証方法・開始日・対象プランが未公表です。「最小限の検証可能な創造性」の定義も示されていません。</li>
+            <li>TechCrunchは「複数プロンプトなら人間の関与あり」と解釈していますが、これはSunoの説明の読み方であり、確定した基準ではありません。</li>
+            <li>DSPがSunoのバッジやLiner Notesを証拠として受け入れる保証はありません。配信先ごとの規定に従う必要があります。</li>
+            <li>Vobileの検出精度・誤判定率・処理時間は非公表です。判定結果は制作過程の証明ではなく、申告を否定する根拠にもなりません。</li>
+            <li>ガーディアン記事の報告元レーベルは非公表で、内容は個別事例の確認です。市場全体の統計ではありません。</li>
+            <li>韓国の事例は、楽曲内でのAI利用の範囲が公開されていません。KOMCAの基準は撤回済みで、再策定の時期も未定です。</li>
+            <li>TIDALの削除は12月9日開始で、完了まで数週間かかります。誤判定時の異議申し立ての運用は限定的です。</li>
+          </ul>
+
+          <h4>まとめ</h4>
+          <p>今週わかったのは、判定が一つの基準に収束するのではなく、4つに分かれて進んでいるということでした。制作ツールは申告を求め、配信は検出を買い、プラットフォームは表示を整え、管理団体は登録の線を引く。どれが残るかは、まだわかりません。</p>
+          <p>制作側にできることは、そのどれにも耐える記録を1セット持つことです。何を使い、どこを人が決め、どんな音で仕上げたか。判定の基準が変わっても、記録の価値は変わりません。AI音源の仕上げ、配信前のチェック、メタデータとクレジットの整備のご相談は、下のリンクからどうぞ。</p>
+
+          <div class="sources">
+            <b>出典（一次資料 → 海外メディア）</b>
+            ・Suno（Mikey Shulman）— Promoting Human Artistry and a Healthy Music Ecosystem（2026.12.7） <a href="https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem" target="_blank" rel="noopener">suno.com</a><br>
+            ・Music Business Worldwide — Plot twist: Suno backs YouTube move to demonetize 100% AI music（2026.12.7） <a href="https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/" target="_blank" rel="noopener">musicbusinessworldwide.com</a><br>
+            ・TechCrunch — Suno wants to redefine what counts as AI-generated music with new label（2026.12.7） <a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/" target="_blank" rel="noopener">techcrunch.com</a><br>
+            ・Vobile Japan — 人間の制作による音楽とAI生成音楽を識別するサービスに着手（2026.12.7、プレスリリース） <a href="https://www.atpress.ne.jp/news/653766" target="_blank" rel="noopener">atpress.ne.jp</a><br>
+            ・PR-CAST — AI生成音楽を識別する「AI Song Detection」2027年1月に試験受付（2026.12.7） <a href="https://pr-cast.jp/releases/5802" target="_blank" rel="noopener">pr-cast.jp</a><br>
+            ・The Guardian — AI-generated music left unlabelled on major streaming platforms, industry report finds（2026.12.7） <a href="https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report" target="_blank" rel="noopener">theguardian.com</a><br>
+            ・The Korea Times — YouTube draws line on AI music as Korea's machine-voiced hit goes without royalties（2026.12.8） <a href="https://www.koreatimes.co.kr/entertainment/music/20261208/youtube-draws-line-on-ai-music-as-koreas-machine-voiced-hit-goes-without-royalties" target="_blank" rel="noopener">koreatimes.co.kr</a><br>
+            ・WIRED（Ars Technica転載）— Tidal Is Kicking AI Music Off Its Streaming Service（2026.12.7） <a href="https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/" target="_blank" rel="noopener">arstechnica.com</a><br>
+            ・JASRAC — 創造のサイクルとの調和がとれたAI利活用の実現に向けて（AI利用作品の取り扱い） <a href="https://www.jasrac.or.jp/aboutus/ai.html" target="_blank" rel="noopener">jasrac.or.jp</a><br>
+            ・YouTube Blog（Waleed Diab）— How we're protecting and rewarding artists as AI changes music（2026.12.4） <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/" target="_blank" rel="noopener">blog.youtube</a>
+            <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。数値・日付は発表時点のもので、その後変更される可能性があります。</div>
+          </div>
+
+          <div class="mag-cta">
+            <b>オーディオガイからのお知らせ</b><br>
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+          </div>
+
+          <div class="hashtags">#AI音楽 #AImusic #Suno #著作権 #AI生成音楽 #JASRAC #KOMCA #TIDAL #YouTube #音楽ニュース #AUDIOGUY</div>
+        ]]></content:encoded>
+    </item>
+    <item>
+      <title>EQは「引く」から始める — マスキングを解く3つの帯域</title>
+      <link>https://audioguys.jp/articles/column-07-eq-masking-carve/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/column-07-eq-masking-carve/</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+      <category>音響コラム</category>
+      <description>『バランス・エンジニアの手帖』第7回。足す前に引く。キックとベースの100〜200Hz、こもりの250〜500Hz、プレゼンスの2〜4kHz。ぶつかっている帯域を1〜3dB下げて主役を通す手順を、現場の順番どおりに整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/column-07-eq-masking-carve.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[<figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="周波数帯域ごとの音の重なりを示した図。キックとベースが100〜200Hz、こもりが250〜500Hz、プレゼンスが2〜4kHzで重なり、主役以外を1〜3dB下げる場所を斜線で示す" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">帯域のぶつかりと、引く場所</text>
+
+      <line x1="56" y1="190" x2="684" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+
+      <rect x="202" y="56" width="63" height="134" fill="#FBF4E4" opacity="0.72" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <rect x="284" y="56" width="57" height="134" fill="#FBF4E4" opacity="0.72" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <rect x="507" y="56" width="83" height="134" fill="#FBF4E4" opacity="0.72" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+
+      <text x="233" y="74" font-size="11" font-weight="700" fill="#7E6C4F" text-anchor="middle">A</text>
+      <text x="312" y="74" font-size="11" font-weight="700" fill="#7E6C4F" text-anchor="middle">B</text>
+      <text x="548" y="74" font-size="11" font-weight="700" fill="#7E6C4F" text-anchor="middle">C</text>
+      <text x="233" y="88" font-size="8" fill="#7E6C4F" text-anchor="middle">−1〜3dB</text>
+      <text x="312" y="88" font-size="8" fill="#7E6C4F" text-anchor="middle">−1〜2dB</text>
+      <text x="548" y="88" font-size="8" fill="#7E6C4F" text-anchor="middle">−1〜3dB</text>
+
+      <path d="M56,190 C 100,190 118,98 190,98 C 258,98 320,178 400,190" fill="none" stroke="#2F5D50" stroke-width="2.2"/>
+      <path d="M230,190 C 300,184 336,110 424,110 C 500,110 556,176 620,190" fill="none" stroke="#3F7273" stroke-width="2.2"/>
+      <path d="M250,190 C 330,186 388,148 520,146 C 600,144 650,178 684,188" fill="none" stroke="#C3A46B" stroke-width="2" stroke-dasharray="4 3"/>
+
+      <text x="150" y="90" font-size="10" font-weight="700" fill="#2F5D50" text-anchor="middle">Bass</text>
+      <text x="424" y="102" font-size="10" font-weight="700" fill="#3F7273" text-anchor="middle">Vocal</text>
+      <text x="632" y="164" font-size="10" fill="#7E6C4F" text-anchor="middle">Pad</text>
+
+      <line x1="202" y1="190" x2="202" y2="195" stroke="#BDCBC1" stroke-width="1"/>
+      <line x1="341" y1="190" x2="341" y2="195" stroke="#BDCBC1" stroke-width="1"/>
+      <line x1="424" y1="190" x2="424" y2="195" stroke="#BDCBC1" stroke-width="1"/>
+      <line x1="590" y1="190" x2="590" y2="195" stroke="#BDCBC1" stroke-width="1"/>
+      <line x1="672" y1="190" x2="672" y2="195" stroke="#BDCBC1" stroke-width="1"/>
+      <text x="202" y="206" font-size="9" fill="#68746E" text-anchor="middle">100Hz</text>
+      <text x="341" y="206" font-size="9" fill="#68746E" text-anchor="middle">500Hz</text>
+      <text x="424" y="206" font-size="9" fill="#68746E" text-anchor="middle">1kHz</text>
+      <text x="590" y="206" font-size="9" fill="#68746E" text-anchor="middle">4kHz</text>
+      <text x="684" y="206" font-size="9" fill="#68746E" text-anchor="end">10kHz</text>
+
+      <text x="40" y="224" font-size="10.5" fill="#68746E">A 100〜200Hz キックとベースの胴。土台を決めて、相手を引く。　B 250〜500Hz こもり。広いQで1〜2dB。</text>
+      <text x="40" y="240" font-size="10.5" fill="#68746E">C 2〜4kHz プレゼンス。主役を1つ決め、伴奏側を1〜3dB下げると、他の音が聴こえはじめます。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="帯域ごとの重なりと引く場所の模式図。100〜200Hzはキックとベースの胴、250〜500Hzはこもり、2〜4kHzはプレゼンス" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="20" font-size="9.5" font-weight="700" fill="#2F5D50">帯域のぶつかりと、引く場所</text>
+
+      <line x1="24" y1="140" x2="316" y2="140" stroke="#DCE5DE" stroke-width="1"/>
+
+      <rect x="92" y="34" width="29" height="106" fill="#FBF4E4" opacity="0.72" stroke="#C3A46B" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <rect x="133" y="34" width="27" height="106" fill="#FBF4E4" opacity="0.72" stroke="#C3A46B" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <rect x="219" y="34" width="29" height="106" fill="#FBF4E4" opacity="0.72" stroke="#C3A46B" stroke-width="0.8" stroke-dasharray="3 3"/>
+
+      <text x="106" y="48" font-size="8.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">A</text>
+      <text x="146" y="48" font-size="8.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">B</text>
+      <text x="233" y="48" font-size="8.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">C</text>
+
+      <path d="M24,140 C 55,140 62,72 100,72 C 140,72 170,132 210,140" fill="none" stroke="#2F5D50" stroke-width="1.8"/>
+      <path d="M120,140 C 155,136 175,80 210,80 C 245,80 270,128 300,140" fill="none" stroke="#3F7273" stroke-width="1.8"/>
+      <path d="M130,140 C 170,138 200,108 250,106 C 285,105 305,130 316,138" fill="none" stroke="#C3A46B" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+      <text x="92" y="151" font-size="7" fill="#68746E" text-anchor="middle">100</text>
+      <text x="160" y="151" font-size="7" fill="#68746E" text-anchor="middle">500</text>
+      <text x="214" y="151" font-size="7" fill="#68746E" text-anchor="middle">1k</text>
+      <text x="248" y="151" font-size="7" fill="#68746E" text-anchor="middle">4k</text>
+      <text x="300" y="151" font-size="7" fill="#68746E" text-anchor="end">10kHz</text>
+
+      <text x="20" y="168" font-size="8" fill="#68746E">A 100〜200Hz キックとベースの胴／B 250〜500Hz こもり。</text>
+      <text x="20" y="181" font-size="8" fill="#68746E">C 2〜4kHz プレゼンス。主役以外を1〜3dB下げます。</text>
+    </svg><figcaption>図7　帯域のぶつかりと、引く場所。100〜200Hzはキックとベースの胴、250〜500Hzはこもり、2〜4kHzはプレゼンス。主役を1つ決めて、相手側を1〜3dBだけ下げます（模式図）。</figcaption></figure>
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>ミックスが濁る。音が前に出ない。音量を上げても迫力が出ない。そういうとき、最初に疑うのは帯域です。今日はEQの話、とくに「引く」という作業について書きます。足す前に、引く。この順番を守るだけで、同じ素材が別の音になります。</p>
+
+          <h4>濁りの正体は、マスキング</h4>
+          <p>二つの音が同じ帯域で重なると、大きい方が小さい方を聞こえにくくします。これをマスキングといいます。ミックスでは、これが常に起きています。キックとベースは低域で、ボーカルとギターは中域で、シンバルとハイハットは高域で、同じ場所を取り合っている。</p>
+          <p>厄介なのは、マスキングが「濁り」としてしか聞こえないことです。原因が見えないので、多くの人は音量を上げます。すると重なりがさらに増え、聴き手は疲れ、マスターは平らになる。帯域を整理せずに音量で押すと、音は大きくなるのに情報は増えません。</p>
+          <p>だから、EQの仕事は「足す」ではなく「空ける」になります。何かを目立たせたいとき、その音を持ち上げるのではなく、邪魔している音を下げる。結果は同じでも、ミックス全体の余裕が違ってきます。</p>
+
+          <h4>覚える帯域は、3つでいい</h4>
+          <p>ぶつかりやすい場所は、経験上かなり限られています。全部を覚える必要はありません。次の3つだけで、ほとんどの「濁り」と「抜けなさ」は説明できます。</p>
+          <p><b>A. 100〜200Hz — キックとベースの胴。</b>低域の土台が重なる場所です。キックの胴と、ベースの基音から2倍音がここに来ます。両方を同じように鳴らすと、低域が膨らんで、速いパッセージが団子になります。曲の土台をどちらが担うかを決めて、もう片方を1〜3dB下げます。</p>
+          <p><b>B. 250〜500Hz — こもり（マッド）。</b>ボーカルの倍音、パッド、ギターの低域、スネアの胴が重なる場所です。ここが盛り上がると「段ボールの中から聴いている」ような音になります。広めのQで1〜2dB下げると、急に抜けが出ます。ただし下げすぎると薄くなるので、量は慎重に。</p>
+          <p><b>C. 2〜4kHz — プレゼンス。</b>ボーカルの子音、スネアのアタック、ギターの抜けが集まる帯域です。人間の耳がいちばん敏感なところなので、少しの変化が大きく聞こえます。主役を1つ決めて、伴奏側をここで下げる。逆に、主役を持ち上げると耳が痛くなるので、まず引き算で考えます。</p>
+          <p>どの帯域も、やることは同じです。「その帯域でいちばん聴こえてほしい音」を1つ決め、それ以外を下げる。3つの帯域で3回繰り返すだけで、ミックスの見通しが変わります。</p>
+
+          <h4>手順 — 4つの順番</h4>
+          <p>実際の作業は、次の順番で進めます。ソロで追い込むより、全曲を通したままの方が早く決まります。</p>
+          <p><b>1. ソロを切る。</b>全曲を流したまま、問題の帯域を聴きます。ソロで聴くと、他の音との関係が消えて、判断の基準がなくなります。マスキングは「関係」の問題なので、関係を残したまま聴くのが原則です。</p>
+          <p><b>2. 主役を決める。</b>その帯域で、聴き手に届いてほしい音を1つ選びます。キックかベースか。リードボーカルかギターか。迷ったら、曲のジャンルと歌詞の主題で決めます。</p>
+          <p><b>3. 相手を下げる。</b>主役以外の音を、1〜3dB、広めのQ（0.7〜1.5）で下げます。まず引く。ブーストは最後の手段です。</p>
+          <p><b>4. 戻して確認する。</b>バイパスで引く前と後を行き来します。引いた後に「静かになった」と感じたら、引きすぎか、帯域がずれています。「広がった」「他の音が聴こえるようになった」なら成功です。</p>
+
+          <h4>引きすぎないための目安</h4>
+          <p>EQで一番多い失敗は、削りすぎです。削った直後は「クリアになった」と感じますが、10分後に聴くと痩せている。これは、耳が変化に慣れるからです。だから、判断は時間を置いて2回行います。</p>
+          <p>目安を数字で置くなら、1か所あたり1〜3dB、Qは0.7〜1.5、動かす場所は3か所まで。狭いQで深く削ると、その帯域だけ位相が回り、音が不自然に痩せます。低域を大きく削る場合は、リニアフェーズのEQも選択肢に入ります。</p>
+          <p>もう一つ。EQは「足りないから足す」道具だと思われがちですが、実際には「ぶつかっているから空ける」道具です。ブーストを重ねると、マスキングが増えて、またブーストが必要になる。この循環に入ると、ミックスはどんどん窮屈になります。</p>
+
+          <h4>AI音源で、とくにぶつかりやすい理由</h4>
+          <p>生成した音源は、最初から「完成した音」として出てきます。ステムに分かれていない場合、個別の帯域整理はできません。そして、全体が均一に密なことが多い。多くの曲を学習した結果、各要素が同じ帯域をほどよく埋めた、平均的なミックスになっているからです。</p>
+          <p>対処は2つです。ひとつは、ステム分離してから住み分けをやり直す。もうひとつは、マルチバンドやダイナミックEQで、ぶつかっている帯域だけを動的に下げる。静的なEQでは、常に削ると痩せますが、動的なら必要な瞬間だけ空けられます。</p>
+          <p>補足すると、高域のリンギングを削るEQは、AI検出の信頼度にも影響します。ただし、それを目的にしないこと。音を良くするために削った結果として、生成物らしさが減る。順番は、いつも音が先です。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>その帯域の主役を1つ決めたか。決めずにEQを動かすと、後で必ず戻る</li>
+            <li>1か所あたり3dB以内、動かした場所は3か所以内に収まっているか</li>
+            <li>バイパスで戻したとき、引く前の方が良く聴こえないか。良く聴こえるなら、まだ引きすぎている</li>
+          </ul>
+          <p>EQは、音を足す作業ではなく、音の場所を空ける作業です。何を主役にし、何を下げるか。この2つを決めると、コンプレッサーやリバーブを足す前に、ミックスの見通しが変わります。</p>
+          <div class="mag-cta">次回（第8回）は「コンプレッションとトランジェント — アタックを残す」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。マスキング、Qと位相、ダイナミックEQについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        ]]></content:encoded>
+    </item>
     <item>
       <title>測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実</title>
       <link>https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/</link>
@@ -243,7 +486,7 @@
             <li>パンを動かしたら、その場でモノラル。レベル低下・帯域の消失・定位の移動を確認する</li>
           </ul>
           <p>パンニングは、音を置く作業ではなく、空間を残す作業です。何を中央に残し、どこを空けるか。この2つを決めると、リバーブやEQを足す前に、ミックスの奥行きが変わります。</p>
-          <div class="mag-cta">次回（第7回）は「モノラル互換と位相 — スマートスピーカーで消える音」をお届けします。</div>
+          <div class="mag-cta">次回（第7回）は「EQは引くから始める — マスキングを解く3つの帯域」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第1巻・第3巻より抜粋・再構成。ファントム・センターとLCR配置、モノラル・サミング時の位相干渉についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         ]]></content:encoded>
     </item>

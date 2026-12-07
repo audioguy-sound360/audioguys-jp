@@ -58,6 +58,7 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位](https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/) — 2026-12-08 · 著作権・収益
 - [配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」](https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/) — 2026-12-06 · プラットフォーム政策
 - [YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ](https://audioguys.jp/articles/youtube-ai-music-demonetization/) — 2026-12-05 · プラットフォーム政策
 - [PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く](https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/) — 2026-12-04 · 著作権・収益
@@ -78,6 +79,7 @@ Update cadence: daily (AI music news), weekly (columns)
 - [モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき](https://audioguys.jp/articles/column-05-monitor-level-listening-time/) — 2026-12-06 · 音響コラム
 - [測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実](https://audioguys.jp/articles/ai-music-attribution-engines-revenue-split/) — 2026-12-07 · 著作権・収益
 - [パンニングとステレオ音像 — センターの余白が奥行きをつくる](https://audioguys.jp/articles/column-06-panning-stereo-depth/) — 2026-12-07 · 音響コラム
+- [EQは「引く」から始める — マスキングを解く3つの帯域](https://audioguys.jp/articles/column-07-eq-masking-carve/) — 2026-12-08 · 音響コラム
 <!-- llms:articles:end -->
 
 ## Official links
