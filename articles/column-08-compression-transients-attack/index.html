@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>コンプレッションとトランジェント — アタックを残す | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第8回。コンプレッサーは音量ではなく時間の形を変える道具です。アタック・タイムがトランジェントを残す理由、レシオとリリースの決め方、パラレル圧縮、AI音源の平らなダイナミクスまでを整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-08-compression-transients-attack/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-08-compression-transients-attack/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-08-compression-transients-attack/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-08-compression-transients-attack/" />
+  <meta property="og:title" content="コンプレッションとトランジェント — アタックを残す | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第8回。コンプレッサーは音量ではなく時間の形を変える道具です。アタック・タイムがトランジェントを残す理由、レシオとリリースの決め方、パラレル圧縮、AI音源の平らなダイナミクスまでを整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-08-compression-transients-attack.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="コンプレッションとトランジェント — アタックを残す | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="コンプレッションとトランジェント — アタックを残す | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第8回。コンプレッサーは音量ではなく時間の形を変える道具です。アタック・タイムがトランジェントを残す理由、レシオとリリースの決め方、パラレル圧縮、AI音源の平らなダイナミクスまでを整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-08-compression-transients-attack.png" />
+  <meta property="article:published_time" content="2026-12-09" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-08-compression-transients-attack/#article",
+        "headline": "コンプレッションとトランジェント — アタックを残す",
+        "description": "『バランス・エンジニアの手帖』第8回。コンプレッサーは音量ではなく時間の形を変える道具です。アタック・タイムがトランジェントを残す理由、レシオとリリースの決め方、パラレル圧縮、AI音源の平らなダイナミクスまでを整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-08-compression-transients-attack.png"],
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-08-compression-transients-attack/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "コンプレッションとトランジェント — アタックを残す", "item": "https://audioguys.jp/articles/column-08-compression-transients-attack/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第8回</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">音響コラム · 第8回</span>
+      <h1>コンプレッションとトランジェント — アタックを残す</h1>
+      <p class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="アタック・タイムによるトランジェントの残り方を示した図。入力の頭は、速いアタックではしきい値まで削られて平らになり、遅いアタックでは頭が残ったまま胴だけが下がる" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">トランジェントとアタック・タイム</text>
+
+      <text x="56" y="48" font-size="9.5" fill="#68746E">① 入力（未加工）</text>
+      <text x="400" y="48" font-size="9.5" fill="#68746E">② 出力（アタック別）</text>
+
+      <line x1="56" y1="190" x2="332" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="56" y1="56" x2="56" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="56" y1="96" x2="332" y2="96" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <path d="M 60 190 L 66 62 C 78 108, 92 150, 116 162 C 150 176, 200 181, 260 184 L 330 186" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+
+      <text x="100" y="64" font-size="8.5" fill="#7E6C4F">頭（トランジェント）</text>
+      <text x="328" y="90" font-size="8.5" fill="#7E6C4F" text-anchor="end">しきい値</text>
+      <text x="330" y="206" font-size="9" fill="#68746E" text-anchor="end">時間</text>
+
+      <line x1="400" y1="190" x2="684" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="400" y1="56" x2="400" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="400" y1="96" x2="684" y2="96" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <path d="M 404 190 L 410 62 C 422 108, 436 150, 460 162 C 494 176, 544 181, 604 184 L 676 186" fill="none" stroke="#BDCBC1" stroke-width="1.2"/>
+      <path d="M 404 190 L 410 100 C 424 134, 448 158, 476 166 C 516 176, 584 181, 676 186" fill="none" stroke="#C3A46B" stroke-width="2" stroke-dasharray="5 3" stroke-linecap="round"/>
+      <path d="M 404 190 L 410 62 C 420 92, 432 140, 456 158 C 492 175, 544 181, 604 184 L 676 186" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+
+      <line x1="545" y1="63" x2="559" y2="63" stroke="#C3A46B" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="564" y="66" font-size="8.5" fill="#7E6C4F">速い：頭が削られる</text>
+      <line x1="545" y1="79" x2="559" y2="79" stroke="#2F5D50" stroke-width="2"/>
+      <text x="564" y="82" font-size="8.5" fill="#2F5D50">遅い：頭が残る</text>
+
+      <text x="40" y="224" font-size="10.5" fill="#68746E">アタック・タイムは、トランジェントを潰すか通すかを決めます。</text>
+      <text x="40" y="240" font-size="10.5" fill="#68746E">速い＝平ら、遅い＝頭が残る。ゲインリダクションは2〜4dBから。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="アタック・タイムとトランジェントの模式図。入力の頭は、速いアタックでは削られ、遅いアタックでは残る" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="20" font-size="9.5" font-weight="700" fill="#2F5D50">トランジェントとアタック・タイム</text>
+
+      <line x1="24" y1="136" x2="316" y2="136" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="24" y1="36" x2="24" y2="136" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="24" y1="70" x2="316" y2="70" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+
+      <path d="M 28 136 L 33 40 C 43 78, 54 108, 74 118 C 110 130, 160 134, 220 135 L 312 136" fill="none" stroke="#BDCBC1" stroke-width="1.1"/>
+      <path d="M 28 136 L 33 74 C 45 100, 66 118, 92 124 C 130 132, 190 135, 312 136" fill="none" stroke="#C3A46B" stroke-width="1.7" stroke-dasharray="5 3" stroke-linecap="round"/>
+      <path d="M 28 136 L 33 40 C 41 64, 50 104, 74 118 C 112 131, 170 134, 312 136" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round"/>
+
+      <text x="170" y="48" font-size="7.5" fill="#7E6C4F">速い：頭が削られる</text>
+      <text x="170" y="60" font-size="7.5" fill="#2F5D50">遅い：頭が残る</text>
+      <text x="170" y="34" font-size="7.5" fill="#68746E">入力は灰色</text>
+      <text x="308" y="66" font-size="7" fill="#7E6C4F" text-anchor="end">しきい値</text>
+
+      <text x="20" y="158" font-size="8" fill="#68746E">アタック・タイムが、頭を潰すか残すかを決めます。</text>
+      <text x="20" y="174" font-size="8" fill="#68746E">速い＝平ら、遅い＝頭が残る。GRは2〜4dBから。</text>
+    </svg><figcaption>図8　アタック・タイムとトランジェント。入力の頭（左）は、速いアタックでは潰れて平らになり、遅いアタックでは頭が残ったまま胴だけが下がります。ゲインリダクションは2〜4dBから（模式図）。</figcaption></figure>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>コンプレッサーをかけても音が前に出ない。むしろ平板になった。そんなとき、多くの人はレシオを上げ、スレッショルドを下げます。逆です。今日はコンプレッションの話、とくに「アタックを残す」という一点について書きます。</p>
+
+          <h4>音の「前」は、最初の数十ミリ秒で決まる</h4>
+          <p>キックのアタック、スネアのアタック、声の子音。音が「鳴った」と分かる最初の数十ミリ秒を、トランジェントといいます。この部分には、広い帯域のエネルギーが短時間だけ集中しています。だから耳は、ここで音の位置と種類を判断します。何が、どこで、どれくらいの強さで鳴ったのか。</p>
+          <p>音が前に出るかどうかは、このトランジェントが残っているかで、かなり決まります。逆に、どれだけ音量を上げても、頭が潰れていれば「大きいのに遠い」音になります。ラジオやテレビの圧縮音声で、音が近いのに迫力がないと感じるのは、このためです。</p>
+
+          <h4>コンプレッサーが変えているのは、音量ではなく時間</h4>
+          <p>コンプレッサーは「大きい音を下げる道具」と説明されます。間違いではありませんが、実務では不十分です。実際に変えているのは、時間軸に沿った音量の形、つまりエンベロープです。しきい値を超えた部分を、どれくらいの速さで下げ始め、どれくらいの速さで戻すか。この2つの時間が、音の形をつくります。</p>
+          <p>アタック・タイムは、しきい値を超えてから圧縮が効き始めるまでの時間です。ここが短いと、トランジェントの頭から圧縮がかかり、山が削られます。長いと、頭はそのまま通り、少し後ろから圧縮がかかる。同じレシオ、同じしきい値でも、アタック・タイムだけで音の印象は別物になります。</p>
+          <p>リリース・タイムは、しきい値を下回ってから元の音量に戻るまでの時間です。短すぎると、波形が細かく上下して「ポンピング」が起きます。長すぎると、次の音の頭が下がったままになります。アタックとリリースは、必ず2つセットで決めます。</p>
+
+          <h4>数値の出発点</h4>
+          <p>現場で迷ったときの出発点を置いておきます。しきい値は、ゲインリダクションが2〜4dBになるあたり。レシオは2:1〜4:1。アタックは、キックとスネアで10〜30ms、ボーカルで5〜15ms、ベースで20〜40ms。リリースは80〜250ms。これは正解ではなく、そこから耳で詰めるためのスタートです。</p>
+          <p>考え方はシンプルです。頭を残したいならアタックを遅くする。胴を揃えたいなら速くする。ボーカルで語頭をはっきりさせたいなら、5〜15msの範囲で、子音が抜ける位置を探します。キックでアタックだけ残して胴を沈めたいなら、30ms前後から試します。</p>
+          <p>ひとつ注意があります。アタックを遅くしすぎると、圧縮が効く前に音が通りすぎて、聴感上は「何もしていない」に近づきます。ゲインリダクションのメーターだけが動いていて、音が変わらない。そのときは、しきい値かレシオを見直します。時間だけをいじり続けると、迷います。</p>
+
+          <h4>2段掛けと、パラレル</h4>
+          <p>1台で大きく動かすより、軽く2段掛けるほうが扱いやすい場面があります。1段目でトランジェントを整え、2段目で全体の密度を揃える。1段あたりのゲインリダクションは1〜3dBに抑える。すると、耳慣れした「潰れた音」になりにくく、時間の形を細かく決められます。</p>
+          <p>パラレル圧縮も有効です。原音を残したまま、強く潰した信号を下に混ぜる。原音のトランジェントはそのまま残り、混ぜた分だけ密度と厚みが増します。ドラムのバスやボーカルで使いやすい方法です。注意点は、混ぜる信号のアタックを潰しすぎないこと。原音と足したときに、頭が二重に聴こえることがあります。位相とタイミングを必ず確認します。</p>
+
+          <h4>ルックアヘッドとオーバーサンプリング</h4>
+          <p>ルックアヘッドは、入力を少し先読みして圧縮をかける機能です。速いアタックを安全にかけられますが、先読みの分だけ音の頭がわずかに下がる（プリ・トランジェント）ことがあります。マスタリングのリミッターでは当たり前に使われますが、個別トラックで強くかけると、アタックの「立ち上がり」が丸くなります。</p>
+          <p>速いアタックと高いレシオを組み合わせると、非線形な処理で高域が折り返す（エイリアシング）ことがあります。DAWのオーバーサンプリングをオンにすると、耳につく濁りが減ることがあります。処理順は、まず時間を決め、次に音色を確認する。順番を逆にすると、何を直しているのか分からなくなります。</p>
+
+          <h4>AI音源のダイナミクスは、すでに平ら</h4>
+          <p>生成した音源は、最初から圧縮がかかったような音で出てくることが多いです。トランジェントが揃い、曲中の音量差が小さく、各パートの密度が均一。人の演奏にある「強く叩いた一発」が少ない。これは学習の結果で、多くの曲の平均に寄っているからです。</p>
+          <p>だから、AI音源にさらにコンプレッションを重ねると、すぐに平板になります。まず疑うべきは、コンプレッサーの設定ではなく、素材の段階です。トランジェント・シェイパーで頭を立て、必要なところだけ弱く圧縮する。ダイナミクスを「作る」のではなく、「戻す」感覚です。</p>
+          <p>もう一つ、検出の話を補足します。生成物らしさの手がかりの一つが、揃いすぎたトランジェントです。コンプレッサーで潰すと、この特徴は強まります。逆に、頭を立てて揺らぎを戻すと、人の演奏に近づきます。ただし、それを目的にしないこと。音が良くなるから結果としてそうなる、という順番です。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>ゲインリダクションは2〜4dBに収まっているか。メーターが常時5dB以上動くなら、しきい値かレシオが高すぎる</li>
+            <li>アタックを遅くしたとき、頭が残っているか。バイパスと行き来して、前に出る感じが増えているか</li>
+            <li>リリースを短くしすぎて、ポンピングしていないか。とくに低域とボーカルで確認する</li>
+          </ul>
+          <p>コンプレッションは、音量を下げる作業ではなく、音の時間の形を決める作業です。どこを残し、どこを揃えるか。これを決めると、EQやリバーブを足す前に、音が前に出ます。</p>
+          <div class="mag-cta">次回（第9回）は「サイドチェインとグルーヴ — キックがベースを沈める瞬間」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。アタック・リリースとトランジェント、パラレル圧縮、ルックアヘッドとエイリアシングについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-08-compression-transients-attack/" target="_blank" rel="noopener">はてなブックマーク</a>
+        <a href="https://twitter.com/intent/tweet?text=コンプレッションとトランジェント — アタックを残す&url=https://audioguys.jp/articles/column-08-compression-transients-attack/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/column-01-gain-staging-headroom/"><span class="r-cat">音響コラム</span><span class="r-title">音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</span></a></li>
+                <li><a href="/articles/column-02-distance-reverb-depth/"><span class="r-cat">音響コラム</span><span class="r-title">距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</span></a></li>
+                <li><a href="/articles/column-03-room-reflections-monitoring/"><span class="r-cat">音響コラム</span><span class="r-title">部屋の響きを読む — 初期反射と残響がモニタリングを決める</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>

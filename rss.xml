@@ -7,8 +7,246 @@
     <description>AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。</description>
     <language>ja</language>
     <copyright>© 2026 AUDIOGUY Inc.</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:00:00 +0900</lastBuildDate>
     <generator>build_articles.py</generator>
+    <item>
+      <title>手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた</title>
+      <link>https://audioguys.jp/articles/tunecore-japan-ai-review-c2pa/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/tunecore-japan-ai-review-c2pa/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <category>プラットフォーム政策</category>
+      <description>TuneCore Japanが11月24日に導入したAI審査で、承認済みのSuno V6の曲まで差し戻されています。C2PAの来歴情報はDAWで消え、手をかけた曲ほど通らない。何が起きているかを整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/tunecore-japan-ai-review-c2pa.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[
+          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は、AIで作った曲かどうかを誰が決めるのかという話を追いました。今日は、その判定が日本の配信の入り口で実際にどう動いているかを見ます。TIDALが完全AI生成曲の削除を始める今日、日本では削除より手前の「受け付けるかどうか」で、別の選別が起きています。</p>
+
+          <div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>TuneCore Japanは11月24日付で利用規約とガイドラインを改定しました。AIを使った楽曲は、適切にライセンスされた学習データで開発されたモデルに限って配信でき、承認済みとして挙がっているのはGoogle Flow Music（Lyria）とSuno V6の2つだけです。Sunoの旧バージョンは対象外とされています。</li>
+              <li>提出されたすべての楽曲は、外部の第三者の検出システムで分析されます。どのモデルが検出されたか、どのモデルなら登録できるかは開示されず、制作過程の資料を送っても審査結果は変わらない、という案内が複数のクリエイターに届いています。</li>
+              <li>11月下旬以降、承認済みのはずのSuno V6で作った曲の差し戻しが相次いで報告されています。12月8日には、Suno Studioだけで編集したV6の曲が正式に却下されたという投稿がありました。</li>
+              <li>背景には、Sunoがダウンロード音源に付けるC2PAの来歴証明の脆さがあります。音を1バイト変える、アーティスト名を1文字変える、再エンコードする、無変換でコピーする、Suno Studioから書き出す。いずれかで証明は切れるか、消えます（TechnoEdgeの検証、12月6日）。</li>
+              <li>結果として「生成したまま出した曲は通り、DAWで仕上げた曲は落ちる」という逆転が起きました。12月6日には、Sunoの出力をそのまま出したシングルが通過し、ステム分離して仕上げた曲が却下された例が公開されています。</li>
+              <li>12月7日には、Suno Studioで編集した曲をSuno V6のRemasterにかけて来歴を付け直し、審査を通した例も報告されました。ただし音は変わる暫定策で、TuneCore Japanは公に説明していません。</li>
+            </ul>
+          </div>
+
+          <h4>1. 11月24日に、入り口の条件が変わった</h4>
+          <p>TuneCore Japanは2026年11月24日付で「チューンコアジャパンディストリビューションサービス利用規約」を改定し、AIを使ったリリースに関するガイドラインを新しくしました（新規利用者は11月10日から適用）。第5条では、コンテンツ制作にAIを使う場合の条件として6項目を挙げています。適切にライセンスされた、または著作権の消滅した学習データだけで開発されたモデルを使うこと。サービスの利用条件を守ること。他人の声や外見を無断で模倣しないこと。大量生成スパムをしないこと。AI使用の有無を申告すること。そして、同社が定める条件とガイドラインを守ること。</p>
+          <p>あわせて、提出されたすべてのコンテンツを外部の第三者の検出システムで分析できること、条件を満たさないと判断した場合はリリースを承認しない、あるいは配信を中止・停止できること、AI使用の情報を配信先ストアに提供できることが明記されました。申告に虚偽があれば、差し戻しやアカウント停止の対象になるとも書かれています。</p>
+          <p>ガイドラインが「現在承認済みのパートナーやツール」として挙げているのは、Google Flow Music（Lyria）とSuno V6の2つです。Sunoは「旧バージョンは対象外」と明記されています。なぜV6だけなのかは、親会社の契約にあります。Believeは9月8日、Sunoとの戦略的提携を発表しました。Sunoが業界パートナーと作る新しいモデル（V6以降）の出力は、BelieveとTuneCoreから配信できる。それ以前のモデルの曲は、配信対象にならない。TuneCore Japanの承認リストは、この契約の線をそのまま引いたものです。</p>
+          <p>申告は、ジャケット画像・音源・作詞・作曲に分かれています。AIのマスタリングやミキシング（iZotope Ozone、LANDRなど）、ピッチ補正やノイズ除去、VOCALOIDなどの音声合成ソフトは「AI使用」に含まれません。人が作った音を整える使い方と、中身を生成する使い方を分けているわけです。</p>
+          <p>もう一つ、実務に効く点があります。事前の判定は行わない、とFAQに書かれています。出してみるまで、通るかどうかは分かりません。生成に使ったサービス名・バージョン・生成日が分かる画面と、商用利用できるプランの領収書を保管しておくこと。審査の過程で確認を求められる場合がある、というのが同社の案内です。</p>
+
+          <h4>2. 数字で見る — 承認は2つ、証明書は14KB、壊れるのは1バイト</h4>
+          <div class="stat-row">
+            <div class="stat"><b>2ツール</b><span>TuneCore Japanが承認済みとする生成AI。Google Flow Music（Lyria）とSuno V6</span></div>
+            <div class="stat"><b>約14KB</b><span>Sunoが音源に付けるC2PA証明書の大きさ。4分のMP3（5.7MB）の0.3%未満</span></div>
+            <div class="stat"><b>1バイト</b><span>音を1バイト変える、またはアーティスト名を1文字変えると、証明書と音の結びが外れる</span></div>
+          </div>
+          <p class="table-src">出典：TuneCore Japan「AIを使用したリリースに関するガイドライン」（2026.11.24改定）、テクノエッジ（2026.12.6）</p>
+          <p>2ツールという数字は、条件の厳しさをそのまま表しています。Sunoを使っていればよいのではなく、V6で生成したのでなければなりません。旧バージョンで作った素材をV6で編集し直した曲も、検出システムが提出音源を分析する以上、元の生成部分が条件を満たさなければ承認されない場合がある、とFAQは書いています。</p>
+          <p>14KBと1バイトという数字は、別のことを示しています。証明書は小さい。だから簡単に失われる。そして、失われても音はまったく変わらない。審査に出すファイルと、Sunoが署名したファイルは、多くの場合で別物です。</p>
+
+          <h4>3. 証明書の中身 — C2PAは「何を、どこに」書いているか</h4>
+          <p>12月6日、テクノエッジの松尾公也氏が、Sunoの音源に埋め込まれた証明書を開けて公開しました。Suno Credentialsは、波形を分析する検出器ではありません。ファイルに付いたC2PA（Content Credentials）の来歴情報を読む道具です。同氏は自作のAI楽曲判別ツール「Blush」に読み取り機能を足し、中身を確認しました。</p>
+          <p>構造は標準どおりでした。MP3では、ファイル先頭のID3タグの中、GEOBという枠にMIMEタイプ「application/c2pa」で入っています。WAVでは、音の本体の後ろに「C2PA」という名前のRIFFチャンクとして付きます。どちらも14KB足らず。4分のMP3が5.7MBですから、ファイル全体の0.3%にも満たない大きさです。</p>
+          <p>中身はJUMBFという入れ子の箱で、4つの添え書き（assertion）と、その一覧のハッシュ、署名が入っています。添え書きは、学習済みモデルの生成物であることを示す「trainedAlgorithmicMedia」、コンテンツID・作成日時・Suno, Inc.・Suno・v6を含む来歴、指紋方式「com.suno.fingerprint.v4」とコンテンツID、そして証明書以外の全バイトのSHA-256です。署名はES256で、発行者はSuno自身のルート認証局、DigiCertの時刻印が付きます。生成に使われたのは、C2PAの参照実装c2pa-rsの0.89.0でした。</p>
+          <p>問題は、この結合の切れやすさです。松尾氏が試した範囲では、次の操作で証明書は無効になるか、消えました。</p>
+          <div class="table-scroll">
+          <table class="art-table">
+            <tr><th>加えた変更</th><th>証明書はどうなるか</th></tr>
+            <tr><td>アーティスト名を1文字変える</td><td>音との結び（ハッシュ）が外れる</td></tr>
+            <tr><td>音を1バイト変える</td><td>音との結びが外れる</td></tr>
+            <tr><td>MP3を再エンコードする</td><td>証明書ごと消える</td></tr>
+            <tr><td>無変換でコピーする（ffmpegの-c copy）</td><td>証明書ごと消える</td></tr>
+            <tr><td>Suno Studioから書き出す</td><td>そもそも付いてこない</td></tr>
+          </table>
+          </div>
+          <p class="table-src">出典：テクノエッジ（松尾公也）「Sunoで作った曲に付く「AI生成証明書」を開けて試してみた」（2026.12.6）</p>
+          <p>いちばん効くのは最後の2行です。音にまったく手を加えない無変換コピーでも、ffmpegがC2PAの枠を運ばないため証明書は消えます。そして、Sunoから落としたファイルをSuno Studioに読み込んで書き出すと、そもそも付いてきません。DAWに読み込んで書き出せば消え、マスタリングすれば消える。普通に曲を作るだけで、証明書は失われるということです。</p>
+          <p>だからこれは、AIを「見つける」仕組みではなく、AIを使ったと「正直に言う」仕組みだと、松尾氏は書いています。あるときは強い証拠になり、ないときは何の証拠にもなりません。人の録音と、DAWを通ったAI音源は、メタデータの上では区別がつかない。</p>
+
+          <h4>4. 何が起きたか — 3週間の記録</h4>
+          <p>ここからは、クリエイターが公開している記録を並べます。個別の経緯はそれぞれの投稿によるもので、TuneCore Japanは公に説明していません。</p>
+          <p>11月25日、UnderDogRecordsがEP『揺れるDream Catcher』を申請しました。Sunoの有料プランで作り、歌詞は本人の作詞、AI使用も申告済み。翌26日の結果は「利用規約を満たしていない音源生成AIサービスで制作された楽曲の可能性が高い」。断定ではないのに、配信はできない、という文面でした。</p>
+          <p>問い合わせへの27日の回答は、外部の第三者の検出システムで分析した結果、ライセンス状況が確認できないモデルの使用が検出された、検出されたサービス名やバージョン、登録可能なモデルは案内しない、制作過程の資料を送っても結果は変わらない、というものでした。指示に従って音源を差し替えて再提出すると、28日には今度は「配信をお受け付けできないコンテンツ」。理由として複数アカウントの可能性、ストア条件不適合の可能性、第三者権利音源の可能性、当社が不適当と判断、の4つが並び、どれに当たるかは特定されませんでした。</p>
+          <p>同じ28日、Suno V6で制作したという『浅葱の色は朱に染まる』にも「要確認」が届いています。30日には、担当者が変わっても、作品が変わっても、返ってきた文章は27日の回答と一言一句同じだった、とUnderDogRecordsは書いています。</p>
+          <p>月末には、別の切り分けも出てきました。Moonlit Vox Recordsは11月30日、同じSuno V6でも、V4時代から使い続けている旧いVoiceで作った曲は差し戻され、新しいVoiceで作った曲は通った、と報告しています。制作手順はほぼ同じ。違いはVoiceだけ。原因と断定はできないが、という留保付きです。</p>
+          <p>12月3日、ITライターの青木恵美氏は、DAWで楽器を減らしたアコースティック版が「音源ファイル」の差し替えを求められたと書き、5日にはSuno純正の編集環境「Suno Studio」でステムをミュートして書き出した音源も、同じ理由で差し戻されたと報告しました。Sunoの工具で編集しても通らないのか、という疑問です。</p>
+          <p>そして12月6日14時28分、UnderDogRecordsのシングル『誰がために音は鳴る』が審査を通過しました。Sunoで生成した音源をそのまま出した、いわゆるポン出しの曲です。配信開始は12月16日以降。一方で、ステム分離してDAWで音響設計をし、音質を整えた2作品は却下されたままでした。「手をかけた曲は落ちて、ポン出しは通る」。同氏はそう書いています。</p>
+          <p>同じ6日には、未加工のV6のWAVをSunoのツールで確認したうえで出したのに「承認された生成AIで作られたことを確認できない」と保留された、という報告も出ています。同じ日に、V6のCover機能で作り直した版は通った、とも。逆に、DAWでマスタリングした7曲はいまのところ差し戻されていない、という報告もあり、結果は一貫していません。</p>
+          <p>12月7日14時28分、青木氏のアコースティック版が配信手続きに入りました。Suno Studioで編集した音源を、Suno V6のRemasterにかけたところ、Suno CredentialsでV6の来歴が表示されるようになった。その音源を出したところ通った、という経緯です。音は変わる処理なので、仕上がりを聴いて確認してほしい、という注記付きでした。</p>
+          <p>12月8日には、Suno Studioだけで編集したV6の曲に正式な却下が届いた、という投稿がありました。その前の投稿では、未加工のV6のダウンロードが3回目の差し戻しになり、検出の詳細は開示しない、制作の証明を出しても結果は変わらない、という案内を受けたとしています。Sunoは8日、問題に取り組んでいるとメールで回答。TuneCore Japanからの回答は、その時点ではありませんでした。</p>
+
+          <h4>5. 比較 — 入り口と出口は、何を読んでいるか</h4>
+          <div class="table-scroll">
+          <table class="art-table" style="min-width:700px;">
+            <tr><th>項目</th><th>TuneCore Japan</th><th>TIDAL</th><th>YouTube</th><th>JASRAC・KOMCA</th></tr>
+            <tr><td>何を決めるか</td><td>配信を受け付けるか</td><td>置くか、削除するか</td><td>収益を分配するか</td><td>登録し、分配するか</td></tr>
+            <tr><td>判定の材料</td><td>外部の第三者の検出＋AI使用の申告</td><td>Ircam Amplifyの検出＋納品メタデータ</td><td>申告（完全・一部・なし）＋検出＋ラベル</td><td>申告＋検出（JASRACはKENDRIXで試験提供）</td></tr>
+            <tr><td>対象・承認</td><td>Google Flow Music、Suno V6のみ</td><td>完全AI生成を拒否（約2,900万曲を削除）</td><td>完全AI生成を購読プールから除外</td><td>人間の創作的寄与がある作品</td></tr>
+            <tr><td>作り手が示せるもの</td><td>申告、生成画面、領収書。ただし結果は変わらないとの案内</td><td>異議申し立て</td><td>パートナー経由の区分申告</td><td>作品届の申告内容</td></tr>
+            <tr><td>時期</td><td>2026年11月24日改定</td><td>12月9日開始</td><td>12月4日発表、順次適用</td><td>JASRACは6月指針・12月KENDRIX、KOMCAは基準撤回</td></tr>
+          </table>
+          </div>
+          <p class="table-hint">表は横にスクロールできます →</p>
+          <p class="table-src">出典：TuneCore Japan ガイドライン・FAQ（2026.11.24改定）、WIRED（2026.12.6）、YouTube公式ブログ（2026.12.4）、JASRAC公式、The Korea Times（2026.12.8）。TuneCore Japanの欄は公表資料とクリエイターの報告に基づきます。</p>
+          <p>並べると、読んでいるものが違います。TIDALとYouTubeは音そのものと申告、TuneCore Japanは「承認されたモデルの出力だと機械が確認できるか」、管理団体は「人の創作的寄与が説明できるか」。同じ曲が、4か所で別の理由で止まり得ます。</p>
+          <p>制作側から見ると、TuneCore Japanの審査はもっとも厄介です。出口のTIDALは、止められたら異議を申し立てられる。YouTubeは、除外されても公開はできる。TuneCore Japanは、通らなければ配信そのものが始まらず、しかも理由の詳細と是正手段が示されない。入り口で止まるということは、あとの工程がすべて止まるということです。</p>
+
+          <h4>6. エンジニアの視点 — 署名は書き出しで消える。ならば、何を残すか</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <p>この問題を技術的に整理すると、1文になります。Sunoが署名するファイルと、配信先に届くファイルは、別のオブジェクトである、と。C2PAのハッシュは「証明書以外の全バイト」に結びついています。したがって、マスタリングやステム分離、再書き出しは、メタデータの世界では「改ざん」ではなく「別のファイルの誕生」です。私たちが音を良くするために行う作業は、来歴の側から見れば消去に当たります。</p>
+            <p>だから、制作の順番を変える必要があります。第一に、Sunoから落とした未加工のファイルを、リリース用とは別に保管する。これは音源ではなく、照合のための資料です。第二に、完成マスターをSuno Credentialsに通し、審査側に何が見えるかを提出前に知る。第三に、生成画面・バージョン・生成日・領収書・セッション・ステムを、リリース単位で残す。TuneCore JapanのFAQが求めているのは、まさにこの一式です。</p>
+            <p>来歴を残したまま仕上げたい場合は、Suno V6のRemasterで最終工程をやり直す経路があります。12月7日に通った例がそれです。ただしこれは音を変える処理です。マスターの判断を検出器に渡すのではなく、意図した仕上がりになっているかを必ず聴いて決める。ここは譲れません。</p>
+            <p>音の側から一つ補足します。音響分析型の検出器が見ているのは、高域の残差、揃いすぎたトランジェント、過剰なステレオの広がりです。仕上げでこれを整えると、検出の信頼度は下がることがあります。ただし、それを目的にすると音が痩せます。整えるのは音楽として必要だから整える。結果として生成物らしさが減るのは、副産物です。順番を逆にすると、審査は通っても作品が残りません。</p>
+            <p>最後に。DAWやマスタリングソフトがC2PAを運び、編集履歴を書き足せるようになれば、この問題の半分は技術で解けます。それまでは、出す側が「説明できる状態」を保つしかありません。記録は、審査の基準が変わっても価値を失いません。</p>
+            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+          </div>
+
+          <h4>7. 注意したいこと</h4>
+          <ul class="check">
+            <li>個々の差し戻しはクリエイターの公開報告で、TuneCore Japanは経緯を公に説明していません。投稿の内容は各氏の主張です。</li>
+            <li>検出システムの仕様（C2PAか、電子透かし、音響分析、複合か）は非公開です。来歴情報の消失が差し戻しの原因だと断定はできません。</li>
+            <li>未加工のV6音源が差し戻された報告もあり、来歴だけで説明がつかない事例があります。逆に、DAWで仕上げた曲が通っている報告もあり、相関は一貫していません。</li>
+            <li>旧Voiceと新しいVoiceの違いを原因とする見方も、1組の比較からの推測です。TuneCore Japanは認めていません。</li>
+            <li>Remasterは音を変えます。意図した仕上がりか、必ず聴いて確認してください。全ての曲で通る保証もありません。</li>
+            <li>承認リストと条件は変わります。契約・ガイドラインの最新版を確認してください。配信先ストアの基準は、ディストリビューターの承認より優先される場合があります。</li>
+          </ul>
+
+          <h4>まとめ</h4>
+          <p>今週わかったのは、配信の入り口が「音楽を聴く場所」から「証明書を読む場所」に変わりつつある、ということでした。読む側は音を聴かず、ファイルの末尾14KBを見る。けれどその14KBは、私たちが音を良くする最初の工程で消える。ルールと技術が、まだ噛み合っていません。</p>
+          <p>制作側にできることは、限られています。未加工のダウンロードを残す。提出前にSuno Credentialsで確認する。生成画面と領収書とセッションを保存する。来歴を残したい曲は、SunoのRemasterで仕上げ直す経路も試す。そして、審査に合わせて音を歪めない。配信前のチェックやマスタリング、リリースごとの記録整備のご相談は、下のリンクからどうぞ。</p>
+
+          <div class="sources">
+            <b>出典（一次資料 → 実務検証・報道）</b>
+            ・TuneCore Japan — AIを使用したリリースに関するガイドライン（2026.11.24改定） <a href="https://support.tunecore.co.jp/hc/ja/articles/45273817681945" target="_blank" rel="noopener">support.tunecore.co.jp</a><br>
+            ・TuneCore Japan — 生成AIを利用したリリースの登録・よくあるご質問 <a href="https://support.tunecore.co.jp/hc/ja/articles/63703120745625" target="_blank" rel="noopener">support.tunecore.co.jp</a><br>
+            ・TuneCore Japan — チューンコアジャパンディストリビューションサービス利用規約（第5条、2026.11.24改定） <a href="https://www.tunecore.co.jp/terms/person" target="_blank" rel="noopener">tunecore.co.jp</a><br>
+            ・Believe — Believe and Suno announce strategic partnership（2026.9.8） <a href="https://www.believe.com/press-release/believe-and-suno-announce-strategic-partnership/" target="_blank" rel="noopener">believe.com</a><br>
+            ・Suno — A New Partnership with Believe and TuneCore（2026.9.8） <a href="https://suno.com/blog/believe-partnership" target="_blank" rel="noopener">suno.com</a><br>
+            ・テクノエッジ（松尾公也）— Sunoで作った曲に付く「AI生成証明書」を開けて試してみた（2026.12.6） <a href="https://www.techno-edge.net/article/2026/12/06/5914.html" target="_blank" rel="noopener">techno-edge.net</a><br>
+            ・note（Jun OKUNO）— なぜSuno V6でも差し戻されるのか？ TuneCore JapanのAI楽曲審査とSunoの検出ツールを解説（2026.12.6） <a href="https://note.com/junokuno/n/nd9ed7b5ebef8" target="_blank" rel="noopener">note.com</a><br>
+            ・note（青木恵美）— 【TuneCore Japan審査】Suno Studioで編集したAI楽曲を無事に配信するための暫定ハック（2026.12.7） <a href="https://note.com/aokiemi/n/n2d5f92c81c14" target="_blank" rel="noopener">note.com</a><br>
+            ・note（UnderDogRecords）— ポン出しは通って、手をかけた曲は落ちる（2026.12.6） <a href="https://note.com/underdogrecords/n/n22d6e6e084e7" target="_blank" rel="noopener">note.com</a><br>
+            ・note（Moonlit Vox Records）— TuneCore申請差し戻しの理由と対策（2026.12.1） <a href="https://note.com/moonlitvox/n/n9f7916f4bb33" target="_blank" rel="noopener">note.com</a><br>
+            ・The AI Musicpreneur — TuneCore JapanのAIチェックがSuno v6の曲を差し戻している（2026.12.8） <a href="https://www.aimusicpreneur.com/ai-music-news/tunecore-japan-ai-check-sends-back-suno-v6-songs-december-2026/" target="_blank" rel="noopener">aimusicpreneur.com</a><br>
+            ・Suno — Suno Credentials（来歴情報の確認ツール） <a href="https://suno.com/suno-credentials" target="_blank" rel="noopener">suno.com</a>
+            <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。数値・日付は発表時点のもので、その後変更される可能性があります。</div>
+          </div>
+
+          <div class="mag-cta">
+            <b>オーディオガイからのお知らせ</b><br>
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+          </div>
+
+          <div class="hashtags">#AI音楽 #AImusic #TuneCoreJapan #Suno #C2PA #ContentCredentials #音楽配信 #AI生成音楽 #著作権 #音楽ニュース #AUDIOGUY</div>
+        ]]></content:encoded>
+    </item>
+    <item>
+      <title>コンプレッションとトランジェント — アタックを残す</title>
+      <link>https://audioguys.jp/articles/column-08-compression-transients-attack/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/column-08-compression-transients-attack/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <category>音響コラム</category>
+      <description>『バランス・エンジニアの手帖』第8回。コンプレッサーは音量ではなく時間の形を変える道具です。アタック・タイムがトランジェントを残す理由、レシオとリリースの決め方、パラレル圧縮、AI音源の平らなダイナミクスまでを整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/column-08-compression-transients-attack.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[<figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="アタック・タイムによるトランジェントの残り方を示した図。入力の頭は、速いアタックではしきい値まで削られて平らになり、遅いアタックでは頭が残ったまま胴だけが下がる" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">トランジェントとアタック・タイム</text>
+
+      <text x="56" y="48" font-size="9.5" fill="#68746E">① 入力（未加工）</text>
+      <text x="400" y="48" font-size="9.5" fill="#68746E">② 出力（アタック別）</text>
+
+      <line x1="56" y1="190" x2="332" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="56" y1="56" x2="56" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="56" y1="96" x2="332" y2="96" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <path d="M 60 190 L 66 62 C 78 108, 92 150, 116 162 C 150 176, 200 181, 260 184 L 330 186" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+
+      <text x="100" y="64" font-size="8.5" fill="#7E6C4F">頭（トランジェント）</text>
+      <text x="328" y="90" font-size="8.5" fill="#7E6C4F" text-anchor="end">しきい値</text>
+      <text x="330" y="206" font-size="9" fill="#68746E" text-anchor="end">時間</text>
+
+      <line x1="400" y1="190" x2="684" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="400" y1="56" x2="400" y2="190" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="400" y1="96" x2="684" y2="96" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <path d="M 404 190 L 410 62 C 422 108, 436 150, 460 162 C 494 176, 544 181, 604 184 L 676 186" fill="none" stroke="#BDCBC1" stroke-width="1.2"/>
+      <path d="M 404 190 L 410 100 C 424 134, 448 158, 476 166 C 516 176, 584 181, 676 186" fill="none" stroke="#C3A46B" stroke-width="2" stroke-dasharray="5 3" stroke-linecap="round"/>
+      <path d="M 404 190 L 410 62 C 420 92, 432 140, 456 158 C 492 175, 544 181, 604 184 L 676 186" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+
+      <line x1="545" y1="63" x2="559" y2="63" stroke="#C3A46B" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="564" y="66" font-size="8.5" fill="#7E6C4F">速い：頭が削られる</text>
+      <line x1="545" y1="79" x2="559" y2="79" stroke="#2F5D50" stroke-width="2"/>
+      <text x="564" y="82" font-size="8.5" fill="#2F5D50">遅い：頭が残る</text>
+
+      <text x="40" y="224" font-size="10.5" fill="#68746E">アタック・タイムは、トランジェントを潰すか通すかを決めます。</text>
+      <text x="40" y="240" font-size="10.5" fill="#68746E">速い＝平ら、遅い＝頭が残る。ゲインリダクションは2〜4dBから。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="アタック・タイムとトランジェントの模式図。入力の頭は、速いアタックでは削られ、遅いアタックでは残る" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="20" font-size="9.5" font-weight="700" fill="#2F5D50">トランジェントとアタック・タイム</text>
+
+      <line x1="24" y1="136" x2="316" y2="136" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="24" y1="36" x2="24" y2="136" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="24" y1="70" x2="316" y2="70" stroke="#C3A46B" stroke-width="0.9" stroke-dasharray="3 3"/>
+
+      <path d="M 28 136 L 33 40 C 43 78, 54 108, 74 118 C 110 130, 160 134, 220 135 L 312 136" fill="none" stroke="#BDCBC1" stroke-width="1.1"/>
+      <path d="M 28 136 L 33 74 C 45 100, 66 118, 92 124 C 130 132, 190 135, 312 136" fill="none" stroke="#C3A46B" stroke-width="1.7" stroke-dasharray="5 3" stroke-linecap="round"/>
+      <path d="M 28 136 L 33 40 C 41 64, 50 104, 74 118 C 112 131, 170 134, 312 136" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round"/>
+
+      <text x="170" y="48" font-size="7.5" fill="#7E6C4F">速い：頭が削られる</text>
+      <text x="170" y="60" font-size="7.5" fill="#2F5D50">遅い：頭が残る</text>
+      <text x="170" y="34" font-size="7.5" fill="#68746E">入力は灰色</text>
+      <text x="308" y="66" font-size="7" fill="#7E6C4F" text-anchor="end">しきい値</text>
+
+      <text x="20" y="158" font-size="8" fill="#68746E">アタック・タイムが、頭を潰すか残すかを決めます。</text>
+      <text x="20" y="174" font-size="8" fill="#68746E">速い＝平ら、遅い＝頭が残る。GRは2〜4dBから。</text>
+    </svg><figcaption>図8　アタック・タイムとトランジェント。入力の頭（左）は、速いアタックでは潰れて平らになり、遅いアタックでは頭が残ったまま胴だけが下がります。ゲインリダクションは2〜4dBから（模式図）。</figcaption></figure>
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>コンプレッサーをかけても音が前に出ない。むしろ平板になった。そんなとき、多くの人はレシオを上げ、スレッショルドを下げます。逆です。今日はコンプレッションの話、とくに「アタックを残す」という一点について書きます。</p>
+
+          <h4>音の「前」は、最初の数十ミリ秒で決まる</h4>
+          <p>キックのアタック、スネアのアタック、声の子音。音が「鳴った」と分かる最初の数十ミリ秒を、トランジェントといいます。この部分には、広い帯域のエネルギーが短時間だけ集中しています。だから耳は、ここで音の位置と種類を判断します。何が、どこで、どれくらいの強さで鳴ったのか。</p>
+          <p>音が前に出るかどうかは、このトランジェントが残っているかで、かなり決まります。逆に、どれだけ音量を上げても、頭が潰れていれば「大きいのに遠い」音になります。ラジオやテレビの圧縮音声で、音が近いのに迫力がないと感じるのは、このためです。</p>
+
+          <h4>コンプレッサーが変えているのは、音量ではなく時間</h4>
+          <p>コンプレッサーは「大きい音を下げる道具」と説明されます。間違いではありませんが、実務では不十分です。実際に変えているのは、時間軸に沿った音量の形、つまりエンベロープです。しきい値を超えた部分を、どれくらいの速さで下げ始め、どれくらいの速さで戻すか。この2つの時間が、音の形をつくります。</p>
+          <p>アタック・タイムは、しきい値を超えてから圧縮が効き始めるまでの時間です。ここが短いと、トランジェントの頭から圧縮がかかり、山が削られます。長いと、頭はそのまま通り、少し後ろから圧縮がかかる。同じレシオ、同じしきい値でも、アタック・タイムだけで音の印象は別物になります。</p>
+          <p>リリース・タイムは、しきい値を下回ってから元の音量に戻るまでの時間です。短すぎると、波形が細かく上下して「ポンピング」が起きます。長すぎると、次の音の頭が下がったままになります。アタックとリリースは、必ず2つセットで決めます。</p>
+
+          <h4>数値の出発点</h4>
+          <p>現場で迷ったときの出発点を置いておきます。しきい値は、ゲインリダクションが2〜4dBになるあたり。レシオは2:1〜4:1。アタックは、キックとスネアで10〜30ms、ボーカルで5〜15ms、ベースで20〜40ms。リリースは80〜250ms。これは正解ではなく、そこから耳で詰めるためのスタートです。</p>
+          <p>考え方はシンプルです。頭を残したいならアタックを遅くする。胴を揃えたいなら速くする。ボーカルで語頭をはっきりさせたいなら、5〜15msの範囲で、子音が抜ける位置を探します。キックでアタックだけ残して胴を沈めたいなら、30ms前後から試します。</p>
+          <p>ひとつ注意があります。アタックを遅くしすぎると、圧縮が効く前に音が通りすぎて、聴感上は「何もしていない」に近づきます。ゲインリダクションのメーターだけが動いていて、音が変わらない。そのときは、しきい値かレシオを見直します。時間だけをいじり続けると、迷います。</p>
+
+          <h4>2段掛けと、パラレル</h4>
+          <p>1台で大きく動かすより、軽く2段掛けるほうが扱いやすい場面があります。1段目でトランジェントを整え、2段目で全体の密度を揃える。1段あたりのゲインリダクションは1〜3dBに抑える。すると、耳慣れした「潰れた音」になりにくく、時間の形を細かく決められます。</p>
+          <p>パラレル圧縮も有効です。原音を残したまま、強く潰した信号を下に混ぜる。原音のトランジェントはそのまま残り、混ぜた分だけ密度と厚みが増します。ドラムのバスやボーカルで使いやすい方法です。注意点は、混ぜる信号のアタックを潰しすぎないこと。原音と足したときに、頭が二重に聴こえることがあります。位相とタイミングを必ず確認します。</p>
+
+          <h4>ルックアヘッドとオーバーサンプリング</h4>
+          <p>ルックアヘッドは、入力を少し先読みして圧縮をかける機能です。速いアタックを安全にかけられますが、先読みの分だけ音の頭がわずかに下がる（プリ・トランジェント）ことがあります。マスタリングのリミッターでは当たり前に使われますが、個別トラックで強くかけると、アタックの「立ち上がり」が丸くなります。</p>
+          <p>速いアタックと高いレシオを組み合わせると、非線形な処理で高域が折り返す（エイリアシング）ことがあります。DAWのオーバーサンプリングをオンにすると、耳につく濁りが減ることがあります。処理順は、まず時間を決め、次に音色を確認する。順番を逆にすると、何を直しているのか分からなくなります。</p>
+
+          <h4>AI音源のダイナミクスは、すでに平ら</h4>
+          <p>生成した音源は、最初から圧縮がかかったような音で出てくることが多いです。トランジェントが揃い、曲中の音量差が小さく、各パートの密度が均一。人の演奏にある「強く叩いた一発」が少ない。これは学習の結果で、多くの曲の平均に寄っているからです。</p>
+          <p>だから、AI音源にさらにコンプレッションを重ねると、すぐに平板になります。まず疑うべきは、コンプレッサーの設定ではなく、素材の段階です。トランジェント・シェイパーで頭を立て、必要なところだけ弱く圧縮する。ダイナミクスを「作る」のではなく、「戻す」感覚です。</p>
+          <p>もう一つ、検出の話を補足します。生成物らしさの手がかりの一つが、揃いすぎたトランジェントです。コンプレッサーで潰すと、この特徴は強まります。逆に、頭を立てて揺らぎを戻すと、人の演奏に近づきます。ただし、それを目的にしないこと。音が良くなるから結果としてそうなる、という順番です。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>ゲインリダクションは2〜4dBに収まっているか。メーターが常時5dB以上動くなら、しきい値かレシオが高すぎる</li>
+            <li>アタックを遅くしたとき、頭が残っているか。バイパスと行き来して、前に出る感じが増えているか</li>
+            <li>リリースを短くしすぎて、ポンピングしていないか。とくに低域とボーカルで確認する</li>
+          </ul>
+          <p>コンプレッションは、音量を下げる作業ではなく、音の時間の形を決める作業です。どこを残し、どこを揃えるか。これを決めると、EQやリバーブを足す前に、音が前に出ます。</p>
+          <div class="mag-cta">次回（第9回）は「サイドチェインとグルーヴ — キックがベースを沈める瞬間」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。アタック・リリースとトランジェント、パラレル圧縮、ルックアヘッドとエイリアシングについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        ]]></content:encoded>
+    </item>
     <item>
       <title>「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位</title>
       <link>https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/</link>
