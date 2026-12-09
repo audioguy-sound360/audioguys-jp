@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>サイドチェインとグルーヴ — 沈む時間をデザインする | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第9回。サイドチェインは音量ではなく時間の設計です。テンポをミリ秒に直す計算、リダクション2〜4dB・リリース80〜200msの出発点、ゴーストキック、AI音源の低域と位相の確認までを整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-09-sidechain-groove/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-09-sidechain-groove/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-09-sidechain-groove/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-09-sidechain-groove/" />
+  <meta property="og:title" content="サイドチェインとグルーヴ — 沈む時間をデザインする | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第9回。サイドチェインは音量ではなく時間の設計です。テンポをミリ秒に直す計算、リダクション2〜4dB・リリース80〜200msの出発点、ゴーストキック、AI音源の低域と位相の確認までを整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-09-sidechain-groove.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="サイドチェインとグルーヴ — 沈む時間をデザインする | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="サイドチェインとグルーヴ — 沈む時間をデザインする | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第9回。サイドチェインは音量ではなく時間の設計です。テンポをミリ秒に直す計算、リダクション2〜4dB・リリース80〜200msの出発点、ゴーストキック、AI音源の低域と位相の確認までを整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-09-sidechain-groove.png" />
+  <meta property="article:published_time" content="2026-12-10" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-09-sidechain-groove/#article",
+        "headline": "サイドチェインとグルーヴ — 沈む時間をデザインする",
+        "description": "『バランス・エンジニアの手帖』第9回。サイドチェインは音量ではなく時間の設計です。テンポをミリ秒に直す計算、リダクション2〜4dB・リリース80〜200msの出発点、ゴーストキック、AI音源の低域と位相の確認までを整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-09-sidechain-groove.png"],
+        "datePublished": "2026-12-10",
+        "dateModified": "2026-12-10",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY Inc.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-09-sidechain-groove/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "サイドチェインとグルーヴ — 沈む時間をデザインする", "item": "https://audioguys.jp/articles/column-09-sidechain-groove/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/#plugins">Plugins</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第9回</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">音響コラム · 第9回</span>
+      <h1>サイドチェインとグルーヴ — 沈む時間をデザインする</h1>
+      <p class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="キック4発と、それに合わせて2〜4dB沈み、次のキックまでに戻るベースのゲイン曲線を示した図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">サイドチェイン — 沈む時間のデザイン</text>
+
+      <text x="40" y="50" font-size="9.5" fill="#68746E">キック（トリガー）</text>
+      <line x1="40" y1="96" x2="680" y2="96" stroke="#DCE5DE" stroke-width="1"/>
+
+      <path d="M 126 96 L 135 90 L 140 56 L 149 88 C 158 94, 172 96, 188 96" fill="none" stroke="#2F5D50" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 276 96 L 285 90 L 290 56 L 299 88 C 308 94, 322 96, 338 96" fill="none" stroke="#2F5D50" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 426 96 L 435 90 L 440 56 L 449 88 C 458 94, 472 96, 488 96" fill="none" stroke="#2F5D50" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 576 96 L 585 90 L 590 56 L 599 88 C 608 94, 622 96, 638 96" fill="none" stroke="#2F5D50" stroke-width="2" stroke-linecap="round"/>
+
+      <line x1="140" y1="108" x2="290" y2="108" stroke="#C3A46B" stroke-width="1"/>
+      <line x1="140" y1="104" x2="140" y2="112" stroke="#C3A46B" stroke-width="1"/>
+      <line x1="290" y1="104" x2="290" y2="112" stroke="#C3A46B" stroke-width="1"/>
+      <text x="215" y="128" font-size="8.5" fill="#7E6C4F" text-anchor="middle">500ms（120BPM・4分音符）</text>
+
+      <text x="40" y="146" font-size="9.5" fill="#68746E">ベースのゲイン</text>
+      <line x1="40" y1="164" x2="680" y2="164" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <path d="M 124 164 L 134 164 C 138 170, 139 178, 143 184 C 168 183, 202 172, 240 165 C 252 164, 268 164, 280 164" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 274 164 L 284 164 C 288 170, 289 178, 293 184 C 318 183, 352 172, 390 165 C 402 164, 418 164, 430 164" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 424 164 L 434 164 C 438 170, 439 178, 443 184 C 468 183, 502 172, 540 165 C 552 164, 568 164, 580 164" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 574 164 L 584 164 C 588 170, 589 178, 593 184 C 618 183, 652 172, 676 164" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+
+      <line x1="430" y1="152" x2="430" y2="162" stroke="#C3A46B" stroke-width="1"/>
+      <text x="436" y="151" font-size="8" fill="#2F5D50">次のキックまでに戻す</text>
+
+      <line x1="158" y1="202" x2="146" y2="187" stroke="#68746E" stroke-width="0.8"/>
+      <text x="160" y="208" font-size="8" fill="#7E6C4F">アタック 1〜10ms</text>
+
+      <line x1="340" y1="202" x2="352" y2="176" stroke="#68746E" stroke-width="0.8"/>
+      <text x="342" y="208" font-size="8" fill="#7E6C4F">リリース 80〜200ms</text>
+
+      <line x1="318" y1="220" x2="298" y2="188" stroke="#68746E" stroke-width="0.8"/>
+      <text x="322" y="224" font-size="8" fill="#7E6C4F">リダクション 2〜4dB</text>
+
+      <text x="40" y="242" font-size="10" fill="#68746E">キックの間隔の中でリリースを終える。深く沈めるより、戻る時間を決める。</text>
+      <text x="40" y="256" font-size="10" fill="#68746E">レシオ2:1〜4:1、アタック1〜10ms、リリース80〜200msから（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="キックとベースのゲイン曲線の模式図。キックごとに2〜4dB沈み、次のキックまでに戻る" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="18" font-size="9.5" font-weight="700" fill="#2F5D50">サイドチェイン — 沈む時間</text>
+
+      <text x="20" y="38" font-size="8" fill="#68746E">キック</text>
+      <line x1="20" y1="76" x2="320" y2="76" stroke="#DCE5DE" stroke-width="1"/>
+
+      <path d="M 59 76 L 62 73 L 66 48 L 70 72 C 74 75, 79 76, 86 76" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 124 76 L 127 73 L 131 48 L 135 72 C 139 75, 144 76, 151 76" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 189 76 L 192 73 L 196 48 L 200 72 C 204 75, 209 76, 216 76" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 254 76 L 257 73 L 261 48 L 265 72 C 269 75, 274 76, 281 76" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+
+      <line x1="66" y1="88" x2="131" y2="88" stroke="#C3A46B" stroke-width="1"/>
+      <line x1="66" y1="84" x2="66" y2="92" stroke="#C3A46B" stroke-width="1"/>
+      <line x1="131" y1="84" x2="131" y2="92" stroke="#C3A46B" stroke-width="1"/>
+      <text x="98" y="101" font-size="7" fill="#7E6C4F" text-anchor="middle">500ms</text>
+
+      <text x="20" y="114" font-size="8" fill="#68746E">ベース</text>
+      <line x1="20" y1="126" x2="320" y2="126" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <path d="M 57 126 L 63 126 C 65 131, 66 138, 68 146 C 80 145, 96 134, 112 127 C 118 126, 122 126, 128 126" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 122 126 L 128 126 C 130 131, 131 138, 133 146 C 145 145, 161 134, 177 127 C 183 126, 187 126, 193 126" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 187 126 L 193 126 C 195 131, 196 138, 198 146 C 210 145, 226 134, 242 127 C 248 126, 252 126, 258 126" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 252 126 L 258 126 C 260 131, 261 138, 263 146 C 275 145, 291 134, 307 127 C 313 126, 316 126, 318 126" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round"/>
+
+      <text x="22" y="164" font-size="7.5" fill="#7E6C4F">アタック 1〜10ms</text>
+      <text x="22" y="176" font-size="7.5" fill="#7E6C4F">リリース 80〜200ms</text>
+      <text x="186" y="164" font-size="7.5" fill="#7E6C4F">2〜4dB沈む</text>
+      <text x="186" y="176" font-size="7.5" fill="#2F5D50">次のキックまでに戻す</text>
+    </svg><figcaption>図9　サイドチェインの時間設計。キック（上）に合わせてベースのゲイン（下）が2〜4dB沈み、アタック1〜10msで下がって、リリース80〜200msで次のキックまでに戻ります。120BPMでは4分音符が500ms（模式図）。</figcaption></figure>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>前回は、コンプレッサーのアタックで音の頭を残す話を書きました。今日はその続き、リリースの話です。サイドチェインです。キックが鳴ったらベースを沈める。やり方は知っていても、なぜその設定なのかを説明できる人は多くありません。</p>
+
+          <h4>サイドチェインは、レベルではなく時間の話</h4>
+          <p>サイドチェイン・コンプレッションは「キックが鳴ったらベースを下げる」と説明されます。半分は正しい。下げる量は2〜4dBで、それ以上動かすことはあまりありません。実際に設計しているのは時間です。キックが鳴ってから、ベースが何dB下がり、何msそこに留まり、どんな曲線で戻るか。この3つでグルーヴが決まります。</p>
+          <p>下げる量だけを大きくすると、音は沈むのではなく抜けます。ベースが消えた瞬間、曲の重心が動いて、キックだけが残る。これはこれで強い手法ですが、四つ打ちの曲で全体にかけると、低域が脈打つというより欠けて聴こえます。沈む時間が長すぎると、今度は戻りが遅れて次のキックに間に合わない。耳には「ポンピング」ではなく「詰まり」として届きます。</p>
+
+          <h4>テンポを、ミリ秒に直す</h4>
+          <p>ここで算数をします。120BPMの4分音符は500ms。8分音符は250ms、16分音符は125msです。90BPMなら4分音符が667ms。同じリリース設定でも、テンポが変わればキックの間隔が変わる。だから「80msで決まり」という設定は存在しません。</p>
+          <p>基準は、キックの間隔の1/3〜1/2です。キックが4分音符に来る曲なら、間隔は500ms。リリースが80〜200msなら、次のキックまでに十分戻ります。8分や16分でキックが詰まる曲では、間隔が250ms、125msになる。同じ200msのリリースでは、戻り切る前に次のキックが来て、ゲインが下がりっぱなしになる。詰まった曲では、リリースを短くするか、トリガーを間引くか。設定より先に、曲のテンポを確認します。</p>
+
+          <h4>数値の出発点</h4>
+          <p>現場で迷ったときの出発点を置いておきます。リダクションは2〜4dB。レシオは2:1〜4:1。アタックは1〜10msで、キックのトランジェントを捉えるほど速く、クリックが出ない程度。リリースは80〜200ms。ニーはソフト。これは正解ではなく、耳で詰めるためのスタートです。</p>
+          <p>アタックを速くしすぎると、キックの頭でゲインが動いて、ベースのアタックまで削られます。遅くしすぎると、キックが通りすぎてから下がるので、沈みが聴こえません。1〜10msの範囲で、キックが鳴った瞬間に一番深く沈む点を探します。</p>
+
+          <h4>ゴーストキック — 聴こえないキックで時間を動かす</h4>
+          <p>ミュートしたキックのチャンネルをトリガーにする方法があります。ゴーストキックです。聴こえるキックとは別のリズムでダッキングをかけると、グルーヴを意図的に前へ出したり、後ろへ引いたりできます。8分の裏にトリガーを置けば、ベースが裏拍で沈んで、曲が前へ転がる。ダウンビートだけに掛ければ、重く沈む。トリガーは「聴こえる音」ではなく「時間の指示」として使う、という発想です。</p>
+          <p>注意点は2つあります。トリガーの音量が0でも、サイドチェイン入力として機能するかはプラグインによります。キックのバスから送りを取る場合は、ミュートではなく、出力先だけを外す形にします。もう1つは、ゴーストを入れすぎると、ベースが常に揺れて落ち着かなくなること。まずは1小節に1〜2か所から始めて、増やすかどうかを耳で決めます。</p>
+
+          <h4>曲線のかたち — リニアか、エクスポネンシャルか</h4>
+          <p>戻りの曲線には、直線的なものと指数的なものがあります。指数的な方が自然に聴こえやすく、直線的だと機械的に感じることがあります。ただし、リダクションが浅い（2dB前後）ときは、差がほとんど分かりません。深く沈めるほど、戻りの曲線が聴こえます。4dBを超えると、ベースが息を吸うように聴こえ始めます。</p>
+          <p>判断は、必ずバイパスで行います。サイドチェインを掛けた状態で何時間も作業していると、沈みがない方が物足りなく感じます。これは耳が慣れただけのことが多い。掛ける前と後を、同じ音量で、同じ小節で行き来する。掛けた方が良いと感じないなら、掛けない方が正解です。</p>
+
+          <h4>AI生成トラックに、サイドチェインを掛けるとき</h4>
+          <p>生成した曲は、ダイナミクスが平らに出てくることが多い。だからサイドチェインで生気を足したくなります。ただし、過剰なダッキングは低域を殺し、モノラルで位相を揺らします。掛けた後に、モノラル・サミングと低域の相関を必ず確認してください。ベースの音量を時間で動かす処理なので、ステレオとモノで低域の残り方が変わります。</p>
+          <p>ステム分離してベースだけに掛ける場合、トリガーは原曲のキックを使ってください。分離したベースは、元のキックと数msずれていることがあります。分離したキックをトリガーにすると、沈む瞬間と実際のキックがずれて、低域が痩せます。分離したステムを扱うときは、位相の基準を原曲に置きます。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>バイパスで戻したとき、本当に良くなっているか。掛けたまま長時間聴いていないか</li>
+            <li>リリースが、テンポのキック間隔の中で終わっているか。次のキックの前に戻っているか</li>
+            <li>小さい音量とモノラルで、低域が残っているか。沈んだ瞬間にベースが消えていないか</li>
+          </ul>
+          <p>サイドチェインは、音を下げる作業ではなく、沈む時間をデザインする作業です。どこで沈み、いつ戻るか。これを決めると、コンプレッサーの数を増やす前に、曲が動き出します。</p>
+          <div class="mag-cta">次回（第10回）は「サチュレーションと倍音 — 薄い音に厚みを足す前に」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。サイドチェインの時間設定、ゴーストキック、位相の確認についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-09-sidechain-groove/" target="_blank" rel="noopener">はてなブックマーク</a>
+        <a href="https://twitter.com/intent/tweet?text=サイドチェインとグルーヴ — 沈む時間をデザインする&url=https://audioguys.jp/articles/column-09-sidechain-groove/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/column-01-gain-staging-headroom/"><span class="r-cat">音響コラム</span><span class="r-title">音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</span></a></li>
+                <li><a href="/articles/column-02-distance-reverb-depth/"><span class="r-cat">音響コラム</span><span class="r-title">距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</span></a></li>
+                <li><a href="/articles/column-03-room-reflections-monitoring/"><span class="r-cat">音響コラム</span><span class="r-title">部屋の響きを読む — 初期反射と残響がモニタリングを決める</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
+          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>
