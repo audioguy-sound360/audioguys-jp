@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://audioguys.jp/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/"/>
@@ -11,9 +11,17 @@
   </url>
   <url>
     <loc>https://audioguys.jp/articles/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/"/>
   </url>
   <url>
     <loc>https://audioguys.jp/articles/neutune-rbw-licensed-ai-remix/</loc>
@@ -222,5 +230,13 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-09-sidechain-groove/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-09-sidechain-groove/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-10-saturation-harmonics/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-10-saturation-harmonics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-10-saturation-harmonics/"/>
   </url>
 </urlset>
