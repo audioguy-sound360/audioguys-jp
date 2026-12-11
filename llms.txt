@@ -58,6 +58,7 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [メジャーは契約した、だがアーティストは頷かない — Spotify「AIリミックスツール」と透明性の壁](https://audioguys.jp/articles/spotify-ai-remix-artist-reluctance-transparency/) — 2026-12-12 · 著作権・収益
 - [74%は「ない」と思っている — Deezer×Ipsos調査と、日本の46%](https://audioguys.jp/articles/deezer-ipsos-ai-music-survey/) — 2026-12-11 · プラットフォーム政策
 - [1曲10ドルの前払い、配信サービスを問わず — LANDRが開いたインディーズのAI学習ライセンス](https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/) — 2026-12-11 · 著作権・収益
 - [塞ぐのでも、外すのでもなく、契約する — ノイチューン×RBWが開けた「入口」](https://audioguys.jp/articles/neutune-rbw-licensed-ai-remix/) — 2026-12-10 · 著作権・収益
@@ -87,6 +88,7 @@ Update cadence: daily (AI music news), weekly (columns)
 - [コンプレッションとトランジェント — アタックを残す](https://audioguys.jp/articles/column-08-compression-transients-attack/) — 2026-12-09 · 音響コラム
 - [サイドチェインとグルーヴ — 沈む時間をデザインする](https://audioguys.jp/articles/column-09-sidechain-groove/) — 2026-12-10 · 音響コラム
 - [サチュレーションと倍音 — 「太さ」と「歪み」の境界線](https://audioguys.jp/articles/column-10-saturation-harmonics/) — 2026-12-11 · 音響コラム
+- [ステレオイメージとM/S処理 — 広がりを崩さず芯を残す](https://audioguys.jp/articles/column-11-stereo-image-ms-processing/) — 2026-12-12 · 音響コラム
 <!-- llms:articles:end -->
 
 ## Official links
