@@ -58,7 +58,7 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
-- [1曲10ドルの前払い、ディストリビューター不問 — LANDRが開いたインディーズのAI学習ライセンス](https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/) — 2026-12-11 · 著作権・収益
+- [1曲10ドルの前払い、配信サービスを問わず — LANDRが開いたインディーズのAI学習ライセンス](https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/) — 2026-12-11 · 著作権・収益
 - [塞ぐのでも、外すのでもなく、契約する — ノイチューン×RBWが開けた「入口」](https://audioguys.jp/articles/neutune-rbw-licensed-ai-remix/) — 2026-12-10 · 著作権・収益
 - [手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた](https://audioguys.jp/articles/tunecore-japan-ai-review-c2pa/) — 2026-12-09 · プラットフォーム政策
 - [「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位](https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/) — 2026-12-08 · 著作権・収益

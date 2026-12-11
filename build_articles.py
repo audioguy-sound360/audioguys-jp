@@ -24,6 +24,7 @@ Article fields it understands inside ARTICLES (all optional):
 """
 import datetime
 import html
+import os
 import re
 import sys
 from pathlib import Path
@@ -891,6 +892,27 @@ def main():
     print(f"articles: {len(arts)}  sitemap urls: {n_sitemap}  rss items: {n_rss}  llms entries: {n_llms}  og images: {n_og}")
     print(f"indexnow key: {key}")
     print("slugs: " + ", ".join(f"{a['key']}={resolved[a['key']]['slug']}" for a in arts))
+
+    # 홈 카드 제목 ↔ 실제 연결 링크 일치 점검 (정의: work/audioguy-co-kr/editorial_polish.py --verify-links)
+    # 배포 전에 제목과 타겟 기사가 어긋난 링크를 잡는다. 실패해도 빌드는 계속하고 경고만 남긴다.
+    # LINKCHECK_STRICT=1 이면 불일치 시 빌드가 중단된다.
+    checker = ROOT.parent / "audioguy-co-kr" / "editorial_polish.py"
+    if checker.exists():
+        try:
+            import subprocess
+            res = subprocess.run([sys.executable, str(checker), "--verify-links", str(INDEX)],
+                                 capture_output=True, text=True, timeout=120)
+            out = ((res.stdout or "") + (res.stderr or "")).rstrip()
+            print(out)
+            if res.returncode != 0:
+                msg = "linkcheck: 홈 제목·링크 불일치가 있습니다. 배포 전에 고치십시오."
+                if os.environ.get("LINKCHECK_STRICT") == "1":
+                    raise SystemExit(msg)
+                print(msg + " (LINKCHECK_STRICT=1 이면 빌드가 중단됩니다)")
+        except SystemExit:
+            raise
+        except Exception as e:  # 점검 실패가 빌드를 막지 않게
+            print(f"linkcheck: 실행하지 못했습니다 — {e}")
 
 
 if __name__ == "__main__":
