@@ -160,9 +160,8 @@
       <line x1="400" y1="150" x2="668" y2="150" stroke="#DCE5DE" stroke-width="1"/>
       <path d="M 400 150 L 430 147 C 438 124, 446 110, 466 110 L 594 110 C 612 105, 642 101, 668 99" fill="none" stroke="#C3A46B" stroke-width="2.2" stroke-linecap="round"/>
       <path d="M 400 122 L 508 122 C 522 114, 534 113, 550 115 L 668 120" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
-      <text x="431" y="138" font-size="8" fill="#7E6C4F">120Hz以下をカット</text>
       <text x="666" y="86" font-size="8" fill="#7E6C4F" text-anchor="end">8〜12kHz +0.5〜1.5dB</text>
-      <text x="466" y="101" font-size="8" fill="#2F5D50">2〜4kHz の輪郭は Mid に</text>
+      <text x="666" y="136" font-size="8" fill="#2F5D50" text-anchor="end">Mid</text>
       <text x="400" y="164" font-size="7.5" fill="#68746E" text-anchor="middle">20Hz</text>
       <text x="441" y="164" font-size="7.5" fill="#7E6C4F" text-anchor="middle">120Hz</text>
       <text x="520" y="164" font-size="7.5" fill="#68746E" text-anchor="middle">2kHz</text>
@@ -204,7 +203,7 @@
       <path d="M 20 146 L 40 143 C 46 130, 54 124, 68 124 L 160 121" fill="none" stroke="#C3A46B" stroke-width="1.8" stroke-linecap="round"/>
       <text x="20" y="158" font-size="6.5" fill="#68746E">20Hz</text>
       <text x="68" y="158" font-size="6.5" fill="#7E6C4F" text-anchor="middle">120Hz</text>
-      <text x="160" y="136" font-size="7" fill="#7E6C4F" text-anchor="end">8〜12kHz +0.5〜1.5dB</text>
+      <text x="166" y="124" font-size="7" fill="#7E6C4F">8〜12kHz +0.5〜1.5dB</text>
 
       <text x="20" y="178" font-size="7.5" fill="#68746E">芯はMidに置き、モノラルで確認する（模式図）。</text>
     </svg><figcaption>図11　Mid（芯）とSide（広がり）。Sideは左右の差の信号で、モノラルにすると消えます。右は帯域設計の目安で、Sideは120Hz以下をハイパスし、8〜12kHzに+0.5〜1.5dB。コリレーションは+0.3〜+0.7を確認します（模式図）。</figcaption></figure>
