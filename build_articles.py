@@ -105,7 +105,7 @@ META = {
     "art5": dict(
         slug="audioguys-6-plugins-design-philosophy",
         date="2026-12-03",
-        desc="AUDIOGUYSのVST3/AUプラグイン6種（Spatial Leveler、Spatial Reverb、De-Artifact Mastering、Comp Master Limiter、Spatial Delay、Spatial Upmix）の開発哲学。現場で毎日使う工程だけを道具にした理由と、30日間無料体験を案内します。",
+        desc="AUDIOGUYSのVST3/AUプラグイン6種（Leveler・Reverb・De-Artifact・Comp Limiter・Delay・Upmix）の開発哲学。毎日使う工程だけを道具にした理由と、30日間無料体験を案内します。",
     ),
     "art6": dict(
         slug="apple-spatial-audio-qc-7-1-4",

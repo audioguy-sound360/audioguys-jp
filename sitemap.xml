@@ -16,6 +16,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://audioguys.jp/articles/deezer-ipsos-ai-music-survey/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/deezer-ipsos-ai-music-survey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/deezer-ipsos-ai-music-survey/"/>
+  </url>
+  <url>
     <loc>https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
