@@ -6,6 +6,7 @@ AUDIOGUYS.JP — AIミュージック × サウンド・エンジニアリング
 - 本体: `index.html`（記事データ `ARTICLES` を内包する単一ページ）
 - 記事の個別ページ: `/articles/{slug}/index.html`
 - 記事アーカイブ: `/articles/`
+- 編集方針・執筆陣: `/editorial/`（`build_articles.py` が生成。内容は同スクリプトの `editorial_page()` を編集）
 - フィード: `/rss.xml`（RSS 2.0）／ `/sitemap.xml` ／ `/llms.txt`
 - IndexNow キーファイル: `{key}.txt`（キーは `indexnow.key`）
 
@@ -33,3 +34,9 @@ git add -A && git commit -m "..." && git push
 5. AUDIOGUY Ecosystem: Plugins / Studio / AI Label / Books
 
 © 2026 AUDIOGUY Inc.
+
+## ブランド表記・チップ（2026-12-12 確定）
+- 法人・著作権表記は `AUDIOGUY INC.`、対外ブランドと編集部は `AUDIOGUYS` / `AUDIOGUYS.JP 編集部`。
+- 日本サイトに「audioguy.co.kr 由来」の文言は入れない（`SEOUL · SINCE 2000` のみ）。Family Sites には5ドメインを記載。
+- 記事末尾の関連プラグイン・チップは `PLUGINS`（01 `#9D4F39` 〜 06 `#3F7273`）と `related_plugin_nos()` から自動生成。リンクは `https://audioguysplugins.com/?lang=jp#p01`〜`#p06`。
+- 外部リンクの正規形: プラグイン `?lang=jp`（`/jp/` はリダイレクト）、スタジオ `https://www.sound360studio.com/`（日本語ルート）、Threads `threads.com`。
