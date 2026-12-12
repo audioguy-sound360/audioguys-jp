@@ -440,6 +440,8 @@
 
     @media (max-width: 900px) {
       .hero, .grid-3, .grid-2, .eco-grid, .foot-grid, .col-grid { grid-template-columns: 1fr; }
+      .yt-card { grid-template-columns: 1fr; }
+      .yt-body { padding: 22px 22px 24px; }
       nav { display: none; }
       .hero-main h1 { font-size: 23px; }
       .modal { padding: 26px 20px; }
