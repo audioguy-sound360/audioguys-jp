@@ -207,6 +207,46 @@
     }
     .read-btn { font-weight: 700; color: var(--ink); cursor: pointer; background: none; border: none; padding: 0; font-size: 12px; }
 
+    /* YouTube · Official channel (fixed slot — 毎日の自動更新では触らない) */
+    .yt-sec { padding: 34px 0 4px; }
+    .yt-sec .section-head { margin-top: 0; }
+    .yt-card {
+      display: grid; grid-template-columns: 1.1fr 1fr;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+      overflow: hidden; box-shadow: var(--card-shadow);
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .yt-card:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(47,93,80,0.08), 0 16px 34px rgba(47,93,80,0.08); }
+    .yt-card:focus-visible { outline: 2px solid var(--c2); outline-offset: 3px; }
+    .yt-thumb { position: relative; background: #10231D; aspect-ratio: 16 / 9; overflow: hidden; }
+    .yt-thumb picture, .yt-thumb img { display: block; width: 100%; height: 100%; }
+    .yt-thumb img { object-fit: cover; }
+    .yt-play {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(180deg, rgba(16,34,28,0) 55%, rgba(16,34,28,0.34) 100%);
+    }
+    .yt-play i {
+      width: 64px; height: 64px; border-radius: 999px;
+      background: rgba(16,34,28,0.66); border: 1px solid rgba(255,255,255,0.7);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 18px rgba(16,34,28,0.3);
+      transition: background .15s ease, transform .15s ease;
+    }
+    .yt-card:hover .yt-play i { background: var(--c1); transform: scale(1.06); }
+    .yt-play i::before {
+      content: ""; width: 0; height: 0; margin-left: 5px;
+      border-left: 17px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent;
+    }
+    .yt-body { padding: 28px 30px; display: flex; flex-direction: column; justify-content: center; }
+    .yt-body h3 { font-size: 21px; line-height: 1.5; margin: 9px 0 10px; font-weight: 900; }
+    .yt-body p { font-size: 13.5px; color: var(--muted); margin: 0 0 18px; }
+    .yt-cta {
+      align-self: flex-start; display: inline-flex; align-items: center; gap: 7px;
+      font-size: 12.5px; font-weight: 700; color: var(--btn-ink);
+      background: var(--c3); padding: 9px 18px; border-radius: 999px;
+    }
+    .yt-meta { font-family: var(--font-latin); font-size: 11.5px; color: var(--muted); margin-top: 12px; }
+
     /* Sound Column Section */
     .column-sec {
       margin-top: 52px; padding: 36px 0; border-top: 2px solid var(--ink);
@@ -450,6 +490,13 @@
       .column-sec { margin-top: 40px; padding: 28px 0; }
       .col-note { padding: 12px 14px; }
       .eco-grid, .grid-2, .grid-3 { gap: 12px; }
+      .yt-sec { padding: 22px 0 2px; }
+      .yt-card { grid-template-columns: 1fr; border-radius: 14px; }
+      .yt-body { padding: 16px 16px 18px; }
+      .yt-body h3 { font-size: 17px; margin: 6px 0 8px; }
+      .yt-body p { font-size: 13px; margin-bottom: 14px; }
+      .yt-play i { width: 52px; height: 52px; }
+      .yt-play i::before { border-left-width: 14px; border-top-width: 8px; border-bottom-width: 8px; }
       .modal-bg { padding: 0; }
       .modal { border-radius: 0; min-height: 100vh; padding: 56px 14px 40px; }
       .modal-close { top: 12px; right: 12px; }

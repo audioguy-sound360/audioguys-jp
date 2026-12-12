@@ -33,6 +33,12 @@ git add -A && git commit -m "..." && git push
 4. 音響コラム連載: 著書『バランス・エンジニアの手帖』抜粋
 5. AUDIOGUY Ecosystem: Plugins / Studio / AI Label / Books
 
+### YouTube 固定枠（`#youtube` · 2026-12-12 追加）
+- `index.html` の `<!-- YOUTUBE:EP01:BEGIN -->`〜`<!-- YOUTUBE:EP01:END -->` は**固定枠**。公式チャンネル `https://www.youtube.com/@audioguy_jp` の最新エピソードカード（EP.01 `https://youtu.be/-wxoruiMzjY`）を置いている。
+- 毎日 07:30 のマガジン自動更新（Cover story・ニュースカード・音響コラムの差し替え）はこのブロックとフッターの Official / Follow を**編集・削除しない**。新しいエピソードを出すときだけ、この1枚を差し替える。
+- サムネイルは `assets/ep01-ai-master-{640,1280}.{webp,jpg}`（元画像 `work/youtube-brand/ep01-ai-spatial-master/EP01_AI_Master_thumb_1280x720.jpg`）。価格表記・`Tonmeister` 表記は入れない。
+- フッターの Official / Follow には X・Threads・Instagram と並べて `YouTube — @audioguy_jp` を置く（`index.html` と `build_articles.py` の `FOOTER` の両方に必要）。
+
 © 2026 AUDIOGUY Inc.
 
 ## ブランド表記・チップ（2026-12-12 確定）

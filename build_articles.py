@@ -380,6 +380,7 @@ FOOTER = """  <footer id="company">
         <h4>Official / Follow</h4>
         <ul class="foot-social">
           <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
           <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
           <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
           <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
@@ -842,11 +843,25 @@ def update_llms(arts, resolved):
 
 # ───────────────────────────── OGP images ─────────────────────────────
 
+def pick_font(stem):
+    """CJK フォントを探す（拡張子が .otf/.ttf のどちらでも動くように）。"""
+    dirs = [Path("/usr/share/fonts/pickle-hwp"), Path("/usr/share/fonts/opentype"),
+            Path("/usr/share/fonts/truetype"), Path("/usr/share/fonts")]
+    for d in dirs:
+        for ext in (".otf", ".ttf"):
+            p = d / f"{stem}{ext}"
+            if p.exists():
+                return str(p)
+    for p in Path("/usr/share/fonts").rglob(f"{stem}*"):
+        return str(p)
+    return f"/usr/share/fonts/pickle-hwp/{stem}.otf"
+
+
 def og_images(arts, resolved):
     from PIL import Image, ImageDraw, ImageFont
 
-    SANS = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf"
-    SERIF = "/usr/share/fonts/pickle-hwp/NotoSerifCJKkr-Regular.otf"
+    SANS = pick_font("NotoSansCJKkr-Regular")
+    SERIF = pick_font("NotoSerifCJKkr-Regular")
     out = ROOT / "assets" / "og"
     out.mkdir(parents=True, exist_ok=True)
 
