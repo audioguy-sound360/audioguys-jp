@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/" />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
   <meta name="googlebot" content="index,follow" />
-  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
   <meta name="theme-color" content="#F7F9F7" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AUDIOGUYS.JP" />
@@ -36,7 +36,7 @@
         "@id": "https://audioguys.jp/#website",
         "url": "https://audioguys.jp/",
         "name": "AUDIOGUYS.JP",
-        "alternateName": "AUDIOGUY AIミュージック・マガジン",
+        "alternateName": "AUDIOGUYS",
         "description": "AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、プラグイン、音響コラム。",
         "inLanguage": "ja",
         "publisher": { "@id": "https://audioguys.jp/#organization" }
@@ -44,15 +44,15 @@
       {
         "@type": "Organization",
         "@id": "https://audioguys.jp/#organization",
-        "name": "AUDIOGUY Inc.",
-        "alternateName": "オーディオガイ",
+        "name": "AUDIOGUY INC.",
+        "alternateName": "AUDIOGUYS · オーディオガイ",
         "url": "https://audioguys.jp/",
         "email": "audioguy@audioguyrecords.com",
         "founder": { "@type": "Person", "name": "チェ・ジョンフン (Junghoon Choi)", "jobTitle": "CEO & Sound Engineer" },
         "address": { "@type": "PostalAddress", "addressCountry": "KR", "addressLocality": "Seoul" },
         "sameAs": [
           "https://audioguysplugins.com/",
-          "https://www.sound360studio.com/jp/"
+          "https://www.sound360studio.com/"
         ]
       }
     ]
@@ -88,6 +88,9 @@
       --btn-ink: #20302A;
       --scrim: rgba(16,34,28,0.72);
       --card-shadow: 0 1px 2px rgba(47,93,80,0.05), 0 10px 26px rgba(47,93,80,0.05);
+      /* ── AUDIOGUYS Plugins と共通の6色（01 Leveler → 06 Upmix） ── */
+      --p1: #9D4F39; --p2: #2E4A62; --p3: #C8A049; --p4: #5A7564; --p5: #6B5B75; --p6: #3F7273;
+      --font-latin: 'Space Grotesk', 'Noto Sans JP', sans-serif;
     }
     * { box-sizing: border-box; }
     body {
@@ -101,6 +104,11 @@
     body.locked { overflow: hidden; }
     a { color: inherit; text-decoration: none; }
     .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    /* 英字ラベル・数値は Space Grotesk（日本語は Noto Sans JP にフォールバック） */
+    .hero-tag, .side-label, .news-item .d, .eco-num, .cat, .series, .byline, .hero-meta,
+    .section-head span, .card-foot, .foot-bottom, .chips-label, .articles-meta {
+      font-family: var(--font-latin);
+    }
     section[id], footer[id], article[id] { scroll-margin-top: calc(var(--header-h) + var(--strip-h) + 16px); }
 
     /* Top Masthead */
@@ -205,7 +213,7 @@
       padding: 9px 18px; border-radius: 999px; font-size: 13px; cursor: pointer; border: none;
     }
 
-    /* Editorial Sidebar (Latest Issues & AUDIOGUY Pick) */
+    /* Editorial Sidebar (Latest Issues & AUDIOGUYS Pick) */
     .hero-side {
       display: flex; flex-direction: column; gap: 14px;
     }
@@ -285,7 +293,7 @@
       background: var(--surface); border: 1px dashed var(--line); border-radius: 10px; padding: 14px 16px;
     }
 
-    /* Integrated AUDIOGUY Ecosystem Section */
+    /* Integrated AUDIOGUYS Ecosystem Section */
     .eco {
       margin-top: 52px; padding: 40px 0; border-top: 2px solid var(--ink);
     }
@@ -300,13 +308,42 @@
     .eco-card p { font-size: 13px; color: var(--muted); margin: 0 0 14px; }
     .eco-link { font-size: 12px; font-weight: 700; color: var(--c1); cursor: pointer; }
 
+    /* ── 関連プラグイン・チップ（6色） ─────────────────────── */
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 7px;
+      border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+      padding: 5px 11px 5px 8px; font-size: 11.5px; font-weight: 500; color: var(--ink);
+      transition: border-color .15s ease, background .15s ease;
+    }
+    .chip i { width: 9px; height: 9px; border-radius: 2px; background: var(--pc, var(--c2)); flex-shrink: 0; }
+    .chip .no { font-family: var(--font-latin); font-weight: 700; letter-spacing: 0.04em; }
+    .chip:hover { border-color: var(--pc, var(--c2)); background: var(--tint); }
+    .chip--sm { padding: 3px 9px 3px 6px; font-size: 10.5px; gap: 5px; }
+    .chip--sm i { width: 7px; height: 7px; }
+    .chips-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: var(--c1); margin: 0 0 8px; }
+    .plugin-chips {
+      margin: 26px 0 0; padding: 18px 20px; border: 1px solid var(--line);
+      border-radius: 14px; background: var(--tint);
+    }
+    .plugin-chips h2 { font-size: 13.5px; font-weight: 900; color: var(--c2); margin: 0 0 4px; }
+    .plugin-chips .chips-note { font-size: 11.5px; color: var(--muted); margin: 8px 0 0; }
+
+    /* Cover サイド — Sound & Creation 固定枠 */
+    .side-sound { border-top: 3px solid var(--c3); }
+    .side-spine { display: flex; gap: 3px; margin: 0 0 10px; }
+    .side-spine i { display: block; width: 18px; height: 4px; border-radius: 2px; }
+    .side-sound h3 { font-size: 18px; }
+
     /* Company / Footer */
     footer {
       margin-top: 52px; background: var(--ink); color: var(--bg); padding: 40px 0; font-size: 13px;
     }
-    .foot-grid { display: grid; grid-template-columns: 1.35fr .85fr 1fr .85fr; gap: 30px; }
+    .foot-grid { display: grid; grid-template-columns: 1.25fr .8fr 1fr .9fr .85fr; gap: 26px; }
+    .foot-family li { margin: 6px 0; }
+    .foot-family .fs-name { font-family: var(--font-latin); font-weight: 700; letter-spacing: 0.02em; }
     footer h4 { margin: 0 0 10px; font-size: 14px; color: var(--gold-ink); }
-    footer p, footer li { color: var(--hero-mut); margin: 4px 0; list-style: none; }
+    footer p, footer li { color: var(--hero-mut); margin: 4px 0; list-style: none; overflow-wrap: anywhere; }
     footer ul { padding: 0; margin: 0; }
     footer li { cursor: pointer; }
     footer a { transition: color .15s ease; }
@@ -534,7 +571,7 @@
   }
   </script>
   <!-- SEO:ARTICLES:END -->
-  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUYS Web Network -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
 </head>
@@ -549,12 +586,12 @@
         <a href="#news">AI Music News</a>
         <a href="#sound">Sound &amp; Creation</a>
         <a href="#column">音響コラム</a>
-        <a href="#plugins">Plugins</a>
-        <a href="#books">Books</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
         <a href="#company">About</a>
       </nav>
       <div class="nav-right">
-        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
       </div>
     </div>
   </header>
@@ -587,7 +624,7 @@
           </ul>
         </div>
         <div class="hero-meta">
-          <span>AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.12 · 読了 11分</span>
+          <span>AUDIOGUYS.JP 編集部 · 2026.12.12 · 読了 11分</span>
           <a class="btn-light" href="/articles/spotify-ai-remix-artist-reluctance-transparency/">記事を読む →</a>
         </div>
       </article>
@@ -625,9 +662,10 @@
           </div>
           <span class="side-link" onclick="document.getElementById('news').scrollIntoView()">AI音楽ニュースをまとめて読む →</span>
         </div>
-        <div class="side-box">
+        <div class="side-box side-sound">
           <div>
-            <span class="side-label">音響コラム · 第11回</span>
+            <div class="side-spine" aria-hidden="true"><i style="background:#9D4F39"></i><i style="background:#2E4A62"></i><i style="background:#C8A049"></i><i style="background:#5A7564"></i><i style="background:#6B5B75"></i><i style="background:#3F7273"></i></div>
+            <span class="side-label">SOUND &amp; CREATION · 音響コラム 第11回</span>
             <h3>ステレオイメージとM/S処理<br>— 広がりを崩さず芯を残す</h3>
             <p>ニュースの隣で読む、現場の音づくり。著書『バランス・エンジニアの手帖』から毎回抜粋してお届けします。</p>
           </div>
@@ -854,7 +892,7 @@
             <p>「-18dBFS」という数字を守ることより、各段のノイズフロアと余白をどう設計するか。録音からマスタリングまで一貫する考え方を、現場の失敗例とともに整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-01-gain-staging-headroom/">コラムを読む →</a>
           </div>
         </article>
@@ -867,7 +905,7 @@
             <p>距離感をつくる3つの手がかりと、ステレオのリバーブがそのうち1つしか使っていない理由。空間音響で「奥行き」を設計するときの判断基準を扱います。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-02-distance-reverb-depth/">コラムを読む →</a>
           </div>
         </article>
@@ -880,7 +918,7 @@
             <p>直接音のあとに届く初期反射は、音像の定位と明瞭度を決めます。20ミリ秒という境界、低域の減衰、そして「配置 → 計測 → 吸音」という直し方の順番を整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-03-room-reflections-monitoring/">コラムを読む →</a>
           </div>
         </article>
@@ -893,7 +931,7 @@
             <p>「−14 LUFSに正規化されるから大丈夫」は半分だけ正しい。サンプルピークとトゥルーピークの違い、圧縮符号化後の上振れ、そして−1.0 dBTPという天井の設計を整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-04-true-peak-headroom/">コラムを読む →</a>
           </div>
         </article>
@@ -906,7 +944,7 @@
             <p>大きい音で聴くと、聴感が平坦に近づき判断が甘くなります。等ラウドネス曲線から基準音量の決め方、3 dBごとに半分になる許容時間、小音量チェックの手順までを整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-05-monitor-level-listening-time/">コラムを読む →</a>
           </div>
         </article>
@@ -919,7 +957,7 @@
             <p>すべてをセンターに寄せると、音像は平らになります。センターに残す骨格の決め方、左右15〜30%の余白の使い方、LCRと中間配置の使い分け、そしてパンニング直後のモノラル・チェックまでを整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-06-panning-stereo-depth/">コラムを読む →</a>
           </div>
         </article>
@@ -932,7 +970,7 @@
             <p>足す前に、引く。キックとベースの100〜200Hz、こもりの250〜500Hz、プレゼンスの2〜4kHz。ぶつかっている帯域を1〜3dBだけ下げて主役を通す手順を、ソロを切ったままの順番で整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-07-eq-masking-carve/">コラムを読む →</a>
           </div>
         </article>
@@ -945,7 +983,7 @@
             <p>コンプレッサーが変えているのは、音量ではなく時間の形です。アタック・タイムで頭を潰すか残すかが決まる理由、レシオとリリースの出発点、パラレル圧縮、AI音源の平らなダイナミクスの扱いまでを整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-08-compression-transients-attack/">コラムを読む →</a>
           </div>
         </article>
@@ -958,7 +996,7 @@
             <p>サイドチェインが決めているのは、下げる量ではなく時間です。テンポをミリ秒に直す計算、リダクション2〜4dB・リリース80〜200msの出発点、ゴーストキックで時間を動かす方法、AI音源で低域と位相を守る確認までを整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-09-sidechain-groove/">コラムを読む →</a>
           </div>
         </article>
@@ -971,7 +1009,7 @@
             <p>太さは音量ではなく、倍音です。偶数次（2f・4f）の暖かさと、奇数次（3f・5f）の密度。ゲインステージングと並列15〜35%、ミックスバスTHD 0.5〜1.5%、AI音源で3〜6kHzを壊さない掛け方までを整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-10-saturation-harmonics/">コラムを読む →</a>
           </div>
         </article>
@@ -984,7 +1022,7 @@
             <p>広がりは、左右の差でできています。Mid（芯）とSide（広がり）の役割、120Hz以下のSideハイパス、2〜4kHzの輪郭と8〜12kHzの空気の分離、ワイドナーの過用、AI音源のコリレーション確認までを整理します。</p>
           </div>
           <div>
-            <div class="byline">文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア）</div>
+            <div class="byline">文 · チェ・ジョンフン（サウンドエンジニア）</div>
             <a class="side-link" href="/articles/column-11-stereo-image-ms-processing/">コラムを読む →</a>
           </div>
         </article>
@@ -998,10 +1036,10 @@
 
     <div class="filter-empty" id="filterEmpty">該当する記事がまだありません。「すべて (All)」に戻すと全記事が表示されます。</div>
 
-    <!-- AUDIOGUY ECOSYSTEM -->
+    <!-- AUDIOGUYS ECOSYSTEM -->
     <section class="eco" id="ecosystem">
       <div class="section-head">
-        <h2>AUDIOGUY Ecosystem · 私たちの仕事</h2>
+        <h2>AUDIOGUYS Ecosystem · 私たちの仕事</h2>
         <span>東京とソウルをつなぐ4つの事業領域</span>
       </div>
 
@@ -1011,8 +1049,16 @@
             <span class="eco-num">01 / PLUGINS</span>
             <h4>AUDIOGUYS プラグイン 6種</h4>
             <p>Spatial Leveler・Reverb・De-Artifact Mastering・Comp Limiter・Delay・Upmix。30日間無料体験。</p>
+            <div class="chips" style="margin:0 0 14px;">
+              <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
+              <a class="chip chip--sm" style="--pc:#2E4A62" href="https://audioguysplugins.com/?lang=jp#p02" target="_blank" rel="noopener"><i></i><span class="no">02</span> Spatial Reverb</a>
+              <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact</a>
+              <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Comp Limiter</a>
+              <a class="chip chip--sm" style="--pc:#6B5B75" href="https://audioguysplugins.com/?lang=jp#p05" target="_blank" rel="noopener"><i></i><span class="no">05</span> Spatial Delay</a>
+              <a class="chip chip--sm" style="--pc:#3F7273" href="https://audioguysplugins.com/?lang=jp#p06" target="_blank" rel="noopener"><i></i><span class="no">06</span> Spatial Upmix</a>
+            </div>
           </div>
-          <a class="eco-link" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">製品ページへ ↗</a>
+          <a class="eco-link" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページへ ↗</a>
         </div>
 
         <div class="eco-card">
@@ -1021,13 +1067,13 @@
             <h4>SOUND360 スタジオ</h4>
             <p>1,500枚以上の音盤制作実績。Dolby Atmos ミキシング・マスタリングの日本向け受託窓口。</p>
           </div>
-          <a class="eco-link" href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">スタジオ案内 ↗</a>
+          <a class="eco-link" href="https://www.sound360studio.com/" target="_blank" rel="noopener">スタジオ案内 ↗</a>
         </div>
 
         <div class="eco-card">
           <div>
             <span class="eco-num">03 / AI LABEL</span>
-            <h4>AUDIOGUY AI 音楽レーベル</h4>
+            <h4>AUDIOGUYS AI 音楽レーベル</h4>
             <p>『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』— 日本語詩とAI音楽を融合させた新レーベル。</p>
           </div>
           <a class="eco-link" href="/articles/tomori-haiku-ai-music-label-notes/">制作ノートを見る →</a>
@@ -1048,28 +1094,39 @@
   <footer id="company">
     <div class="wrap foot-grid">
       <div>
-        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
         <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
         <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
       </div>
       <div>
         <h4>Navigation</h4>
         <ul>
-          <li onclick="document.getElementById('magazine').scrollIntoView()">Magazine (AI &amp; Sound)</li>
-          <li onclick="document.getElementById('column').scrollIntoView()">音響コラム（著書連載）</li>
-          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
-          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
           <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> — Magazine</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> — Plugins</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> — Studio</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> — Records</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> — Community</a></li>
         </ul>
       </div>
       <div>
         <h4>Official / Follow</h4>
         <ul class="foot-social">
           <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
-          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
-          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
-          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
-          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
         </ul>
       </div>
       <div>
@@ -1078,7 +1135,7 @@
         <p><strong>audioguy@audioguyrecords.com</strong></p>
       </div>
     </div>
-    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
   <!-- READER MODAL -->
@@ -1888,9 +1945,9 @@
         desc: '12月11日のBillboard報道から、SpotifyのAIリミックス計画、メジャー3社とMerlinの参加、インディーで数千人中7組のオプトイン、UMG・Sony対Sunoのデータ攻防を一次資料で整理します。',
         tag: 'LICENSING & ATTRIBUTION · COVER STORY',
         title: 'メジャーは契約した、だがアーティストは頷かない — Spotify「AIリミックスツール」と透明性の壁',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.12 · 読了 11分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.12 · 読了 11分',
         body: `
-<p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は、LANDRが1曲10ドルでAI学習ライセンスを開いた話を書きました。今日は、その反対側の扉です。12月11日、Billboardが「Spotifyは2027年初頭にAIリミックスツールの投入を計画している」と報じました。Udio、Suno、Klayも、同じ方向の製品を準備しています。メジャー3社とMerlinは、すでに賛成の意思を示しました。提携は、もう始まっています。けれど、マスターを持つアーティストは、まだ頷いていません。今日は、契約の事実と、頷かない理由を、同じ机に並べます。</p>
+<p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は、LANDRが1曲10ドルでAI学習ライセンスを開いた話を書きました。今日は、その反対側の扉です。12月11日、Billboardが「Spotifyは2027年初頭にAIリミックスツールの投入を計画している」と報じました。Udio、Suno、Klayも、同じ方向の製品を準備しています。メジャー3社とMerlinは、すでに賛成の意思を示しました。提携は、もう始まっています。けれど、マスターを持つアーティストは、まだ頷いていません。今日は、契約の事実と、頷かない理由を、同じ机に並べます。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -1960,12 +2017,12 @@
 
           <h4>8. エンジニアの視点 — マスターが「素材」になるとき、契約に何を書くか</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>制作の側から見ると、この話は「マスターが二種類になる」という話です。これまでは、配信に出すマスターと、アーカイブに残すマスターは、同じものでした。これからは、リミックスの素材として使われるマスターが、その隣に並びます。使われ方によって、必要なステムの有無も、権利処理の前提も変わります。だから、録音とミックスの段階で、何を残すかを決めておくことが、そのまま交渉力になります。</p>
             <p>契約で確認したいのは、3点です。第一に、「派生」「リミックス」の定義と範囲。ボーカルだけを使えるのか、ステム単位か、マスター全体か。第二に、対価の計算根拠。総額基準か純収益基準か、監査の権利があるか。第三に、オプトアウト（途中で降りる）の可否と、ロックアップの期間です。前日のLANDRの事例でも、前払いを受けた曲が最大24か月残る、という条件が争点になりました。入口の広さより、出口があるかどうかを見ます。</p>
             <p>保管の実務は、こうなります。配信用のマスターとは別に、24bit WAVの原音、ステム、セッションを残す。AIリミックスの多くはステム単位で処理するので、ステムが揃っているかどうかが、そのまま参加できるかどうかに直結します。Dolby AtmosのADM BWFを残すのと同じ発想で、後から別の用途に開ける形にしておく。これは、権利の証明にも、検出への反論にも使えます。</p>
             <p>最後に、事実の確認です。SpotifyのAIリミックスツールは、同社の公式発表ではなく、Billboardの関係者取材です。時期・機能・対象は変わり得ます。契約の話が出てきたら、報道ではなく、レーベルか配信先の一次文書を先に読む。それだけで、判断の土台が変わります。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>9. 注意したいこと</h4>
@@ -1996,10 +2053,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AIリミックス #Spotify #音楽ライセンス #著作権 #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AIリミックス #Spotify #音楽ライセンス #著作権 #AUDIOGUYS</div>
         `
       },
 
@@ -2010,9 +2067,9 @@
         desc: 'DeezerとIpsosの第2回AI×音楽調査を一次資料で読みます。57%と74%のズレの意味、日本を含む8か国の数字、EUの規制と検索フィルターの現在地、制作側が残すべき記録を整理します。',
         tag: 'PLATFORM & TRANSPARENCY',
         title: '74%は「ない」と思っている — Deezer×Ipsos調査と、日本の46%',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.11 · 読了 10分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.11 · 読了 10分',
         body: `
-<p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。12月8日、DeezerとIpsosが、第2回「AI×音楽」調査のフランス結果を公表しました。世界8か国の結果は11月17日に出ています。88%のフランス人が、完全AI生成曲に明確な表示を求めています。同じ調査で、74%のストリーミング利用者は「自分のプレイリストに完全AI生成曲はない」と答えました。一方、Deezerの自社データでは、他社から移ってきた新規会員の57%に、それが1曲以上ありました。今日は、この2つの数字の間に何があるのかを、日本を含む8か国の数字から読みます。</p>
+<p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。12月8日、DeezerとIpsosが、第2回「AI×音楽」調査のフランス結果を公表しました。世界8か国の結果は11月17日に出ています。88%のフランス人が、完全AI生成曲に明確な表示を求めています。同じ調査で、74%のストリーミング利用者は「自分のプレイリストに完全AI生成曲はない」と答えました。一方、Deezerの自社データでは、他社から移ってきた新規会員の57%に、それが1曲以上ありました。今日は、この2つの数字の間に何があるのかを、日本を含む8か国の数字から読みます。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -2086,13 +2143,13 @@
 
           <h4>8. エンジニアの視点 — 説明できる制作にしておく</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>この調査で、制作側にとって一番実務的な数字は、80%でも57%でもありません。45%と54%です。好きなアーティストがAIを制作・ミックス・マスタリングに使うことは45%が許容し、人間の関与が少ない完全な曲づくりは54%が許容できない。日本の回答でも42%と44%で、ほぼ同じ形でした。つまり聴き手は、工程でのAI利用と、制作の主体をAIに渡すことを、別のものとして見ています。</p>
             <p>これは、私たちの仕事の説明の仕方を変えます。「AIを使っていない」と言う必要はない。むしろ「どこに使ったか」を言えるほうが強い。ミックスやマスタリングの補助にAIを使ったなら、そう書く。ボーカルが生成なら、そう書く。生成したモデルとバージョン、日付、人の手がどこまで入ったか。日本の回答で最も多かった要望は「AIがどう使われたかを説明する明確な情報」（41%）でした。求められているのは、白か黒かではなく、説明です。</p>
             <p>実務としては、リリース単位で3つを残すことを勧めます。第一に、工程の記録。どのツールを、どの工程で、どの程度使ったか。第二に、生成物の来歴。モデル名、バージョン、生成日、書き出し形式。TuneCore Japanの審査のように、来歴を見る配信会社がすでにあります。第三に、人の関与の証拠。DAWのセッション、ステム、修正履歴。これは権利の証明にも、検出への反論にも、同じ書類で使えます。</p>
             <p>日本について、正直に書きます。46%が「一度も聴いたことがない」という数字は、市場がまだ小さいことを示しています。けれど69%が表示を求め、41%が説明を求めている。これは、AI音楽を出す側にとっては、説明さえ整っていれば受け入れられる余地がある、という意味でもあります。接点が少ないうちに、説明の型を作っておく。数字を眺めるより、そのほうが建設的です。</p>
             <p>最後に、数字の読み方です。57%と74%を並べて「聴き手は気づいていない」と書くのは簡単です。けれど、片方は自社ツールの実測で、もう片方は意識調査です。そして実測の側は、1曲でも入っていれば該当します。再生の1〜3%という数字を一緒に見れば、話はもっと地味になります。地味なほうが、たぶん正確です。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>9. 注意したいこと</h4>
@@ -2126,10 +2183,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #Deezer #Ipsos #AIラベル #音楽ストリーミング #透明性 #著作権 #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #Deezer #Ipsos #AIラベル #音楽ストリーミング #透明性 #著作権 #AUDIOGUYS</div>
         `
       },
 
@@ -2140,9 +2197,9 @@
         desc: '12月10日、LANDRがAI学習ライセンスを全ディストリビューターの独立系アーティストに開放。1曲10ドルの前払いと純収益25%の分配、100%権利という条件、Deezerの57%と74%の数字を並べます。',
         tag: 'LICENSING & ATTRIBUTION · COVER STORY',
         title: '1曲10ドルの前払い、配信サービスを問わず — LANDRが開いたインディーズのAI学習ライセンス',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.11 · 読了 11分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.11 · 読了 11分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は、韓国のノイチューンがK-POPのカタログをAIリミックスに開いた話を追いました。同じ週、TIDALは完全AI生成曲の削除を始め、YouTubeは購読収益から外し、日本ではTuneCore Japanが承認モデルを2つに絞りました。止める、外す、絞る。道具が揃った12月10日、カナダのLANDRが逆向きの扉を開けます。ディストリビューターを問わず、1曲10ドルの前払いで、自分の曲をAI学習にライセンスできる。今日はその条件を、契約と数字の側から読みます。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は、韓国のノイチューンがK-POPのカタログをAIリミックスに開いた話を追いました。同じ週、TIDALは完全AI生成曲の削除を始め、YouTubeは購読収益から外し、日本ではTuneCore Japanが承認モデルを2つに絞りました。止める、外す、絞る。道具が揃った12月10日、カナダのLANDRが逆向きの扉を開けます。ディストリビューターを問わず、1曲10ドルの前払いで、自分の曲をAI学習にライセンスできる。今日はその条件を、契約と数字の側から読みます。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -2222,14 +2279,14 @@
 
           <h4>8. エンジニアの視点 — 提出するのは「配信マスター」ではない</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>この制度が現場に持ち込むのは、新しい判断と、新しい成果物です。判断は「この曲の権利は100%自分か」。成果物は「学習用に提出する音源」。この2つは、これまでの制作フローの中にまだ場所がありません。</p>
             <p>まず権利。100%の保有を確認するには、共同作曲者の分割書（split sheet）、サンプリングの許諾、フィーチャリングの扱い、出版社との契約を、曲ごとに揃える必要があります。口約束の共作は、ここで止まります。逆に言えば、この機会に分割書を整えると、配信審査でも、広告や映像への二次利用でも、同じ書類が使えます。10ドルより、その副産物のほうが大きい場合があります。</p>
             <p>次に音源。配信に出しているマスターと、学習用に提出する音源は、同じファイルである必要はありません。というより、分けたほうがいい。配信マスターはラウドネスを整え、リミッターをかけ、配信仕様に落としたもの。学習用には、処理前の、素の解像度のマスターを残す。LANDRは音質基準を設けているので、MP3や、音量を上げただけのファイルを出すのは得策ではありません。24ビットのWAV、未加工のミックス、可能ならステムとセッション。これは昨日のノイチューンの話と同じで、記録が価値になります。</p>
             <p>3つ目に、24か月の拘束。前払いを受けた曲は、回収まで、あるいは24か月まで残ります。映画やCMの独占使用、他社のAIライセンスとの重複を避けたい案件では、この拘束が邪魔になることがあります。前払いを受ける前に、リリース計画と二次利用の予定を突き合わせてください。10ドルは、その確認の手間に見合うか。曲によって答えは変わります。</p>
             <p>最後に、私たち自身の話を正直に書きます。AI音楽レーベルの曲は、この制度には出せません。AI生成物は全部でも一部でも対象外だからです。逆に、人が録って、人が演奏して、権利を100%持っている制作物——受託ではなく自社の作品——は、条件を満たします。どの曲が条件を満たすかを、カタログ単位で棚卸しする価値はあります。</p>
             <p>数字の読み方も、ひとつだけ。10ドルと25%では、1曲の価値は計算できません。純収益の定義と、AI開発者との契約単価が非公開だからです。判断するなら、分配の実績が出てから。それまでは、拘束期間と権利の要件だけを見て決めるのが安全です。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>9. 注意したいこと</h4>
@@ -2267,10 +2324,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #LANDR #FairTradeAI #AIライセンス #音楽著作権 #インディーズ #ElevenLabs #Deezer #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #LANDR #FairTradeAI #AIライセンス #音楽著作権 #インディーズ #ElevenLabs #Deezer #AUDIOGUYS</div>
         `
       },
 
@@ -2281,9 +2338,9 @@
         desc: '12月9日、韓国のノイチューンがK-POP企業RBWとライセンス契約を結び、RBWのカタログがAIリミックス基盤MixAudioに入ります。権利者は生成時にクレジットされ、報酬は生成時と配信時の2回。スウェーデンでは80%がラベル支持。',
         tag: 'LICENSING & ATTRIBUTION · COVER STORY',
         title: '塞ぐのでも、外すのでもなく、契約する — ノイチューン×RBWが開けた「入口」',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.10 · 読了 10分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.10 · 読了 10分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は、日本の配信の入り口で「来歴」を読む審査が動き出した話を追いました。同じ週、TIDALは完全AI生成曲の削除を始め、YouTubeは購読収益から完全AI生成曲を外し、Sunoは開示の原則を出しました。止める側の設計が、一気に詰まった一週間です。その最後の12月9日、韓国から逆向きの発表が出ます。ノイチューンがK-POP企業RBWとライセンス契約を結び、AIリミックスという「入口」を開けました。塞ぐでも、外すでもなく、契約する。今日はその中身と、聴く側の数字を並べます。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は、日本の配信の入り口で「来歴」を読む審査が動き出した話を追いました。同じ週、TIDALは完全AI生成曲の削除を始め、YouTubeは購読収益から完全AI生成曲を外し、Sunoは開示の原則を出しました。止める側の設計が、一気に詰まった一週間です。その最後の12月9日、韓国から逆向きの発表が出ます。ノイチューンがK-POP企業RBWとライセンス契約を結び、AIリミックスという「入口」を開けました。塞ぐでも、外すでもなく、契約する。今日はその中身と、聴く側の数字を並べます。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -2361,12 +2418,12 @@
 
           <h4>9. エンジニアの視点 — 記録が、値段をつくる</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>リミックスのライセンスが成り立つ条件は、技術的にはほぼ1点に集約されます。どのモデルの、どのバージョンで、いつ作ったかが、ファイルに残っていること。生成の瞬間に権利者を特定して支払う仕組みは、生成の瞬間に「何で作ったか」が分からなければ動きません。musicDNAの98.7%という数字は、その照合を商品にした数字です。</p>
             <p>私たちの現場に置き換えると、やることは3つあります。第一に、生成モデル・バージョン・生成日を、リリース単位で記録する。第二に、ステム単位で残す。これは特別な作業ではありません。私たちがステムを保管し、ADM BWFでアーカイブしているのと同じ発想です。成分ごとに残しておけば、権利の証明にも、精算にも、検出にも、後から同じ素材を使えます。第三に、自分の曲をリミックスの素材として出すとき、契約書で「生成時1回＋ストリーミング時」の構造が実際にいくらになるかを確認する。料率が非公開のままでは、収益の見積もりが立ちません。</p>
             <p>音の側から1つ補足します。リミックスは原曲のステムに手を入れる仕事なので、処理前のマスターとステムを、手を加えない状態で保管しておくことが前提になります。生成物を編集したら、その編集も記録に含めます。混成物は、定義上ハイブリッドです。何をどう変えたかを書いておけば、どの審査にも同じ説明で通せます。</p>
             <p>今週並んだのは、技術と契約の両方です。技術だけでは1円も動かず、契約だけでは照合ができません。ライセンスの値段をつくるのは、モデルの性能ではなく、検証できる状態が残っているかどうか。それは、日々の書き出しの習慣で決まります。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>10. 注意したいこと</h4>
@@ -2401,10 +2458,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #Neutune #MixAudio #RBW #musicDNA #AIリミックス #音楽著作権 #ライセンス #IFPI #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #Neutune #MixAudio #RBW #musicDNA #AIリミックス #音楽著作権 #ライセンス #IFPI #AUDIOGUYS</div>
         `
       },
 
@@ -2415,9 +2472,9 @@
         desc: 'TuneCore Japanが11月24日に導入したAI審査で、承認済みのSuno V6の曲まで差し戻されています。C2PAの来歴情報はDAWで消え、手をかけた曲ほど通らない。何が起きているかを整理します。',
         tag: 'DISTRIBUTION & POLICY · COVER STORY',
         title: '手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.09 · 読了 10分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.09 · 読了 10分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は、AIで作った曲かどうかを誰が決めるのかという話を追いました。今日は、その判定が日本の配信の入り口で実際にどう動いているかを見ます。TIDALが完全AI生成曲の削除を始める今日、日本では削除より手前の「受け付けるかどうか」で、別の選別が起きています。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は、AIで作った曲かどうかを誰が決めるのかという話を追いました。今日は、その判定が日本の配信の入り口で実際にどう動いているかを見ます。TIDALが完全AI生成曲の削除を始める今日、日本では削除より手前の「受け付けるかどうか」で、別の選別が起きています。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -2497,13 +2554,13 @@
 
           <h4>6. エンジニアの視点 — 署名は書き出しで消える。ならば、何を残すか</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>この問題を技術的に整理すると、1文になります。Sunoが署名するファイルと、配信先に届くファイルは、別のオブジェクトである、と。C2PAのハッシュは「証明書以外の全バイト」に結びついています。したがって、マスタリングやステム分離、再書き出しは、メタデータの世界では「改ざん」ではなく「別のファイルの誕生」です。私たちが音を良くするために行う作業は、来歴の側から見れば消去に当たります。</p>
             <p>だから、制作の順番を変える必要があります。第一に、Sunoから落とした未加工のファイルを、リリース用とは別に保管する。これは音源ではなく、照合のための資料です。第二に、完成マスターをSuno Credentialsに通し、審査側に何が見えるかを提出前に知る。第三に、生成画面・バージョン・生成日・領収書・セッション・ステムを、リリース単位で残す。TuneCore JapanのFAQが求めているのは、まさにこの一式です。</p>
             <p>来歴を残したまま仕上げたい場合は、Suno V6のRemasterで最終工程をやり直す経路があります。12月7日に通った例がそれです。ただしこれは音を変える処理です。マスターの判断を検出器に渡すのではなく、意図した仕上がりになっているかを必ず聴いて決める。ここは譲れません。</p>
             <p>音の側から一つ補足します。音響分析型の検出器が見ているのは、高域の残差、揃いすぎたトランジェント、過剰なステレオの広がりです。仕上げでこれを整えると、検出の信頼度は下がることがあります。ただし、それを目的にすると音が痩せます。整えるのは音楽として必要だから整える。結果として生成物らしさが減るのは、副産物です。順番を逆にすると、審査は通っても作品が残りません。</p>
             <p>最後に。DAWやマスタリングソフトがC2PAを運び、編集履歴を書き足せるようになれば、この問題の半分は技術で解けます。それまでは、出す側が「説明できる状態」を保つしかありません。記録は、審査の基準が変わっても価値を失いません。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>7. 注意したいこと</h4>
@@ -2539,10 +2596,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #TuneCoreJapan #Suno #C2PA #ContentCredentials #音楽配信 #AI生成音楽 #著作権 #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #TuneCoreJapan #Suno #C2PA #ContentCredentials #音楽配信 #AI生成音楽 #著作権 #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -2553,9 +2610,9 @@
         desc: '12月7日、Sunoが低労力プロンプト曲の開示義務と人間関与バッジを発表し、Vobile JapanはAI生成を判定する検出サービスを公表しました。ラベル未表示の実態と韓国の「印税ゼロの1位」から、判定と申告の設計を整理します。',
         tag: 'COPYRIGHT & REVENUE · COVER STORY',
         title: '「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.08 · 読了 10分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.08 · 読了 10分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は、集めたお金をどう分けるかという話を追いました。今日はその手前の工程です。そもそも「この曲はAI製なのか、そうでないのか」を、誰が、何を根拠に決めるのか。12月7日、その答えの出し方が三方向から同時に示されました。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は、集めたお金をどう分けるかという話を追いました。今日はその手前の工程です。そもそも「この曲はAI製なのか、そうでないのか」を、誰が、何を根拠に決めるのか。12月7日、その答えの出し方が三方向から同時に示されました。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -2628,11 +2685,11 @@
 
           <h4>8. エンジニアの視点 — 説明を1回書いて、4回使う</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>同じ曲が、4つの審査を通ります。YouTubeは区分、Sunoはバッジ、TIDALは検出、管理団体は登録。必要とされる証拠はどれも同じで、聞き方が違うだけです。だから記録は1セットで足ります。制作工程を、工程ごとに「人」「AI」「混在」で分けて書く。プロンプトの数とモード、モデル名とバージョン、生成日、書き出したステム、DAWのセッション、人の手で加えた編集、そしてマスターの数値。</p>
             <p>この1枚があると、申告は変換できます。YouTube向けには3区分に、Suno向けにはLiner Notesに、管理団体向けには作品届の保証に。逆に記録がなければ、正しい申告すらできません。誤申告は後から直せますが、記録のない申告は直せません。韓国の事例が示したのは、市場の評価と権利の判断が別物になり得るということでした。だったら、権利の側に説明できる材料を先に用意しておく。</p>
             <p>音の側から一つ補足します。検出器が見る特徴は、高域のリンギング、揃いすぎたトランジェント、過剰なステレオの広がりです。仕上げでこれを整えると、判定の信頼度は下がります。ただし、それは「AIらしさを消す」ためではなく、人が判断した音にするためです。処理を重ねた音は、定義上ハイブリッドです。であれば、何をどう処理したかを書いておく。バッジの「検証できる最小限の創造性」という曖昧な条件にも、材料を出せる状態にしておくのが、いまのところ一番確実な備えです。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>9. 注意したいこと</h4>
@@ -2667,10 +2724,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #Suno #著作権 #AI生成音楽 #JASRAC #KOMCA #TIDAL #YouTube #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #Suno #著作権 #AI生成音楽 #JASRAC #KOMCA #TIDAL #YouTube #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -2681,9 +2738,9 @@
         desc: 'CD Babyが12月3日に配信基盤を刷新し、メタデータ・アートワーク・音声の自動検査と人の審査で完全AI生成曲を配らない方針を明示。12月4日にはDistroKidがUMG訴訟の棄却を求めました。配信代行の審査線を整理します。',
         tag: 'DISTRIBUTION & POLICY · COVER STORY',
         title: '配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.06 · 読了 9分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.06 · 読了 9分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日はYouTubeが方針を正式に発表した日でした。今日はその一段手前、曲がプラットフォームに届く前の「入り口」で何が起きているかを見ます。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日はYouTubeが方針を正式に発表した日でした。今日はその一段手前、曲がプラットフォームに届く前の「入り口」で何が起きているかを見ます。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -2747,12 +2804,12 @@
 
           <h4>6. エンジニアの視点 — 審査に通る音とメタデータの作り方</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>配信代行の審査で止まる理由は、ほとんどが音楽性ではありません。形式です。メタデータでは、ISRCやUPCの重複、権利者名と名義の不一致、作曲・作詞クレジットの欠落。アートワークでは、UPCやロゴ、価格、他社のマークの写り込み。音声では、クリッピングとインターサンプルピーク、DCオフセット、長すぎる無音、サンプルレートやチャンネル表記の誤り。この3つは、自動検査で機械的に落ちます。</p>
             <p>AI生成の音源は、この音声検査に引っかかりやすい面があります。高域のリンギング、不自然に揃ったトランジェント、過剰なラウドネス。人が聴いて「少し硬いな」で済むものが、波形としてははっきりした特徴になります。Deezerが99.8%という精度を主張できるのは、モデルごとに残る痕跡が、人の録音にはほぼ存在しないからです。審査する側は、耳より先に波形とメタデータを見ています。</p>
             <p>だからこそ、出す側の準備は「隠す」ではなく「説明できる」に向かうべきです。人の手が入った部分（歌詞、歌、演奏、編曲、ミックスの判断）と、AIを使った工程・モデルのバージョン・生成日。ステムとセッション、書き出し前のプロジェクト。これらが揃っていれば、区分の申告が多少ずれても、後から正せます。逆に、記録がなければ、正しい申告すらできません。</p>
             <p>音の側から一つ補足します。審査を通すうえで最も効くのは、マスターの素直さです。トゥルーピークを−1.0 dBTPに収め、過度なリミッティングを避け、ステレオとモノラルの両方で破綻しない。これはAI音源でも人の演奏でも同じで、配信先が増えるほど効いてきます。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>7. 注意したいこと</h4>
@@ -2782,10 +2839,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #CDBaby #DistroKid #音楽配信 #AI生成音楽 #著作権 #Deezer #TIDAL #Suno #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #CDBaby #DistroKid #音楽配信 #AI生成音楽 #著作権 #Deezer #TIDAL #Suno #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -2793,9 +2850,9 @@
         cat: 'platform',
         tag: 'PLATFORM POLICY · COVER STORY',
         title: 'YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.05 · 読了 9分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.05 · 読了 9分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日は欧州と米国で同時に動いた法廷の手続を追いました。今日は、配信の入り口そのものが動いた週を整理します。世界最大の動画プラットフォームが、AIで作った曲への支払いを止めようとしています。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は欧州と米国で同時に動いた法廷の手続を追いました。今日は、配信の入り口そのものが動いた週を整理します。世界最大の動画プラットフォームが、AIで作った曲への支払いを止めようとしています。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -2854,11 +2911,11 @@
 
           <h4>6. エンジニアの視点 — 線は「人の関与」で引かれる</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>4つの動きに共通する線は、ひとつです。人の手がどこまで入っているか。YouTubeは「完全AI生成」を外し、TIDALは「AIを道具として使った曲」を残すと明言しています。Soniloの契約も、権利者が「使ってよい」と決めた音源だけを対象にしています。制作側にとっては、AIをどこで使ったかを説明できることが、そのまま収益の条件になります。</p>
             <p>説明できる状態をつくるのは、技術的には難しくありません。プロンプトとモデルのバージョン、生成日、書き出したステム、DAWのプロジェクト、人の手で行った編集の履歴。マスタリングやDolby Atmos化を外注した場合は、その工程と使用ツールも記録に残します。</p>
             <p>音の側から補足します。「人の関与」を示す最も強い材料は、最終的な音の判断です。どこでダイナミクスを残し、どの帯域を整え、トゥルーピークをどこに置いたか。この判断と記録があるマスターは、生成物をそのまま出したものとは音の性格が違います。プラットフォームの判定がメタデータと検出技術の両方を見る以上、申告と実物が一致していることが、いちばん強い防御になります。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>7. 注意したいこと</h4>
@@ -2885,10 +2942,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #YouTube #AI生成音楽 #ディープフェイク #TIDAL #Spotify #Suno #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #YouTube #AI生成音楽 #ディープフェイク #TIDAL #Spotify #Suno #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -2896,9 +2953,9 @@
         cat: 'copyright',
         tag: 'COPYRIGHT & LEGAL · COVER STORY',
         title: 'PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.04 · 読了 7分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.04 · 読了 7分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。昨日はプラットフォームごとに分かれたAI音楽の扱いを整理しました。今日はその裏側、欧州と米国で同時に動いている法廷の手続を追います。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日はプラットフォームごとに分かれたAI音楽の扱いを整理しました。今日はその裏側、欧州と米国で同時に動いている法廷の手続を追います。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -2946,11 +3003,11 @@
 
           <h4>5. エンジニアの視点 — 「ログを残す」が実務になる</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>この二つの動きは、制作の現場にひとつの実務を突きつけます。生成の記録を残すことです。使ったプロンプト、モデルとバージョン、生成日、書き出したステム。権利者側が「何がどう生成されたか」をログで立証しようとしているのなら、制作側も同じ種類の記録を持っておく方が、後で説明できます。</p>
             <p>求められる場面は増えています。配信プラットフォームへのAI利用の申告、レーベルやクライアントとの契約、賞や助成でのAI利用の開示。前日の記事で扱ったDDEXのクレジットも、突き詰めれば「どこにAIを使ったか」の記録が前提です。</p>
             <p>音の側からも一言。争点が「出力が原盤を再現しているか」に移ると、判定の材料は音そのものになります。私たちがAI音源のマスタリングで見ている金属的な高域のリンギングや不自然なトランジェントは、品質の問題であると同時に、「人の演奏ではない」と聴き分けられる手がかりでもあります。AIを道具として使った曲は、その跡を消すのではなく、意図して整える。それが結果として、説明できる音づくりになります。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>6. 注意したいこと</h4>
@@ -2976,10 +3033,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #Suno #Udio #PRSforMusic #Koda #GEMA #SOCAN #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #Suno #Udio #PRSforMusic #Koda #GEMA #SOCAN #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -2987,9 +3044,9 @@
         cat: 'platform',
         tag: 'PLATFORM POLICY · COVER STORY',
         title: 'TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 8分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 8分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。SunoやUdioで曲を作り、配信まで進めたことはありますか。同じ曲でも、リリースする場所によって扱いが大きく変わり始めています。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。SunoやUdioで曲を作り、配信まで進めたことはありますか。同じ曲でも、リリースする場所によって扱いが大きく変わり始めています。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -3045,11 +3102,11 @@
 
           <h4>5. エンジニアの視点 — 検出器は何を聴いているのか</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>IRCAM Amplifyは判定の原理を公開していません。手がかりになるのは、Deezerの研究チームが2025年に発表した論文（ISMIR 2025）です。生成モデルは音を合成する最終段で信号を複数回アップサンプリングしますが、その過程が周波数軸に一定間隔の微小なピークを残すといいます。研究チームはこの痕跡だけでSunoとUdioの音源をほぼ100%判別できたと報告しました。</p>
             <p>ただし同じ研究で、学習していない新しいモデルでは精度が大きく下がること、人が編集したリミックスやピッチ変換がAI音源と誤認されやすいことも示されています。つまり検出は万能ではなく、プラットフォーム側も納品メタデータの申告内容を併せて見ているということです。</p>
             <p>技術的な検出をかいくぐるより、人の貢献を正確に申告し、記録として残すほうが長持ちします。マスタリングやDolby Atmos化などの後工程を人が担った場合も、その工程と使用ツールを残しておくことが、結果的に身を守ります。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>6. まだ決まっていないこと</h4>
@@ -3077,10 +3134,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #TIDAL #Deezer #Spotify #Suno #Udio #AI作曲 #AI音楽著作権 #音楽配信 #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #TIDAL #Deezer #Spotify #Suno #Udio #AI作曲 #AI音楽著作権 #音楽配信 #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -3088,7 +3145,7 @@
         cat: 'platform',
         tag: 'PLATFORM · 検出技術',
         title: '「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 6分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 6分',
         body: `
           <p class="modal-lead">AI音楽をめぐる議論は「禁止するかどうか」から、「どう見せるか」へ移ってきました。Deezerが導入したリスナー向けのスイッチと、それを支える検出技術を整理します。</p>
 
@@ -3134,10 +3191,10 @@
 
           <h4>4. エンジニアの視点 — 検出は「痕跡」を見ている</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>Deezerの研究チームが2025年に発表した論文（ISMIR 2025）は、生成モデルが音を合成する最終段で行うアップサンプリングが、周波数軸に一定間隔の微小なピークを残すと指摘しています。検出器はこの「痕跡」を見ている可能性が高いと考えられます。</p>
             <p>実務では、この痕跡を消すために過度な処理を重ねるより、人の作業を記録として残すほうが安全です。マスタリングで帯域を整えた場合も、その工程と使用ツールを残しておけば、誤判定時の説明材料になります。検出技術は進化しますが、記録は残ります。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>5. まだ決まっていないこと</h4>
@@ -3157,7 +3214,7 @@
             ・TIDAL — AI Music Is Banned（2026.11.25） <a href="https://tidal.com/magazine/article/ai-music-is-banned/1-99745" target="_blank" rel="noopener">tidal.com</a>
             <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。</div>
           </div>
-          <div class="hashtags">#AI音楽 #AImusic #Deezer #AI音楽検出 #音楽配信 #AI作曲 #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #Deezer #AI音楽検出 #音楽配信 #AI作曲 #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -3165,7 +3222,7 @@
         cat: 'copyright',
         tag: 'COPYRIGHT & REVENUE',
         title: '排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 6分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 6分',
         body: `
           <p class="modal-lead">AI音楽への対応は、プラットフォームごとに「排除」「非表示」「表示」の3つに分かれました。この違いが、クリエイターの収益と権利にどう影響するかを整理します。</p>
 
@@ -3205,10 +3262,10 @@
 
           <h4>4. エンジニアの視点 — メタデータは制作の履歴書になる</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>制作の現場では、AIを「どの工程で、どれだけ使ったか」を説明できるかどうかが、今後ますます重要になります。歌詞の推敲に使ったのか、ボーカルのノイズ除去に使ったのか、マスタリングのプラグインに使ったのか——同じ「AI使用」でも意味は全く違います。</p>
             <p>私たちのスタジオでは、案件ごとに使用ツールと工程を簡単な表で残すようにしています。大げさな管理ではなく、DAWのプロジェクト名とバージョン、最終音源の日付、使用プラグインの記録だけで十分です。これがあると、誤判定時の説明も、配信先が変わったときの再申請も、驚くほど早く進みます。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>5. まだ決まっていないこと</h4>
@@ -3228,7 +3285,7 @@
             ・Music Business Worldwide — Deezer AI search toggle（2026.10.19） <a href="https://www.musicbusinessworldwide.com/90000-synthetic-tracks-a-day-why-deezer-is-handing-users-the-ultimate-ai-kill-switch/" target="_blank" rel="noopener">musicbusinessworldwide.com</a>
             <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。制度・方針は変更される可能性があります。</div>
           </div>
-          <div class="hashtags">#AI音楽 #AI音楽著作権 #Spotify #TIDAL #Deezer #DDEX #音楽配信 #ロイヤルティ #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AI音楽著作権 #Spotify #TIDAL #Deezer #DDEX #音楽配信 #ロイヤルティ #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -3236,7 +3293,7 @@
         cat: 'news',
         tag: 'WEEKLY DIGEST',
         title: '今週のAI音楽ニュース・ダイジェスト（2026.12.03）',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.03 · 読了 5分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 5分',
         body: `
           <p class="modal-lead">今週のAI音楽まわりの動きを、1ページにまとめました。気になる項目から原文へどうぞ。</p>
 
@@ -3273,7 +3330,7 @@
             ・ISMIR 2025 / arXiv <a href="https://arxiv.org/html/2506.19108v1" target="_blank" rel="noopener">arxiv.org/html/2506.19108v1</a>
             <div class="notice">この記事は、AIによる翻訳・要約の下書きを編集者が一次資料と照合して仕上げたものです。</div>
           </div>
-          <div class="hashtags">#AI音楽 #AImusic #TIDAL #Deezer #Spotify #Suno #Udio #音楽ニュース #週間まとめ #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #TIDAL #Deezer #Spotify #Suno #Udio #音楽ニュース #週間まとめ #AUDIOGUYS</div>
         `
       },
 
@@ -3281,7 +3338,7 @@
         cat: 'mastering',
         tag: 'AI MASTERING',
         title: 'AI生成音源を商業マスター品質へ — Suno・Dolby Atmos時代のエンジニアリング実践',
-        meta: '執筆：チェ・ジョンフン（AUDIOGUY / SOUND360 代表） · 2026.12.03',
+        meta: '執筆：チェ・ジョンフン（サウンドエンジニア） · 2026.12.03',
         body: `
           <p>AI音楽生成ツール（Sunoなど）の進化により、誰でも数分で楽曲の骨格を作れる時代になりました。しかし、生成されたオーディオをそのまま商業配信やハイエンド環境で再生すると、特有の「金属的な高域のざらつき（アーチファクト）」や「位相の曖昧さ」に気づきます。</p>
           <h4>1. なぜAI音源は「硬く」聴こえるのか</h4>
@@ -3290,33 +3347,33 @@
           <p>私たちのスタジオでは、固定帯域を削るのではなく、隣接する周波数帯の中央値と比較して突出した狭いピークだけをダイナミックに抑える手法を採用しています。さらに、16kHz以上の不要なデジタルノイズを穏やかにロールオフし、アナログトランスやテープの自然な倍音を補うことで、人間の耳に馴染む温度感を取り戻します。</p>
           <h4>3. 自社プラグイン『De-Artifact Mastering』への実装</h4>
           <p>この現場ノウハウをそのままツール化したのが、AUDIOGUYSの『De-Artifact Mastering』です。30日間の無料体験版を用意していますので、ぜひご自身のAI制作音源で前後比較（DELTAモニター）を試してみてください。</p>
-          <div class="mag-cta"><b>AUDIOGUYS</b> — AI音源のアーチファクト処理を含む6種のプラグインは、30日間すべての機能をお試しいただけます。<a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">製品ページへ ↗</a></div>
+          <div class="mag-cta"><b>AUDIOGUYS</b> — AI音源のアーチファクト処理を含む6種のプラグインは、30日間すべての機能をお試しいただけます。<a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">製品ページへ ↗</a></div>
         `
       },
       art2: {
         cat: 'atmos',
         tag: 'FIELD REPORT · SPATIAL AUDIO',
         title: '東京・銀座 音響ハウス 7st Dolby Atmos ショーケース・レポート',
-        meta: 'AUDIOGUY Editorial · 2026.11.30',
+        meta: 'AUDIOGUYS Editorial · 2026.11.30',
         body: `
-          <p>今年5月のスタジオ見学での出会いをきっかけに協議を重ね、東京・銀座の名門スタジオ「音響ハウス（ONKIO HAUS）」7stにて、AUDIOGUYによるDolby Atmosリスニング・ショーケースを開催いたしました。</p>
+          <p>今年5月のスタジオ見学での出会いをきっかけに協議を重ね、東京・銀座の名門スタジオ「音響ハウス（ONKIO HAUS）」7stにて、AUDIOGUYSによるDolby Atmosリスニング・ショーケースを開催いたしました。</p>
           <h4>桜井エンジニアとの音作りの対話</h4>
           <p>当日は音響ハウスの桜井エンジニアとともに、ステレオから7.1.4空間への展開、特にトップスピーカーと耳の高さのベッドチャンネルがどう支え合うかについて実践的な意見を交わしました。日本の熟練エンジニアが持つ「繊細な空間の余白」への美意識は、私たちのプラグイン設計にも大きな刺激を与えてくれました。</p>
           <h4>日韓の音づくりをつなぐ架け橋として</h4>
-          <p>AUDIOGUYはこれからも東京とソウルを行き来しながら、現場のエンジニア同士が技術と感性を共有できる場を広げていきます。</p>
+          <p>AUDIOGUYSはこれからも東京とソウルを行き来しながら、現場のエンジニア同士が技術と感性を共有できる場を広げていきます。</p>
         `
       },
       art3: {
         cat: 'tools',
         tag: 'AI MUSIC LABEL · 灯 (TOMORI)',
         title: '俳句 × AI音楽レーベル『灯（Tomori）』制作ノート — 日本語の響きをどう作るか',
-        meta: 'AUDIOGUY AI Lab · 2026.12.01',
+        meta: 'AUDIOGUYS AI Lab · 2026.12.01',
         body: `
-          <p>AUDIOGUYの日本語AI音楽レーベルでは、『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』という3つのプロジェクトを通じて、「日本語の詩情とAI音楽の融合」を探求しています。</p>
+          <p>AUDIOGUYSの日本語AI音楽レーベルでは、『灯（Tomori）』『夜凪（Yonagi）』『間（Ma）』という3つのプロジェクトを通じて、「日本語の詩情とAI音楽の融合」を探求しています。</p>
           <h4>なぜ「俳句」をベースにするのか</h4>
           <p>情報量を詰め込みすぎた歌詞は、AIボーカルにおいて発音の破綻や不自然なブレスを生みがちです。五・七・五をベースにした余白のある日本語詞にすることで、メロディと声のニュアンスが驚くほど自然に息づき始めます。</p>
           <h4>仕上げは必ず人間の耳とマスタリングで</h4>
-          <p>AIが生み出した原石を、SOUND360のエンジニアリングと自社プラグインで丁寧に磨き上げてリリースする——それが『AUDIOGUY AI音楽レーベル』の流儀です。</p>
+          <p>AIが生み出した原石を、SOUND360のエンジニアリングと自社プラグインで丁寧に磨き上げてリリースする——それが『AUDIOGUYS AI音楽レーベル』の流儀です。</p>
         `
       },
       art4: {
@@ -3347,7 +3404,7 @@
         cat: 'plugins',
         tag: 'PLUGINS & GEAR · AUDIOGUYS',
         title: '30日間無料体験：AUDIOGUYS 6種プラグイン開発哲学 — 「毎日手放せない道具」だけを作る',
-        meta: 'AUDIOGUY Product Team · 2026.12.03',
+        meta: 'AUDIOGUYS Product Team · 2026.12.03',
         body: `
           <p>DAWのプラグインは、すでに世の中に数えきれないほどあります。それでも私たちが6種類のVST3 / AUプラグインを開発したのは、現場で毎日のように「これがないと仕事にならない」と感じる工程が、はっきりと6つあったからです。</p>
           <h4>開発の出発点：「便利」より「判断が速くなる」</h4>
@@ -3361,14 +3418,14 @@
           <p><strong>06 Spatial Upmix</strong> — ステレオ素材からベッドとオブジェクトを分離するアップミックス。Bed = Full − ΣAux の整合性を保ち、Apple系の再生環境を想定した事前検証メーターとオブジェクトの位相ロックを備えています。</p>
           <h4>無料体験の使い方</h4>
           <p>体験版は30日間、全機能を制限なく試せます。おすすめは、いま進行中の案件をそのまま読み込んで、処理前後を交互に聴き比べること。判断が速くなったかどうかが、購入を決める唯一の基準だと考えています。</p>
-          <p><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="font-weight:700;color:var(--c1);">AUDIOGUYS 製品ページ（30日間無料体験）↗</a></p>
+          <p><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="font-weight:700;color:var(--c1);">AUDIOGUYS 製品ページ（30日間無料体験）↗</a></p>
         `
       },
       art6: {
         cat: 'atmos',
         tag: 'WORKFLOW · SPATIAL AUDIO',
         title: 'ステレオから7.1.4へ — Apple Spatial Audio QCの実務ポイント',
-        meta: 'AUDIOGUY Studio Note · 2026.12.03',
+        meta: 'AUDIOGUYS Studio Note · 2026.12.03',
         body: `
           <p>Dolby Atmosの制作が増えても、納品後に実際に多くの人が聴くのはヘッドホンでのバイノーラル再生です。7.1.4のスピーカー環境で完璧に聴こえるミックスが、バイノーラルに落とすと別物になる——この落差をどれだけ早く見つけられるかが、空間音響のQCの中心にあります。</p>
           <h4>1. 確認は「バイノーラル出力」に対して行う</h4>
@@ -3391,7 +3448,7 @@
         figCaption: '図1　録音 → ミックス → マスタリングの3段で、0 dBFS までの余白（ヘッドルーム）をどう残すか。',
         tag: '音響コラム · 第1回',
         title: '音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>録音の現場で、いちばん多く繰り返される相談があります。「音量をもう少し上げたいのですが、どうすればいいですか」。答えはいつも同じで、上げ方を決める前に、決めるべきことがあります。</p>
@@ -3418,7 +3475,7 @@
         figCaption: '図2　距離感をつくる3つの手がかり（音量・直接音と反射音の比率・音色）と、天井反射が生む奥行き。',
         tag: '音響コラム · 第2回',
         title: '距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>「奥行きが出ない」「音が前に出てこない」。ミックスの相談で多いこの言葉は、たいていリバーブの量の問題として扱われます。ですが、距離感はリバーブだけで決まるものではありません。</p>
@@ -3447,7 +3504,7 @@
         figCaption: '図3　直接音・初期反射・後期残響の時間軸（インパルス応答）。初期反射は定位と明瞭度を、後期残響は広がりと距離感を決めます。',
         tag: '音響コラム · 第3回',
         title: '部屋の響きを読む — 初期反射と残響がモニタリングを決める',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>「スタジオでは良かったのに、家で聴くと音がにじむ」「同じプロジェクトなのに、部屋を変えたら低音が増えた」。ミックスの相談で、この種の違和感は珍しくありません。原因の多くはミックスではなく、聴いている部屋そのものです。</p>
@@ -3493,7 +3550,7 @@
         figCaption: '図4　サンプル値はすべて 0 dBFS 以下でも、点と点の間で復元波形が上に膨らむ（インターサンプルピーク）。天井を −1.0 dBTP に置くと、符号化後の上振れまで含めた余裕が残ります（ピーク付近を拡大した模式図）。',
         tag: '音響コラム · 第4回',
         title: 'トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>「−14 LUFSに合わせる時代だから、マスターはもう少し上げても大丈夫」。そう説明されることが増えました。けれど、配信の音量基準と、音が歪むかどうかは、別の話です。今日は、ラウドネスの数字の裏側にある「ピーク」の話をします。</p>
@@ -3535,7 +3592,7 @@
         figCaption: '図5　左：同じ「大きさ」に聴こえる音圧の線（等ラウドネス曲線）。小音量では低域と高域が持ち上がらないため、低域を上げすぎたミックスは大音量で膨らみます。右：85 dBを8時間とした場合の許容時間。3 dB上がるごとに半分になります（模式図）。',
         tag: '音響コラム · 第5回',
         title: 'モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>ミックスが翌朝ちがって聴こえる、という経験は誰にでもあります。原因はプラグインの設定ではなく、聴いていた音量と時間であることが少なくありません。今日は、耳の側の条件を先に決める話をします。</p>
@@ -3584,9 +3641,9 @@
         desc: '生成AI音楽の収益分配は機能するのか。167ページの報告『The Measure of Influence』が示す類似性判定の限界、帰属コスト1,000〜10,000倍、非西洋レパートリーの排除リスクを読み解きます。',
         tag: 'COPYRIGHT & REVENUE · COVER STORY',
         title: '測れないものを、どう分けるのか — 帰属エンジンの167ページ報告と、分配ゼロという現実',
-        meta: 'AUDIOGUY AIミュージック・マガジン編集部 · 2026.12.07 · 読了 9分',
+        meta: 'AUDIOGUYS.JP 編集部 · 2026.12.07 · 読了 9分',
         body: `
-          <p class="modal-lead">こんにちは。AUDIOGUY AIミュージック・マガジンです。先週は「置くか置かないか」「審査を通すかどうか」という線の話を追いました。今日はその先にある、いちばん地味で、いちばん難しい工程です。集めたお金を、どの曲に、いくら分けるのか。</p>
+          <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。先週は「置くか置かないか」「審査を通すかどうか」という線の話を追いました。今日はその先にある、いちばん地味で、いちばん難しい工程です。集めたお金を、どの曲に、いくら分けるのか。</p>
 
           <div class="summary-box">
             <span class="label">この記事の要点</span>
@@ -3654,11 +3711,11 @@
 
           <h4>7. エンジニアの視点 — 分配の精度は、記録の精度に追いつかない</h4>
           <div class="engineer">
-            <div class="eng-label">AUDIOGUY ENGINEER'S VIEW</div>
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>帰属の話を読むと、「では何を残せばいいのか」が気になります。結論は地味です。分配の側が不完全でも、記録の側は今日から完全にできます。プロンプト、モデル名とバージョン、生成日、書き出したステム、DAWのセッション、人の手で加えた編集（歌詞・歌・演奏・編曲・ミックス）、そして最終マスターの判断。これをリリース単位で残す。手間はかかりますが、後から作ることはできません。</p>
             <p>按分の議論はメタデータの話に見えますが、実際に争点になるのは「人の手が入った証拠」です。ミックスの判断、マスタリングの天井、Dolby Atmos化の工程。これらは波形とメタデータの両方に痕跡を残します。逆に、生成物をそのまま出した音は、高域の密度とトランジェントの揃い方で説明がついてしまう。説明できる音をつくることが、そのまま権利の説明になります。</p>
             <p>音の側からもう一つ。非西洋のカタログが不利になる理由は、比較用カタログの偏りでした。だとすれば、日本語の曲は「似ている相手が見つからない」だけで損をします。だからこそ、言語・編曲・演奏のクレジットを丁寧に付け、同じ曲の別バージョン（インスト、別ミックス、Atmos）をひも付けておく。似ているかどうかの前に、存在を認識させる作業です。</p>
-            <p class="sig">技術検収 · AUDIOGUY エンジニアチーム</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
           <h4>8. 注意したいこと</h4>
@@ -3686,10 +3743,10 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
-          <div class="hashtags">#AI音楽 #AImusic #帰属 #アトリビューション #著作権 #収益分配 #YouTube #TIDAL #生成AI #音楽ニュース #AUDIOGUY</div>
+          <div class="hashtags">#AI音楽 #AImusic #帰属 #アトリビューション #著作権 #収益分配 #YouTube #TIDAL #生成AI #音楽ニュース #AUDIOGUYS</div>
         `
       },
 
@@ -3702,7 +3759,7 @@
         figCaption: '図6　ステレオ・フィールドの考え方。中心軸にはボーカル・キック・ベースを置き、そのすぐ外側の15〜30%は空けておきます。ギターやキーボードは35〜45%、アンビエンスは80%前後へ。余白が、リバーブを足さずに前後の距離感をつくります（模式図）。',
         tag: '音響コラム · 第6回',
         title: 'パンニングとステレオ音像 — センターの余白が奥行きをつくる',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>ミックスがどうも窮屈に聴こえる、音が前に出てこない。プラグインを足しても変わらない、というとき、原因は帯域や音量ではなく、置き場所であることがよくあります。今日はパンニングの話、とくに「空ける」という判断について書きます。</p>
@@ -3755,7 +3812,7 @@
         figCaption: '図7　帯域のぶつかりと、引く場所。100〜200Hzはキックとベースの胴、250〜500Hzはこもり、2〜4kHzはプレゼンス。主役を1つ決めて、相手側を1〜3dBだけ下げます（模式図）。',
         tag: '音響コラム · 第7回',
         title: 'EQは「引く」から始める — マスキングを解く3つの帯域',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>ミックスが濁る。音が前に出ない。音量を上げても迫力が出ない。そういうとき、最初に疑うのは帯域です。今日はEQの話、とくに「引く」という作業について書きます。足す前に、引く。この順番を守るだけで、同じ素材が別の音になります。</p>
@@ -3810,7 +3867,7 @@
         figCaption: '図8　アタック・タイムとトランジェント。入力の頭（左）は、速いアタックでは潰れて平らになり、遅いアタックでは頭が残ったまま胴だけが下がります。ゲインリダクションは2〜4dBから（模式図）。',
         tag: '音響コラム · 第8回',
         title: 'コンプレッションとトランジェント — アタックを残す',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>コンプレッサーをかけても音が前に出ない。むしろ平板になった。そんなとき、多くの人はレシオを上げ、スレッショルドを下げます。逆です。今日はコンプレッションの話、とくに「アタックを残す」という一点について書きます。</p>
@@ -3863,7 +3920,7 @@
         figCaption: '図9　サイドチェインの時間設計。キック（上）に合わせてベースのゲイン（下）が2〜4dB沈み、アタック1〜10msで下がって、リリース80〜200msで次のキックまでに戻ります。120BPMでは4分音符が500ms（模式図）。',
         tag: '音響コラム · 第9回',
         title: 'サイドチェインとグルーヴ — 沈む時間をデザインする',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、コンプレッサーのアタックで音の頭を残す話を書きました。今日はその続き、リリースの話です。サイドチェインです。キックが鳴ったらベースを沈める。やり方は知っていても、なぜその設定なのかを説明できる人は多くありません。</p>
@@ -3913,7 +3970,7 @@
         figCaption: '図10　倍音の並びと、飽和の形。偶数次（2f・4f）は基音に協和して厚みになり、奇数次（3f・5f）は輪郭と前進感をつくります。右はソフトクリップの入出力で、入力に対して出力は飽和します（模式図）。',
         tag: '音響コラム · 第10回',
         title: 'サチュレーションと倍音 — 「太さ」と「歪み」の境界線',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、サイドチェインで「沈む時間」を設計する話を書きました。今日はその続きで、音を太くする話です。サチュレーション。聞いたことはあるけれど、どこまでが味で、どこからが歪みなのか。その境界線を、倍音の側から見ます。</p>
@@ -3970,7 +4027,7 @@
         figCaption: '図11　Mid（芯）とSide（広がり）。Sideは左右の差の信号で、モノラルにすると消えます。右は帯域設計の目安で、Sideは120Hz以下をハイパスし、8〜12kHzに+0.5〜1.5dB。コリレーションは+0.3〜+0.7を確認します（模式図）。',
         tag: '音響コラム · 第11回',
         title: 'ステレオイメージとM/S処理 — 広がりを崩さず芯を残す',
-        meta: '文 · チェ・ジョンフン（AUDIOGUY 代表 / サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
+        meta: '文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より',
         body: `
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、サチュレーションで倍音を足す話を書きました。今日はその続きで、広がりの話です。ステレオイメージと、M/S処理。ワイドナーを足したら芯が痩せた、モノラルにしたら音が薄くなった。そういう経験があるなら、原因はたいてい同じ場所にあります。</p>

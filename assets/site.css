@@ -25,6 +25,9 @@
       --btn-ink: #20302A;
       --scrim: rgba(16,34,28,0.72);
       --card-shadow: 0 1px 2px rgba(47,93,80,0.05), 0 10px 26px rgba(47,93,80,0.05);
+      /* ── AUDIOGUYS Plugins と共通の6色（01 Leveler → 06 Upmix） ── */
+      --p1: #9D4F39; --p2: #2E4A62; --p3: #C8A049; --p4: #5A7564; --p5: #6B5B75; --p6: #3F7273;
+      --font-latin: 'Space Grotesk', 'Noto Sans JP', sans-serif;
     }
     * { box-sizing: border-box; }
     body {
@@ -38,6 +41,11 @@
     body.locked { overflow: hidden; }
     a { color: inherit; text-decoration: none; }
     .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    /* 英字ラベル・数値は Space Grotesk（日本語は Noto Sans JP にフォールバック） */
+    .hero-tag, .side-label, .news-item .d, .eco-num, .cat, .series, .byline, .hero-meta,
+    .section-head span, .card-foot, .foot-bottom, .chips-label, .articles-meta {
+      font-family: var(--font-latin);
+    }
     section[id], footer[id], article[id] { scroll-margin-top: calc(var(--header-h) + var(--strip-h) + 16px); }
 
     /* Top Masthead */
@@ -142,7 +150,7 @@
       padding: 9px 18px; border-radius: 999px; font-size: 13px; cursor: pointer; border: none;
     }
 
-    /* Editorial Sidebar (Latest Issues & AUDIOGUY Pick) */
+    /* Editorial Sidebar (Latest Issues & AUDIOGUYS Pick) */
     .hero-side {
       display: flex; flex-direction: column; gap: 14px;
     }
@@ -222,7 +230,7 @@
       background: var(--surface); border: 1px dashed var(--line); border-radius: 10px; padding: 14px 16px;
     }
 
-    /* Integrated AUDIOGUY Ecosystem Section */
+    /* Integrated AUDIOGUYS Ecosystem Section */
     .eco {
       margin-top: 52px; padding: 40px 0; border-top: 2px solid var(--ink);
     }
@@ -237,13 +245,42 @@
     .eco-card p { font-size: 13px; color: var(--muted); margin: 0 0 14px; }
     .eco-link { font-size: 12px; font-weight: 700; color: var(--c1); cursor: pointer; }
 
+    /* ── 関連プラグイン・チップ（6色） ─────────────────────── */
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 7px;
+      border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+      padding: 5px 11px 5px 8px; font-size: 11.5px; font-weight: 500; color: var(--ink);
+      transition: border-color .15s ease, background .15s ease;
+    }
+    .chip i { width: 9px; height: 9px; border-radius: 2px; background: var(--pc, var(--c2)); flex-shrink: 0; }
+    .chip .no { font-family: var(--font-latin); font-weight: 700; letter-spacing: 0.04em; }
+    .chip:hover { border-color: var(--pc, var(--c2)); background: var(--tint); }
+    .chip--sm { padding: 3px 9px 3px 6px; font-size: 10.5px; gap: 5px; }
+    .chip--sm i { width: 7px; height: 7px; }
+    .chips-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: var(--c1); margin: 0 0 8px; }
+    .plugin-chips {
+      margin: 26px 0 0; padding: 18px 20px; border: 1px solid var(--line);
+      border-radius: 14px; background: var(--tint);
+    }
+    .plugin-chips h2 { font-size: 13.5px; font-weight: 900; color: var(--c2); margin: 0 0 4px; }
+    .plugin-chips .chips-note { font-size: 11.5px; color: var(--muted); margin: 8px 0 0; }
+
+    /* Cover サイド — Sound & Creation 固定枠 */
+    .side-sound { border-top: 3px solid var(--c3); }
+    .side-spine { display: flex; gap: 3px; margin: 0 0 10px; }
+    .side-spine i { display: block; width: 18px; height: 4px; border-radius: 2px; }
+    .side-sound h3 { font-size: 18px; }
+
     /* Company / Footer */
     footer {
       margin-top: 52px; background: var(--ink); color: var(--bg); padding: 40px 0; font-size: 13px;
     }
-    .foot-grid { display: grid; grid-template-columns: 1.35fr .85fr 1fr .85fr; gap: 30px; }
+    .foot-grid { display: grid; grid-template-columns: 1.25fr .8fr 1fr .9fr .85fr; gap: 26px; }
+    .foot-family li { margin: 6px 0; }
+    .foot-family .fs-name { font-family: var(--font-latin); font-weight: 700; letter-spacing: 0.02em; }
     footer h4 { margin: 0 0 10px; font-size: 14px; color: var(--gold-ink); }
-    footer p, footer li { color: var(--hero-mut); margin: 4px 0; list-style: none; }
+    footer p, footer li { color: var(--hero-mut); margin: 4px 0; list-style: none; overflow-wrap: anywhere; }
     footer ul { padding: 0; margin: 0; }
     footer li { cursor: pointer; }
     footer a { transition: color .15s ease; }

@@ -51,6 +51,17 @@ SECTIONS = {
     "column": ("#column", "音響コラム"),
 }
 
+# ── AUDIOGUYS Plugins 6種（色番号は audioguysplugins.com と共通） ──
+PLUGIN_URL = "https://audioguysplugins.com/?lang=jp"
+PLUGINS = [
+    dict(no="01", name="Spatial Leveler", color="#9D4F39", anchor="p01"),
+    dict(no="02", name="Spatial Reverb", color="#2E4A62", anchor="p02"),
+    dict(no="03", name="De-Artifact Mastering", color="#C8A049", anchor="p03"),
+    dict(no="04", name="Mastering Comp Limiter", color="#5A7564", anchor="p04"),
+    dict(no="05", name="Spatial Delay", color="#6B5B75", anchor="p05"),
+    dict(no="06", name="Spatial Upmix", color="#3F7273", anchor="p06"),
+]
+
 META = {
     "news6": dict(
         slug="youtube-ai-music-demonetization",
@@ -172,6 +183,18 @@ ARTICLE_CSS = """
 .archive li a:hover .a-title { color: var(--c2); }
 .archive .a-title { font-size: 15px; font-weight: 700; line-height: 1.55; display: block; }
 .archive .a-meta { font-size: 12px; color: var(--muted); display: block; margin-top: 4px; }
+
+/* ── 編集方針・執筆陣 ───────────────────────────── */
+.article-page.ed h2 { font-size: 19px; font-weight: 900; margin: 30px 0 10px; color: var(--c1); }
+.article-page.ed ul { margin: 0; padding-left: 1.2em; }
+.article-page.ed li { font-size: 14.5px; line-height: 1.8; margin: 4px 0; }
+.article-page.ed a { color: var(--c2); font-weight: 700; }
+.article-page.ed a:hover { text-decoration: underline; }
+.article-page.ed .ed-lead { font-size: 15.5px; color: var(--ink); border-left: 3px solid var(--c3); padding-left: 14px; margin: 0 0 8px; }
+.ed-author { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: var(--tint); margin: 0 0 12px; }
+.ed-author h3 { font-size: 15.5px; margin: 0 0 2px; }
+.ed-author .ed-role { font-family: var(--font-latin); font-size: 11.5px; color: var(--c3); font-weight: 700; letter-spacing: .06em; margin: 0 0 8px; }
+.ed-author p { font-size: 14px; margin: 0; }
 @media (max-width: 720px) {
   .article-wrap { padding: 0; }
   .article-page { padding: 24px 18px 24px; border-radius: 0; border-left: 0; border-right: 0; }
@@ -279,7 +302,7 @@ def head_common(title, desc, url, og_image, kind="website", extra=""):
   <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="{SITE}/rss.xml" />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
   <meta name="googlebot" content="index,follow" />
-  <meta name="author" content="チェ・ジョンフン（AUDIOGUY Inc. / SOUND360）" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
   <meta name="theme-color" content="#F7F9F7" />
   <meta property="og:type" content="{kind}" />
   <meta property="og:site_name" content="AUDIOGUYS.JP" />
@@ -315,11 +338,11 @@ HEADER = """  <header>
         <a href="/#sound">Sound &amp; Creation</a>
         <a href="/#column">音響コラム</a>
         <a href="/articles/">全記事</a>
-        <a href="/#plugins">Plugins</a>
+        <a href="/editorial/">編集方針</a>
         <a href="/#company">About</a>
       </nav>
       <div class="nav-right">
-        <a class="nav-cta" href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">30日間無料体験</a>
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
       </div>
     </div>
   </header>
@@ -328,9 +351,10 @@ HEADER = """  <header>
 FOOTER = """  <footer id="company">
     <div class="wrap foot-grid">
       <div>
-        <h4>AUDIOGUY Inc. / SOUND360</h4>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
         <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
         <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
       </div>
       <div>
         <h4>Navigation</h4>
@@ -338,19 +362,28 @@ FOOTER = """  <footer id="company">
           <li><a href="/">Magazine (AI &amp; Sound)</a></li>
           <li><a href="/articles/">記事アーカイブ</a></li>
           <li><a href="/#column">音響コラム（著書連載）</a></li>
-          <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS Plugins (30-Day Trial)</a></li>
-          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
           <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> — Magazine</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> — Plugins</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> — Studio</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> — Records</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> — Community</a></li>
         </ul>
       </div>
       <div>
         <h4>Official / Follow</h4>
         <ul class="foot-social">
           <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
-          <li><a href="https://www.threads.net/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
-          <li><a href="https://www.instagram.com/sound360studio/" target="_blank" rel="noopener">Instagram — @sound360studio ↗</a></li>
-          <li><a href="https://audioguysplugins.com" target="_blank" rel="noopener">Audioguys Plugins ↗</a></li>
-          <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
         </ul>
       </div>
       <div>
@@ -359,14 +392,14 @@ FOOTER = """  <footer id="company">
         <p><strong>audioguy@audioguyrecords.com</strong></p>
       </div>
     </div>
-    <div class="wrap foot-bottom">© 2026 AUDIOGUY Inc. All rights reserved.</div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 """
 
 
 def author_node(a, r):
     if "編集部" in a["meta"] or "Editorial" in a["meta"]:
-        return '{"@type":"Organization","name":"AUDIOGUY AIミュージック・マガジン編集部","url":"https://audioguys.jp/"}'
+        return '{"@type":"Organization","name":"AUDIOGUYS.JP 編集部","url":"https://audioguys.jp/"}'
     return ('{"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi",'
             '"jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"}')
 
@@ -376,6 +409,43 @@ def related_pick(article, all_arts, resolved, n=3):
     same = [x for x in others if x["cat"] == article["cat"]]
     rest = [x for x in others if x["cat"] != article["cat"]]
     return (same + rest)[:n]
+
+
+def related_plugin_nos(a):
+    """記事の分野・主題から、関連するプラグイン番号（01〜06）を選ぶ。"""
+    cat = a["cat"]
+    text = (a["title"] or "") + " " + (a["desc"] or "")
+    if cat == "plugins":
+        return [p["no"] for p in PLUGINS]
+    if cat == "mastering":
+        return ["03", "04"]
+    if cat == "atmos":
+        return ["06", "02"]
+    if cat == "books":
+        return ["01", "04"]
+    if cat == "column":
+        if any(k in text for k in ("リバーブ", "残響", "初期反射", "距離感", "部屋の響き")):
+            return ["02"]
+        if any(k in text for k in ("パンニング", "ステレオ", "M/S", "広がり", "音像")):
+            return ["06", "01"]
+        if any(k in text for k in ("EQ", "マスキング", "コンプ", "トランジェント", "サイドチェイン", "サチュレーション", "倍音")):
+            return ["04", "03"]
+        if any(k in text for k in ("ゲイン", "ヘッドルーム", "ラウドネス", "トゥルーピーク", "モニター音量")):
+            return ["01"]
+        return ["01", "04"]
+    return []
+
+
+def chips_html(nos, small=True):
+    cls = "chip chip--sm" if small else "chip"
+    items = []
+    for p in PLUGINS:
+        if p["no"] not in nos:
+            continue
+        items.append(
+            f'<a class="{cls}" style="--pc:{p["color"]}" href="{PLUGIN_URL}#{p["anchor"]}"'
+            f' target="_blank" rel="noopener"><i></i><span class="no">{p["no"]}</span> {p["name"]}</a>')
+    return "\n          ".join(items)
 
 
 def article_page(a, r, all_arts, resolved, figs, modified):
@@ -397,6 +467,21 @@ def article_page(a, r, all_arts, resolved, figs, modified):
                  + "&url=" + esc(url))
     read = f" · 読了 {r['read']}分" if (r['read'] and '読了' not in a['meta']) else ""
 
+    nos = related_plugin_nos(a)
+    plugin_html = ""
+    if nos:
+        plugin_html = f"""    <section class="plugin-chips">
+      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+      <h2>この記事の工程で使うプラグイン</h2>
+      <div class="chips">
+          {chips_html(nos)}
+      </div>
+      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+        <a href="{PLUGIN_URL}" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+    </section>
+
+"""
+
     jsonld = f"""  <script type="application/ld+json">
   {{
     "@context": "https://schema.org",
@@ -416,7 +501,7 @@ def article_page(a, r, all_arts, resolved, figs, modified):
         "publisher": {{
           "@type": "Organization",
           "@id": "https://audioguys.jp/#organization",
-          "name": "AUDIOGUY Inc.",
+          "name": "AUDIOGUY INC.",
           "url": "https://audioguys.jp/",
           "logo": {{"@type": "ImageObject", "url": "{SITE}/assets/og/og-default.png", "width": 1200, "height": 630}}
         }},
@@ -464,17 +549,17 @@ def article_page(a, r, all_arts, resolved, figs, modified):
       </div>
     </article>
 
-    <section class="related">
+{plugin_html}    <section class="related">
       <h2>関連記事</h2>
       <ul>
 {rel_html}      </ul>
     </section>
 
     <section class="article-cta">
-      <h2>AUDIOGUY の制作ツール・サービス</h2>
+      <h2>AUDIOGUYS の制作ツール・サービス</h2>
       <ul>
-        <li><a href="https://audioguysplugins.com/jp/" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/jp/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
         <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
       </ul>
     </section>
@@ -538,8 +623,94 @@ def archive_page(by_section, resolved, modified):
 """
 
 
-# ───────────────────────────── sitemap / llms ─────────────────────────────
+# ───────────────────────────── editorial ─────────────────────────────
 
+def editorial_page(modified):
+    url = f"{SITE}/editorial/"
+    desc = ("AUDIOGUYS.JP の編集方針と執筆陣。AI音楽のプラットフォーム政策・著作権・収益、"
+            "AI音源の仕上げ、Dolby Atmos の実務を、一次資料と数値の出典を明示して扱います。")
+    og = f"{SITE}/assets/og/og-default.png"
+    jsonld = f"""  <script type="application/ld+json">
+  {{
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "編集方針・執筆陣 | AUDIOGUYS.JP",
+    "url": "{url}",
+    "inLanguage": "ja",
+    "isPartOf": {{"@type": "WebSite", "@id": "https://audioguys.jp/#website"}},
+    "about": {{"@id": "https://audioguys.jp/#organization"}},
+    "dateModified": "{modified}"
+  }}
+  </script>
+"""
+    return f"""<!doctype html>
+<html lang="ja">
+<head>
+{head_common('編集方針・執筆陣 | AUDIOGUYS.JP', desc, url, og, 'website')}{jsonld}</head>
+<body>
+{HEADER}
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず"><a href="/">ホーム</a><span>›</span><span aria-current="page">編集方針・執筆陣</span></nav>
+    <article class="article-page ed">
+      <span class="cat" style="color: var(--c3);">EDITORIAL POLICY</span>
+      <h1>編集方針・執筆陣</h1>
+      <p class="byline">AUDIOGUYS.JP 編集部 · 最終更新 {modified}</p>
+      <p class="ed-lead">AUDIOGUYS.JP は、AI音楽と音響制作の実務を日本語で扱うマガジンです。読者が自分の制作や契約の判断に使えるように、ニュースは出典と条件を、実務記事は手順と数値を添えて書きます。</p>
+
+      <h2>1. 扱うこと</h2>
+      <ul>
+        <li>AI音楽のプラットフォーム政策 — TIDAL・Deezer・Spotify・YouTube・TuneCore Japan などの表示・審査・収益の基準</li>
+        <li>著作権・権利帰属・収益分配、ライセンス契約、訴訟と行政の手続き</li>
+        <li>AI音源の仕上げ — アーティファクト、ラウドネス、マスタリングの工程</li>
+        <li>Dolby Atmos / 空間音響の制作とQC（7.1.4、バイノーラル、納品基準）</li>
+        <li>自社プラグインと制作ツール、著書『バランス・エンジニアの手帖』の連載</li>
+      </ul>
+
+      <h2>2. 扱わないこと</h2>
+      <ul>
+        <li>確認できないリークや噂を、事実として書くこと</li>
+        <li>比較条件を伏せたまま、特定のツールやサービスの優劣を断定すること</li>
+        <li>アーティスト・企業・個人への根拠のない批判や、誹謗にあたる表現</li>
+        <li>広告を通常の記事と同じ体裁で載せること（広告は広告と明記します）</li>
+      </ul>
+
+      <h2>3. 出典と数字の扱い</h2>
+      <ul>
+        <li>一次資料を優先します — 企業の発表、裁判所の文書、規制当局・調査会社の公表資料</li>
+        <li>数字には出典と時点を添えます。推定値は「推定」と書き、実測値と区別します</li>
+        <li>海外の報道は、対象国・期間・対象サービスという条件を確認してから日本語にします</li>
+        <li>見出しと本文で、確認できた範囲を超えた断定（「すべて」「完全に」「不問」など）はしません</li>
+        <li>公開後に誤りが分かった場合は該当箇所を直し、更新日を記事に残します</li>
+      </ul>
+
+      <h2>4. 執筆陣</h2>
+      <div class="ed-author">
+        <h3>チェ・ジョンフン（Junghoon Choi）</h3>
+        <p class="ed-role">SOUND ENGINEER / CEO, AUDIOGUY INC.</p>
+        <p>録音・ミックス・マスタリングに30年あまり携わり、1,500枚以上の音盤と6,000トラック以上を手がける。Dolby Atmos の制作とQC、AI音源の仕上げを現場で続けながら、プラグインの設計とレーベル運営を行う。著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）。</p>
+      </div>
+      <div class="ed-author">
+        <h3>AUDIOGUYS.JP 編集部</h3>
+        <p class="ed-role">EDITORIAL DESK — RESEARCH &amp; TRANSLATION</p>
+        <p>海外・国内の発表を一次資料まで戻って確認し、記事の構成と用語を整えます。AIツールを下書きや要約に使うことはありますが、公開する文章の事実確認と文責は編集部にあります。</p>
+      </div>
+
+      <h2>5. 運営・お問い合わせ</h2>
+      <ul>
+        <li>発行: AUDIOGUY INC.（ソウル）／ SOUND360</li>
+        <li>取材・訂正・掲載のご連絡: <a href="mailto:audioguy@audioguyrecords.com">audioguy@audioguyrecords.com</a></li>
+        <li>自社製品・自著へのリンクは、記事末尾に明示しています。</li>
+        <li>本サイトは日本語で発行しています。英語の要約は <a href="/llms.txt">llms.txt</a> にあります。</li>
+      </ul>
+    </article>
+  </main>
+{FOOTER}
+</body>
+</html>
+"""
+
+
+# ───────────────────────────── sitemap / llms ─────────────────────────────
 def write_sitemap(arts, resolved, modified):
     rows = [f"""  <url>
     <loc>{SITE}/</loc>
@@ -554,6 +725,12 @@ def write_sitemap(arts, resolved, modified):
     <lastmod>{modified}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>""")
+    rows.append(f"""  <url>
+    <loc>{SITE}/editorial/</loc>
+    <lastmod>{modified}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>""")
     for a in arts:
         r = resolved[a["key"]]
@@ -607,7 +784,7 @@ def write_rss(arts, resolved, figs, modified):
     <atom:link href="{SITE}/rss.xml" rel="self" type="application/rss+xml" />
     <description>AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。</description>
     <language>ja</language>
-    <copyright>© 2026 AUDIOGUY Inc.</copyright>
+    <copyright>© 2026 AUDIOGUY INC.</copyright>
     <lastBuildDate>{rfc822(modified, "04")}</lastBuildDate>
     <generator>build_articles.py</generator>
 {chr(10).join(items)}
@@ -878,6 +1055,10 @@ def main():
             by_section.append((label, items))
     (ROOT / "articles" / "index.html").write_text(
         archive_page(by_section, resolved, modified), encoding="utf-8")
+
+    ed = ROOT / "editorial"
+    ed.mkdir(parents=True, exist_ok=True)
+    (ed / "index.html").write_text(editorial_page(modified), encoding="utf-8")
 
     n_sitemap = write_sitemap(arts, resolved, modified)
     n_rss = write_rss(arts, resolved, figs, modified)
