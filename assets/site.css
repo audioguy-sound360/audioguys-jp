@@ -276,7 +276,7 @@
     footer {
       margin-top: 52px; background: var(--ink); color: var(--bg); padding: 40px 0; font-size: 13px;
     }
-    .foot-grid { display: grid; grid-template-columns: 1.25fr .8fr 1fr .9fr .85fr; gap: 26px; }
+    .foot-grid { display: grid; grid-template-columns: 1.2fr .78fr .95fr .88fr 1.15fr; gap: 26px; }
     .foot-family li { margin: 6px 0; }
     .foot-family .fs-name { font-family: var(--font-latin); font-weight: 700; letter-spacing: 0.02em; }
     footer h4 { margin: 0 0 10px; font-size: 14px; color: var(--gold-ink); }
