@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方 | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第12回。歯擦音（4〜10kHz、とくに5〜8kHz）の正体、静的EQとディエッサーの違い、WidebandとSplit-bandの選び分け、2〜4dBの出発点、AIボーカルの金属的な歯擦音までを整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-12-deesser-sibilance-control/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-12-deesser-sibilance-control/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-12-deesser-sibilance-control/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-12-deesser-sibilance-control/" />
+  <meta property="og:title" content="ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方 | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第12回。歯擦音（4〜10kHz、とくに5〜8kHz）の正体、静的EQとディエッサーの違い、WidebandとSplit-bandの選び分け、2〜4dBの出発点、AIボーカルの金属的な歯擦音までを整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-12-deesser-sibilance-control.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方 | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方 | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第12回。歯擦音（4〜10kHz、とくに5〜8kHz）の正体、静的EQとディエッサーの違い、WidebandとSplit-bandの選び分け、2〜4dBの出発点、AIボーカルの金属的な歯擦音までを整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-12-deesser-sibilance-control.png" />
+  <meta property="article:published_time" content="2026-12-13" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-12-deesser-sibilance-control/#article",
+        "headline": "ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方",
+        "description": "『バランス・エンジニアの手帖』第12回。歯擦音（4〜10kHz、とくに5〜8kHz）の正体、静的EQとディエッサーの違い、WidebandとSplit-bandの選び分け、2〜4dBの出発点、AIボーカルの金属的な歯擦音までを整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-12-deesser-sibilance-control.png"],
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-12-deesser-sibilance-control/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方", "item": "https://audioguys.jp/articles/column-12-deesser-sibilance-control/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-wrap">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第12回</span>
+    </nav>
+
+    <article class="article-page">
+      <span class="cat" style="color: var(--c2);">音響コラム · 第12回</span>
+      <h1>ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方</h1>
+      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="歯擦音が4〜10kHz、とくに5〜8kHzにピークを持つボーカルのスペクトルと、Split-bandディエッサーが5kHz以上の高域だけを2〜4dB下げ、アタック0.5〜2ms・リリース20〜50msで戻る様子を示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="24" font-size="12" font-weight="700" fill="#2F5D50">ディエッサーと歯擦音 — 刺さる帯域だけを、刺さる瞬間だけ下げる</text>
+
+      <text x="40" y="46" font-size="9.5" fill="#68746E">ボーカルのスペクトル（模式）</text>
+      <rect x="140" y="60" width="92" height="90" fill="#C3A46B" opacity="0.16"/>
+      <line x1="46" y1="150" x2="340" y2="150" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 46 134 C 70 132, 96 130, 112 124 C 122 121, 130 126, 140 118 C 152 108, 160 96, 170 88 C 178 80, 183 74, 186 72 C 190 76, 197 88, 205 100 C 214 112, 224 120, 234 124 C 254 128, 286 130, 340 131" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="186" y1="72" x2="186" y2="150" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 3"/>
+      <text x="186" y="56" font-size="9" font-weight="700" fill="#7E6C4F" text-anchor="middle">5〜8kHz</text>
+      <text x="198" y="88" font-size="8.5" fill="#7E6C4F">サ・シ・ス・ツのピーク</text>
+      <text x="46" y="164" font-size="7.5" fill="#68746E" text-anchor="middle">2k</text>
+      <text x="106" y="164" font-size="7.5" fill="#68746E" text-anchor="middle">4k</text>
+      <text x="140" y="164" font-size="7.5" fill="#7E6C4F" text-anchor="middle">5k</text>
+      <text x="186" y="164" font-size="7.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">6.5k</text>
+      <text x="232" y="164" font-size="7.5" fill="#7E6C4F" text-anchor="middle">8k</text>
+      <text x="290" y="164" font-size="7.5" fill="#68746E" text-anchor="middle">12k</text>
+      <text x="340" y="164" font-size="7.5" fill="#68746E" text-anchor="middle">16k</text>
+      <text x="40" y="184" font-size="9" fill="#2F5D50">刺さるのは 4〜10kHz、とくに 5〜8kHz</text>
+
+      <text x="390" y="46" font-size="9.5" fill="#68746E">Split-bandの動作（模式）</text>
+      <line x1="398" y1="110" x2="690" y2="110" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 398 110 L 430 108 C 446 106, 452 74, 462 72 C 472 74, 478 106, 496 108 L 544 108 C 558 106, 564 74, 574 72 C 584 74, 590 106, 610 108 L 690 108" fill="none" stroke="#C3A46B" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+      <path d="M 398 112 L 430 110 C 446 108, 452 82, 462 80 C 472 82, 478 108, 496 110 L 544 110 C 558 108, 564 82, 574 80 C 584 82, 590 108, 610 110 L 690 110" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="690" y="66" font-size="8" fill="#7E6C4F" text-anchor="end">入力：歯擦音が短く立つ</text>
+      <text x="690" y="92" font-size="8" fill="#2F5D50" text-anchor="end">出力：高域だけ −2〜4dB</text>
+
+      <line x1="398" y1="140" x2="690" y2="140" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 398 140 L 446 141 C 454 142, 458 152, 466 154 C 474 156, 480 150, 492 143 L 558 141 C 566 142, 570 152, 578 154 C 586 156, 592 150, 604 143 L 690 140" fill="none" stroke="#2F5D50" stroke-width="2" stroke-linecap="round"/>
+      <text x="392" y="143" font-size="7.5" fill="#68746E" text-anchor="end">0dB</text>
+      <text x="392" y="158" font-size="7.5" fill="#68746E" text-anchor="end">−4dB</text>
+      <text x="470" y="128" font-size="7.5" fill="#7E6C4F" text-anchor="middle">アタック 0.5〜2ms</text>
+      <text x="578" y="128" font-size="7.5" fill="#7E6C4F" text-anchor="middle">リリース 20〜50ms</text>
+
+      <line x1="40" y1="202" x2="56" y2="202" stroke="#C3A46B" stroke-width="4" stroke-dasharray="4 3"/>
+      <text x="62" y="205" font-size="9.5" fill="#7E6C4F">入力の高域。歯擦音は短いピークとして現れ、耳には「刺さる」と届く</text>
+      <line x1="40" y1="220" x2="56" y2="220" stroke="#2F5D50" stroke-width="4"/>
+      <text x="62" y="223" font-size="9.5" fill="#2F5D50">Split-band：5kHz以上だけを2〜4dB下げる。母音の明るさと子音の輪郭は残る</text>
+      <line x1="40" y1="238" x2="56" y2="238" stroke="#68746E" stroke-width="4"/>
+      <text x="62" y="241" font-size="9.5" fill="#68746E">Wideband：全体を下げる。減らしすぎると「サ」が「シャ」になり、語尾がこもる（模式図）</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="歯擦音のピークが5〜8kHzにあるスペクトルと、Split-bandが高域だけを2〜4dB下げる動作、アタック0.5〜2ms・リリース20〜50msを示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="18" font-size="9.5" font-weight="700" fill="#2F5D50">ディエッサーと歯擦音</text>
+
+      <text x="20" y="34" font-size="7" fill="#68746E">スペクトル（模式）</text>
+      <rect x="78" y="48" width="44" height="52" fill="#C3A46B" opacity="0.16"/>
+      <line x1="20" y1="100" x2="165" y2="100" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 20 90 C 36 89, 46 88, 54 84 C 60 81, 64 86, 70 82 C 76 74, 82 62, 88 58 C 92 56, 94 54, 96 53 C 100 58, 104 68, 110 76 C 116 84, 124 88, 132 90 C 144 92, 154 92, 165 92" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="100" y="44" font-size="7" font-weight="700" fill="#7E6C4F" text-anchor="middle">5〜8kHz</text>
+      <text x="20" y="112" font-size="6.5" fill="#68746E" text-anchor="middle">2k</text>
+      <text x="78" y="112" font-size="6.5" fill="#7E6C4F" text-anchor="middle">5k</text>
+      <text x="122" y="112" font-size="6.5" fill="#7E6C4F" text-anchor="middle">8k</text>
+      <text x="165" y="112" font-size="6.5" fill="#68746E" text-anchor="middle">16k</text>
+      <text x="20" y="128" font-size="7.5" fill="#2F5D50">刺さるピークは 5〜8kHz</text>
+
+      <text x="185" y="34" font-size="7" fill="#68746E">Split-bandの動作</text>
+      <line x1="185" y1="88" x2="322" y2="88" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 185 88 L 205 87 C 214 86, 218 60, 224 58 C 230 60, 234 86, 246 87 L 266 87 C 274 86, 278 60, 284 58 C 290 60, 294 86, 306 87 L 322 87" fill="none" stroke="#C3A46B" stroke-width="1.4" stroke-dasharray="3 3" stroke-linecap="round"/>
+      <path d="M 185 90 L 205 89 C 214 88, 218 66, 224 64 C 230 66, 234 88, 246 89 L 266 89 C 274 88, 278 66, 284 64 C 290 66, 294 88, 306 89 L 322 89" fill="none" stroke="#2F5D50" stroke-width="1.8" stroke-linecap="round"/>
+      <line x1="185" y1="112" x2="322" y2="112" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 185 112 L 210 113 C 216 114, 219 122, 225 124 C 231 126, 236 120, 244 114 L 268 113 C 274 113, 277 122, 283 124 C 289 126, 296 120, 306 114 L 322 112" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="181" y="114" font-size="6.5" fill="#68746E" text-anchor="end">0</text>
+      <text x="181" y="127" font-size="6.5" fill="#68746E" text-anchor="end">−4</text>
+      <text x="185" y="138" font-size="6.5" fill="#7E6C4F">アタック 0.5〜2ms / リリース 20〜50ms</text>
+
+      <line x1="20" y1="158" x2="34" y2="158" stroke="#2F5D50" stroke-width="3"/>
+      <text x="40" y="161" font-size="7.5" fill="#2F5D50">Split-band：5kHz以上だけを2〜4dB下げる</text>
+      <line x1="20" y1="174" x2="34" y2="174" stroke="#68746E" stroke-width="3"/>
+      <text x="40" y="177" font-size="7.5" fill="#68746E">Wideband：全体を下げる。「サ」が「シャ」に</text>
+    </svg><figcaption>図12　歯擦音は4〜10kHz、とくに5〜8kHzに短いピークとして現れます。右はSplit-bandの動作で、5kHz以上の高域だけを2〜4dB下げ、アタック0.5〜2ms・リリース20〜50msで戻します（模式図）。</figcaption></figure>
+      <div class="modal-body article-body">
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>前回は、M/S処理で芯と広がりを分ける話を書きました。今日はその続きで、ボーカルの歯擦音の話です。「サ」「シ」「ス」が刺さる。6kHzを削ると、声全体が曇る。ディエッサーをかけても、なぜか耳につく。この3つは、よく同じ場所で起きます。</p>
+
+          <h4>歯擦音は、一瞬だけ高い</h4>
+          <p>歯擦音（しさつおん）は、歯の間から息を擦らせて出す音です。日本語なら「サ」「シ」「ス」「セ」「ソ」、「シャ」「シュ」「ショ」、「ツ」、英語なら s、sh、z、ts。空気の流れが狭い隙間を通ることで、広い帯域にノイズが立ちます。エネルギーが集まるのは4〜10kHz、とくに5〜8kHzです。</p>
+          <p>母音は、声帯の振動が共鳴して、長く続く音です。子音は違います。数十ミリ秒の、短い出来事です。だから、平均の音量では見えません。メーターはおとなしいのに、耳だけが痛い。録音したボーカルを聴いて「なんだか刺さる」と感じるとき、多くの場合はこの短いピークが原因です。</p>
+          <p>耳の感度も関係します。人の聴覚は2〜5kHzあたりが最も敏感で、5〜8kHzの短いピークは「大きい」ではなく「痛い」として届きます。しかも、歯擦音は曲の中で何度も繰り返されます。1回なら気にならない音が、30回重なると曲の印象になります。</p>
+          <p>厄介なのは、この帯域が工程の途中で大きくなりやすいことです。マイクの特性、プリアンプ、コンプレッサー、サチュレーション、リバーブ。どれも歯擦音を持ち上げる方向に働くことがあります。とくにコンプレッサーは、サ行の瞬間だけ大きくゲインを下げ、そのあと戻す。この動きが、歯擦音の前後を強調します。</p>
+
+          <h4>EQで削るか、ディエッサーで下げるか</h4>
+          <p>最初に思いつくのは、EQで6kHzあたりを削ることです。これは、効きます。ただし、全部に効きます。サ行にも、母音にも、息づかいにも。−4dBも削ると、声の明るさが落ち、前に出ていたボーカルが奥に引きます。歯擦音が消えた代わりに、声が曇る。よくある交換条件です。</p>
+          <p>ディエッサーは、そこを分けます。決めた帯域のレベルが、しきい値を超えたときだけ、ゲインを下げる。サ行の瞬間だけ下がり、母音のときは何もしない。だから、明るさを残したまま、刺さる部分だけを抑えられます。</p>
+          <p>仕組みは、コンプレッサーとほぼ同じです。違うのは、見ている帯域と、下げる帯域を別にできること。検出は5〜8kHzのシャープな音を拾い、処理は5kHz以上を下げる。この分離が、ディエッサーの使いやすさの中心にあります。</p>
+
+          <h4>WidebandとSplit-band — 2つの型</h4>
+          <p>ディエッサーには、大きく2つの型があります。<b>Wideband</b>は、歯擦音を検出したとき、信号全体のゲインを下げます。昔ながらの方式で、ラップや語りのように歯擦音が密な素材では自然に聴こえます。ただし、下げる量が多くなると「サ」が「シャ」に寄り、さらに進むと「ハ」のように抜けます。いわゆるリスプ（lisp）です。</p>
+          <p><b>Split-band</b>は、5kHz以上だけを下げます。母音の芯と低中域はそのまま残るので、声の輪郭が崩れにくい。最近のプラグインの多くは、こちらを標準にしています。クロスオーバーは4〜6kHz、傾斜は12dB/oct程度が扱いやすい出発点です。クロスオーバーが低すぎると母音の明るさまで下がり、高すぎると歯擦音が残ります。</p>
+          <p>どちらも、かけすぎれば同じ問題に行き着きます。歯擦音が消えると、子音が聞き取れなくなり、歌詞が曖昧になる。「サ」と「タ」の区別がつかない。「ス」と「ツ」が同じに聴こえる。日本語のボーカルでは、ここが分かれ目です。英語より子音の数が少ないぶん、1つの子音を消すと意味が変わります。</p>
+
+          <h4>実務の順序 — 探す、測る、決める</h4>
+          <p>私が現場でやっている順序です。特別なことはありませんが、順番を守ると失敗が減ります。</p>
+          <p><b>1. 探す。</b>まず、ディエッサーのListen（検出帯域だけを聴く）モードを使い、5.5〜8.5kHzをゆっくり動かします。曲全体ではなく、最も刺さるサ行の1音で。この曲の歯擦音が、どの周波数に集まっているかを見ます。6.5kHzに強い山がある曲もあれば、7.8kHzに寄っている曲もあります。人によって、マイクによって、違います。</p>
+          <p><b>2. 測る。</b>しきい値を、そのピークがかかる直前まで上げます。常時かかっている状態から始めると、母音まで下がって、何をしているか分からなくなります。ゲインリダクションのメーターを見て、最も強いサ行で3dB、平均的なサ行で1dB以下になるあたりが目安です。</p>
+          <p><b>3. 決める。</b>リダクションは2〜4dBから。最大でも6dBに抑えます。アタックは0.5〜2ms。速すぎると子音の頭が丸くなり、遅いとピークが抜けます。リリースは20〜50ms。サ行とサ行の間隔より短くしないと、次の母音まで下がったままになります。</p>
+          <p><b>4. 比べる。</b>バイパスで、同じ音量のまま行き来します。10分聴くと耳が慣れて、もっと欲しくなります。この循環に入ると、最終的にリスプになります。最初の判断を、30秒以内に。</p>
+          <p><b>5. 言葉で確かめる。</b>「サシスセソ」「しっかり」「つづく」「すこしずつ」。処理の前後で、同じ箇所を聴きます。歯擦音が減ったか。子音は残っているか。息の感じは残っているか。この3つを、言葉にして確認します。</p>
+
+          <h4>チェーンのどこに置くか</h4>
+          <p>置き場所で、結果が変わります。基本は4か所です。</p>
+          <p><b>コンプレッサーの前。</b>サ行でコンプが大きく動くのを防ぎます。前段で軽く整えておくと、コンプのポンピングが減り、ボーカル全体が安定します。</p>
+          <p><b>コンプレッサーの後。</b>コンプが持ち上げた歯擦音を拾います。前と後ろの2段に、薄く分けて置くのが、私のいつもの形です。前で2dB、後ろで1〜2dB。1台で6dB下げるより、2台で分けるほうが自然になります。</p>
+          <p><b>サチュレーションの後。</b>3次の歪みは、6〜9kHzを硬くします。サチュレーションをかけた後にディエッサーを置かないと、倍音で増えた歯擦音が残ります。順番は、サチュレーションが先、ディエッサーが後です。</p>
+          <p><b>リバーブとディレイの前。</b>センドの前に処理しないと、残響の中で「シャー」が伸びます。歯擦音は残響の立ち上がりを刺激し、尾を硬くします。センド前に置くか、センド・リターン側にもう1台置く。どちらでも構いませんが、後段だけに頼ると、すでに送った分は戻せません。</p>
+          <p>EQとの関係も決めておきます。EQで+2dB持ち上げた帯域は、ディエッサーで戻す。先にEQ、後にディエッサー。逆にすると、下げた帯域を持ち上げ直すことになります。</p>
+
+          <h4>数値の出発点</h4>
+          <p>迷ったときのための出発点です。検出帯域は5.5〜8.5kHz、処理帯域は5kHz以上（Split-band）。リダクションは2〜4dB、最大6dB。アタック0.5〜2ms、リリース20〜50ms。クロスオーバー4〜6kHz、12dB/oct。しきい値は、最も強いサ行で3dB、平均的なサ行で1dB以下。これは正解ではなく、耳で詰めるためのスタートです。</p>
+          <p>数値は、曲によって動きます。バラードでボーカルが近い曲は、2dBでも足ります。ロックでギターが厚い曲は、4dB必要になることがあります。測ってから、聴く。順番は変わりません。</p>
+
+          <h4>AI生成ボーカルの歯擦音</h4>
+          <p>Sunoなどで作ったボーカルは、高域が密で、6〜9kHzに金属的な硬さが出ることがあります。人間のボーカルよりも、歯擦音の形が毎回同じ。揺らぎがないぶん、ディエッサーが同じ場所で同じだけかかり、機械的に聴こえることがあります。</p>
+          <p>ここでWidebandを深くかけると、リスプが目立ちます。人間なら「言い間違い」に見えるものが、AIでは「作りの粗」として聴こえるからです。Split-bandで2段に分け、特定の共振（6.5kHzなど）には狭いQのノッチを当てる。ダイナミックEQを併用して、刺さる瞬間だけを下げる。この組み合わせが扱いやすいと思います。</p>
+          <p>高域を足すときの順番も大事です。8〜12kHzを持ち上げて空気感を足すと、歯擦音も一緒に上がります。先にディエッサー、後で空気。逆にすると、上げた分を後から削ることになります。</p>
+          <p>確認は、スマートフォンのスピーカー、モノラル、128kbps程度の圧縮音源で行います。AIの歯擦音は、圧縮しても残りやすい。ヘッドホンだけで整えると、配信で聴いたときに驚くことがあります。</p>
+          <p>ただし、これはAIらしさを消すための処理ではありません。刺さるから下げる。結果として整う。順番はいつも音が先です。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>バイパスで比べて、歯擦音は減り、子音と息は残っているか。「サ」が「シャ」になっていないか</li>
+            <li>しきい値は、サ行のときだけかかっているか。母音の間もメーターが動いていないか</li>
+            <li>リバーブとディレイのセンド前に処理があるか。残響の中で「シャー」が伸びていないか</li>
+          </ul>
+          <p>ディエッサーは、歯擦音を消す道具ではなく、刺さる瞬間だけを下げる道具です。どこで刺さるか、どれだけ下げるか、いつ戻すか。この3つを決めると、EQで削る前に、ボーカルが耳に馴染みます。刺さらない声は、小さい声ではありません。必要な帯域が、必要な瞬間だけ、適切な量で出ている声です。</p>
+          <div class="mag-cta">次回（第13回）は「リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。歯擦音の帯域、ディエッサーの方式（Wideband／Split-band）、アタックとリリースの目安、センド前処理についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+      </div>
+
+      <div class="article-share">
+        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-12-deesser-sibilance-control/" target="_blank" rel="noopener">はてなブックマーク</a>
+        <a href="https://twitter.com/intent/tweet?text=ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方&url=https://audioguys.jp/articles/column-12-deesser-sibilance-control/" target="_blank" rel="noopener">Xで共有 ↗</a>
+        <a href="/articles/">記事アーカイブ</a>
+        <a href="/">トップへ</a>
+      </div>
+    </article>
+
+    <section class="plugin-chips">
+      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+      <h2>この記事の工程で使うプラグイン</h2>
+      <div class="chips">
+          <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+      </div>
+      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+    </section>
+
+    <section class="related">
+      <h2>関連記事</h2>
+      <ul>
+                <li><a href="/articles/column-01-gain-staging-headroom/"><span class="r-cat">音響コラム</span><span class="r-title">音量を上げる前に決めること — ゲイン・ステージングとヘッドルームの本質</span></a></li>
+                <li><a href="/articles/column-02-distance-reverb-depth/"><span class="r-cat">音響コラム</span><span class="r-title">距離感はどこから生まれるか — リバーブと7.1.4の「深さ」の作り方</span></a></li>
+                <li><a href="/articles/column-03-room-reflections-monitoring/"><span class="r-cat">音響コラム</span><span class="r-title">部屋の響きを読む — 初期反射と残響がモニタリングを決める</span></a></li>
+      </ul>
+    </section>
+
+    <section class="article-cta">
+      <h2>AUDIOGUYS の制作ツール・サービス</h2>
+      <ul>
+        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+      </ul>
+    </section>
+
+    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>

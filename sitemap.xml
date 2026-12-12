@@ -22,6 +22,14 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://audioguys.jp/articles/youtube-ddex-ivors-mffa-ai-boundaries/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/youtube-ddex-ivors-mffa-ai-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/youtube-ddex-ivors-mffa-ai-boundaries/"/>
+  </url>
+  <url>
     <loc>https://audioguys.jp/articles/spotify-ai-remix-artist-reluctance-transparency/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -268,5 +276,13 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-11-stereo-image-ms-processing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-11-stereo-image-ms-processing/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-12-deesser-sibilance-control/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-12-deesser-sibilance-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-12-deesser-sibilance-control/"/>
   </url>
 </urlset>
