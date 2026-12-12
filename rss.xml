@@ -137,7 +137,8 @@
       <path d="M 46 134 C 70 132, 96 130, 112 124 C 122 121, 130 126, 140 118 C 152 108, 160 96, 170 88 C 178 80, 183 74, 186 72 C 190 76, 197 88, 205 100 C 214 112, 224 120, 234 124 C 254 128, 286 130, 340 131" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round"/>
       <line x1="186" y1="72" x2="186" y2="150" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 3"/>
       <text x="186" y="56" font-size="9" font-weight="700" fill="#7E6C4F" text-anchor="middle">5〜8kHz</text>
-      <text x="198" y="88" font-size="8.5" fill="#7E6C4F">サ・シ・ス・ツのピーク</text>
+      <line x1="200" y1="79" x2="192" y2="73" stroke="#C3A46B" stroke-width="0.8"/>
+      <text x="202" y="76" font-size="8.5" fill="#7E6C4F">サ・シ・ス・ツのピーク</text>
       <text x="46" y="164" font-size="7.5" fill="#68746E" text-anchor="middle">2k</text>
       <text x="106" y="164" font-size="7.5" fill="#68746E" text-anchor="middle">4k</text>
       <text x="140" y="164" font-size="7.5" fill="#7E6C4F" text-anchor="middle">5k</text>
