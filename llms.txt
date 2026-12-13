@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [声を取り戻した7人と、作曲者欄から消えた「Suno」 — ElevenMusic、TuneCore Japan、KOMCA、Sunoの12月](https://audioguys.jp/articles/elevenmusic-impact-album-tunecore-credit/) — 2026-12-14 · 著作権・収益
+- [リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる](https://audioguys.jp/articles/column-13-reverb-space-depth/) — 2026-12-14 · 音響コラム
 - [作詞だけでも「Partly AI」か、AIゼロか — YouTube DDEX規格、Ivor Novello賞、MFFA 9原則が引く境界線](https://audioguys.jp/articles/youtube-ddex-ivors-mffa-ai-boundaries/) — 2026-12-13 · 著作権・収益
 - [メジャーは契約した、だがアーティストは頷かない — Spotify「AIリミックスツール」と透明性の壁](https://audioguys.jp/articles/spotify-ai-remix-artist-reluctance-transparency/) — 2026-12-12 · 著作権・収益
 - [74%は「ない」と思っている — Deezer×Ipsos調査と、日本の46%](https://audioguys.jp/articles/deezer-ipsos-ai-music-survey/) — 2026-12-11 · プラットフォーム政策

@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://audioguys.jp/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/"/>
@@ -11,15 +11,31 @@
   </url>
   <url>
     <loc>https://audioguys.jp/articles/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://audioguys.jp/editorial/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/elevenmusic-impact-album-tunecore-credit/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/elevenmusic-impact-album-tunecore-credit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/elevenmusic-impact-album-tunecore-credit/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-13-reverb-space-depth/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-13-reverb-space-depth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-13-reverb-space-depth/"/>
   </url>
   <url>
     <loc>https://audioguys.jp/articles/youtube-ddex-ivors-mffa-ai-boundaries/</loc>
