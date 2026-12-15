@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略](https://audioguys.jp/articles/nilv-sound-trademark-ai-remix-walls/) — 2026-12-16 · 著作権・収益
+- [ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか](https://audioguys.jp/articles/column-15-headphone-speaker-low-end/) — 2026-12-16 · 音響コラム
 - [歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音](https://audioguys.jp/articles/suno-v6-1-ai-label-recording-lawsuit/) — 2026-12-15 · 著作権・収益
 - [サブベースとキックの共存 — 60Hz以下の位相と整理](https://audioguys.jp/articles/column-14-sub-bass-kick-phase/) — 2026-12-15 · 音響コラム
 - [声を取り戻した7人と、作曲者欄から消えた「Suno」 — ElevenMusic、TuneCore Japan、KOMCA、Sunoの12月](https://audioguys.jp/articles/elevenmusic-impact-album-tunecore-credit/) — 2026-12-14 · 著作権・収益

@@ -7,8 +7,241 @@
     <description>AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。</description>
     <language>ja</language>
     <copyright>© 2026 AUDIOGUY INC.</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:00:00 +0900</lastBuildDate>
     <generator>build_articles.py</generator>
+    <item>
+      <title>声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</title>
+      <link>https://audioguys.jp/articles/nilv-sound-trademark-ai-remix-walls/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/nilv-sound-trademark-ai-remix-walls/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>著作権・収益</category>
+      <description>AIがアーティストの声を再現できるようになり、名前・映像・肖像・声（NILV）の権利が収益源になっています。声の商標出願と法の空白、Spotifyが狙う購読者の10%、生成物を外に出さない2つの戦略を整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/nilv-sound-trademark-ai-remix-walls.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[
+<p class="modal-lead">AIがアーティストの声を再現できるようになり、名前・映像・肖像・声（NILV）の権利が音楽ビジネスの新しい収益源になりつつあります。12月15日付のBillboardは、テイラー・スウィフト、ライオネル・リッチー、マシュー・マコノヒーが声の商標を出願したことと、その商標だけでは声の複製を止められないことを並べました。同じ週、Spotifyはファンが作るAIカバーとリミックスの有料ツールに向けて配信会社との契約を広げ、ワーナーとユニバーサルは生成物を外に出さない方向で条件を固めています。声の値段が上がるほど、守る道具と、外に出す出口の設計が問われています。</p>
+<div class="summary-box">
+            <span class="label">この記事の要点</span>
+            <ul>
+              <li>今年に入って、テイラー・スウィフト、ライオネル・リッチー、マシュー・マコノヒーの3人が声の商標（サウンド商標）を出願しました。マコノヒー氏は「alright, alright, alright」、スウィフト氏は「Hi, it's Taylor」を含む複数のセリフ、リッチー氏は「Hello, is it me you're looking for?」を録音して提出しています。</li>
+              <li>RIAAのミッチ・グレイジャー会長兼CEOは、この商標が「消費者が混同する状況で、人々が知っている特定の決まり文句」だけを守ると説明しています。Billboardの取材に応じた複数の弁護士は、スウィフト氏とリッチー氏の出願を、AIによる声の利用に対する「Hail Mary」、最後の望みの一手と見ています。</li>
+              <li>2023年、TikTokの匿名アカウントGhostwriterがドレイクとザ・ウィークエンドの声を再現した「Heart on My Sleeve」を公開したとき、UMGが配信サービスから削除させるまでに数日かかりました。最終的に根拠にしたのは声ではなく、Metro Boominのプロデューサータグのサンプリングによる著作権侵害でした。</li>
+              <li>録音と作曲にはDMCAの削除手続きがありますが、NILVは州法でしか守られておらず、州ごとに対象が違います。デジタル複製物を対象にする連邦法案「NO FAKES Act」は、議会への提出から3年が過ぎても成立していません。</li>
+              <li>Spotifyは、AIリミックスツールで購読者の少なくとも10%が上位のプランに移ることを期待しています。今週は、ファンが作るAIカバーとリミックスの有料ツールに向けて、Believeとのライセンス契約を発表しました。UMG、Merlin、Kobaltとの契約に続くものです。</li>
+              <li>ワーナーのロバート・キンクルCEOは、AI契約の収入でストリーミングの減少分を補い、消費者が使う制作技術そのものに金融的な権益を持つ考えを示しました。ユニバーサルのルシアン・グレインジ会長兼CEOは、著作権とアーティストの利益を踏み越えて作った製品に懐疑的です。ワーナーとの契約では、SunoのPremier購読者がオリジナル曲を月60曲までダウンロードできる一方、ワーナー音源を使ったファンのリミックスはSunoの中に留まります。</li>
+            </ul>
+          </div>
+
+          <h4>1. 声が商標になった3人</h4>
+          <p>まず、出願そのものから見ます。今年に入って、テイラー・スウィフト、ライオネル・リッチー、マシュー・マコノヒーの3人が、自分の声を商標として出願しました。マコノヒー氏は「alright, alright, alright」、スウィフト氏は「Hi, it's Taylor」を含む複数のセリフ、リッチー氏は「Hello, is it me you're looking for?」を録音して提出しています。Billboardの12月12日号に掲載された記事で、ウェブ版は12月15日に出ています。</p>
+          <p>有名人が自分のブランドを商標にするのは、新しいことではありません。変わったのは、出願の重みです。AIのライセンス契約が増え、ElevenLabsのような声の会社が、ライザ・ミネリ、アート・ガーファンクル、ジェリー・ガルシアの遺産などと契約を結んでいます。名前・映像・肖像・声（NILV）の権利が、宣伝のための権利から、売買できる資産に変わりつつあります。</p>
+          <p>ただ、商標が守る範囲は狭い。RIAAのミッチ・グレイジャー会長兼CEOは、Billboardにこう説明しています。「彼らが登録したサウンド商標は、資格を得るために、人々が知っている特定の決まり文句を、消費者が混同する状況でのみ守るものです」。声の複製そのものを止める権利ではありません。Billboardの取材に応じた複数の弁護士は、スウィフト氏とリッチー氏の出願を、AIによる声の利用に対する「Hail Mary」、最後の望みの一手と見ています。</p>
+
+          <h4>2. 声では消せなかった曲 — 「Heart on My Sleeve」</h4>
+          <p>この問題が業界の前に出たのは、2023年です。TikTokの匿名アカウント、Ghostwriterが、ドレイクとザ・ウィークエンドの声をAIで再現した「Heart on My Sleeve」を公開しました。いわゆる「Fake Drake」の曲です。</p>
+          <p>曲の著作権やマスターを侵害する行為と違い、アーティストとレーベルが持つ声の権利は、当時もはっきりしていませんでした。UMGが配信サービス各社を説得して曲を下ろさせるまでに、数日かかっています。最終的にUMGが根拠にしたのは、声ではなく、曲がMetro Boominのプロデューサータグをサンプリングしている点でした。著作権侵害として削除を求めたのです。</p>
+          <p>声を理由に削除できなかった。これがこの事件の残したものです。グレイジャー氏はこの件をきっかけに、NILVの執行をどうするかを3年間追いかけています。</p>
+
+          <h4>3. 法の空白 — DMCA、州法、そして3年通らない法案</h4>
+          <p>録音と作曲には、DMCA（デジタルミレニアム著作権法）の削除手続きがあります。権利者が侵害を申し立てれば、プラットフォームが通知を受けて削除する流れが決まっています。AI時代の声は、この手続きの外にあります。</p>
+          <p>NILVの権利は、限られた場合にしか守られず、しかも州のレベルでしか守られていません。州法は寄せ集めで、守る範囲も揃っていません。グレイジャー氏は「これらの法の多くは、生成AIより前に作られた」と話します。</p>
+          <p>同氏が推しているのが、デジタル複製物を対象にする連邦法案「NO FAKES Act」です。音楽、映画、テレビの業界が広く支持しています。ただ、議会に最初に提出されてから3年が過ぎても、成立していません。グレイジャー氏は「議会へようこそ」と冗談めかし、近く通ってほしいと付け加えています。</p>
+
+          <h4>4. 1000億ドルは誰のものか — 権利がアーティスト側に残る理由</h4>
+          <p>お金の話に移ります。伝統的な音楽契約では、アーティストはマスターと出版権を手放します。それでも、NILVの権利はアーティスト本人に残ることが多い。だから、企業間の通常のライセンス契約だけでは、AI企業が新しい製品でその名前と声を使うことはできません。</p>
+          <p>参加するかどうかを決めるのは、多くの場合アーティスト本人です。AIツールに自分の作品を扱わせることも、名前と声を外に置くことも選べる。この構造が、NILVの市場を作っています。最近はカタログやマスターの取引にNILVが含まれる例も出てきました。買い手は、AI市場に加えて、伝記映画やドキュメンタリーに使える権利までまとめて押さえようとするので、取引の値段が上がっています。</p>
+          <p>アーティスト側の弁護士、ブラッドフィールド・ビガーズ氏は「AIはアーティストのNILを、主に宣伝のための権利から、独立して拡張できる商業資産に変えている」と話します。権利監視会社Vermillioの創業者でCEOのダン・ニーリー氏は、NILVを音楽ビジネスの収入の「第3のレール」と呼び、肖像の利用市場が2028年までに1000億ドル規模になると主張しています。これは同氏の予測で、確定した市場規模ではありません。</p>
+
+          <h4>5. 数字で見る — 10%、3年、1000億ドル</h4>
+          <div class="stat-row">
+            <div class="stat"><b>10%</b><span>AIリミックスツールで、上位のプランに移ることをSpotifyが期待する購読者の割合。発表された実績ではなく、同社の見込みです</span></div>
+            <div class="stat"><b>3年</b><span>NO FAKES Actが議会に最初に提出されてから、成立しないまま過ぎた年月。音楽・映画・テレビの業界は支持しています</span></div>
+            <div class="stat"><b>1000億ドル</b><span>2028年までのNILV市場規模。権利監視会社VermillioのCEOが示した予測で、確定値ではありません</span></div>
+          </div>
+          <p class="table-src">出典：Billboard（2026.12.15）、New Market Perspective（Invezz、2026.12.15）</p>
+          <p>3つの数字は、別のものを測っています。10%は自社サービスの動機、3年は法律ができない時間、1000億ドルは第三者の予測です。どれも、いま確定した市場の大きさではありません。声の値段が上がるという話は、まだ見込みの側にあります。</p>
+
+          <h4>6. Spotifyは購読者の10%を見ている</h4>
+          <p>使う側の計画も進んでいます。Spotifyは、AIリミックスツールで、購読者の少なくとも10%がより高いプランに移ることを期待しています。Billboardは同社の見込みとして伝えました。他の企業は、利用ごとのロイヤルティをアーティストとソングライターに配るモデルを設計しています。</p>
+          <p>スウィフト氏のようなスターなら大きな金額になりますが、下の立場のアーティストには、無視できるほど小さくなる可能性があります。使われた回数の分だけ払う形では、1回あたりの金額が小さいからです。</p>
+          <p>今週、Spotifyはファンが作るAIカバーとリミックスの有料ツールに向けて、音楽配信会社Believeとのライセンス契約を発表しました。UMG、Merlin、Kobaltとの契約に続くものです。同社の第3四半期はプレミアム購読者が3億600万人、月間アクティブ利用者が7億8,800万人。第4四半期の見通しは、プレミアム3億1,600万人、月間アクティブ8億1,800万人です。ツールが届く母数としては、この規模の購読者層が前提になります。</p>
+
+          <h4>7. 外に出すか、中に留めるか — 2つの戦略</h4>
+          <p>12月14日付のTMC Insightが、John Seabrook氏のNew Yorker記事（12月21日号）を引いて、ワーナーとユニバーサルの立場の違いをまとめています。</p>
+          <p>ワーナーのロバート・キンクルCEOは、AI契約の収入がストリーミングのロイヤルティ減少分を補うと考えています。ライセンス料を取るだけでは終わりません。消費者が音楽を作るために使う技術そのものに、金融的な権益を持ちたいとしています。「平均収益（ARPU）を上げる方法と見ている」とキンクル氏は話しました。</p>
+          <p>ユニバーサルのルシアン・グレインジ会長兼CEOは、経済の見方が違います。著作権とアーティストの利益を踏み越えて作った製品について、「著作権とアーティストの利益を踏み越えれば、良い製品を素早く作るのは簡単だ」と述べています。</p>
+          <p>条件の違いは、生成物の出口に出ます。SunoのPremier購読者は、ワーナーとの契約の下で、オリジナル曲を月に60曲までダウンロードできます。一方、ワーナーの音源を使ったファンのリミックスとマッシュアップは、Sunoの中に留まり、利用者に商用利用の権利はありません。ユニバーサルの2025年のUdioとの合意は、生成物をサービスの中に留める方向でした。ワーナーも、Udioとは同じ形の合意をしています。</p>
+          <div class="table-scroll">
+          <table class="art-table" style="min-width:720px;">
+            <tr><th>手段</th><th>守る対象</th><th>手続き</th><th>できること</th><th>限界</th></tr>
+            <tr><td>サウンド商標<br>（スウィフト、リッチー）</td><td>特定の決まり文句と、消費者の混同</td><td>商標の出願と登録</td><td>その語を無断で使われたときに止められる</td><td>声の複製そのものは止められない。複数の弁護士が「Hail Mary」と評す</td></tr>
+            <tr><td>著作権<br>（DMCA）</td><td>録音と作曲</td><td>通知と削除</td><td>侵害を申し立て、削除を求められる</td><td>声は対象外。「Heart on My Sleeve」はプロデューサータグのサンプルで削除された</td></tr>
+            <tr><td>NILV<br>（州法）</td><td>名前・映像・肖像・声</td><td>州ごとの法</td><td>州によっては無断利用を訴えられる</td><td>州法の寄せ集め。連邦法案（NO FAKES Act）は3年成立していない</td></tr>
+            <tr><td>ワーナー×Suno</td><td>生成物の出口</td><td>ライセンス契約</td><td>Premierはオリジナル曲を月60曲までダウンロードできる</td><td>ワーナー音源を使ったリミックスとマッシュアップはSuno内に留まり、商用利用は不可</td></tr>
+            <tr><td>UMG×Udio<br>ワーナー×Udio</td><td>生成物の出口</td><td>ライセンス契約</td><td>生成物をサービスの中で使える</td><td>サービスの中に留める方向で、外への持ち出しはできない</td></tr>
+          </table>
+          </div>
+          <p class="table-hint">表は横にスクロールできます →</p>
+          <p class="table-src">出典：Billboard（2026.12.15）、TMC Insight（2026.12.14）、The New Yorker（12月21日号）</p>
+          <p>広告、ゲーム、店舗の音楽を発注する企業にとって、この違いは大きい。アーティストのカタログで試せる購読は、できた録音をアプリの外に持ち出せなければ、商用の価値を持ちません。</p>
+          <p>記録の側も動いています。C2PAは2026年に音楽向けのガイダンスを公開し、AIの関与と制作の履歴をContent Credentialsで残す方法を説明しました。ただし、来歴の記録は制作の経緯を示せても、配布の許可までは示しません。</p>
+
+          <h4>8. エンジニアとクリエイターの実務 — 契約、出口、記録</h4>
+          <div class="engineer">
+            <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
+            <p>今回の話は、音そのものではなく、音に付く権利と出口の話です。ただ、現場の判断は変わります。マスターと出版を預かる仕事でも、声と肖像は別の権利として残っていることが多い。AIのリミックスやボイスクローンを使う案件では、契約書に何が書かれていないかを先に確認してください。</p>
+            <p>第一に、NILVの条項を契約で分けて確認します。マスターと出版の譲渡、AI学習への利用許諾、声と肖像の利用許諾、生成物の商用利用。この4つは別の権利で、ひとつの契約でまとめて処理されているとは限りません。アーティスト本人に権利が残っているなら、レーベルや配信会社との契約だけでは足りません。誰が同意するのかを、案件の最初に決めてください。</p>
+            <p>第二に、生成物の出口を確認します。プラットフォームの中でだけ使えるのか、ダウンロードして外に持ち出せるのか、持ち出した録音を商用に使えるのか。ワーナーとの契約では、オリジナル曲は月60曲までダウンロードできますが、ファンのリミックスはSunoの中に留まります。同じ「AIで作った曲」でも、出口が違えば仕事には使えません。納品の仕様書に、どのツールで作り、どの契約の下で作ったかを書く欄を足しておくと、あとで説明が楽になります。</p>
+            <p>第三に、記録を残します。どの録音から声を作ったか、誰が同意したか、いつまで使えるか、どのモデルとバージョンで生成したか。C2PAのContent Credentialsのような来歴の記録は、制作の履歴を示せても、配布の許可までは示しません。記録と契約は別に保管してください。声の案件では、同意の書面と原本の録音をセットで残す。これが、あとから起きる問い合わせへの答えになります。</p>
+            <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
+          </div>
+
+          <h4>9. 注意したいこと</h4>
+          <ul class="check">
+            <li>サウンド商標が守るのは、消費者が混同する特定の決まり文句です。声の複製そのものを止める権利ではありません。「Hail Mary」という評価は、Billboardの取材に応じた複数の弁護士の見方です。</li>
+            <li>NILVは州法でしか守られておらず、州ごとに対象が違います。NO FAKES Actは提出から3年が過ぎても成立していません。</li>
+            <li>1000億ドルは、VermillioのCEOが示した2028年までの予測です。確定した市場規模ではありません。</li>
+            <li>Spotifyの10%は同社が期待する水準で、発表された実績ではありません。AIリミックスツールは提供前の計画です。</li>
+            <li>Believeとの契約は「今週」発表されたもので、記事に日付の記載はありません。UMG、Merlin、Kobaltとの契約はすでに結ばれています。</li>
+            <li>ワーナーとユニバーサルの発言は、New YorkerのJohn Seabrook氏の取材によるものです。TMC Insightは12月14日付で、New Yorkerの記事は12月21日号として紹介されています。</li>
+            <li>月60曲のダウンロードと、リミックスがSuno内に留まる条件は、The New Yorkerの報道によるものです。Sunoの利用規約全文で確認したものではありません。</li>
+          </ul>
+
+          <div class="sources"><b>出典</b><a href="https://www.billboard.com/pro/ai-artists-identities-big-business-where-does-money-go/" target="_blank" rel="noopener">Billboard「Artists' Identities Are Becoming a Multibillion-Dollar AI Industry. So Who Gets to Profit?」（Kristin Robinson）</a>（2026.12.15）、<a href="https://www.newyorker.com/magazine/2026/12/21/the-music-industry-is-getting-an-ai-remix" target="_blank" rel="noopener">The New Yorker「The Music Industry Is Getting an AI Remix」（John Seabrook）</a>（12月21日号）、<a href="https://insight.tmcnet.com/insight/warner-and-universal-executives-outline-competing-ai-music-strategies-mxnwajv0" target="_blank" rel="noopener">TMC Insight「Warner and Universal executives outline competing AI music strategies」</a>（2026.12.14）、<a href="https://newmarketperspective.com/why-is-spotify-stock-soaring-8-today/" target="_blank" rel="noopener">New Market Perspective「Why is Spotify stock soaring 8% today?」（Invezz）</a>（2026.12.15）</div>
+          <div class="mag-cta">次回は、<b>配信で「AI生成」と判定されたときの異議申し立て</b>を扱います。検出ツールの仕組みと、申し立てに使える記録を整理します。</div>
+          <div class="hashtags">#AI音楽 #著作権 #肖像権 #AUDIOGUYS</div>
+        ]]></content:encoded>
+    </item>
+    <item>
+      <title>ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</title>
+      <link>https://audioguys.jp/articles/column-15-headphone-speaker-low-end/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/column-15-headphone-speaker-low-end/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>音響コラム</category>
+      <description>『バランス・エンジニアの手帖』第15回。ヘッドホンは直接音だけが届き、体で感じる低域とクロスフィードがありません。スピーカーは部屋の定在波と初期反射が加わります。2つの環境を行き来して低域を確かめる手順と、3つのチェックを整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/column-15-headphone-speaker-low-end.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[<figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左はヘッドホンで直接音だけが左右の耳に届き、体で感じる低域とクロスフィードがないことを示す模式図。右はスピーカーで左右の音が両耳に混ざり、部屋の定在波と初期反射が加わることを示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="24" font-size="12" font-weight="700" fill="#2F5D50">ヘッドホンとスピーカー — 低域はどこで確かめるか</text>
+
+      <text x="40" y="46" font-size="9.5" fill="#68746E">ヘッドホン：直接音だけが届く</text>
+      <rect x="86" y="82" width="18" height="44" fill="#C3A46B" opacity="0.14" stroke="#C3A46B" stroke-width="1.2"/>
+      <rect x="228" y="82" width="18" height="44" fill="#C3A46B" opacity="0.14" stroke="#C3A46B" stroke-width="1.2"/>
+      <circle cx="170" cy="104" r="26" fill="#F7F9F7" stroke="#2F5D50" stroke-width="1.6"/>
+      <ellipse cx="144" cy="104" rx="6" ry="12" fill="#C3A46B" opacity="0.25" stroke="#C3A46B" stroke-width="1"/>
+      <ellipse cx="196" cy="104" rx="6" ry="12" fill="#C3A46B" opacity="0.25" stroke="#C3A46B" stroke-width="1"/>
+      <line x1="105" y1="104" x2="131" y2="104" stroke="#2F5D50" stroke-width="1.6"/>
+      <path d="M 131 100 L 138 104 L 131 108 Z" fill="#2F5D50"/>
+      <line x1="235" y1="104" x2="209" y2="104" stroke="#2F5D50" stroke-width="1.6"/>
+      <path d="M 209 100 L 202 104 L 209 108 Z" fill="#2F5D50"/>
+      <line x1="170" y1="62" x2="170" y2="146" stroke="#DCE5DE" stroke-width="1.2" stroke-dasharray="3 3"/>
+      <text x="90" y="74" font-size="8" font-weight="700" fill="#7E6C4F">L</text>
+      <text x="240" y="74" font-size="8" font-weight="700" fill="#7E6C4F">R</text>
+      <text x="170" y="166" font-size="8.5" fill="#2F5D50" text-anchor="middle">左右は混ざらない</text>
+      <text x="170" y="182" font-size="8.5" fill="#68746E" text-anchor="middle">体で感じる20〜80Hzの圧は再現されない</text>
+      <text x="170" y="198" font-size="8.5" fill="#68746E" text-anchor="middle">40Hz以下の成分は量として聴こえる</text>
+
+      <text x="380" y="46" font-size="9.5" fill="#68746E">スピーカー：部屋と左右の混ざりが入る</text>
+      <line x1="386" y1="70" x2="686" y2="70" stroke="#DCE5DE" stroke-width="1.2"/>
+      <line x1="386" y1="150" x2="686" y2="150" stroke="#DCE5DE" stroke-width="1.2"/>
+      <rect x="392" y="94" width="20" height="36" fill="#C3A46B" opacity="0.14" stroke="#C3A46B" stroke-width="1.2"/>
+      <rect x="660" y="94" width="20" height="36" fill="#C3A46B" opacity="0.14" stroke="#C3A46B" stroke-width="1.2"/>
+      <circle cx="540" cy="110" r="18" fill="#F7F9F7" stroke="#2F5D50" stroke-width="1.6"/>
+      <ellipse cx="524" cy="110" rx="4.5" ry="9" fill="#C3A46B" opacity="0.25" stroke="#C3A46B" stroke-width="1"/>
+      <ellipse cx="556" cy="110" rx="4.5" ry="9" fill="#C3A46B" opacity="0.25" stroke="#C3A46B" stroke-width="1"/>
+      <line x1="413" y1="104" x2="518" y2="100" stroke="#2F5D50" stroke-width="1.5"/>
+      <path d="M 518 96 L 524 99 L 517 103 Z" fill="#2F5D50"/>
+      <line x1="659" y1="104" x2="562" y2="100" stroke="#C3A46B" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <path d="M 562 96 L 556 99 L 563 103 Z" fill="#C3A46B"/>
+      <text x="540" y="86" font-size="8" font-weight="700" fill="#7E6C4F" text-anchor="middle">クロスフィード</text>
+      <text x="540" y="166" font-size="8.5" fill="#2F5D50" text-anchor="middle">部屋の定在波と初期反射が加わる</text>
+      <text x="540" y="182" font-size="8.5" fill="#68746E" text-anchor="middle">低域は体でも感じる（床・机の振動）</text>
+      <text x="540" y="198" font-size="8.5" fill="#68746E" text-anchor="middle">40〜80Hzの量は場所で変わる</text>
+
+      <line x1="40" y1="214" x2="56" y2="214" stroke="#2F5D50" stroke-width="4"/>
+      <text x="62" y="217" font-size="9.5" fill="#2F5D50">ヘッドホン：粗を探す（ノイズ・濁り・継ぎ目の確認）</text>
+      <line x1="40" y1="232" x2="56" y2="232" stroke="#C3A46B" stroke-width="4"/>
+      <text x="62" y="235" font-size="9.5" fill="#7E6C4F">スピーカー：量と重心を決める（定在波に注意）</text>
+      <line x1="40" y1="250" x2="56" y2="250" stroke="#68746E" stroke-width="4"/>
+      <text x="62" y="253" font-size="9.5" fill="#68746E">レベルを揃え、小さい音とモノで共通部分を確かめる（模式図）</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="ヘッドホンは直接音だけで左右が混ざらず、スピーカーは左右の音が両耳に混ざり部屋の定在波が加わることを示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="20" y="18" font-size="9.5" font-weight="700" fill="#2F5D50">ヘッドホンとスピーカー</text>
+
+      <text x="20" y="36" font-size="7" fill="#68746E">ヘッドホン</text>
+      <rect x="48" y="54" width="9" height="20" fill="#C3A46B" opacity="0.14" stroke="#C3A46B" stroke-width="1"/>
+      <rect x="119" y="54" width="9" height="20" fill="#C3A46B" opacity="0.14" stroke="#C3A46B" stroke-width="1"/>
+      <circle cx="88" cy="64" r="13" fill="#F7F9F7" stroke="#2F5D50" stroke-width="1.3"/>
+      <ellipse cx="76" cy="64" rx="3.5" ry="6.5" fill="#C3A46B" opacity="0.25" stroke="#C3A46B" stroke-width="0.9"/>
+      <ellipse cx="100" cy="64" rx="3.5" ry="6.5" fill="#C3A46B" opacity="0.25" stroke="#C3A46B" stroke-width="0.9"/>
+      <line x1="58" y1="64" x2="70" y2="64" stroke="#2F5D50" stroke-width="1.3"/>
+      <path d="M 70 61 L 75 64 L 70 67 Z" fill="#2F5D50"/>
+      <line x1="118" y1="64" x2="106" y2="64" stroke="#2F5D50" stroke-width="1.3"/>
+      <path d="M 106 61 L 101 64 L 106 67 Z" fill="#2F5D50"/>
+      <text x="88" y="94" font-size="6.5" fill="#2F5D50" text-anchor="middle">直接音だけ</text>
+      <text x="88" y="106" font-size="6.5" fill="#68746E" text-anchor="middle">体感・混ざりなし</text>
+
+      <text x="180" y="36" font-size="7" fill="#68746E">スピーカー</text>
+      <line x1="180" y1="46" x2="322" y2="46" stroke="#DCE5DE" stroke-width="1"/>
+      <rect x="180" y="52" width="10" height="20" fill="#C3A46B" opacity="0.14" stroke="#C3A46B" stroke-width="1"/>
+      <rect x="310" y="52" width="10" height="20" fill="#C3A46B" opacity="0.14" stroke="#C3A46B" stroke-width="1"/>
+      <circle cx="250" cy="64" r="10" fill="#F7F9F7" stroke="#2F5D50" stroke-width="1.3"/>
+      <ellipse cx="241" cy="64" rx="2.8" ry="5" fill="#C3A46B" opacity="0.25" stroke="#C3A46B" stroke-width="0.9"/>
+      <ellipse cx="259" cy="64" rx="2.8" ry="5" fill="#C3A46B" opacity="0.25" stroke="#C3A46B" stroke-width="0.9"/>
+      <line x1="191" y1="60" x2="238" y2="58" stroke="#2F5D50" stroke-width="1.1"/>
+      <path d="M 238 55 L 243 57 L 237 60 Z" fill="#2F5D50"/>
+      <line x1="309" y1="60" x2="262" y2="58" stroke="#C3A46B" stroke-width="1.1" stroke-dasharray="3 2"/>
+      <path d="M 262 55 L 257 57 L 263 60 Z" fill="#C3A46B"/>
+      <text x="250" y="94" font-size="6.5" fill="#2F5D50" text-anchor="middle">部屋・左右の混ざり</text>
+      <text x="250" y="106" font-size="6.5" fill="#68746E" text-anchor="middle">定在波で量が変わる</text>
+
+      <text x="20" y="126" font-size="7.5" fill="#2F5D50">スピーカーで量 → ヘッドホンで粗 → 戻して小さい音</text>
+      <line x1="20" y1="142" x2="32" y2="142" stroke="#C3A46B" stroke-width="3"/>
+      <text x="38" y="145" font-size="7.5" fill="#7E6C4F">レベルを揃えてから切り替える</text>
+      <line x1="20" y1="160" x2="32" y2="160" stroke="#2F5D50" stroke-width="3"/>
+      <text x="38" y="163" font-size="7.5" fill="#2F5D50">小さい音・モノ・片側で確かめる</text>
+      <line x1="20" y1="178" x2="32" y2="178" stroke="#68746E" stroke-width="3"/>
+      <text x="38" y="181" font-size="7.5" fill="#68746E">基準曲と交互に、共通部分を信じる</text>
+    </svg><figcaption>図15　左はヘッドホンで直接音だけが左右の耳に届き、体で感じる低域とクロスフィードがない状態。右はスピーカーで左右の音が両耳に混ざり、部屋の定在波と初期反射が加わる状態です（模式図）。</figcaption></figure>
+<p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+          <p>前回は、キックとベースがぶつかる位相の話を書きました。今回は、その低域をどこで確かめるかです。ヘッドホンで聴くと、低域がよく見える。スピーカーに戻すと、量が足りない。逆に、スピーカーで決めた低域を、ヘッドホンで聴くと薄い。この往き来から抜けるには、どちらか一方を信じるのをやめて、順番を決めるほうが早いです。</p>
+
+          <h4>ヘッドホンで分かること</h4>
+          <p>ヘッドホンは、直接音が耳に届きます。左右が混ざらず、部屋の影響も入りません。だから、細かいところが見えます。ノイズ、歪み、ステムの漏れ、息継ぎ、編集の継ぎ目。低域でいえば、60Hz以下の濁りや、キックのあとに残るサブの裾が聴き取りやすい。密閉型なら、40Hz以下の成分も量として聴こえます。</p>
+          <p>分からないのは、体で感じる成分です。胸や腹に来る20〜80Hzの圧は、ヘッドホンでは再現されません。左右のクロスフィードもありません。片方の耳には片方の音だけが届くので、スピーカーで起きる打ち消しが、そのままでは再現されない。第14回で書いた位相のずれは、ヘッドホンでは「聴こえない」ことが多いです。</p>
+          <p>もう一つ、装着で低域の量が変わります。イヤーパッドの密閉が甘いと、低域が痩せる。頭の形やメガネのツルでも変わります。だから、ヘッドホン1本で低域の「量」を決めないでください。ヘッドホンは粗を探す道具で、量を決める道具ではありません。</p>
+
+          <h4>スピーカーで分かること</h4>
+          <p>スピーカーは、部屋を通って音が届きます。定在波、初期反射、左右の干渉が入る。クロスフィードがあるので、両方の耳に両方の音が届き、低域の打ち消しが実際に起きます。体で感じる成分もあります。キックが来たときに、床や机がわずかに振動する。あの感じは、ヘッドホンでは分かりません。</p>
+          <p>その代わり、部屋の癖が加わります。定在波の山と谷で、40〜80Hzの量は場所によって変わります。リスニングポジションを数十センチ動かすだけで、低域が出たり引っ込んだりする。だからスピーカー1組だけで基準の値を決めるのも危ない。</p>
+          <p>つまり、どちらも単独では決められません。2つの環境で同じように聴こえる部分を、共通部分として信じる。片方だけでしか聴こえない現象は、その環境の癖として扱う。この切り分けが、往き来の目的です。</p>
+
+          <h4>行き来する順番</h4>
+          <p>順番を決めます。第一に、スピーカーで曲全体と低域の量を決める。キックとベースのバランス、曲の重心、サビで低域が前に出るか。第二に、ヘッドホンに切り替えて粗を探す。濁り、漏れ、継ぎ目、ノイズ。第三に、スピーカーに戻して、小さい音量で確認する。第四に、モノで聴く。第五に、レファレンス曲と交互に聴く。</p>
+          <p>ヘッドホンで見つけた問題は、ヘッドホンで直して、スピーカーで確かめる。逆も同じです。ヘッドホンだけで「もっと太く」と上げると、スピーカーでは唸る。スピーカーだけで「低域が足りない」と足すと、ヘッドホンでは濁る。直す場所と、確かめる場所を分けてください。</p>
+
+          <h4>レベルを揃える</h4>
+          <p>切り替える前に、音量を揃えます。大きいほうが良く聴こえるからです。ヘッドホンは能率が高く、小さなボリュームでも大きく聴こえます。スピーカーは部屋で減衰します。同じ曲を同じ大きさで切り替えないと、判断は環境の差になります。ラウドネスを測って合わせるか、レファレンス曲の同じフレーズで耳を慣らしてから切り替えてください。第5回で書いた聴取音量の考え方と同じです。</p>
+          <p>小さい音量も、必ず一度通します。大きい音では低域が持ち上がって聴こえるので、量の判断が甘くなります。小さい音で低域が消えるなら、実際に薄い可能性が高い。小さい音でも芯が残るなら、低域の土台はできています。</p>
+
+          <h4>レファレンス曲を1曲決める</h4>
+          <p>低域の量と質の基準になる曲を、1曲決めます。毎回同じ曲です。ジャンルが変わるときは2〜3曲。自分の曲を聴いたあとに基準曲を聴くと、耳が慣れて差が分からなくなるので、交互に、短く切り替えます。</p>
+          <p>最後に、スマートフォンのスピーカーでも一度聴いてください。低域が出ない機器で、キックとベースのどちらが残るか。両方が消えるなら、低域に頼りすぎています。片方だけ残るなら、その曲の重心がどちらにあるかが分かります。ヘッドホンとモニターの2つだけで決めた低域は、この3つ目で崩れることがあります。</p>
+
+          <h4>AI生成の低域で気をつけること</h4>
+          <p>生成音源は、低域が常に埋まりがちです。ヘッドホンで聴くと、整って聴こえる。ところがスピーカーに戻すと、量が足りないか、逆に過剰に感じる。同じモデルがキックとベースを同時に作っているので、単体では揃っているのに、部屋では合わない。この差が出やすいのが生成音源の低域です。</p>
+          <p>ステム分離をしたあとは、低域が二重になります。第14回で書いたとおり、分離の誤差でキックのステムにベースの低域が残る。ヘッドホンで分離後のステムを確認し、スピーカーで合わせて確かめる。分離しただけで終わらせず、必ず2つの環境に戻してください。</p>
+
+          <h4>現場で使う3つのチェック</h4>
+          <ul class="check">
+            <li>スピーカーとヘッドホンの音量を揃えて切り替えたか。大きいほうに引っ張られていないか</li>
+            <li>小さい音量とモノ、片側で確認したか。片側で低域が消えていないか</li>
+            <li>レファレンス曲と同じ音量で交互に聴き、低域の量を2つの環境の共通部分で決めたか</li>
+          </ul>
+          <p>低域は、片方の環境では決まりません。ヘッドホンは粗を見つける。スピーカーは量と重心を決める。小さい音とモノと、3つ目のスピーカーが答えを絞る。この往き来を面倒に感じるうちは、低域の判断はまだ耳ではなく、部屋とヘッドホンの癖に任せています。手順にすると、同じ曲を何度聴いても、同じ結論になります。</p>
+          <div class="mag-cta">次回（第16回）は「モニターの置き方と定在波 — 測ってから動かす」をお届けします。</div>
+          <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ヘッドホンとスピーカーでの低域の聴こえ方の違い、レベル合わせ、レファレンス曲の使い方についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        ]]></content:encoded>
+    </item>
     <item>
       <title>歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</title>
       <link>https://audioguys.jp/articles/suno-v6-1-ai-label-recording-lawsuit/</link>
@@ -258,7 +491,7 @@
       <guid isPermaLink="true">https://audioguys.jp/articles/elevenmusic-impact-album-tunecore-credit/</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
       <category>著作権・収益</category>
-      <description>12月11日、ElevenLabsが声を失った7人のアルバムを公開しました。翌12日、TuneCore Japanの作曲者欄から「Suno」が消え、13日にはKOMCAの調査とSunoの却下申し立てが重なります。</description>
+      <description>12月11日、ElevenLabsが声を失った7人のアルバムを公開しました。翌12日、TuneCore Japanの作曲者欄から「Suno」が消え、13日にはKOMCAの公聴会とSunoの却下申し立てが重なります。</description>
       <enclosure url="https://audioguys.jp/assets/og/elevenmusic-impact-album-tunecore-credit.png" type="image/png" length="0" />
       <content:encoded><![CDATA[
 <p class="modal-lead">12月11日、ElevenLabsは「Impact Album, Volume 1」をElevenMusicで公開しました。ALSや脳腫瘍で声を失った人、脳性まひで声を持ったことのない人。7人のミュージシャンが、自分の声で歌った7曲です。翌12日、TuneCore Japanで配信を通した日本の作り手が、作曲者欄に「Suno」と書けなくなった記録を公開しました。AIの使用は「はい（音源すべて）」と申告しながら、作曲者は人間の名前で登録する。13日には、韓国のKOMCA（韓国音楽著作権協会）の公聴会を扱った記事と、Sunoの集団訴訟の却下申し立てが重なりました。声の回復と、クレジットの登録と、AI利用の検証が、同じ週に別々の方向へ動いています。</p>
@@ -857,7 +1090,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AIリミックス #Spotify #音楽ライセンス #著作権 #AUDIOGUYS</div>
@@ -1109,7 +1342,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #Deezer #Ipsos #AIラベル #音楽ストリーミング #透明性 #著作権 #AUDIOGUYS</div>
@@ -1249,7 +1482,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・権利書類の整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #LANDR #FairTradeAI #AIライセンス #音楽著作権 #インディーズ #ElevenLabs #Deezer #AUDIOGUYS</div>
@@ -1505,7 +1738,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #Neutune #MixAudio #RBW #musicDNA #AIリミックス #音楽著作権 #ライセンス #IFPI #AUDIOGUYS</div>
@@ -1757,7 +1990,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #TuneCoreJapan #Suno #C2PA #ContentCredentials #音楽配信 #AI生成音楽 #著作権 #音楽ニュース #AUDIOGUYS</div>
@@ -1985,7 +2218,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #Suno #著作権 #AI生成音楽 #JASRAC #KOMCA #TIDAL #YouTube #音楽ニュース #AUDIOGUYS</div>
@@ -2216,7 +2449,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・メタデータ整備・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #帰属 #アトリビューション #著作権 #収益分配 #YouTube #TIDAL #生成AI #音楽ニュース #AUDIOGUYS</div>
@@ -2453,7 +2686,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            配信前の音源チェック・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            配信前の音源チェック・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #CDBaby #DistroKid #音楽配信 #AI生成音楽 #著作権 #Deezer #TIDAL #Suno #音楽ニュース #AUDIOGUYS</div>
@@ -2675,7 +2908,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #YouTube #AI生成音楽 #ディープフェイク #TIDAL #Spotify #Suno #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUYS</div>
@@ -2892,7 +3125,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #Suno #Udio #PRSforMusic #Koda #GEMA #SOCAN #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUYS</div>
@@ -3495,7 +3728,7 @@
 
           <div class="mag-cta">
             <b>オーディオガイからのお知らせ</b><br>
-            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://www.sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
+            AIで作った曲の音質補正・マスタリング・Dolby Atmos制作のご相談は <a href="https://sound360studio.com/" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">SOUND360 スタジオ</a> まで。制作に使うプラグインは <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">AUDIOGUYS（30日間無料体験）</a> でお試しいただけます。
           </div>
 
           <div class="hashtags">#AI音楽 #AImusic #TIDAL #Deezer #Spotify #Suno #Udio #AI作曲 #AI音楽著作権 #音楽配信 #音楽ニュース #AUDIOGUYS</div>
