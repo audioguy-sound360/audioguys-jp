@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [詞を書いた人間を、表示は「非人間」と呼ぶ — 1億8,000万ドルの反トラスト訴訟と、9社の配信ルール](https://audioguys.jp/articles/ai-label-antitrust-180m-distributor-rules/) — 2026-12-18 · 著作権・収益
+- [第17回 ルーム補正とEQ — 補正の前と後に測る](https://audioguys.jp/articles/column-17-room-correction-eq/) — 2026-12-18 · 音響コラム
 - [Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表](https://audioguys.jp/articles/spotify-ai-remix-payments-google-lyria-4/) — 2026-12-17 · 著作権・収益
 - [第16回 モニターの置き方と定在波 — 測ってから動かす](https://audioguys.jp/articles/column-16-monitor-placement-standing-waves/) — 2026-12-17 · 音響コラム
 - [SOUND360｜ソウルのDolby Atmosスタジオ — 1,500曲の空間オーディオをつくる現場](https://audioguys.jp/articles/sound360-seoul-dolby-atmos-studio/) — 2026-12-16 · Dolby Atmos / 空間音響

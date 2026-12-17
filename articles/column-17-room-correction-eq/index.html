@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第17回 ルーム補正とEQ — 補正の前と後に測る | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第17回。ルーム補正はEQで最後の1〜2dBを整える道具です。谷はブーストで埋めず、山は狭いQのカットで下げる。補正の前と後を同じ位置と音量で測り、レファレンス曲で確かめる順番を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-17-room-correction-eq/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-17-room-correction-eq/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-17-room-correction-eq/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-17-room-correction-eq/" />
+  <meta property="og:title" content="第17回 ルーム補正とEQ — 補正の前と後に測る | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第17回。ルーム補正はEQで最後の1〜2dBを整える道具です。谷はブーストで埋めず、山は狭いQのカットで下げる。補正の前と後を同じ位置と音量で測り、レファレンス曲で確かめる順番を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-17-room-correction-eq.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第17回 ルーム補正とEQ — 補正の前と後に測る | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第17回 ルーム補正とEQ — 補正の前と後に測る | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第17回。ルーム補正はEQで最後の1〜2dBを整える道具です。谷はブーストで埋めず、山は狭いQのカットで下げる。補正の前と後を同じ位置と音量で測り、レファレンス曲で確かめる順番を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-17-room-correction-eq.png" />
+  <meta property="article:published_time" content="2026-12-18" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-17-room-correction-eq/#article",
+        "headline": "第17回 ルーム補正とEQ — 補正の前と後に測る",
+        "description": "『バランス・エンジニアの手帖』第17回。ルーム補正はEQで最後の1〜2dBを整える道具です。谷はブーストで埋めず、山は狭いQのカットで下げる。補正の前と後を同じ位置と音量で測り、レファレンス曲で確かめる順番を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-17-room-correction-eq.png"],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-17-room-correction-eq/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第17回 ルーム補正とEQ — 補正の前と後に測る", "item": "https://audioguys.jp/articles/column-17-room-correction-eq/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第17回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第17回</span>
+          <h1>第17回 ルーム補正とEQ — 補正の前と後に測る</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">補正の前に、配置と吸音を決める</a></li>
+            <li><a href="#sec-2">谷はブーストで埋めない</a></li>
+            <li><a href="#sec-3">ターゲットカーブを選ぶ</a></li>
+            <li><a href="#sec-4">低域の補正量に上限を置く</a></li>
+            <li><a href="#sec-5">補正の前と後を、同じ位置で測る</a></li>
+            <li><a href="#sec-6">レファレンス曲で、オンとオフを聴く</a></li>
+            <li><a href="#sec-7">AIマスターを補正された部屋で聴くときの3つのチェック</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左は補正前の周波数応答で、低域の山と谷がそのまま残る様子。右は補正後の応答で、谷は浅く残り、山は狭いQのカットで下がっている。補正の前と後は同じマイク位置で測ることを示す図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">ルーム補正とEQ — 補正の前と後に測る</text>
+
+      <text x="56" y="44" font-size="9.5" fill="#68746E">補正前：山と谷がそのまま</text>
+      <rect x="56" y="54" width="286" height="146" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <line x1="66" y1="124" x2="332" y2="124" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 3"/>
+
+      <path d="M 66 124 C 80 124 92 84 108 84 C 124 84 132 168 150 168 C 168 168 176 108 196 108 C 216 108 222 140 240 140 C 262 140 268 78 288 78 C 306 78 316 118 332 118" fill="none" stroke="#2F5D50" stroke-width="1.8"/>
+      <circle cx="108" cy="84" r="2.4" fill="#C3A46B"/>
+      <circle cx="150" cy="168" r="2.4" fill="#C3A46B"/>
+      <circle cx="288" cy="78" r="2.4" fill="#C3A46B"/>
+      <text x="86" y="76" font-size="8" font-weight="700" fill="#7E6C4F">山</text>
+      <text x="126" y="183" font-size="8" font-weight="700" fill="#7E6C4F">谷（深い）</text>
+      <text x="266" y="70" font-size="8" font-weight="700" fill="#7E6C4F">山</text>
+      <text x="60" y="196" font-size="7" fill="#68746E">20Hz</text>
+      <text x="126" y="196" font-size="7" fill="#68746E">100Hz</text>
+      <text x="204" y="196" font-size="7" fill="#68746E">1kHz</text>
+      <text x="296" y="196" font-size="7" fill="#68746E">10kHz</text>
+
+      <text x="378" y="44" font-size="9.5" fill="#68746E">補正後：谷は浅く、山は下がる</text>
+      <rect x="378" y="54" width="306" height="146" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <line x1="388" y1="124" x2="672" y2="124" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 3"/>
+
+      <path d="M 388 118 C 402 118 414 100 430 100 C 446 100 454 144 472 144 C 490 144 498 112 518 112 C 538 112 544 128 562 128 C 584 128 590 96 610 96 C 628 96 638 114 654 114" fill="none" stroke="#2F5D50" stroke-width="1.8"/>
+      <circle cx="430" cy="100" r="2.2" fill="#C3A46B"/>
+      <circle cx="472" cy="144" r="2.2" fill="#C3A46B"/>
+      <circle cx="610" cy="96" r="2.2" fill="#C3A46B"/>
+      <text x="450" y="162" font-size="8" font-weight="700" fill="#7E6C4F">浅く残す</text>
+      <path d="M 610 90 L 610 78" stroke="#C3A46B" stroke-width="1.2"/>
+      <path d="M 605 83 L 610 77 L 615 83" fill="none" stroke="#C3A46B" stroke-width="1.1"/>
+      <text x="560" y="70" font-size="8" font-weight="700" fill="#7E6C4F">山を1〜3dB下げる</text>
+      <text x="382" y="196" font-size="7" fill="#68746E">20Hz</text>
+      <text x="448" y="196" font-size="7" fill="#68746E">100Hz</text>
+      <text x="526" y="196" font-size="7" fill="#68746E">1kHz</text>
+      <text x="618" y="196" font-size="7" fill="#68746E">10kHz</text>
+
+      <text x="56" y="226" font-size="8.5" fill="#2F5D50">補正はEQ。谷はブーストで埋めず、山を狭いQ（4〜8）のカットで下げます。</text>
+      <text x="56" y="242" font-size="8" fill="#68746E">前と後は、同じマイク位置・同じ音量・同じスイープで測ります（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="補正前は低域の山と谷が残り、補正後は谷が浅く残り山が下がる様子と、前と後を同じ位置で測ることを示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="16" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">補正の前と後 — 谷は浅く、山を下げる</text>
+
+      <rect x="16" y="26" width="148" height="66" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="22" y1="59" x2="158" y2="59" stroke="#DCE5DE" stroke-width="0.8" stroke-dasharray="3 2"/>
+      <path d="M 22 59 C 30 59 36 40 48 40 C 60 40 66 80 80 80 C 94 80 100 52 116 52 C 132 52 138 68 156 68" fill="none" stroke="#2F5D50" stroke-width="1.5"/>
+      <circle cx="48" cy="40" r="2" fill="#C3A46B"/>
+      <circle cx="80" cy="80" r="2" fill="#C3A46B"/>
+      <text x="38" y="36" font-size="7" font-weight="700" fill="#7E6C4F">山</text>
+      <text x="72" y="89" font-size="7" font-weight="700" fill="#7E6C4F">谷</text>
+      <text x="16" y="104" font-size="7.5" fill="#68746E">補正前</text>
+
+      <rect x="176" y="26" width="148" height="66" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="182" y1="59" x2="318" y2="59" stroke="#DCE5DE" stroke-width="0.8" stroke-dasharray="3 2"/>
+      <path d="M 182 55 C 190 55 196 48 208 48 C 220 48 226 68 240 68 C 254 68 260 56 276 56 C 292 56 298 62 314 62" fill="none" stroke="#2F5D50" stroke-width="1.5"/>
+      <circle cx="208" cy="48" r="2" fill="#C3A46B"/>
+      <circle cx="240" cy="68" r="2" fill="#C3A46B"/>
+      <text x="228" y="80" font-size="7" font-weight="700" fill="#7E6C4F">浅く</text>
+      <text x="176" y="104" font-size="7.5" fill="#68746E">補正後</text>
+
+      <text x="16" y="126" font-size="7.5" fill="#2F5D50">谷はブーストで埋めない。低域は+3〜6dBまで。</text>
+      <text x="16" y="142" font-size="7.5" fill="#2F5D50">山は狭いQ（4〜8）で1〜3dB下げる。</text>
+      <text x="16" y="158" font-size="7.5" fill="#68746E">前と後は同じ位置・同じ音量で測る。</text>
+      <text x="16" y="174" font-size="7.5" fill="#68746E">補正はEQ。配置と吸音のあとで。</text>
+    </svg><figcaption>図17　左は補正前の周波数応答で、低域の山と谷がそのまま残ります。右は補正後の応答で、谷は浅く残り、山は狭いQのカットで下がっています。補正の前と後は、同じマイク位置と同じ音量で測ります（模式図）。</figcaption></figure>
+          <div class="modal-body article-body">
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+                    <p>前回は、モニターの置き方と定在波を測りました。今回は、その測定のあとに使うルーム補正です。補正ソフトを入れると、部屋の谷が埋まり、聴こえ方が整ったように感じます。ただし、補正はEQです。最後の1〜2dBを整える道具で、配置と吸音の代わりにはなりません。</p>
+
+                    <h4 id="sec-1">補正の前に、配置と吸音を決める</h4>
+                    <p>補正を入れる前に、第16回の4項目をもう一度確認します。左右のスピーカーの間隔、背面の壁からの距離、ツイーターの高さ、耳の位置。それに、鏡で見つけた側壁の最初の反射点と、椅子の位置です。ここが決まっていないまま補正をかけると、動かすたびに補正の値も変わります。</p>
+                    <p>補正が直すのは、マイクを置いた1点の応答です。残響の長さ、反射が届く時間、左右の広がりは変わりません。谷が深い理由が背面の壁との距離なら、補正で埋めるより、スピーカーを5〜10cm動かすほうが先です。机の反射なら、机の配置とスピーカーの向きが先です。</p>
+                    <p>配置と吸音を決めて、それでも残る山と谷を、補正で整えます。この順番を守ると、補正の量が小さくなります。補正の量が小さいほど、別の部屋で聴いたときの差も小さくなります。</p>
+                    <p>補正の道具は、大きく3つに分かれます。DAWのプラグインとして挿すもの、OS全体の音に効くシステムワイドのソフト、モニターやオーディオインターフェースに内蔵されたDSPです。どれもカーブを作る考え方は同じですが、効く範囲が違います。システムワイドの補正は、DAWの書き出しにはかからないことが多い。書き出したファイルは、補正をかける前の音です。ミックスの判断と、書き出した音の確認を、同じ補正で行っていると思い込まないようにします。</p>
+
+                    <h4 id="sec-2">谷はブーストで埋めない</h4>
+                    <p>補正のカーブを見ると、谷のところに大きなブーストが入っていることがあります。谷は狭く深いことが多く、持ち上げるとヘッドルームが減り、位相も回ります。マイク位置を10cm動かしただけで谷の深さが変わるような場所では、そのブーストは1点のための補正です。</p>
+                    <p>逆に、山を下げるのは効きます。山は帯域が広く、聴感でも目立ちます。1〜3dBのカットを、狭めのQ（4〜8程度）で入れる。ここから始めます。中域の広い範囲を削ると、声の芯が痩せます。補正ソフトのカーブを眺めて、カットが広がりすぎていないかを見ます。</p>
+                    <p>谷をどうしても残せない場合は、ブーストの上限を決めます。+3dBまで、部屋の条件が悪ければ+6dBまで。それ以上必要なら、補正ではなく配置の問題です。</p>
+
+                    <h4 id="sec-3">ターゲットカーブを選ぶ</h4>
+                    <p>補正ソフトは、目標にするカーブを持っています。平坦（0dB）を選ぶと、反射を含んだ測定値をそのまま平らにしようとします。その結果、高域を上げすぎたり、低域を削りすぎたりします。実際のリスニングルームは平坦ではなく、低域が少し持ち上がり、高域が少し下がる傾向があります。</p>
+                    <p>出発点は、ゆるやかなカーブです。低域を+2〜4dB、高域を−1〜2dB程度。部屋が小さく、スピーカーが壁に近いなら、低域はもっと抑えます。補正前の測定を見ると、どの帯域がもともと強いかが分かります。測定を見ずにカーブだけを選ぶと、部屋の性格と違う音になります。</p>
+
+                    <h4 id="sec-4">低域の補正量に上限を置く</h4>
+                    <p>100Hz以下は、部屋の影響がいちばん大きく出る帯域です。定在波の山と谷が重なり、1点の測定では深い谷として現れます。ここを持ち上げると、キックとベースの量感が変わります。40〜80Hzを大きく上げた音は、自分の部屋では豊かに聴こえ、別の場所では膨らみます。</p>
+                    <p>補正ソフトに帯域ごとの上限があれば、低域は+3〜6dBまでに抑えます。谷が−10dB以上あるなら、補正で埋める前に、スピーカーか椅子の位置を動かします。第16回で書いたとおり、谷は位置で動きます。動かせるものを動かしてから、残った分を補正に任せます。</p>
+
+                    <h4 id="sec-5">補正の前と後を、同じ位置で測る</h4>
+                    <p>補正を入れる前に、測定を保存します。同じマイク位置、同じ音量、同じスイープで、補正後にもう一度測ります。2つのカーブを重ねると、どこがどれだけ変わったかが見えます。谷が浅くなったのか、山が下がったのか、中域が動いていないか。</p>
+                    <p>見るべき点は3つです。谷が補正前より深くなっていないか。山を下げた分、その両側が持ち上がっていないか。200Hzから2kHzの中域が、意図せず動いていないか。補正後により谷が深くなっているなら、位相の回り方か、測定点のずれを疑います。</p>
+                    <p>測定は1点だけで終えません。聴取位置の前後10cmでも測ります。補正は1点のための補正なので、前後にずれると効果が変わります。前後で同じように整っていれば、その補正は椅子の位置に敏感ではありません。</p>
+                    <p>複数点の平均を取るソフトもあります。平均を取ると、椅子の前後で共通して現れる谷だけが残り、1点だけの谷は薄まります。測る点は3〜5点。聴取位置を中心に、前後と左右へ10〜20cmずらします。平均のカーブは、どの位置でも極端にならず、別の部屋との差も小さくなります。1点の谷を深く埋めたカーブは、その1点ではきれいに見えますが、10cm動くと別の谷が現れます。</p>
+                    <p>左右のバランスも、補正の前後で見ます。左右それぞれのスピーカーの応答を測ると、片側だけが壁に近い場合の低域の差が見えます。補正を入れたあと、センターのボーカルが片側へ寄っていないか、モノラルの音が中央に留まるかを確かめます。測定値が揃っていても、定位が揃うとは限りません。</p>
+
+                    <h4 id="sec-6">レファレンス曲で、オンとオフを聴く</h4>
+                    <p>測定値が良くなっても、聴感が良くなるとは限りません。いつも聴いている曲を3曲、補正のオンとオフで、同じ音量のまま聴きます。ボーカルの中心、ベースの量、シンバルの刺さり方、残響の長さ。この4つを、曲ごとに比べます。</p>
+                    <p>オンにしたとき、低域が増えて中域が引いたと感じたら、ターゲットカーブか補正量を見直します。オフのほうが自然なら、補正は浅くします。測定の谷が消えても、声が遠くなったら本末転倒です。補正は、気持ちよく聴けるほうを選ぶ道具です。</p>
+
+                    <h4 id="sec-7">AIマスターを補正された部屋で聴くときの3つのチェック</h4>
+                    <p>生成した音源を、補正された部屋で仕上げるときには、補正そのものが判断を変える場面があります。次の3つを確かめます。</p>
+                    <p>1つ目は、低域の量です。谷を埋めた部屋では、低域の不足を感じにくくなります。補正を切ると、ベースが急に細く聴こえることがあります。その差が大きいほど、補正が低域を大きく持ち上げています。同じ曲をオンとオフで切り替えて、キックとベースの量がどこまで変わるかを見ます。AIの音源は低域がすでに詰まっていることが多いので、補正で足すと二重になります。</p>
+                    <p>2つ目は、高域です。AIの音源は、8〜12kHzが均一に詰まっていることがあります。高域を持ち上げるカーブを選ぶと、そこがさらに強く出ます。補正後の測定で、8kHz以上が補正前より上がっていないかを見ます。耳で確かめるときは、シンバルとサ行の刺さり方を、オンとオフで比べます。</p>
+                    <p>3つ目は、聴く位置です。補正は1点の応答です。椅子を10〜20cm動かすと、補正後の応答も変わります。ミックスの判断は、いつもの位置で、補正を入れたまま行います。別の位置や別の部屋で確かめるときは、補正を切って、部屋の音として聴きます。補正を入れたまま部屋を移動すると、何を聴いているのか分からなくなります。</p>
+
+                    <h4 id="sec-8">現場で使う3つのチェック</h4>
+                    <ul class="check">
+                      <li>補正の前に、配置・角度・高さ・反射点を決めたか。谷を位置で動かせるか確かめたか</li>
+                      <li>谷をブーストで埋めず、山を狭いQのカットで下げたか。低域の補正量に上限を置いたか</li>
+                      <li>補正の前と後を同じ位置で測り、レファレンス曲をオンとオフで聴いたか</li>
+                    </ul>
+                    <p>補正を入れると、部屋の音は整ったように聴こえます。整ったかどうかは、測った前と後を並べ、曲を聴いて決めます。谷を全部埋める必要はありません。浅く残った谷は、別の部屋で聴いたときの保険になります。補正は最後の1〜2dB。動かせるものを動かしてから、残った分だけを任せます。</p>
+                    <div class="mag-cta">次回（第18回）は「測定の作法 — マイク、スイープ、平均の取り方」をお届けします。</div>
+                    <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ルーム補正（Sonarworks、Dirac Live、モニター内蔵のDSPなど）、ターゲットカーブ、測定位置についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-17-room-correction-eq/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第17回 ルーム補正とEQ — 補正の前と後に測る&url=https://audioguys.jp/articles/column-17-room-correction-eq/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+                <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+                <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">補正の前に、配置と吸音を決める</a></li>
+            <li><a href="#sec-2">谷はブーストで埋めない</a></li>
+            <li><a href="#sec-3">ターゲットカーブを選ぶ</a></li>
+            <li><a href="#sec-4">低域の補正量に上限を置く</a></li>
+            <li><a href="#sec-5">補正の前と後を、同じ位置で測る</a></li>
+            <li><a href="#sec-6">レファレンス曲で、オンとオフを聴く</a></li>
+            <li><a href="#sec-7">AIマスターを補正された部屋で聴くときの3つのチェック</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
