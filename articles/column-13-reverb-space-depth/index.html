@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第13回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第13回</span>
-      <h1>リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ボーカルの時間軸で、ドライのアタック、プリディレイ20〜45ミリ秒、初期反射、後期残響が順に並ぶ様子と、リバーブのリターンに掛けるハイパス200〜300Hz・ローパス5〜7kHzの帯域設計を示す模式図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第13回</span>
+          <h1>リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">ボーカルが浮くとき、沈むとき</a></li>
+            <li><a href="#sec-2">プリディレイでアタックを分ける</a></li>
+            <li><a href="#sec-3">リターンにEQをかける</a></li>
+            <li><a href="#sec-4">ホール、プレート、ルームの使い分け</a></li>
+            <li><a href="#sec-5">広がりとダイナミクス</a></li>
+            <li><a href="#sec-6">AI生成ボーカルのリバーブ</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ボーカルの時間軸で、ドライのアタック、プリディレイ20〜45ミリ秒、初期反射、後期残響が順に並ぶ様子と、リバーブのリターンに掛けるハイパス200〜300Hz・ローパス5〜7kHzの帯域設計を示す模式図" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="24" font-size="12" font-weight="700" fill="#2F5D50">リバーブと奥行き — プリディレイで分け、リターンで絞る</text>
 
       <text x="40" y="46" font-size="9.5" fill="#68746E">ボーカルの時間軸（模式）</text>
@@ -184,48 +198,48 @@
       <line x1="20" y1="172" x2="32" y2="172" stroke="#2F5D50" stroke-width="3"/>
       <text x="38" y="175" font-size="7.5" fill="#2F5D50">リターンEQで低域と歯擦音を切る</text>
     </svg><figcaption>図13　左は時間軸で見たドライのアタック、プリディレイ、初期反射、後期残響の並び。右はリターンに掛けるEQで、ハイパス200〜300Hzとローパス5〜7kHzで残響の帯域を絞った状態です（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
 <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
 <p>前回は、ディエッサーで歯擦音を抑える話を書きました。今日はその次の工程、リバーブと奥行きの話です。ボーカルが浮く。あるいは、逆に沈んで埋もれる。同じリバーブをかけているのに、曲によって馴染むときと馴染まないときがある。原因は、リバーブの量より、音の前後関係にあることが多いです。</p>
 
-<h4>ボーカルが浮くとき、沈むとき</h4>
+<h4 id="sec-1">ボーカルが浮くとき、沈むとき</h4>
 <p>リバーブは、3つの時間でできています。直接音（ドライ）、初期反射、後期残響です。初期反射は、壁や天井に当たって数ミリ秒から80ミリ秒ほどで届く反射。後期残響は、そのあとに続く、密度の高い尾です。</p>
 <p>ボーカルが浮くとき、多くの場合は直接音が強すぎるか、残響の立ち上がりが直接音に重なっています。アタックと残響の頭が同時に来ると、音像の中心がぼやけます。定位はセンターにあるのに、輪郭が二重に見える。耳はそれを「近いのに薄い」と受け取ります。</p>
 <p>沈むときは、逆です。残響が長い、量が多い、低域が濁っている。とくにボーカルのリバーブに低域が残っていると、キックとベースの帯域と重なって、声の芯が動きます。音量を上げても前に出てこない。そういうときは、量を足す前に、帯域を疑ってください。</p>
 <p>第2回で、距離感は直接音と残響の比、初期反射の遅れ、高域の減衰で決まると書きました。今回はそのうち、直接音と残響の間合いを、プリディレイで詰めます。馴染ませる作業は、残響を減らす作業ではなく、残響の始まりを少し後ろにずらす作業です。</p>
 
-<h4>プリディレイでアタックを分ける</h4>
+<h4 id="sec-2">プリディレイでアタックを分ける</h4>
 <p>プリディレイは、ドライ音から残響が立ち上がるまでの遅れです。ここを動かすと、声の印象がはっきり変わります。</p>
 <p><b>0〜15ミリ秒。</b>アタックと残響がほぼ同時に来ます。密着した感じは出ますが、音像の輪郭はぼやけやすい。コーラスや、意図的に厚くしたい場面で使う範囲です。</p>
 <p><b>20〜45ミリ秒。</b>子音とアタックが先に立ち、残響が後から付きます。歌詞が聞き取りやすく、声は前に残ったまま、奥行きだけが足されます。私がボーカルで最初に置くのは、この範囲です。</p>
 <p><b>50ミリ秒以上。</b>残響が別の場所から返ってくるように聞こえます。バラードの1フレーズなら効果がありますが、速い曲では声と残響が分離しすぎます。テンポの8分音符より長くすると、歌の流れから外れやすい。120BPMなら8分音符は250ミリ秒です。プリディレイは、その中に収めます。</p>
 <p>プリディレイを伸ばすときは、初期反射も一緒に見てください。初期反射の密度が高いままプリディレイだけを伸ばすと、反射だけが先に届いて、残響の頭が空洞になります。密度を少し下げるか、初期反射のレベルを1〜2dB下げると、定位が締まります。</p>
 
-<h4>リターンにEQをかける</h4>
+<h4 id="sec-3">リターンにEQをかける</h4>
 <p>リバーブの音色は、リターンで決めます。センドの前にEQを置く方法もありますが、まずリターンで整えるほうが、空間の性格を保ったまま扱えます。</p>
 <p><b>ハイパス200〜300Hz。</b>低域を切ります。ボーカルのリバーブに低域が残ると、キックとベースの帯域で濁ります。切るだけで、同じセンド量でも見通しが良くなります。声が細くならないか心配なら、200Hzから始めて、250、300と上げていきます。</p>
 <p><b>ローパス5〜7kHz。</b>高域を切ります。歯擦音の共鳴は残響の中で伸びやすい。「サ」の余韻が「シャー」と残ると、声が安っぽく聞こえます。前回のディエッサーで整えた帯域を、リターンでもう一度落とす。この二段で、刺さらない声になります。</p>
 <p>このほか、2〜4kHzを1〜2dBだけ引くと、残響の「シャリシャリ」が減ります。プレゼンスの帯域は、声を前に出すのにも、残響を硬くするのにも効きます。センド前で残して、リターンで少し引く。役割を分けておくと、後から調整しやすくなります。</p>
 
-<h4>ホール、プレート、ルームの使い分け</h4>
+<h4 id="sec-4">ホール、プレート、ルームの使い分け</h4>
 <p>3つの型は、尾の長さと初期反射の密度が違います。何となく選ぶと、声が遠くなったり、逆に乾きすぎたりします。</p>
 <p><b>ホール。</b>尾が長く、初期反射が密です。奥行きを作るのに向きます。バラードやオーケストラでは力を発揮しますが、ボーカル単体に深くかけると、声が客席の後ろに下がります。センドを浅くして、尾だけを薄く添える使い方が現実的です。</p>
 <p><b>プレート。</b>初期反射が少なく、密度の高い残響です。声が前に出る。ポップスやロックのボーカルで、明るさを足したいときに使います。金属的な響きが出やすいので、リターンのローパスは必ず入れます。</p>
 <p><b>ルーム。</b>短く、初期反射が主体です。近さを出します。語りや、タイトな曲で、声と一緒に部屋の空気を聴かせたいときに向きます。</p>
 <p>組み合わせるなら、ルームで近さ、プレートで艶、ホールで奥行き。3つを同時に深くかけると、どこから響いているのか分からなくなります。私なら、ルームを浅く、プレートを中くらい、ホールは歌い終わりだけ、という配分にします。</p>
 
-<h4>広がりとダイナミクス</h4>
+<h4 id="sec-5">広がりとダイナミクス</h4>
 <p>モノのリバーブと、ステレオのリバーブでは、定位の残り方が違います。センターのボーカルにモノのリバーブを返すと、音像が締まり、歌詞が聞き取りやすくなります。ステレオに広げると空間は広がりますが、センターが薄くなり、声が左右に散ります。広さが欲しいときは、ステレオのリターンにサイドの成分を足すより、モノのリバーブの後ろに短いディレイを足すほうが、声は残ります。</p>
 <p>ダイナミクスの制御も効きます。ボーカルが歌っている間だけ、リターンを1〜3dB下げる。歌声のアタックが残り、歌い終わりの余韻が出ます。サイドチェインと同じ考え方で、下げる量は浅く、戻りはゆっくり。かけすぎると、リバーブが呼吸しているように聞こえます。1〜3dBの範囲で、歌っていない小節を聴いて決めてください。</p>
 
-<h4>AI生成ボーカルのリバーブ</h4>
+<h4 id="sec-6">AI生成ボーカルのリバーブ</h4>
 <p>生成したボーカルは、最初から残響が付いていることがあります。プロンプトに部屋やホールの指定を入れると、その空間の響きが音源に焼き付きます。そこにリバーブを重ねると、尾が二重になって濁ります。声が遠いのに近づかない、という状態です。</p>
 <p>まず、ドライに近いテイクを選びます。プロンプトから空間の指定を外し、生成し直すのが一番早い。すでに作った曲を直すなら、ステム分離でボーカルを取り出し、付いている残響をできるだけ短くしてから、リバーブをかけ直します。残響は消しきれません。消しきろうとすると声が痩せるので、短いルームとプレートで組み直すほうが自然です。</p>
 <p>長いホールを重ねないでください。生成音源の尾は、均一で揺らぎが少ない。そこに長い尾を足すと、機械的な残響になります。ダッキングは効きやすいので、1〜2dBだけかけて、フレーズの切れ目を作る。リターンのローパスを少し低めにして、尾の硬さを落とす。この2つで、かなり馴染みます。</p>
 <p>ただし、これはAIらしさを消すための処理ではありません。声が遠いから、近づける。濁るから、切る。順番はいつも音が先です。</p>
 
-<h4>現場で使う3つのチェック</h4>
+<h4 id="sec-7">現場で使う3つのチェック</h4>
 <ul class="check">
   <li>プリディレイ20〜45ミリ秒で、子音とアタックが残響より先に聞こえるか。歌詞が前のテイクより聞き取りやすいか</li>
   <li>リターンにハイパス200〜300Hz、ローパス5〜7kHzが入っているか。低域と歯擦音が残響で伸びていないか</li>
@@ -235,45 +249,82 @@
 <div class="mag-cta">次回（第14回）は「サブベースとキックの共存 — 60Hz以下の位相と整理」をお届けします。</div>
 <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。プリディレイ、初期反射と後期残響の関係、リターンEQ、ホール・プレート・ルームの用途、ダッキングについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-13-reverb-space-depth/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる&url=https://audioguys.jp/articles/column-13-reverb-space-depth/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-13-reverb-space-depth/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる&url=https://audioguys.jp/articles/column-13-reverb-space-depth/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#2E4A62" href="https://audioguysplugins.com/?lang=jp#p02" target="_blank" rel="noopener"><i></i><span class="no">02</span> Spatial Reverb</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">ボーカルが浮くとき、沈むとき</a></li>
+            <li><a href="#sec-2">プリディレイでアタックを分ける</a></li>
+            <li><a href="#sec-3">リターンにEQをかける</a></li>
+            <li><a href="#sec-4">ホール、プレート、ルームの使い分け</a></li>
+            <li><a href="#sec-5">広がりとダイナミクス</a></li>
+            <li><a href="#sec-6">AI生成ボーカルのリバーブ</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -323,5 +374,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

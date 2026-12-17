@@ -97,18 +97,31 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">著作権・収益</a><span>›</span>
       <span aria-current="page">COPYRIGHT &amp; REVENUE</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">COPYRIGHT &amp; REVENUE</span>
-      <h1>排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 6分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">COPYRIGHT &amp; REVENUE</span>
+          <h1>排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 6分</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 3つの立場</a></li>
+            <li><a href="#sec-2">2. 「クレジット」とは何を指すのか</a></li>
+            <li><a href="#sec-3">3. クリエイターが最も迷う質問</a></li>
+            <li><a href="#sec-4">4. エンジニアの視点 — メタデータは制作の履歴書になる</a></li>
+            <li><a href="#sec-5">5. まだ決まっていないこと</a></li>
+            <li><a href="#sec-6">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">AI音楽への対応は、プラットフォームごとに「排除」「非表示」「表示」の3つに分かれました。この違いが、クリエイターの収益と権利にどう影響するかを整理します。</p>
 
@@ -122,7 +135,7 @@
             </ul>
           </div>
 
-          <h4>1. 3つの立場</h4>
+          <h4 id="sec-1">1. 3つの立場</h4>
           <table class="art-table">
             <tr><th>立場</th><th>プラットフォーム</th><th>クリエイターへの意味</th></tr>
             <tr><td>排除</td><td>TIDAL</td><td>完全AI生成は納品・掲載されない。ロイヤルティも支払われない</td></tr>
@@ -132,11 +145,11 @@
           <p class="table-src">出典：各社発表（TIDAL 2026.11.25 / Deezer 2026.10 / Spotify 2025.09）をもとに編集部作成</p>
           <p>同じ「AI音楽」でも、置かれる場所によって扱いはここまで違います。制作側にとっては、どの配信先を選ぶかが、そのまま露出と収益の設計になります。</p>
 
-          <h4>2. 「クレジット」とは何を指すのか</h4>
+          <h4 id="sec-2">2. 「クレジット」とは何を指すのか</h4>
           <p>Spotifyが支援するDDEXクレジットは、配信メタデータの標準規格に沿って、楽曲制作のどの工程にAIを使ったかを記録する仕組みです。作詞・作曲・演奏・録音・ミックスなど、工程ごとに情報を持てる点が特徴で、単なる「AI使用: あり/なし」より細かい粒度で残せます。</p>
           <p>ただし、この情報をどこまで表示するか、聴き手がそれを見られるかは、プラットフォームの設計次第です。現時点では「記録できる」ことと「見える」ことは別だと考えておくのが安全です。</p>
 
-          <h4>3. クリエイターが最も迷う質問</h4>
+          <h4 id="sec-3">3. クリエイターが最も迷う質問</h4>
           <div class="qna">
             <p class="q"><span class="mark">Q.</span> AIを使うと、収益は減りますか。</p>
             <p class="a"><span class="mark">A.</span> 配信先によります。Spotifyは一般楽曲と同じ条件としていますが、TIDALは完全AI生成についてロイヤルティを支払わず、12月9日からは掲載自体を終了します。DeezerはAIという理由だけで支払いを止めるわけではありませんが、推薦から外れることで再生数は影響を受けます。</p>
@@ -146,7 +159,7 @@
             <p class="a"><span class="mark">A.</span> 韓国では韓国音楽著作権協会のAI音楽登録基準が8月の施行後に撤回され、再び議論中です。日本でも文化庁のAI・著作権に関する議論が続いており、現時点で「これに従えば安全」という単一の基準はありません。プラットフォームの規約と、配信業者の案内を都度確認する必要があります。</p>
           </div>
 
-          <h4>4. エンジニアの視点 — メタデータは制作の履歴書になる</h4>
+          <h4 id="sec-4">4. エンジニアの視点 — メタデータは制作の履歴書になる</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>制作の現場では、AIを「どの工程で、どれだけ使ったか」を説明できるかどうかが、今後ますます重要になります。歌詞の推敲に使ったのか、ボーカルのノイズ除去に使ったのか、マスタリングのプラグインに使ったのか——同じ「AI使用」でも意味は全く違います。</p>
@@ -154,14 +167,14 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>5. まだ決まっていないこと</h4>
+          <h4 id="sec-5">5. まだ決まっていないこと</h4>
           <ul class="check">
             <li>Spotifyのクレジット表示が、一般のリスナー向けにどこまで公開されるかは未公表です。</li>
             <li>「AI補助」と「AI生成」の境界は、各社とも定量的な基準を示していません。</li>
             <li>各国の著作権制度は過渡期で、同じ楽曲でも国によって扱いが変わる可能性があります。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-6">まとめ</h4>
           <p>「排除」「非表示」「表示」のどれが正しいという話ではなく、自分がどこで聴かれたいか、そのために何を記録するかを決める段階に入っています。制作の記録は、いまや作品の一部です。</p>
 
           <div class="sources">
@@ -173,35 +186,71 @@
           </div>
           <div class="hashtags">#AI音楽 #AI音楽著作権 #Spotify #TIDAL #Deezer #DDEX #音楽配信 #ロイヤルティ #音楽ニュース #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/ai-music-credits-revenue-platforms/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから&url=https://audioguys.jp/articles/ai-music-credits-revenue-platforms/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/ai-music-credits-revenue-platforms/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=排除か、非表示か、表示か — AI音楽の「クレジット」と収益のこれから&url=https://audioguys.jp/articles/ai-music-credits-revenue-platforms/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
                 <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
                 <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 3つの立場</a></li>
+            <li><a href="#sec-2">2. 「クレジット」とは何を指すのか</a></li>
+            <li><a href="#sec-3">3. クリエイターが最も迷う質問</a></li>
+            <li><a href="#sec-4">4. エンジニアの視点 — メタデータは制作の履歴書になる</a></li>
+            <li><a href="#sec-5">5. まだ決まっていないこと</a></li>
+            <li><a href="#sec-6">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -251,5 +300,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

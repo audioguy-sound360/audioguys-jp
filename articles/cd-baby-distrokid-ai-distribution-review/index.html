@@ -97,18 +97,33 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">プラットフォーム政策</a><span>›</span>
       <span aria-current="page">DISTRIBUTION &amp; POLICY · COVER STORY</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">DISTRIBUTION &amp; POLICY · COVER STORY</span>
-      <h1>配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.06 · 読了 9分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">DISTRIBUTION &amp; POLICY · COVER STORY</span>
+          <h1>配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.06 · 読了 9分</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. CD Babyが12月3日に再出発した</a></li>
+            <li><a href="#sec-2">2. 「100%生成AIは配らない」— 検査と判定の分け方</a></li>
+            <li><a href="#sec-3">3. 数字で見る — 入り口はどれくらい混んでいるか</a></li>
+            <li><a href="#sec-4">4. DistroKidの反論 — 「一握り」と「二重基準」</a></li>
+            <li><a href="#sec-5">5. 比較 — 5つの立場を並べる</a></li>
+            <li><a href="#sec-6">6. エンジニアの視点 — 審査に通る音とメタデータの作り方</a></li>
+            <li><a href="#sec-7">7. 注意したいこと</a></li>
+            <li><a href="#sec-8">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日はYouTubeが方針を正式に発表した日でした。今日はその一段手前、曲がプラットフォームに届く前の「入り口」で何が起きているかを見ます。</p>
 
@@ -123,21 +138,21 @@
             </ul>
           </div>
 
-          <h4>1. CD Babyが12月3日に再出発した</h4>
+          <h4 id="sec-1">1. CD Babyが12月3日に再出発した</h4>
           <p>CD Babyは12月3日、配信プラットフォームを刷新したと発表しました。2026年2月に、親会社ダウンタウン・ミュージック・ホールディングスがユニバーサル・ミュージック・グループ（UMG）のヴァージン・ミュージック・グループに買収されて以来、初めての大きな作り直しです。</p>
           <p>発表で繰り返された言葉は「人間の芸術性への回帰（a renewed focus on human artistry）」でした。ニューマン社長はMBWの取材に、「私たちの焦点は、音楽を作る人間にあります。要は、100%生成AIの音楽を配信するつもりはない、ということです」と答えています。</p>
           <p>中身は3つです。ひとつはリリース提出の流れを作り直したこと。社長によれば、提出画面は10年以上更新されていませんでした。新しい流れでは、メタデータ・アートワーク・音声を提出時点で自動検証し、引っかかった点や判断が必要な点だけを人のレビュアーに回します。</p>
           <p>ふたつめは配信基盤の移行です。CD Babyの配信・分析は、同じヴァージン傘下のFUGAが支えることになりました。3つめはアナリティクスのダッシュボードと、ロイヤルティ回収やプレセーブの機能を必要に応じて見せる設計です。</p>
           <p>ビジネスモデルは変わりません。リリースごとの手数料、権利はアーティストが100%保持、150以上の配信先、そしてダウンロード・ストリーミング収益の9%をCD Babyが受け取る形です。累計200万人以上のアーティストを支援してきたとしています。</p>
 
-          <h4>2. 「100%生成AIは配らない」— 検査と判定の分け方</h4>
+          <h4 id="sec-2">2. 「100%生成AIは配らない」— 検査と判定の分け方</h4>
           <p>CD Babyのヘルプセンターには、「現行のソースポリシーのもと、AI生成コンテンツは配信しない」と明記されています。ここで重要なのは、何を自動で見て、何を人が決めるかという分担です。</p>
           <p>ニューマン社長は、AI生成音楽の検査は「別扱い（handled separately）」だと説明しています。メタデータやアートワークの検証を通ったからといって、AIコンテンツのポリシーを満たしたことにはならない、という整理です。逆も同じで、AI検査は音源の品質確認とは別の判断になります。</p>
           <p>人が見る理由も具体的です。社長は例として、アートワークにUPC（バーコード）が写り込んでいるケースを挙げました。知らないうちに失格要素になることがあり、自動判定だけでは説明も修正も難しい。だから人が確認する、という設計です。</p>
           <p>一方で、権利の所有や本人確認の検証は、埋め込まれた自動検証には含まれていないとしています。ここは従来どおりの運用で、不正な名義の配信を防ぐと説明しました。CD Babyは9月にIFPIが始めた「ストリーミング・インテグリティ・イニシアチブ（SII）」に賛同しており、権利所有と顧客本人の確認、AI関連リスクのあるアップロードの審査といった業界共通の基準に沿う立場です。</p>
           <p>つまり、入り口の審査は「音源の中身」「メタデータの正確さ」「権利と名義」の3つに分かれ、それぞれ別の工程で見る。この分担は、配信を出す側の準備の順番にもそのまま当てはまります。</p>
 
-          <h4>3. 数字で見る — 入り口はどれくらい混んでいるか</h4>
+          <h4 id="sec-3">3. 数字で見る — 入り口はどれくらい混んでいるか</h4>
           <div class="stat-row">
             <div class="stat"><b>90,000曲/日</b><span>Deezerが2026年6月に受け取った完全AI生成曲。ピーク日は新規納品の50%超</span></div>
             <div class="stat"><b>85%</b><span>完全AI生成曲の再生のうち、2025年に不正と判定された割合</span></div>
@@ -148,7 +163,7 @@
           <p>TIDALは11月24日、12月9日から完全AI生成曲の受け付けを止め、配信済みの曲も削除すると発表しました。メタデータに「AIのみで生成」と書かれた納品は拒否する、という運用です。Spotifyは今年、推薦からAIの「スロップ・アンド・スパム」5,000万曲以上を外し、AI生成の可能性が高い曲は1,000再生のロイヤルティ基準を下回る確率が10倍だと説明しています。</p>
           <p>入り口に1日9万曲が並び、出口ではTIDALのように納品の43%を完全AIと判定して受け付けを止める。この差が、配信代行の審査が問われる理由です。</p>
 
-          <h4>4. DistroKidの反論 — 「一握り」と「二重基準」</h4>
+          <h4 id="sec-4">4. DistroKidの反論 — 「一握り」と「二重基準」</h4>
           <p>12月4日、DistroKidはUMGの訴えの棄却を求める申立書をデラウェア州連邦地裁に提出しました。27ページの文書は、訴訟の中身だけでなく、業界の構図そのものを争点にしています。</p>
           <p>UMGは9月15日、DistroKidが「AIスロップのパイプライン」を作り、権利侵害の録音物を配信先に流して自社のアーティストの収益を奪ったとして提訴しました。訴状は1,000曲を例として挙げ、著作権侵害4件とデラウェア州の不公正取引慣行法（DTPA）1件の計5つの請求を立てています。故意の侵害で認められる法定上限は1曲15万ドル。MBWの計算では、1,000曲で理論上1億5,000万ドルになります。</p>
           <p>これに対してDistroKidは、直接侵害は自社の「自発的な行為」ではないと主張します。自動処理で曲を届ける行為は侵害の実行行為にあたらないとして、2025年にニューヨーク南部地区地裁が同社への直接侵害の請求を棄却した「ホワイト対DistroKid」の判断を引きました。</p>
@@ -156,7 +171,7 @@
           <p>そして、いちばん刺さる部分が最後に来ます。UMGはダウンタウン買収を通じてCD Baby、FUGA、Soundropという配信事業者を傘下に持っている。訴状が指摘する問題は「自社の関連会社にも同じように当てはまる」のだから、裁判所に衡平な救済を求める前に、自社の基準を自分に課すべきだ、というのです。</p>
           <p>これは、CD Babyが新しい審査体制を掲げた3日後の提出でした。UMG側はコメントを拒否しており、裁判所の判断はまだ出ていません。</p>
 
-          <h4>5. 比較 — 5つの立場を並べる</h4>
+          <h4 id="sec-5">5. 比較 — 5つの立場を並べる</h4>
           <div class="table-scroll">
           <table class="art-table">
             <tr><th>項目</th><th>CD Baby</th><th>DistroKid</th><th>TIDAL</th><th>Deezer</th></tr>
@@ -172,7 +187,7 @@
           <p>並べると、立場は4つに分かれます。配らない（CD Baby）、止めないが争う（DistroKid）、置かない（TIDAL）、表示して推薦から外す（Deezer）。前の2つが配信代行、後ろの2つがプラットフォームです。同じ「完全AI生成」という言葉でも、判断する場所が違えば、できることも違います。</p>
           <p>生成側にも動きがあります。Sunoは12月2日、パブリックドメインの季節曲40曲以上をリミックス用に公開しました。「Jingle Bells」「Silent Night」「The Twelve Days of Christmas」などを、スタイル変更・歌詞の書き換え・マッシュアップに使えます。権利が切れた曲から始める、という設計です。アーティストの曲のリミックスは、本人のオプトインと対価の支払いを前提にすると説明しています。</p>
 
-          <h4>6. エンジニアの視点 — 審査に通る音とメタデータの作り方</h4>
+          <h4 id="sec-6">6. エンジニアの視点 — 審査に通る音とメタデータの作り方</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>配信代行の審査で止まる理由は、ほとんどが音楽性ではありません。形式です。メタデータでは、ISRCやUPCの重複、権利者名と名義の不一致、作曲・作詞クレジットの欠落。アートワークでは、UPCやロゴ、価格、他社のマークの写り込み。音声では、クリッピングとインターサンプルピーク、DCオフセット、長すぎる無音、サンプルレートやチャンネル表記の誤り。この3つは、自動検査で機械的に落ちます。</p>
@@ -182,7 +197,7 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>7. 注意したいこと</h4>
+          <h4 id="sec-7">7. 注意したいこと</h4>
           <ul class="check">
             <li>CD BabyのAIポリシーは「現行のソースポリシー」ベースで、判定の具体的な基準や例外は公開されていません。</li>
             <li>DistroKidの申立書は主張であり、裁判所の判断ではありません。棄却されれば審理に進み、認められれば早期に終わる可能性があります。</li>
@@ -191,7 +206,7 @@
             <li>Sunoのパブリックドメイン曲リミックスは、権利が切れた曲に限った試みです。アーティスト曲のリミックスは、オプトインと支払いの枠組みができる前の段階です。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-8">まとめ</h4>
           <p>出口（プラットフォーム）と入り口（配信代行）が、同じ週に別々の理由で動きました。片方は収益の分け方を変え、もう片方は審査の順番を作り直し、さらにその審査をめぐって法廷で争っています。制作側から見ると、どれも「どこで作ったか」を説明できるかどうかに収束します。</p>
           <p>リリースのたびに、メタデータとアートワークと音声を同じ基準で確認する。人の手が入った工程を記録する。AIを使った範囲を、配信先ごとの区分に合わせて申告する。地味ですが、これが入り口でも出口でも通用する唯一の準備です。AI音源の仕上げやマスタリング、配信前のチェックのご相談は、下のリンクからどうぞ。</p>
 
@@ -214,35 +229,73 @@
 
           <div class="hashtags">#AI音楽 #AImusic #CDBaby #DistroKid #音楽配信 #AI生成音楽 #著作権 #Deezer #TIDAL #Suno #音楽ニュース #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」&url=https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」&url=https://audioguys.jp/articles/cd-baby-distrokid-ai-distribution-review/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/deezer-ipsos-ai-music-survey/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">74%は「ない」と思っている — Deezer×Ipsos調査と、日本の46%</span></a></li>
                 <li><a href="/articles/tunecore-japan-ai-review-c2pa/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた</span></a></li>
                 <li><a href="/articles/youtube-ai-music-demonetization/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. CD Babyが12月3日に再出発した</a></li>
+            <li><a href="#sec-2">2. 「100%生成AIは配らない」— 検査と判定の分け方</a></li>
+            <li><a href="#sec-3">3. 数字で見る — 入り口はどれくらい混んでいるか</a></li>
+            <li><a href="#sec-4">4. DistroKidの反論 — 「一握り」と「二重基準」</a></li>
+            <li><a href="#sec-5">5. 比較 — 5つの立場を並べる</a></li>
+            <li><a href="#sec-6">6. エンジニアの視点 — 審査に通る音とメタデータの作り方</a></li>
+            <li><a href="#sec-7">7. 注意したいこと</a></li>
+            <li><a href="#sec-8">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -292,5 +345,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

@@ -97,18 +97,33 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第16回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第16回</span>
-      <h1>第16回 モニターの置き方と定在波 — 測ってから動かす</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左は正三角形に置いたモニターと、背面の壁で反射して聴取位置へ戻る音（SBIR）の経路。右は部屋の長さで決まる定在波の模式図で、壁の近くが圧力の山、中央が谷になることを示す図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第16回</span>
+          <h1>第16回 モニターの置き方と定在波 — 測ってから動かす</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">まず1回測る</a></li>
+            <li><a href="#sec-2">正三角形と高さを合わせる</a></li>
+            <li><a href="#sec-3">背面の壁とSBIR</a></li>
+            <li><a href="#sec-4">コーナーと定在波</a></li>
+            <li><a href="#sec-5">最初の反射点を鏡で探す</a></li>
+            <li><a href="#sec-6">EQは最後</a></li>
+            <li><a href="#sec-7">AI生成の音源で確かめること</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左は正三角形に置いたモニターと、背面の壁で反射して聴取位置へ戻る音（SBIR）の経路。右は部屋の長さで決まる定在波の模式図で、壁の近くが圧力の山、中央が谷になることを示す図" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">モニターの置き方と定在波 — 測ってから動かす</text>
 
       <text x="56" y="44" font-size="9.5" fill="#68746E">平面：正三角形（60度）と、背面の壁で戻る音</text>
@@ -195,43 +210,43 @@
       <text x="16" y="162" font-size="7.5" fill="#2F5D50">定在波 f = 343 ÷ (2 × L)</text>
       <text x="16" y="176" font-size="7.5" fill="#68746E">5〜10cm動かすと、谷は別の周波数へ移ります。</text>
     </svg><figcaption>図16　左は正三角形に置いたモニターと、背面の壁で反射して聴取位置へ戻る音（SBIR）の経路。右は部屋の長さで決まる定在波の模式図で、壁の近くが圧力の山、中央が谷になります（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
 <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、低域をどこで確かめるかを書きました。今回は、その低域が部屋のどこで消えるかを決める、モニターの置き方です。スピーカーを買った。部屋は変えられない。吸音材を貼る前に、やることがあります。</p>
 
-          <h4>まず1回測る</h4>
+          <h4 id="sec-1">まず1回測る</h4>
           <p>最初に測ります。測定用のマイクとスイープ、なければスマートフォンの測定アプリと巻尺で十分です。左右のスピーカーの間隔、背面の壁からの距離、ツイーターの高さ、耳の位置。この4つを紙に書きます。そのうえで、いつも聴いている曲の同じフレーズを20秒だけ決めて、動かすたびに同じ場所で聴きます。</p>
           <p>いきなり吸音材を買わないでください。どこに何Hzの山と谷があるか分からないまま貼ると、谷は埋まらず、山だけ削ります。谷は位置で動き、山は吸音で下がります。順番が逆になると、同じ予算で得られる結果が変わります。</p>
 
-          <h4>正三角形と高さを合わせる</h4>
+          <h4 id="sec-2">正三角形と高さを合わせる</h4>
           <p>出発点は正三角形です。左右のスピーカーと聴取位置が同じ距離になるように置き、スピーカーを内側へ向けます。聴取位置から見た左右の角度は60度になります。ツイーターは耳の高さに合わせ、左右を同じ条件で対称に置きます。机の上でも、スタンドでも同じです。</p>
           <p>高さがずれると、上下の定位が偏ります。左右が非対称だと、センターの音像が片側へ寄り、定在波の励起も左右で変わります。まず対称に置く。これだけで、センターの出方が変わります。</p>
 
-          <h4>背面の壁とSBIR</h4>
+          <h4 id="sec-3">背面の壁とSBIR</h4>
           <p>スピーカーから出た音は、後ろの壁で反射して戻ってきます。直接音と反射音が混ざると、周波数によって打ち消し合います。これがSBIR（スピーカー・バウンダリー・インターフェアレンス・レスポンス）です。打ち消しが起きる周波数は、壁までの距離で決まります。式は f = 343 ÷ (4 × d) です。dはスピーカーから背面の壁までの距離（m）、343は音速（m/s）です。</p>
           <p>壁から1mなら、343 ÷ 4 = 85.75、およそ86Hzに谷ができます。1.2mなら約71Hz、0.8mなら約107Hzです。壁から離すと谷は低い方へ、近づけると高い方へ移ります。谷の深さは壁の硬さで変わります。コンクリートの壁は深く、本棚やカーテンは浅くなります。</p>
           <p>この谷は、スピーカーを5〜10cm動かすだけで位置が変わります。谷がベースの音域にかかると、ベースが足りなく感じます。感じたときにEQで持ち上げると、谷の外では膨らみます。まず距離を変えて、谷をどこへ逃がすかを決めます。</p>
 
-          <h4>コーナーと定在波</h4>
+          <h4 id="sec-4">コーナーと定在波</h4>
           <p>コーナーに近づけると、低域が持ち上がります。壁と壁が作る圧力の重なりで、60〜120Hzあたりが太くなりやすい。量は出ますが、部屋の定在波も強く励起されます。</p>
           <p>定在波は、部屋の寸法で決まります。平行な壁の間で起きる軸モードは、f = 343 ÷ (2 × L) です。部屋の長さが4.5mなら約38Hz、3.6mなら約48Hz、幅が3mなら約57Hz。この周波数とその倍数で、壁の近くは圧力の山、中央は谷になります。</p>
           <p>だから、スピーカーだけでなく、椅子の位置も測ります。数十センチ動かすと、谷から外れることがあります。スピーカーを動かすより、聴く位置を動かすほうが効く場合もあります。</p>
 
-          <h4>最初の反射点を鏡で探す</h4>
+          <h4 id="sec-5">最初の反射点を鏡で探す</h4>
           <p>側壁の反射は、鏡を使って探せます。壁に鏡を当て、聴取位置から見てスピーカーが映る場所が、最初の反射点です。左右それぞれで探し、その場所に吸音を置きます。机の天板の反射も同じ考え方で、スピーカーの前に広い面があれば、そこで反射します。</p>
           <p>低域は、薄い吸音材では下がりません。厚みと空気層が要ります。コーナーは圧力が高いので、バストラップが効きます。ただ、量を測る前に大きなものを買うと、置き場所が先に決まってしまいます。測ってから、谷の周波数に合わせて厚みを選びます。</p>
 
-          <h4>EQは最後</h4>
+          <h4 id="sec-6">EQは最後</h4>
           <p>低域の谷をEQで持ち上げるのは、最後の手段です。谷は狭く深いことが多く、持ち上げるとヘッドルームが減り、位相も回ります。山を1〜3dB下げるほうが、聴感では自然です。位置と吸音で動かせるものを動かし、残った山をEQで下げる。この順番です。</p>
           <p>デスクトップで小さいスピーカーを使う場合は、机と壁の両方が効きます。壁から離せないなら、机の反射と、スピーカーと耳の距離を先に揃えます。低域の量より、センターと左右の対称を優先してください。</p>
 
-          <h4>AI生成の音源で確かめること</h4>
+          <h4 id="sec-7">AI生成の音源で確かめること</h4>
           <p>生成音源は、低域がすでに詰まっていることが多い。マスターの段階でベースが持ち上がり、余白が少ない。そんな音を、自分の部屋の谷の上で聴くと、ベースが足りなく感じます。そこで上げると、谷の外では過剰になります。</p>
           <p>だから、自分の部屋の谷の周波数を先に知っておきます。86Hzに谷がある部屋なら、その周波数が動いたときに足りないと感じても、すぐには上げません。スピーカーを数センチ動かすか、椅子をずらして、同じ曲を聴き直します。第15回で書いたヘッドホンと、モノラル、小音量の確認も組み合わせます。</p>
           <p>生成音源は、ステムに分けると低域の重なりが見えます。キックとベースの帯域が近いなら、位相と量を先に整えます。部屋の谷と、音源の低域の重なりは別の問題です。混ぜて判断すると、直す場所を間違えます。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-8">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>左右のスピーカーと聴取位置の距離、ツイーターの高さ、背面の壁からの距離を測ったか</li>
             <li>背面の壁の距離から谷の周波数を計算し、5〜10cm動かして位置を確かめたか</li>
@@ -241,46 +256,84 @@
           <div class="mag-cta">次回（第17回）は「ルーム補正とEQ — 補正の前と後に測る」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。スピーカー配置、SBIR、定在波の計算についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-16-monitor-placement-standing-waves/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=第16回 モニターの置き方と定在波 — 測ってから動かす&url=https://audioguys.jp/articles/column-16-monitor-placement-standing-waves/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-16-monitor-placement-standing-waves/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第16回 モニターの置き方と定在波 — 測ってから動かす&url=https://audioguys.jp/articles/column-16-monitor-placement-standing-waves/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
           <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
                 <li><a href="/articles/column-13-reverb-space-depth/"><span class="r-cat">音響コラム</span><span class="r-title">リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">まず1回測る</a></li>
+            <li><a href="#sec-2">正三角形と高さを合わせる</a></li>
+            <li><a href="#sec-3">背面の壁とSBIR</a></li>
+            <li><a href="#sec-4">コーナーと定在波</a></li>
+            <li><a href="#sec-5">最初の反射点を鏡で探す</a></li>
+            <li><a href="#sec-6">EQは最後</a></li>
+            <li><a href="#sec-7">AI生成の音源で確かめること</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+              <li><a href="/articles/column-13-reverb-space-depth/"><span class="r-cat">音響コラム</span><span class="r-title">リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -330,5 +383,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

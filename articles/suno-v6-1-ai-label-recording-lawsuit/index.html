@@ -97,18 +97,33 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">著作権・収益</a><span>›</span>
       <span aria-current="page">LICENSING &amp; ATTRIBUTION · COVER STORY</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">LICENSING &amp; ATTRIBUTION · COVER STORY</span>
-      <h1>歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.15 · 読了 13分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">LICENSING &amp; ATTRIBUTION · COVER STORY</span>
+          <h1>歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.15 · 読了 13分</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 12月14日 — v6.1が直した4つの音</a></li>
+            <li><a href="#sec-2">2. 同じ日、配信が止まった</a></li>
+            <li><a href="#sec-3">3. 7月10日の基準は、歌詞を見ていない</a></li>
+            <li><a href="#sec-4">4. 数字で見る — 400曲、40,000回、11人</a></li>
+            <li><a href="#sec-5">5. そのラベルが、実際に何を止めるか</a></li>
+            <li><a href="#sec-6">6. 対価は誰に払われるのか</a></li>
+            <li><a href="#sec-7">7. エンジニアとクリエイターの実務 — 書いた記録と、鳴らした記録</a></li>
+            <li><a href="#sec-8">8. 注意したいこと</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
 <p class="modal-lead">12月14日、Sunoは音楽生成モデルv6.1を公開しました。こもった音と、長い曲で終盤に崩れる品質を直したという更新です。同じ日、Sunoで曲を作るアメリカの作り手が、業界団体と配信サービスを相手にした訴訟で、修正訴状を出す準備に入りました。争点は音質ではなく、その曲を「AI生成」と呼ぶかどうかです。7月10日に発表された2段階のラベルは録音のラベルで、歌詞と作曲を対象にしていません。</p>
 <div class="summary-box">
@@ -123,7 +138,7 @@
             </ul>
           </div>
 
-          <h4>1. 12月14日 — v6.1が直した4つの音</h4>
+          <h4 id="sec-1">1. 12月14日 — v6.1が直した4つの音</h4>
           <p>まず、Sunoの発表から見ます。12月14日、Sunoはv6.1とv6.1-wildを公開し、契約者への提供を始めました。v6.1は、2026年9月に出たv6の改良版です。v6は、WMG、BMG、Believeという音楽業界のパートナーと組んで作った世代で、Sunoはv6.1を「同じ土台の上での改良で、新しい世代ではない」と説明しています。名前の「.1」はそこから来ています。</p>
           <p>直した点は、4つに整理されています。第一に、歌です。さまざまな言語で、言葉をより正確に、はっきり発音するようになりました。第二に、楽器です。出力がよりクリアで、力強くなったとしています。第三に、曲の最初から最後までの一貫性です。v6では、終わりに近づくとプロンプトから外れ、誤りが入る曲がありました。v6.1は、その崩れを抑えたという説明です。第四に、ステムのかぶりです。ボーカルと楽器が混ざりにくくなり、Suno StudioやDAWに持っていって作業しやすくなりました。</p>
           <p>操作の側も変わっています。長く詳しいプロンプトに従いやすくなり、とくに曲の一部を指定した指示が効きます。メロディや譜面を入れて生成する場合の追従性も上がりました。括弧書きで書く「プロダクション・キュー」への反応も良くなり、デュエットでは2つの声が入る場所を取り違えにくくなったとしています。カスタムモードで作られる曲が8割を超えるサービスですから、この差は曲の仕上がりに直接効きます。</p>
@@ -131,21 +146,21 @@
           <p>使えるのはPro、Premier、Platinumの契約者です。公開ページには、生成コストは従来と同じで2曲10クレジット、画像や動画をインスピレーションとして足すと追加のクレジットがかかる、と書かれています。任意のMaxモードは、長い曲、カバー、スタイル転送、より安定したボーカルのために多くを使います。生成したあとの編集も、普通の言葉で指示できます。セクションを作り直す、歌詞を1行だけ差し替える、サビのジャンルを変える。曲の残りを再生成せずに済みます。v6はモデルの選択に残るので、前の版で作り続けることもできます。</p>
           <p>書かれていないこともあります。無料プランでの扱い、v6.1-wildの提供開始日、すべての契約者に行き渡る時期です。発表にも公開ページにも記載がなく、日本の技術メディアTRAILも同じ点を挙げています。そして、Sunoは改善を裏づける検証データを公開していません。何がどう変わったかは、自分のテイクで聴き比べるしかありません。</p>
 
-          <h4>2. 同じ日、配信が止まった</h4>
+          <h4 id="sec-2">2. 同じ日、配信が止まった</h4>
           <p>12月14日、同じ日に別の知らせが動きました。アラバマ州の作り手、Mark Grissom氏が、配信代行のDistroKidから受けた通知を公開したのです。12月14日付のサポート通知は、ストアと配信サービスが1件以上のリリースを編集ガイドラインで拒否し、DistroKidを通したリリースを今後受け付けない、という内容でした。</p>
           <p>Grissom氏は、Grissom Music Groupの名前で曲を出しています。歌詞、フック、サビ、物語の構成を自分で書き、Sunoで歌と演奏を作り、LANDRでマスタリングする作り方です。配信した曲は262曲、仕上がって待機中の曲が約140曲、合計で約400曲。40,000回以上の生成から選び出したといいます。そのおよそ半分、約200曲が、プロと大学のスポーツチームの応援歌です。NFL、MLB、NHL、MLSの124チームと、マイナーと提携球団の約250チームをカバーする販売計画を立てていました。</p>
           <p>12月8日にも、DistroKidからメールが来ていました。YouTubeが完全AI生成の曲を有料会員のロイヤルティから外す方針によって、曲の一部がフラグされたという内容です。どの曲が対象か、いくら失うかは書かれていませんでした。</p>
           <p>訴訟そのものは、12月7日に始まっています。アラバマ州北部地区連邦地裁に提出された訴状は、Suno、YouTube、Google、Apple、TIDALとその親会社のBlock、RIAA、A2IM、Recording Academy、SAG-AFTRA、Human Artistry Campaignの11者を被告とし、損害として3億3,000万ドルを求めました。訴えの骨格は、業界が「市場からの排除の仕組み」を運用している、という主張です。</p>
           <p>12月9日、Edmund G. LaCour Jr.判事は、訴状を自らの判断で却下しました。理由は、訴状が雑然としていて「短く」も「明快」でもない、というものです。修正の期限は12月30日で、本案そのものは判断していません。Grissom氏は弁護士を付けず、本人で争っています。12月14日の時点で、同氏は和解の申し入れをすべて取り下げ、DistroKidの通知を修正訴状に加え、いったん外していたAppleを被告に戻すと話しています。修正訴状は12月15日にも提出できるとしています。</p>
 
-          <h4>3. 7月10日の基準は、歌詞を見ていない</h4>
+          <h4 id="sec-3">3. 7月10日の基準は、歌詞を見ていない</h4>
           <p>この訴訟の中心にあるのが、7月10日に発表された録音のラベルです。IFPI、RIAA、A2IM、WIN、IMPALA、The Grammys、SAG-AFTRA、Human Artistry Campaignが共同で出した、生成AIの使用を録音単位で示す任意のラベルでした。アイコン付きで、メタデータと配信の仕組みで支え、近く使えるようにする。配信サービス、ディストリビューター、アグリゲーター、標準化団体と組んで業界全体に広げる、という枠組みです。</p>
           <p>ラベルは2種類です。「AI-Generated」は、録音の創造的な要素の全体、または主要な部分を生成AIが作った場合。例として、リードボーカルがAIで生成された場合、主要な楽器の演奏がAIで生成された場合、プロンプトだけから作られた曲が挙げられています。「AI-Assisted」は、録音が実質的に人間によって作られ、人間の創造性を表している場合。生成AIは表現の一部に使い、人間がリードボーカルと主要な楽器を演奏している、という条件です。</p>
           <p>そして、この一文が付いています。「この仕組みは、現時点で歌詞、作曲、ミュージックビデオ、カバーアートへの生成AIの使用を対象にしていません」。ラベルは、誰が歌い、誰が主要な楽器を弾いたかで決まります。誰が言葉を書いたかは、判定に入りません。</p>
           <p>採用はまだ決まっていません。Varietyは、Deezerが業界横断の枠組みを歓迎すると述べた一方、新しいラベルを使うとは明言しなかったと報じています。Spotify、Apple Music、TIDAL、YouTube Musicなどが加盟するDiMAは「注視している」という立場でした。ラベルは任意で、しかも発表の時点では、実際に配信サービスへ載る日は決まっていません。</p>
           <p>ここに、今回いちばん分かりにくいねじれがあります。Grissom氏は、歌詞も、サビも、曲の構成も自分で書いています。それでも、歌と演奏をSunoが担う以上、この基準では録音は「AI-Generated」になります。逆に、AIで歌詞を書き、人間が歌って演奏すれば「AI-Assisted」です。言葉を書いた人間の仕事は、録音のラベルでは測られません。ラベルが示すのは「その録音を誰が鳴らしたか」で、曲を誰が書いたかではないからです。</p>
 
-          <h4>4. 数字で見る — 400曲、40,000回、11人</h4>
+          <h4 id="sec-4">4. 数字で見る — 400曲、40,000回、11人</h4>
           <div class="stat-row">
             <div class="stat"><b>400曲</b><span>Grissom氏のカタログ。配信した262曲と、仕上がって待機中の約140曲。40,000回以上の生成から作ったとしています</span></div>
             <div class="stat"><b>80%以上</b><span>Sunoで作られる曲のうち、カスタムモード（歌詞とスタイルを自分で書く）で作られる割合。音楽メディアThe Next Webの12月14日の記事によります</span></div>
@@ -154,13 +169,13 @@
           <p class="table-src">出典：Zinstrel（2026.12.14）、The Next Web（2026.12.14）、米国アラバマ州北部地区連邦地裁 事件番号2:2026cv02407</p>
           <p>3つの数字は、別のものを測っています。400曲は作り手の生産量、80%以上は道具の使われ方、11は争いの広がりです。400曲という数字は、この作り方が例外的な趣味ではないことも示しています。歌詞を書き、道具で歌と演奏を作り、配信に出す。その規模の作り手が、ラベルの一句で流通を止められた、というのが訴えの中身です。</p>
 
-          <h4>5. そのラベルが、実際に何を止めるか</h4>
+          <h4 id="sec-5">5. そのラベルが、実際に何を止めるか</h4>
           <p>では、歌詞を自分で書いて、歌と演奏をSunoに任せた曲は、これからどう扱われるのでしょうか。ラベルが付くだけなら、聴く人に情報が増えるだけです。止まるのは、その先です。</p>
           <p>すでに動いている仕組みがあります。TIDALは12月9日から、完全にAIで生成されたと判定した曲の削除を始めました。約2,900万曲にのぼるとしています。YouTubeは12月4日、完全AI生成の曲を有料会員の収益分配から外すと発表しました。広告収益は残ります。ニュージーランドでは12月14日から、チャートの新しい適格要件が効いています。生成AIを使った録音は、実質的に人間が作ったものか、再生やデータの操作の懸念がないか、著作権などの法令に適合しているか。この3つを満たさないと判断されれば、チャートから外れ、順位の調整や認定の取り消しもあり得ます。スウェーデンは8月21日のチャートから、同じ方向の規則を運用しています。</p>
           <p>録音と曲は、別の権利です。録音が「AI生成」とされて配信から外れても、作詞作曲の著作権料は理論上残ります。ただし、配信が止まれば再生はゼロになり、再生がゼロなら著作権料もゼロです。コンプリート・ミュージック・アップデート（CMU）は、この連鎖を12月14日の記事で整理しています。ラベルの議論は「録音をどう呼ぶか」ですが、財布に届くときには「配信されるかどうか」に変わっています。</p>
           <p>ここで、制作側が押さえておきたい区別があります。「AIを使っていない」と「AI生成のラベルが付く」は、同じ曲の上で同時に成り立ちます。前者は曲を書いた人間の話、後者は録音を鳴らした主体の話です。ニュージーランドの規則のように、使ったツールが適法にライセンスされたものか、その規約に反していないか、AI利用を顧客に適切に示したかまで見る例も出てきました。ツールの選択と、申告の仕方が、チャート適格に効く段階に入っています。</p>
 
-          <h4>6. 対価は誰に払われるのか</h4>
+          <h4 id="sec-6">6. 対価は誰に払われるのか</h4>
           <p>同じ週に、別の線も動いていました。学習データの対価です。12月13日付の韓国・アジア経済の記事が、各国の契約と分配の設計を整理しています。</p>
           <p>まず、契約の範囲がばらばらです。フランスのBelieveと、その配信子会社のTuneCoreは、2026年9月にSunoとライセンス契約を結びました。対象は録音だけです。同意した権利者の録音からSunoが学習用を選び、利用の明細をロイヤルティ明細に載せる形で、歌詞やメロディを使うには別の契約が要ります。ドイツのBMGは2026年8月の契約に、録音と著作物の両方を含め、過去の利用まで対象にしました。Sunoは2025年11月にWMGとの訴訟を和解し、2026年9月にWMG、BMG、Believeと組んだv6を出しています。同じAI企業との契約でも、何を許し、いつまでの利用を含むかが違うのは、1曲に複数の権利が乗っているからです。</p>
           <p>米国では、出版社の団体NMPAが2026年6月、UdioとKlayの2社と契約しました。学習の対価を算定するとき、レーベルと出版社を同等に扱うことを確保したのが柱です。同じ6月、演奏者の団体AFMは、UMGとWMG系のレーベルを提訴しました。録音をAI企業に提供する際、その録音を演奏した人に支払わずに団体交渉の協約に違反した、という主張です。UMGは、団体交渉で解決する考えを示しています。</p>
@@ -181,7 +196,7 @@
           <p class="table-src">出典：アジア経済（2026.12.13）、IFPI（2026.7.10）、CISAC／Music Week（2026.12.14）</p>
           <p>表を並べると、同じ「学習料」でも、何に対する対価なのかが揃っていないことが見えます。録音だけの契約、録音と著作物の両方の契約、作品ごとに均等に分ける制度、寄与度で分ける制度。制作側から見ると、自分の曲がどの経路で使われ、どの経路で戻ってくるのかは、契約ごとに違います。</p>
 
-          <h4>7. エンジニアとクリエイターの実務 — 書いた記録と、鳴らした記録</h4>
+          <h4 id="sec-7">7. エンジニアとクリエイターの実務 — 書いた記録と、鳴らした記録</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>この1週間で見えたのは、AIの話が「作ったかどうか」から「どの単位で説明するか」に移っていることです。ラベルは録音の単位、著作権は曲の単位、契約は録音と著作物で別々、分配は作品ごとか寄与度か。同じ曲について、違う単位の説明が同時に走っています。制作側が用意すべきなのも、1枚の申告書ではなく、単位ごとの記録です。</p>
@@ -192,7 +207,7 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>8. 注意したいこと</h4>
+          <h4 id="sec-8">8. 注意したいこと</h4>
           <ul class="check">
             <li>v6.1の改善はSunoの発表によるもので、第三者の検証データは公開されていません。聴こえ方の変化は、自分のテイクで確かめる必要があります。</li>
             <li>7月10日のラベルは任意で、配信サービスへの採用は決まっていません。Deezerは歓迎すると述べただけで、使うとは明言していません。DiMAは注視しているという立場です。</li>
@@ -207,35 +222,73 @@
           <div class="mag-cta">次回は、<b>AI判定に異議を出す手順</b>を扱います。配信で「AI生成」と判定されたとき、どこに何を出せば覆るのか。検出ツールの仕組みと、申し立てに使える記録を整理します。</div>
           <div class="hashtags">#AI音楽 #Suno #AI生成 #著作権 #音楽制作 #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/suno-v6-1-ai-label-recording-lawsuit/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音&url=https://audioguys.jp/articles/suno-v6-1-ai-label-recording-lawsuit/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/suno-v6-1-ai-label-recording-lawsuit/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音&url=https://audioguys.jp/articles/suno-v6-1-ai-label-recording-lawsuit/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
                 <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
                 <li><a href="/articles/elevenmusic-impact-album-tunecore-credit/"><span class="r-cat">著作権・収益</span><span class="r-title">声を取り戻した7人と、作曲者欄から消えた「Suno」 — ElevenMusic、TuneCore Japan、KOMCA、Sunoの12月</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 12月14日 — v6.1が直した4つの音</a></li>
+            <li><a href="#sec-2">2. 同じ日、配信が止まった</a></li>
+            <li><a href="#sec-3">3. 7月10日の基準は、歌詞を見ていない</a></li>
+            <li><a href="#sec-4">4. 数字で見る — 400曲、40,000回、11人</a></li>
+            <li><a href="#sec-5">5. そのラベルが、実際に何を止めるか</a></li>
+            <li><a href="#sec-6">6. 対価は誰に払われるのか</a></li>
+            <li><a href="#sec-7">7. エンジニアとクリエイターの実務 — 書いた記録と、鳴らした記録</a></li>
+            <li><a href="#sec-8">8. 注意したいこと</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/elevenmusic-impact-album-tunecore-credit/"><span class="r-cat">著作権・収益</span><span class="r-title">声を取り戻した7人と、作曲者欄から消えた「Suno」 — ElevenMusic、TuneCore Japan、KOMCA、Sunoの12月</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -285,5 +338,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

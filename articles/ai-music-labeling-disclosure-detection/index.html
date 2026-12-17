@@ -97,18 +97,35 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">著作権・収益</a><span>›</span>
       <span aria-current="page">COPYRIGHT &amp; REVENUE · COVER STORY</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">COPYRIGHT &amp; REVENUE · COVER STORY</span>
-      <h1>「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.08 · 読了 10分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">COPYRIGHT &amp; REVENUE · COVER STORY</span>
+          <h1>「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.08 · 読了 10分</p>
+          <details class="toc-inline">
+            <summary>目次（全10項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 同じ日に、三つの場所で</a></li>
+            <li><a href="#sec-2">2. Sunoの答え — 開示は義務、バッジは任意</a></li>
+            <li><a href="#sec-3">3. 数字で見る</a></li>
+            <li><a href="#sec-4">4. 日本 — 検出を買うという選択</a></li>
+            <li><a href="#sec-5">5. ラベルは、貼られていなかった</a></li>
+            <li><a href="#sec-6">6. 韓国 — 1位を取った曲に、印税が1ウォンもない</a></li>
+            <li><a href="#sec-7">7. 比較 — 5つの判定を並べる</a></li>
+            <li><a href="#sec-8">8. エンジニアの視点 — 説明を1回書いて、4回使う</a></li>
+            <li><a href="#sec-9">9. 注意したいこと</a></li>
+            <li><a href="#sec-10">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は、集めたお金をどう分けるかという話を追いました。今日はその手前の工程です。そもそも「この曲はAI製なのか、そうでないのか」を、誰が、何を根拠に決めるのか。12月7日、その答えの出し方が三方向から同時に示されました。</p>
 
@@ -124,12 +141,12 @@
             </ul>
           </div>
 
-          <h4>1. 同じ日に、三つの場所で</h4>
+          <h4 id="sec-1">1. 同じ日に、三つの場所で</h4>
           <p>12月7日は、判定の設計が一斉に動いた日でした。米Sunoは自社ブログで、人間の芸術性と健全な音楽エコシステムに関する原則を発表し、生成する側から線の引き方を提案しました。同じ日の午前11時（日本時間）、Vobile JapanがAI生成音楽の識別サービスを公表。そして英ガーディアンは、大手レコード会社がまとめた内部報告をもとに、主要配信サービスでAI生成曲がラベルなしで流れている実態を報じました。</p>
           <p>翌12月9日には、TIDALが完全AI生成曲の削除を始めます。対象は約2,900万曲。WIREDによれば、作業には数週間かかる見込みです。削除の判定はフランスのIrcam Amplifyが担い、誤判定率は0.02%未満と主張されています。</p>
           <p>並べると、4つの異なる動詞が見えます。申告する（Suno）、検出する（Vobile・TIDAL）、表示する（各DSP）、登録する（著作権管理団体）。同じ曲が、この4つで別々の答えをもらい得るということです。制作側にとっては、どれか一つに合わせるのではなく、すべてに説明できる状態をつくる必要があります。</p>
 
-          <h4>2. Sunoの答え — 開示は義務、バッジは任意</h4>
+          <h4 id="sec-2">2. Sunoの答え — 開示は義務、バッジは任意</h4>
           <p>シュルマンCEOが挙げた原則は4つです。人間の芸術性を何より上位に置くこと。新しい道具に合わせて評価の枠組みを変えること。透明性とアーティストの選択のバランスを取ること。業界全体で協働して決めること。</p>
           <p>いちばん具体的なのは3つ目です。「単一の低労力プロンプトで1曲まるごと作った場合のように、人間の関与がごくわずかなときは、プラットフォームとファンが知るべき理由がある。その場合は簡単な開示を義務づけるべきだ」。一方で「アーティストは、自分の制作過程を明かすかどうか、どこまで明かすかを自分で決められるべきだ」とも書いています。開示は義務、詳細は任意。この2段構えが今回の立場です。</p>
           <p>「音楽を収益化できるかどうかは、使った道具ではなく、人間の努力と意図で決まるべきだ」という一文も、今回の主張をよく表しています。YouTubeの決定については、ブログの冒頭で「趣旨に賛同する」と明言しました。</p>
@@ -137,7 +154,7 @@
           <p>ここで一度、立ち止まる必要があります。TechCrunchは、Sunoの説明では「複数のプロンプトで作った曲は、音楽そのものが完全にAI生成でも、人間の関与があると見なされる」と指摘しました。Sunoによれば、プラットフォーム上の曲の80%以上がカスタムモード（歌詞・スタイル・曲名を別々の欄で指定する方式）で作られています。つまり、バッジの対象は大多数になり得る。単一の長いプロンプトと、2つの短いプロンプトの違いは何か。そこはまだ示されていません。</p>
           <p>バッジの検証方法も、開始日も、対象プランも公表されていません。そしてTechCrunchが書いたとおり、DSPがこのバッジやリンクを「完全AI生成ではない証拠」として受け入れる保証は、どこにもありません。TIDALは、自社がAIと判定した曲の94%がSuno由来だとしています。生成側が線を引く動機は、ここにあります。</p>
 
-          <h4>3. 数字で見る</h4>
+          <h4 id="sec-3">3. 数字で見る</h4>
           <div class="stat-row">
             <div class="stat"><b>80%超</b><span>Suno上の曲のうち、カスタムモードで作られた割合</span></div>
             <div class="stat"><b>43%</b><span>TIDALが直近3か月の納品で完全AI生成と判定した割合</span></div>
@@ -147,26 +164,26 @@
           <p>80%という数字は、バッジの意味を考えるうえで重いものです。大多数の曲が「人間の関与あり」と自己申告できるなら、バッジは希少性ではなく、標準装備に近づきます。逆に、単一プロンプトで作る層だけが開示を求められるなら、それは「手間をかけたかどうか」を可視化する仕組みになります。どちらに転ぶかは、検証の設計次第です。</p>
           <p>43%は、TIDALが直近3か月に受け取った納品のうち、完全AI生成と判定した割合です。1日あたり約8万5,000曲。その96%は再生がほぼゼロでした。入口に積まれた曲の大半は、聴かれないまま棚に並んでいる。この非対称が、プラットフォームが「検出して止める」側に動いた理由です。</p>
 
-          <h4>4. 日本 — 検出を買うという選択</h4>
+          <h4 id="sec-4">4. 日本 — 検出を買うという選択</h4>
           <p>12月7日午前11時、Vobile Japanが「AI Song Detection Service」を発表しました。対象は音楽配信プラットフォーム、音楽ディストリビューター、著作権管理団体。2027年1月から、提供された楽曲で試せる「お試しテスト」の受け付けを始めます。</p>
           <p>中身は2段階です。音源がAI生成か人間制作かを判定し、その信頼度を出します。AI生成と判定した場合は、どの生成モデルで作られたかまで推定します。ファイル名や投稿時の説明を見るのではなく、音声の特徴を学習したニューラルネットワークで判定する方式です。大藤健社長は「AIが人間の創造性に新たな可能性をもたらす一方で、その発展には公正さと信頼が不可欠だ。客観的なデータを提供するサービスだ」とコメントしています。</p>
           <p>ただし、精度は公表されていません。評価データの構成も、誤判定率も、処理時間も出ていません。PR-CASTの解説も、判定結果は制作過程の証明ではないと釘を刺しています。人が演奏した部分とAI生成部分が混ざった曲、生成後に録音・編集・ミックスを重ねた曲をどう扱うかも、資料には書かれていません。</p>
           <p>それでも日本でこの種のサービスが必要とされる理由は、制度の側にあります。JASRACは6月のガイドラインで、AIが自律的に生成した楽曲は管理対象にしない一方、人の創作的寄与が認められる作品は管理すると決めました。10月から検出技術の実証を始め、12月からクリエイター支援サービス「KENDRIX」で無料提供しています。米国のASCAP・BMI、カナダのSOCANも2025年10月に、完全AI生成作品は登録しない、人間とAIの混成は登録するという共同方針を示しました。</p>
           <p>登録するかどうかを決めるには、判定する手段が要ります。検出サービスは、その運用上の答えです。ただし判定はあくまで参考情報で、申告を否定する根拠にはなりません。制度側も、そこはまだ整理できていません。日本で制作する以上、作品届の申告内容と、検出結果が食い違わないようにしておくことが実務になります。</p>
 
-          <h4>5. ラベルは、貼られていなかった</h4>
+          <h4 id="sec-5">5. ラベルは、貼られていなかった</h4>
           <p>同じ日、ガーディアンが報じたのは、制度の外側の現実でした。ある大手レコード会社がまとめた内部報告を入手したもので、Spotify、YouTube、Apple Music、Deezer、TIDALの5社で、AI生成の曲がラベルなしで数百万回再生されている実態が示されています。よく知られたAIアーティスト、シエナ・ローズやエンリ・ブルーの作品も、サービスによってはラベルがありませんでした。</p>
           <p>各社の反応も分かれました。Spotifyは「ユーザーが人間のアーティストだと誤解する可能性がある場合を除き、AIペルソナにはラベルを付けない」と説明し、指摘された事例は記事執筆時点でも未表示のままでした。Appleは「影響を受けるパートナーにレビューとAIタグでの更新を通知している」と回答。YouTubeは指摘されたトラックを更新し、Deezerは「AIの痕跡を消すツールで加工されると自動検出をすり抜けることがある」としつつ、報告では最も一貫してラベルが付いていたとされます。TIDALは回答しませんでした。</p>
           <p>数字を並べると、TIDALは直近3か月の納品の43%が完全AI生成、Deezerは2025年にカタログへ追加された曲の44%がAI生成、Spotifyは10月に7,500万曲の「スパム的なトラック」を削除したとしています。</p>
           <p>問題は、ラベルの付け方が各社で違うことです。検出だけで決まるのではなく、配信時の申告やパートナーからのタグに大きく依存している。だから「申告しない方が得」という構造が残ります。著作権の公正利用を訴えるエド・ニュートン＝レックス氏は、各社の姿勢を「とても寛容」と評し、「検出の一部がアップロードする側の申告に頼っていることが最大の問題だ」と語りました。Sunoが単一プロンプト曲の開示を義務にしようとしているのは、この穴を生成側から塞ぐ試みだと読めます。</p>
 
-          <h4>6. 韓国 — 1位を取った曲に、印税が1ウォンもない</h4>
+          <h4 id="sec-6">6. 韓国 — 1位を取った曲に、印税が1ウォンもない</h4>
           <p>韓国では、議論がもうチャートの上まで来ています。MEOMURUの「The Adult I Dreamed Of」は11月13日、韓国最大の配信サービスMelonのTop 100で1位になりました。AIを使って制作された曲としては初めてです。11月29日にはSBSの音楽番組「人気歌謡」で1位。アルバム販売、SNS、リアルタイム投票のスコアがゼロでも、TOMORROW X TOGETHERとILLITを抑えました。</p>
           <p>それでも、この曲には著作権料が1ウォンも発生していません。KOMCA（韓国音楽著作権協会）に登録されていないからです。KOMCAは8月にAI利用作品の受け入れ基準を導入しましたが、文化体育観光部が「意見聴取が足りない」として数週間で撤回しました。</p>
           <p>11月30日の会員説明会で、KOMCAは会員572人への調査で73.2%がAIを使った、または使う予定だと回答したと発表しています。イ・シハ会長は、プロンプトだけで生成した音楽は登録対象にしない一方、AIを道具として使った人間主導の作品は受け入れると説明しました。判断の基準は「AIを使ったかどうか」ではなく「実質的で主導的な人間の寄与があるかどうか」だと。</p>
           <p>日本と韓国で、起きていることは同じではありません。JASRACには基準があり、KOMCAにはいま基準がありません。ただ、どちらも「申告」と「判定」の間に挟まれている点は共通です。チャート1位という市場の評価と、登録できないという権利の判断が、これほどはっきり分かれた例は、これまでありませんでした。日本でも、AIをどこまで使ったかを申告せずに登録すれば、後から取り消されるリスクが残ります。</p>
 
-          <h4>7. 比較 — 5つの判定を並べる</h4>
+          <h4 id="sec-7">7. 比較 — 5つの判定を並べる</h4>
           <div class="table-scroll">
           <table class="art-table" style="min-width:700px;">
             <tr><th>項目</th><th>YouTube</th><th>Suno</th><th>TIDAL</th><th>Deezer</th><th>JASRAC・KOMCA</th></tr>
@@ -181,7 +198,7 @@
           <p class="table-src">出典：YouTube Blog（2026.12.4）、Suno（2026.12.7）、WIRED（2026.12.7）、The Guardian（2026.12.7）、JASRAC公式（AI利用作品の取り扱い）、The Korea Times（2026.12.8）。Sunoの欄は発表時点の計画で、DSP側の受け入れは未確定です。</p>
           <p>並べると、線の引き方が3種類あることがわかります。入口で作る側に申告させる（Suno、管理団体）、出口で検出して止める（TIDAL、Deezer）、その間で表示し、収益や推薦で線を引く（YouTube、Spotify）。どの方式も、単独では完結しません。申告は嘘をつける。検出は外れる。表示は見られないことがある。だから各社は、複数を組み合わせています。</p>
 
-          <h4>8. エンジニアの視点 — 説明を1回書いて、4回使う</h4>
+          <h4 id="sec-8">8. エンジニアの視点 — 説明を1回書いて、4回使う</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>同じ曲が、4つの審査を通ります。YouTubeは区分、Sunoはバッジ、TIDALは検出、管理団体は登録。必要とされる証拠はどれも同じで、聞き方が違うだけです。だから記録は1セットで足ります。制作工程を、工程ごとに「人」「AI」「混在」で分けて書く。プロンプトの数とモード、モデル名とバージョン、生成日、書き出したステム、DAWのセッション、人の手で加えた編集、そしてマスターの数値。</p>
@@ -190,7 +207,7 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>9. 注意したいこと</h4>
+          <h4 id="sec-9">9. 注意したいこと</h4>
           <ul class="check">
             <li>Sunoのバッジは、検証方法・開始日・対象プランが未公表です。「最小限の検証可能な創造性」の定義も示されていません。</li>
             <li>TechCrunchは「複数プロンプトなら人間の関与あり」と解釈していますが、これはSunoの説明の読み方であり、確定した基準ではありません。</li>
@@ -201,7 +218,7 @@
             <li>TIDALの削除は12月9日開始で、完了まで数週間かかります。誤判定時の異議申し立ての運用は限定的です。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-10">まとめ</h4>
           <p>今週わかったのは、判定が一つの基準に収束するのではなく、4つに分かれて進んでいるということでした。制作ツールは申告を求め、配信は検出を買い、プラットフォームは表示を整え、管理団体は登録の線を引く。どれが残るかは、まだわかりません。</p>
           <p>制作側にできることは、そのどれにも耐える記録を1セット持つことです。何を使い、どこを人が決め、どんな音で仕上げたか。判定の基準が変わっても、記録の価値は変わりません。AI音源の仕上げ、配信前のチェック、メタデータとクレジットの整備のご相談は、下のリンクからどうぞ。</p>
 
@@ -227,35 +244,75 @@
 
           <div class="hashtags">#AI音楽 #AImusic #Suno #著作権 #AI生成音楽 #JASRAC #KOMCA #TIDAL #YouTube #音楽ニュース #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位&url=https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=「AI製」を誰が決めるのか — Sunoの申告バッジ、日本の検出サービス、韓国の印税ゼロ1位&url=https://audioguys.jp/articles/ai-music-labeling-disclosure-detection/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
                 <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
                 <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 同じ日に、三つの場所で</a></li>
+            <li><a href="#sec-2">2. Sunoの答え — 開示は義務、バッジは任意</a></li>
+            <li><a href="#sec-3">3. 数字で見る</a></li>
+            <li><a href="#sec-4">4. 日本 — 検出を買うという選択</a></li>
+            <li><a href="#sec-5">5. ラベルは、貼られていなかった</a></li>
+            <li><a href="#sec-6">6. 韓国 — 1位を取った曲に、印税が1ウォンもない</a></li>
+            <li><a href="#sec-7">7. 比較 — 5つの判定を並べる</a></li>
+            <li><a href="#sec-8">8. エンジニアの視点 — 説明を1回書いて、4回使う</a></li>
+            <li><a href="#sec-9">9. 注意したいこと</a></li>
+            <li><a href="#sec-10">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -305,5 +362,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

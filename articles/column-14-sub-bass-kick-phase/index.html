@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第14回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第14回</span>
-      <h1>サブベースとキックの共存 — 60Hz以下の位相と整理</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="50Hzのキックと、10ミリ秒（180度）遅れたベースの波形が重なると打ち消し合う模式図と、キックの重心50〜60Hz・ベースの基音41Hzの帯域の重なり、60Hz以下のモノラル化を示す模式図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第14回</span>
+          <h1>サブベースとキックの共存 — 60Hz以下の位相と整理</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">50Hzでは、5ミリ秒が90度になる</a></li>
+            <li><a href="#sec-2">極性と位相は、別のもの</a></li>
+            <li><a href="#sec-3">まず、鳴っている音程を知る</a></li>
+            <li><a href="#sec-4">誰にサブを任せるかを決める</a></li>
+            <li><a href="#sec-5">AI生成の低域で起きること</a></li>
+            <li><a href="#sec-6">小さい音と、片側で確かめる</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="50Hzのキックと、10ミリ秒（180度）遅れたベースの波形が重なると打ち消し合う模式図と、キックの重心50〜60Hz・ベースの基音41Hzの帯域の重なり、60Hz以下のモノラル化を示す模式図" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="24" font-size="12" font-weight="700" fill="#2F5D50">サブベースとキック — 50Hzは1周期20ミリ秒</text>
       <text x="40" y="46" font-size="9.5" fill="#68746E">位相がずれると、足し算が引き算になる（模式）</text>
       <text x="81" y="76" font-size="8" font-weight="700" fill="#7E6C4F" text-anchor="middle">10ms = 180度のズレ</text>
@@ -193,41 +207,41 @@
       <text x="20" y="144" font-size="7.5" fill="#7E6C4F">25〜35Hzは両方からハイパス</text>
       <text x="20" y="164" font-size="7.5" fill="#68746E">音量を上げる前に、打ち消しを疑う</text>
     </svg><figcaption>図14　左は50Hzのキックと、10ミリ秒（180度）遅れたベースの波形。同じ音なら打ち消し合います。右は帯域の整理で、キックの重心50〜60Hzとベースの基音41Hzが重なる40〜60Hzを確認し、60Hz以下をモノラルに、25〜35Hzをハイパスします（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
 <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、リバーブで奥行きを作る話を書きました。今回はその下、60Hz以下の話です。キックとベースを単体で聴くと、どちらも太い。ところが合わせると、低域が痩せる。音量が足りないのかと思って上げると、別の部屋で唸る。この往き来から抜けられないとき、原因は音量ではなく位相にあることが多いです。</p>
 
-          <h4>50Hzでは、5ミリ秒が90度になる</h4>
+          <h4 id="sec-1">50Hzでは、5ミリ秒が90度になる</h4>
           <p>低い音ほど、1周期が長くなります。50Hzなら20ミリ秒、60Hzなら16.7ミリ秒、40Hzなら25ミリ秒、30Hzなら33ミリ秒。位相は1周期を360度として数えるので、50Hzでは5ミリ秒のズレが90度、10ミリ秒のズレが180度になります。</p>
           <p>1kHzで5ミリ秒といえば、5周期分の遅れです。位相としては一周して戻るので、聴こえ方はほとんど変わりません。ところが50Hzでは、5ミリ秒で直角、10ミリ秒で正反対になります。同じ「数ミリ秒」が、帯域によって意味を変える。ここが低域の難しいところです。</p>
           <p>だから、置いた位置、プラグインのルックアヘッド、リミッターの遅延、ステム分離の処理。どれか1つが数ミリ秒ずれただけで、低域の足し算が引き算に変わります。中高域では気づかないズレが、60Hz以下では音の太さを奪います。</p>
 
-          <h4>極性と位相は、別のもの</h4>
+          <h4 id="sec-2">極性と位相は、別のもの</h4>
           <p>ポラリティ（極性）は、0度か180度かの反転です。プラスとマイナスを入れ替えるだけで、連続的には変わりません。位相は、周波数ごとに変わる時間のズレで、0度から360度まで連続しています。現場では、この2つが同じ言葉で呼ばれがちです。まず、そこを分けてください。</p>
           <p>同じ音を逆極性で足せば、理論上は無音になります。ただし、キックとベースは別の音です。重なっている帯域だけが消えて、残りはそのまま残ります。だから「低域全体が細い」のではなく、「特定の帯域だけが痩せる」という起き方をします。</p>
           <p>同じ音を2つの経路で足すと、遅れの時間で決まる周波数に山と谷ができます。コムフィルタと呼ばれる現象です。低域でこれをやると、曲のキーに近い帯域だけが落ちます。ベースの音程が動けば、痩せる小節と太る小節が入れ替わる。「サビだけ低域が細い」という相談の正体が、これのことがあります。</p>
 
-          <h4>まず、鳴っている音程を知る</h4>
+          <h4 id="sec-3">まず、鳴っている音程を知る</h4>
           <p>整理の前に、2つの音がどこに住んでいるかを知ります。ベースの基音は、4弦のE1が41.2Hz、A1が55Hz、D2が73.4Hz、G2が98Hz。5弦の最低音B0は30.9Hzです（A4=440Hz）。キックの重心は、私が扱う曲では50〜60Hzに山を置くことが多いです。ジャンルで違い、808系のサブはもっと低く、芯はもっと上にあります。</p>
           <p>スペクトラムを見て、山の位置を確かめます。40〜60Hzに山が2つ重なっているなら、その帯域が位相の勝負どころです。山が離れていれば、重なりは少ない。まず、どこでぶつかっているかを知るだけで、触る場所が決まります。</p>
           <p>測り方は、ソロで聴かないことです。ソロでは、位相のズレは分かりません。両方鳴らしたまま、片方のポラリティを切り替えて、太くなる側を選びます。ただし、太く聞こえるほうが正解とは限りません。時間がずれて山ができると、測定値は上がっても、音程がぼやけます。波形で頭を揃えて、もう一度聴いてください。</p>
 
-          <h4>誰にサブを任せるかを決める</h4>
+          <h4 id="sec-4">誰にサブを任せるかを決める</h4>
           <p>順番があります。第一に、一番低い帯域を持つのはキックかベースか、どちらかに決める。第二に、もう一方をハイパスで下げる。25〜35Hzのランブルは、両方から切ってかまいません。第三に、重なっている帯域を1〜2dBだけ引く。第7回で書いたマスキングの処理です。第四に、サイドチェインをかける。第9回の時間設計です。</p>
           <p>この順番を間違えると、位相の打ち消しをEQで隠すことになります。隠した処理は、モニターでは整って聞こえても、別の部屋で崩れます。まず位相、次に帯域、最後に時間です。</p>
           <p>モノ化も効きます。60〜80Hz以下をモノにします。低域のステレオ成分は、片側で位相がずれると片チャンネルだけ痩せます。クラブやPAでは、片側が抜けて聞こえる。第11回のSideのハイパスと同じ考え方で、カットする周波数だけを低域側に置いた処理です。広がりは減りますが、低域の芯は残ります。ここで書いた数値は、私が最初に置く出発点です。曲のキーと、キックの重心を見て動かしてください。</p>
 
-          <h4>AI生成の低域で起きること</h4>
+          <h4 id="sec-5">AI生成の低域で起きること</h4>
           <p>生成音源では、キックとベースを同じモデルが同時に作ります。だから、位相はむしろ揃っていることが多いです。単体で聴くと、驚くほど整っています。私が違和感を持つのは、そのあとの工程です。</p>
           <p>ステム分離をすると、分離の誤差で低域が二重になります。キックのステムにベースの低域が混ざり、ベースのステムにもキックのアタックが残る。分離したあとに、もう一度位相を見てください。分離のツールが変われば、ズレ方も変わります。</p>
           <p>808系の長いサブは、キックのあとを引きずって、次のキックとぶつかります。長さとリリースで切る。切れ目を作るだけでも、低域の帯域が空きます。生成音源は、低域が常に埋まりがちです。鳴っていない瞬間を作る。ハイパスとダイナミックEQで、キックの合間だけ少し下げる。この空きが、次のキックの頭を立てます。</p>
 
-          <h4>小さい音と、片側で確かめる</h4>
+          <h4 id="sec-6">小さい音と、片側で確かめる</h4>
           <p>大きい音では、低域が持ち上がって聞こえます。等ラウドネスの性質で、小さい音では低域が引っ込む。だから、低域の判断は小さい音でしてください。第5回で書いた基準の音量です。</p>
           <p>モノで聴く。片側だけで聴く。片側で消えるなら、モノ化が足りません。コリレーションが低域で0を割るなら、ステレオの低域が原因です。「もっと太く」と上げる前に、打ち消しを疑ってください。上げると、位相のズレが大きい帯域だけが膨らんで、別の部屋で唸ります。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-7">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>キックとベースを同時に鳴らし、片方のポラリティを切り替えて、太くなる側を選んだか。波形の頭も揃っているか</li>
             <li>60〜80Hz以下をモノにしたか。片チャンネルだけで聴いて、低域が消えていないか</li>
@@ -237,46 +251,83 @@
           <div class="mag-cta">次回（第15回）は「ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第3巻より抜粋・再構成。キックとベースの帯域整理、ポラリティと位相の違い、コムフィルタ、低域のモノラル化、ステム分離後の低域の扱いについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-14-sub-bass-kick-phase/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=サブベースとキックの共存 — 60Hz以下の位相と整理&url=https://audioguys.jp/articles/column-14-sub-bass-kick-phase/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-14-sub-bass-kick-phase/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=サブベースとキックの共存 — 60Hz以下の位相と整理&url=https://audioguys.jp/articles/column-14-sub-bass-kick-phase/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
           <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-13-reverb-space-depth/"><span class="r-cat">音響コラム</span><span class="r-title">リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">50Hzでは、5ミリ秒が90度になる</a></li>
+            <li><a href="#sec-2">極性と位相は、別のもの</a></li>
+            <li><a href="#sec-3">まず、鳴っている音程を知る</a></li>
+            <li><a href="#sec-4">誰にサブを任せるかを決める</a></li>
+            <li><a href="#sec-5">AI生成の低域で起きること</a></li>
+            <li><a href="#sec-6">小さい音と、片側で確かめる</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-13-reverb-space-depth/"><span class="r-cat">音響コラム</span><span class="r-title">リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -326,5 +377,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

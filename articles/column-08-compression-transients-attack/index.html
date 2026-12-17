@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第8回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第8回</span>
-      <h1>コンプレッションとトランジェント — アタックを残す</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="アタック・タイムによるトランジェントの残り方を示した図。入力の頭は、速いアタックではしきい値まで削られて平らになり、遅いアタックでは頭が残ったまま胴だけが下がる" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第8回</span>
+          <h1>コンプレッションとトランジェント — アタックを残す</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">音の「前」は、最初の数十ミリ秒で決まる</a></li>
+            <li><a href="#sec-2">コンプレッサーが変えているのは、音量ではなく時間</a></li>
+            <li><a href="#sec-3">数値の出発点</a></li>
+            <li><a href="#sec-4">2段掛けと、パラレル</a></li>
+            <li><a href="#sec-5">ルックアヘッドとオーバーサンプリング</a></li>
+            <li><a href="#sec-6">AI音源のダイナミクスは、すでに平ら</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="アタック・タイムによるトランジェントの残り方を示した図。入力の頭は、速いアタックではしきい値まで削られて平らになり、遅いアタックでは頭が残ったまま胴だけが下がる" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">トランジェントとアタック・タイム</text>
 
       <text x="56" y="48" font-size="9.5" fill="#68746E">① 入力（未加工）</text>
@@ -160,39 +174,39 @@
       <text x="20" y="158" font-size="8" fill="#68746E">アタック・タイムが、頭を潰すか残すかを決めます。</text>
       <text x="20" y="174" font-size="8" fill="#68746E">速い＝平ら、遅い＝頭が残る。GRは2〜4dBから。</text>
     </svg><figcaption>図8　アタック・タイムとトランジェント。入力の頭（左）は、速いアタックでは潰れて平らになり、遅いアタックでは頭が残ったまま胴だけが下がります。ゲインリダクションは2〜4dBから（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>コンプレッサーをかけても音が前に出ない。むしろ平板になった。そんなとき、多くの人はレシオを上げ、スレッショルドを下げます。逆です。今日はコンプレッションの話、とくに「アタックを残す」という一点について書きます。</p>
 
-          <h4>音の「前」は、最初の数十ミリ秒で決まる</h4>
+          <h4 id="sec-1">音の「前」は、最初の数十ミリ秒で決まる</h4>
           <p>キックのアタック、スネアのアタック、声の子音。音が「鳴った」と分かる最初の数十ミリ秒を、トランジェントといいます。この部分には、広い帯域のエネルギーが短時間だけ集中しています。だから耳は、ここで音の位置と種類を判断します。何が、どこで、どれくらいの強さで鳴ったのか。</p>
           <p>音が前に出るかどうかは、このトランジェントが残っているかで、かなり決まります。逆に、どれだけ音量を上げても、頭が潰れていれば「大きいのに遠い」音になります。ラジオやテレビの圧縮音声で、音が近いのに迫力がないと感じるのは、このためです。</p>
 
-          <h4>コンプレッサーが変えているのは、音量ではなく時間</h4>
+          <h4 id="sec-2">コンプレッサーが変えているのは、音量ではなく時間</h4>
           <p>コンプレッサーは「大きい音を下げる道具」と説明されます。間違いではありませんが、実務では不十分です。実際に変えているのは、時間軸に沿った音量の形、つまりエンベロープです。しきい値を超えた部分を、どれくらいの速さで下げ始め、どれくらいの速さで戻すか。この2つの時間が、音の形をつくります。</p>
           <p>アタック・タイムは、しきい値を超えてから圧縮が効き始めるまでの時間です。ここが短いと、トランジェントの頭から圧縮がかかり、山が削られます。長いと、頭はそのまま通り、少し後ろから圧縮がかかる。同じレシオ、同じしきい値でも、アタック・タイムだけで音の印象は別物になります。</p>
           <p>リリース・タイムは、しきい値を下回ってから元の音量に戻るまでの時間です。短すぎると、波形が細かく上下して「ポンピング」が起きます。長すぎると、次の音の頭が下がったままになります。アタックとリリースは、必ず2つセットで決めます。</p>
 
-          <h4>数値の出発点</h4>
+          <h4 id="sec-3">数値の出発点</h4>
           <p>現場で迷ったときの出発点を置いておきます。しきい値は、ゲインリダクションが2〜4dBになるあたり。レシオは2:1〜4:1。アタックは、キックとスネアで10〜30ms、ボーカルで5〜15ms、ベースで20〜40ms。リリースは80〜250ms。これは正解ではなく、そこから耳で詰めるためのスタートです。</p>
           <p>考え方はシンプルです。頭を残したいならアタックを遅くする。胴を揃えたいなら速くする。ボーカルで語頭をはっきりさせたいなら、5〜15msの範囲で、子音が抜ける位置を探します。キックでアタックだけ残して胴を沈めたいなら、30ms前後から試します。</p>
           <p>ひとつ注意があります。アタックを遅くしすぎると、圧縮が効く前に音が通りすぎて、聴感上は「何もしていない」に近づきます。ゲインリダクションのメーターだけが動いていて、音が変わらない。そのときは、しきい値かレシオを見直します。時間だけをいじり続けると、迷います。</p>
 
-          <h4>2段掛けと、パラレル</h4>
+          <h4 id="sec-4">2段掛けと、パラレル</h4>
           <p>1台で大きく動かすより、軽く2段掛けるほうが扱いやすい場面があります。1段目でトランジェントを整え、2段目で全体の密度を揃える。1段あたりのゲインリダクションは1〜3dBに抑える。すると、耳慣れした「潰れた音」になりにくく、時間の形を細かく決められます。</p>
           <p>パラレル圧縮も有効です。原音を残したまま、強く潰した信号を下に混ぜる。原音のトランジェントはそのまま残り、混ぜた分だけ密度と厚みが増します。ドラムのバスやボーカルで使いやすい方法です。注意点は、混ぜる信号のアタックを潰しすぎないこと。原音と足したときに、頭が二重に聴こえることがあります。位相とタイミングを必ず確認します。</p>
 
-          <h4>ルックアヘッドとオーバーサンプリング</h4>
+          <h4 id="sec-5">ルックアヘッドとオーバーサンプリング</h4>
           <p>ルックアヘッドは、入力を少し先読みして圧縮をかける機能です。速いアタックを安全にかけられますが、先読みの分だけ音の頭がわずかに下がる（プリ・トランジェント）ことがあります。マスタリングのリミッターでは当たり前に使われますが、個別トラックで強くかけると、アタックの「立ち上がり」が丸くなります。</p>
           <p>速いアタックと高いレシオを組み合わせると、非線形な処理で高域が折り返す（エイリアシング）ことがあります。DAWのオーバーサンプリングをオンにすると、耳につく濁りが減ることがあります。処理順は、まず時間を決め、次に音色を確認する。順番を逆にすると、何を直しているのか分からなくなります。</p>
 
-          <h4>AI音源のダイナミクスは、すでに平ら</h4>
+          <h4 id="sec-6">AI音源のダイナミクスは、すでに平ら</h4>
           <p>生成した音源は、最初から圧縮がかかったような音で出てくることが多いです。トランジェントが揃い、曲中の音量差が小さく、各パートの密度が均一。人の演奏にある「強く叩いた一発」が少ない。これは学習の結果で、多くの曲の平均に寄っているからです。</p>
           <p>だから、AI音源にさらにコンプレッションを重ねると、すぐに平板になります。まず疑うべきは、コンプレッサーの設定ではなく、素材の段階です。トランジェント・シェイパーで頭を立て、必要なところだけ弱く圧縮する。ダイナミクスを「作る」のではなく、「戻す」感覚です。</p>
           <p>もう一つ、検出の話を補足します。生成物らしさの手がかりの一つが、揃いすぎたトランジェントです。コンプレッサーで潰すと、この特徴は強まります。逆に、頭を立てて揺らぎを戻すと、人の演奏に近づきます。ただし、それを目的にしないこと。音が良くなるから結果としてそうなる、という順番です。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-7">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>ゲインリダクションは2〜4dBに収まっているか。メーターが常時5dB以上動くなら、しきい値かレシオが高すぎる</li>
             <li>アタックを遅くしたとき、頭が残っているか。バイパスと行き来して、前に出る感じが増えているか</li>
@@ -202,46 +216,83 @@
           <div class="mag-cta">次回（第9回）は「サイドチェインとグルーヴ — 沈む時間をデザインする」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。アタック・リリースとトランジェント、パラレル圧縮、ルックアヘッドとエイリアシングについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-08-compression-transients-attack/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=コンプレッションとトランジェント — アタックを残す&url=https://audioguys.jp/articles/column-08-compression-transients-attack/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-08-compression-transients-attack/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=コンプレッションとトランジェント — アタックを残す&url=https://audioguys.jp/articles/column-08-compression-transients-attack/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
           <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">音の「前」は、最初の数十ミリ秒で決まる</a></li>
+            <li><a href="#sec-2">コンプレッサーが変えているのは、音量ではなく時間</a></li>
+            <li><a href="#sec-3">数値の出発点</a></li>
+            <li><a href="#sec-4">2段掛けと、パラレル</a></li>
+            <li><a href="#sec-5">ルックアヘッドとオーバーサンプリング</a></li>
+            <li><a href="#sec-6">AI音源のダイナミクスは、すでに平ら</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -291,5 +342,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

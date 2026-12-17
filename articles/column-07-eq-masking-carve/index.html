@@ -97,18 +97,31 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第7回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第7回</span>
-      <h1>EQは「引く」から始める — マスキングを解く3つの帯域</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="周波数帯域ごとの音の重なりを示した図。キックとベースが100〜200Hz、こもりが250〜500Hz、プレゼンスが2〜4kHzで重なり、主役以外を1〜3dB下げる場所を斜線で示す" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第7回</span>
+          <h1>EQは「引く」から始める — マスキングを解く3つの帯域</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">濁りの正体は、マスキング</a></li>
+            <li><a href="#sec-2">覚える帯域は、3つでいい</a></li>
+            <li><a href="#sec-3">手順 — 4つの順番</a></li>
+            <li><a href="#sec-4">引きすぎないための目安</a></li>
+            <li><a href="#sec-5">AI音源で、とくにぶつかりやすい理由</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="周波数帯域ごとの音の重なりを示した図。キックとベースが100〜200Hz、こもりが250〜500Hz、プレゼンスが2〜4kHzで重なり、主役以外を1〜3dB下げる場所を斜線で示す" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">帯域のぶつかりと、引く場所</text>
 
       <line x1="56" y1="190" x2="684" y2="190" stroke="#DCE5DE" stroke-width="1"/>
@@ -173,41 +186,41 @@
       <text x="20" y="168" font-size="8" fill="#68746E">A 100〜200Hz キックとベースの胴／B 250〜500Hz こもり。</text>
       <text x="20" y="181" font-size="8" fill="#68746E">C 2〜4kHz プレゼンス。主役以外を1〜3dB下げます。</text>
     </svg><figcaption>図7　帯域のぶつかりと、引く場所。100〜200Hzはキックとベースの胴、250〜500Hzはこもり、2〜4kHzはプレゼンス。主役を1つ決めて、相手側を1〜3dBだけ下げます（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>ミックスが濁る。音が前に出ない。音量を上げても迫力が出ない。そういうとき、最初に疑うのは帯域です。今日はEQの話、とくに「引く」という作業について書きます。足す前に、引く。この順番を守るだけで、同じ素材が別の音になります。</p>
 
-          <h4>濁りの正体は、マスキング</h4>
+          <h4 id="sec-1">濁りの正体は、マスキング</h4>
           <p>二つの音が同じ帯域で重なると、大きい方が小さい方を聞こえにくくします。これをマスキングといいます。ミックスでは、これが常に起きています。キックとベースは低域で、ボーカルとギターは中域で、シンバルとハイハットは高域で、同じ場所を取り合っている。</p>
           <p>厄介なのは、マスキングが「濁り」としてしか聞こえないことです。原因が見えないので、多くの人は音量を上げます。すると重なりがさらに増え、聴き手は疲れ、マスターは平らになる。帯域を整理せずに音量で押すと、音は大きくなるのに情報は増えません。</p>
           <p>だから、EQの仕事は「足す」ではなく「空ける」になります。何かを目立たせたいとき、その音を持ち上げるのではなく、邪魔している音を下げる。結果は同じでも、ミックス全体の余裕が違ってきます。</p>
 
-          <h4>覚える帯域は、3つでいい</h4>
+          <h4 id="sec-2">覚える帯域は、3つでいい</h4>
           <p>ぶつかりやすい場所は、経験上かなり限られています。全部を覚える必要はありません。次の3つだけで、ほとんどの「濁り」と「抜けなさ」は説明できます。</p>
           <p><b>A. 100〜200Hz — キックとベースの胴。</b>低域の土台が重なる場所です。キックの胴と、ベースの基音から2倍音がここに来ます。両方を同じように鳴らすと、低域が膨らんで、速いパッセージが団子になります。曲の土台をどちらが担うかを決めて、もう片方を1〜3dB下げます。</p>
           <p><b>B. 250〜500Hz — こもり（マッド）。</b>ボーカルの倍音、パッド、ギターの低域、スネアの胴が重なる場所です。ここが盛り上がると「段ボールの中から聴いている」ような音になります。広めのQで1〜2dB下げると、急に抜けが出ます。ただし下げすぎると薄くなるので、量は慎重に。</p>
           <p><b>C. 2〜4kHz — プレゼンス。</b>ボーカルの子音、スネアのアタック、ギターの抜けが集まる帯域です。人間の耳がいちばん敏感なところなので、少しの変化が大きく聞こえます。主役を1つ決めて、伴奏側をここで下げる。逆に、主役を持ち上げると耳が痛くなるので、まず引き算で考えます。</p>
           <p>どの帯域も、やることは同じです。「その帯域でいちばん聴こえてほしい音」を1つ決め、それ以外を下げる。3つの帯域で3回繰り返すだけで、ミックスの見通しが変わります。</p>
 
-          <h4>手順 — 4つの順番</h4>
+          <h4 id="sec-3">手順 — 4つの順番</h4>
           <p>実際の作業は、次の順番で進めます。ソロで追い込むより、全曲を通したままの方が早く決まります。</p>
           <p><b>1. ソロを切る。</b>全曲を流したまま、問題の帯域を聴きます。ソロで聴くと、他の音との関係が消えて、判断の基準がなくなります。マスキングは「関係」の問題なので、関係を残したまま聴くのが原則です。</p>
           <p><b>2. 主役を決める。</b>その帯域で、聴き手に届いてほしい音を1つ選びます。キックかベースか。リードボーカルかギターか。迷ったら、曲のジャンルと歌詞の主題で決めます。</p>
           <p><b>3. 相手を下げる。</b>主役以外の音を、1〜3dB、広めのQ（0.7〜1.5）で下げます。まず引く。ブーストは最後の手段です。</p>
           <p><b>4. 戻して確認する。</b>バイパスで引く前と後を行き来します。引いた後に「静かになった」と感じたら、引きすぎか、帯域がずれています。「広がった」「他の音が聴こえるようになった」なら成功です。</p>
 
-          <h4>引きすぎないための目安</h4>
+          <h4 id="sec-4">引きすぎないための目安</h4>
           <p>EQで一番多い失敗は、削りすぎです。削った直後は「クリアになった」と感じますが、10分後に聴くと痩せている。これは、耳が変化に慣れるからです。だから、判断は時間を置いて2回行います。</p>
           <p>目安を数字で置くなら、1か所あたり1〜3dB、Qは0.7〜1.5、動かす場所は3か所まで。狭いQで深く削ると、その帯域だけ位相が回り、音が不自然に痩せます。低域を大きく削る場合は、リニアフェーズのEQも選択肢に入ります。</p>
           <p>もう一つ。EQは「足りないから足す」道具だと思われがちですが、実際には「ぶつかっているから空ける」道具です。ブーストを重ねると、マスキングが増えて、またブーストが必要になる。この循環に入ると、ミックスはどんどん窮屈になります。</p>
 
-          <h4>AI音源で、とくにぶつかりやすい理由</h4>
+          <h4 id="sec-5">AI音源で、とくにぶつかりやすい理由</h4>
           <p>生成した音源は、最初から「完成した音」として出てきます。ステムに分かれていない場合、個別の帯域整理はできません。そして、全体が均一に密なことが多い。多くの曲を学習した結果、各要素が同じ帯域をほどよく埋めた、平均的なミックスになっているからです。</p>
           <p>対処は2つです。ひとつは、ステム分離してから住み分けをやり直す。もうひとつは、マルチバンドやダイナミックEQで、ぶつかっている帯域だけを動的に下げる。静的なEQでは、常に削ると痩せますが、動的なら必要な瞬間だけ空けられます。</p>
           <p>補足すると、高域のリンギングを削るEQは、AI検出の信頼度にも影響します。ただし、それを目的にしないこと。音を良くするために削った結果として、生成物らしさが減る。順番は、いつも音が先です。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-6">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>その帯域の主役を1つ決めたか。決めずにEQを動かすと、後で必ず戻る</li>
             <li>1か所あたり3dB以内、動かした場所は3か所以内に収まっているか</li>
@@ -217,46 +230,82 @@
           <div class="mag-cta">次回（第8回）は「コンプレッションとトランジェント — アタックを残す」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。マスキング、Qと位相、ダイナミックEQについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-07-eq-masking-carve/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=EQは「引く」から始める — マスキングを解く3つの帯域&url=https://audioguys.jp/articles/column-07-eq-masking-carve/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-07-eq-masking-carve/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=EQは「引く」から始める — マスキングを解く3つの帯域&url=https://audioguys.jp/articles/column-07-eq-masking-carve/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
           <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">濁りの正体は、マスキング</a></li>
+            <li><a href="#sec-2">覚える帯域は、3つでいい</a></li>
+            <li><a href="#sec-3">手順 — 4つの順番</a></li>
+            <li><a href="#sec-4">引きすぎないための目安</a></li>
+            <li><a href="#sec-5">AI音源で、とくにぶつかりやすい理由</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -306,5 +355,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

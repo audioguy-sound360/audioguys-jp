@@ -51,6 +51,15 @@ SECTIONS = {
     "column": ("#column", "音響コラム"),
 }
 
+# アーカイブ / ホームの「すべて見る →」用、3つの大グループ
+SECTION_MEMBERS = {
+    "news": ["news", "platform", "copyright", "tools"],
+    "sound": ["mastering", "atmos", "plugins", "books"],
+    "column": ["column"],
+}
+CAT_TO_GROUP = {cat: gid for gid, cats in SECTION_MEMBERS.items() for cat in cats}
+GROUP_LABELS = {"news": "AI音楽ニュース", "sound": "Sound & Creation", "column": "音響コラム"}
+
 # ── AUDIOGUYS Plugins 6種（色番号は audioguysplugins.com と共通） ──
 PLUGIN_URL = "https://audioguysplugins.com/?lang=jp"
 PLUGINS = [
@@ -148,6 +157,7 @@ META = {
 ARTICLE_CSS = """
 /* ── 個別記事ページ ───────────────────────────── */
 .article-wrap { max-width: 860px; }
+.article-shell { max-width: 1160px; }
 .crumb { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12.5px; color: var(--muted); margin: 22px 0 18px; }
 .crumb a { color: var(--c2); }
 .crumb a:hover { text-decoration: underline; }
@@ -155,6 +165,47 @@ ARTICLE_CSS = """
 .article-page h1 { font-size: 30px; line-height: 1.45; font-weight: 900; margin: 12px 0 14px; letter-spacing: -0.01em; }
 .article-page .byline { font-size: 13px; color: var(--muted); margin: 0 0 20px; }
 .article-page .fig { margin: 4px 0 24px; }
+.article-body h2, .article-body h3, .article-body h4 { scroll-margin-top: calc(var(--header-h) + 20px); }
+
+/* 記事 2段レイアウト：左＝本文 / 右＝スティッキー・サイドバー（1024px 以上） */
+.article-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: stretch; }
+.article-main { min-width: 0; }
+.article-side { min-width: 0; }
+.article-side-inner { display: flex; flex-direction: column; gap: 16px; }
+.article-side .side-card { display: block; gap: 0; font-size: 13px; font-weight: 400; }
+.article-side .side-card a { white-space: normal; }
+.side-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 16px; box-shadow: var(--card-shadow); }
+.side-card-label { display: block; font-family: var(--font-latin); font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; color: var(--c3); margin: 0 0 10px; }
+.toc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.toc-list li { min-width: 0; }
+.toc-list a { display: flex; gap: 8px; align-items: flex-start; font-size: 12.5px; line-height: 1.55; color: var(--ink); padding: 6px 8px 6px 6px; border-left: 2px solid transparent; border-radius: 0 7px 7px 0; transition: background .15s ease, color .15s ease, border-color .15s ease; }
+.toc-list a::before { content: ""; width: 5px; height: 5px; border-radius: 999px; background: var(--c3); flex-shrink: 0; margin-top: 0.6em; }
+.toc-list a:hover { background: var(--tint-strong); color: var(--c1); }
+.toc-list a.is-active { border-left-color: var(--c3); background: var(--tint-strong); color: var(--c1); font-weight: 700; }
+.side-rel-list { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.side-rel-list a { display: block; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--tint); transition: background .15s ease, border-color .15s ease; }
+.side-rel-list a:hover { background: var(--tint-strong); border-color: var(--c2); }
+.side-rel-list .r-cat { display: block; font-family: var(--font-latin); font-size: 10px; letter-spacing: 0.08em; font-weight: 700; color: var(--c3); margin-bottom: 2px; }
+.side-rel-list .r-title { display: block; font-size: 12.5px; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.side-more { display: inline-block; font-size: 12px; font-weight: 700; color: var(--c2); }
+.side-more:hover { color: var(--c1); text-decoration: underline; }
+.side-yt { display: block; background: var(--ink); border-color: var(--ink); color: var(--bg); padding: 18px 18px 16px; transition: transform .15s ease, box-shadow .15s ease; }
+.side-yt:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(47,93,80,0.22); }
+.side-yt .side-card-label { color: var(--gold-ink); margin-bottom: 8px; }
+.side-yt strong { display: block; font-size: 14px; font-weight: 900; line-height: 1.45; margin-bottom: 2px; }
+.side-yt .yt-handle { display: block; font-family: var(--font-latin); font-size: 11.5px; color: var(--hero-mut); letter-spacing: 0.04em; margin-bottom: 8px; }
+.side-yt p { margin: 0 0 12px; font-size: 12px; line-height: 1.65; color: var(--hero-soft); }
+.side-yt .yt-cta { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; color: var(--btn-ink); background: var(--c3); border-radius: 999px; padding: 5px 12px; }
+.side-yt .yt-cta::before { content: ""; width: 0; height: 0; border-left: 7px solid var(--btn-ink); border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; }
+.toc-inline { display: none; }
+
+@media (min-width: 1024px) {
+  .article-layout { grid-template-columns: minmax(0, 1fr) 290px; gap: 32px; }
+  .article-side-inner { position: sticky; top: calc(var(--header-h) + 20px); max-height: calc(100vh - var(--header-h) - 40px); overflow-y: auto; overscroll-behavior: contain; padding-right: 4px; scrollbar-width: thin; }
+  .article-side-inner::-webkit-scrollbar { width: 5px; }
+  .article-side-inner::-webkit-scrollbar-thumb { background: var(--line); border-radius: 999px; }
+}
+
 .article-share { display: flex; gap: 10px; flex-wrap: wrap; margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); }
 .article-share a { font-size: 13px; font-weight: 700; color: var(--c2); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; }
 .article-share a:hover { background: var(--tint-strong); }
@@ -175,8 +226,11 @@ ARTICLE_CSS = """
 .article-back a:hover { color: var(--c2); }
 .archive { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 34px 40px; box-shadow: var(--card-shadow); margin-bottom: 40px; }
 .archive h1 { font-size: 27px; font-weight: 900; margin: 0 0 6px; }
-.archive p.lede { color: var(--muted); font-size: 13.5px; margin: 0 0 22px; }
+.archive p.lede { color: var(--muted); font-size: 13.5px; margin: 0 0 18px; }
+.archive-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
 .archive .group { margin-top: 26px; }
+.archive .group[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
+.archive .group[hidden] { display: none !important; }
 .archive .group h2 { font-size: 15px; letter-spacing: 0.06em; color: var(--c3); font-weight: 700; margin: 0 0 10px; font-family: 'Space Grotesk', sans-serif; }
 .archive ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .archive li a { display: block; border-left: 3px solid var(--c2); padding: 2px 0 2px 14px; }
@@ -195,10 +249,27 @@ ARTICLE_CSS = """
 .ed-author h3 { font-size: 15.5px; margin: 0 0 2px; }
 .ed-author .ed-role { font-family: var(--font-latin); font-size: 11.5px; color: var(--c3); font-weight: 700; letter-spacing: .06em; margin: 0 0 8px; }
 .ed-author p { font-size: 14px; margin: 0; }
+
+@media (max-width: 1023px) {
+  .article-side { padding: 0; }
+  .article-side .side-card.toc { display: none; }
+  .article-side-inner { gap: 12px; }
+  .toc-inline { display: block; margin: 0 0 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--tint); padding: 0 14px; }
+  .toc-inline summary { cursor: pointer; font-size: 12.5px; font-weight: 700; color: var(--c2); padding: 11px 2px; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .toc-inline summary::-webkit-details-marker { display: none; }
+  .toc-inline summary::after { content: "＋"; color: var(--c3); font-family: var(--font-latin); }
+  .toc-inline[open] summary::after { content: "−"; }
+  .toc-inline .toc-list { border-top: 1px solid var(--line); padding: 8px 0 10px; }
+  .toc-inline .toc-list a { padding: 4px 0; font-size: 13px; }
+  .toc-inline .toc-list a:hover { background: transparent; }
+}
+
 @media (max-width: 720px) {
-  .article-wrap { padding: 0; }
+  .article-wrap, .article-shell { padding: 0; }
   .article-page { padding: 24px 18px 24px; border-radius: 0; border-left: 0; border-right: 0; }
   .article-page h1 { font-size: 21.5px; }
+  .article-layout { gap: 18px; }
+  .article-side { padding: 0 14px 30px; }
   .archive { padding: 22px 18px; margin: 0 14px 30px; }
   .archive h1 { font-size: 21px; }
   .crumb { padding: 0 18px; }
@@ -260,6 +331,38 @@ def strip_tags(s: str) -> str:
     s = re.sub(r"<[^>]+>", " ", s)
     s = html.unescape(s)
     return re.sub(r"\s+", " ", s).strip()
+
+
+HEADING_TAG_RE = re.compile(r"<(h[234])((?:\s[^>]*)?)>(.*?)</\1>", re.S | re.I)
+
+
+def inject_heading_ids(body: str):
+    """本文の見出し(h2/h3/h4)に一意の id を付与し、目次用の (id, text) 一覧を返す。"""
+    seen = set(re.findall(r'\bid="([^"]+)"', body))
+    toc = []
+    counter = 0
+
+    def repl(m):
+        nonlocal counter
+        tag, attrs, inner = m.group(1).lower(), m.group(2) or "", m.group(3)
+        existing = re.search(r'id="([^"]+)"', attrs)
+        if existing:
+            hid = existing.group(1)
+        else:
+            counter += 1
+            hid = f"sec-{counter}"
+            while hid in seen:
+                counter += 1
+                hid = f"sec-{counter}"
+            seen.add(hid)
+            attrs = attrs + f' id="{hid}"'
+        text = strip_tags(inner)
+        if text:
+            toc.append((hid, text))
+        return f"<{tag}{attrs}>{inner}</{tag}>"
+
+    new_body = HEADING_TAG_RE.sub(repl, body)
+    return new_body, toc
 
 
 def resolve(a):
@@ -326,6 +429,89 @@ def head_common(title, desc, url, og_image, kind="website", extra=""):
   <link rel="stylesheet" href="/assets/article.css" />
 """
 
+
+ARTICLE_JS = """<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+"""
+
+ARCHIVE_JS = """<script>
+(function () {
+  var GROUPS = ['news', 'sound', 'column'];
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.archive .group[id]'));
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.archive-filter .pill[data-group]'));
+  if (!groups.length || !btns.length) return;
+  function setActive(g) {
+    btns.forEach(function (b) {
+      var on = b.getAttribute('data-group') === g;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  function apply(g, scroll) {
+    setActive(g);
+    groups.forEach(function (el) { el.hidden = !(g === 'all' || el.id === g); });
+    if (g === 'all') {
+      if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+      if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      if (history.replaceState) history.replaceState(null, '', '#' + g);
+      if (scroll) {
+        var el = document.getElementById(g);
+        if (el) {
+          var top = el.getBoundingClientRect().top + window.scrollY - 84;
+          window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+        }
+      }
+    }
+  }
+  function fromHash() {
+    var h = (location.hash || '').replace('#', '');
+    if (GROUPS.indexOf(h) !== -1) {
+      apply(h, false);
+      window.scrollTo(0, 0);
+      setTimeout(function () { window.scrollTo(0, 0); }, 0);
+      setTimeout(function () { window.scrollTo(0, 0); }, 120);
+    } else {
+      apply('all', false);
+    }
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-group'), false); });
+  });
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
+  window.addEventListener('load', function () {
+    var h = (location.hash || '').replace('#', '');
+    if (GROUPS.indexOf(h) !== -1) {
+      window.scrollTo(0, 0);
+      setTimeout(function () { window.scrollTo(0, 0); }, 60);
+    }
+  });
+})();
+</script>
+"""
 
 HEADER = """  <header>
     <div class="wrap nav-bar">
@@ -454,8 +640,41 @@ def article_page(a, r, all_arts, resolved, figs, modified):
     og = f"{SITE}/assets/og/{r['slug']}.png"
     fig_html = ""
     if a["figId"] and a["figId"] in figs:
-        fig_html = (f'        <figure class="fig">{figs[a["figId"]]}'
+        fig_html = (f'          <figure class="fig">{figs[a["figId"]]}'
                     f'<figcaption>{a["figCaption"]}</figcaption></figure>\n')
+
+    body_html, toc = inject_heading_ids(a["body"])
+    toc_items = "".join(
+        f'            <li><a href="#{hid}">{esc(text)}</a></li>\n'
+        for hid, text in toc)
+    toc_card = ""
+    toc_inline = ""
+    if toc:
+        toc_card = f"""        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+{toc_items}          </ol>
+        </nav>
+
+"""
+        toc_inline = f"""          <details class="toc-inline">
+            <summary>目次（全{len(toc)}項目）</summary>
+            <ol class="toc-list">
+{toc_items}            </ol>
+          </details>
+"""
+
+    # サイドバー用：同じ大セクション（ニュース / サウンド / コラム）の最新記事 3件
+    sec_group = CAT_TO_GROUP.get(a["cat"], "news")
+    peers = [x for x in all_arts
+             if x["key"] != a["key"] and CAT_TO_GROUP.get(x["cat"], "news") == sec_group]
+    peers.sort(key=lambda x: (resolved[x["key"]]["date"], x["key"]), reverse=True)
+    peers = peers[:3] or related_pick(a, all_arts, resolved)
+    side_rel = "".join(
+        f'              <li><a href="/articles/{resolved[x["key"]]["slug"]}/">'
+        f'<span class="r-cat">{esc(resolved[x["key"]]["cat_label"])}</span>'
+        f'<span class="r-title">{esc(x["title"])}</span></a></li>\n'
+        for x in peers)
 
     rel_html = "".join(
         f'                <li><a href="/articles/{resolved[x["key"]]["slug"]}/">'
@@ -471,15 +690,15 @@ def article_page(a, r, all_arts, resolved, figs, modified):
     nos = related_plugin_nos(a)
     plugin_html = ""
     if nos:
-        plugin_html = f"""    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        plugin_html = f"""        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           {chips_html(nos)}
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="{PLUGIN_URL}" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="{PLUGIN_URL}" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
 """
 
@@ -527,48 +746,71 @@ def article_page(a, r, all_arts, resolved, figs, modified):
 {head_common(a['title'] + ' | AUDIOGUYS.JP', r['desc'], url, og, 'article', chat_extra(r))}{jsonld}</head>
 <body>
 {HEADER}
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/{r['section_anchor']}">{esc(r['cat_label'])}</a><span>›</span>
       <span aria-current="page">{esc(a['tag'])}</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">{esc(a['tag'])}</span>
-      <h1>{a['title']}</h1>
-      <p class="byline">{a['meta']}{read}</p>
-{fig_html}      <div class="modal-body article-body">
-{a['body']}
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">{esc(a['tag'])}</span>
+          <h1>{a['title']}</h1>
+          <p class="byline">{a['meta']}{read}</p>
+{toc_inline}{fig_html}          <div class="modal-body article-body">
+{body_html}
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/{url}" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="{share_url}" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+{plugin_html}        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+{rel_html}          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
       </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/{url}" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="{share_url}" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+{toc_card}          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+{side_rel}            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
 
-{plugin_html}    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
-{rel_html}      </ul>
-    </section>
-
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
-
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
 {FOOTER}
-</body>
+{ARTICLE_JS}</body>
 </html>
 """
     return page
@@ -584,14 +826,25 @@ def archive_page(by_section, resolved, modified):
     desc = "AUDIOGUYS.JP の全記事アーカイブ。AI音楽のプラットフォーム政策・著作権、AI音源のマスタリング、Dolby Atmos / 空間音響、プラグイン、著書『バランス・エンジニアの手帖』の音響コラムを一覧できます。"
     og = f"{SITE}/assets/og/og-default.png"
     groups = ""
-    for label, items in by_section:
+    for gid, label, items in by_section:
         lis = "".join(
-            f'          <li><a href="/articles/{resolved[x["key"]]["slug"]}/">'
+            f'            <li><a href="/articles/{resolved[x["key"]]["slug"]}/">'
             f'<span class="a-title">{x["title"]}</span>'
             f'<span class="a-meta">{resolved[x["key"]]["date"]}'
             f'{(chr(32) + chr(183) + chr(32) + "読了 " + resolved[x["key"]]["read"] + "分") if resolved[x["key"]]["read"] else ""}</span></a></li>\n'
             for x in items)
-        groups += f'        <div class="group"><h2>{esc(label)}</h2><ul>\n{lis}        </ul></div>\n'
+        groups += (f'        <div class="group" id="{gid}">\n'
+                   f'          <h2>{esc(label)}</h2>\n'
+                   f'          <ul>\n{lis}          </ul>\n'
+                   f'        </div>\n')
+
+    filter_html = """        <div class="archive-filter" role="group" aria-label="カテゴリで絞り込む">
+          <button class="pill active" type="button" data-group="all" aria-pressed="true">すべて</button>
+          <button class="pill" type="button" data-group="news" aria-pressed="false">ニュース</button>
+          <button class="pill" type="button" data-group="sound" aria-pressed="false">サウンド</button>
+          <button class="pill" type="button" data-group="column" aria-pressed="false">音響コラム</button>
+        </div>
+"""
 
     jsonld = f"""  <script type="application/ld+json">
   {{
@@ -616,10 +869,10 @@ def archive_page(by_section, resolved, modified):
     <div class="archive">
       <h1>記事アーカイブ</h1>
       <p class="lede">AI音楽ニュース、AI音源のマスタリング、Dolby Atmos / 空間音響、プラグイン、著書『バランス・エンジニアの手帖』の音響コラム。すべての記事を個別ページで読めます。</p>
-{groups}    </div>
+{filter_html}{groups}    </div>
   </main>
 {FOOTER}
-</body>
+{ARCHIVE_JS}</body>
 </html>
 """
 
@@ -942,7 +1195,26 @@ def ensure_ga(text: str) -> str:
     return text.replace("</head>", GA_SNIPPET + "</head>", 1)
 
 
+def ensure_see_all(src: str) -> str:
+    """ホームの #news / #sound / #column 見出しに「すべて見る →」リンクを保証する（冪等）。"""
+    for sid in ("news", "sound", "column"):
+        link = f'<a class="see-all" href="/articles/#{sid}">すべて見る →</a>'
+        if link in src:
+            continue
+        m = re.search(
+            rf'(<section[^>]*\bid="{sid}"[^>]*>\s*<div class="section-head"[^>]*>)(.*?)(</div>)',
+            src, re.S)
+        if not m:
+            continue
+        inner = m.group(2).rstrip()
+        new_inner = inner + f'\n        {link}\n      '
+        src = src[:m.start(2)] + new_inner + src[m.end(2):]
+    return src
+
+
 def rewire_index(src, arts, resolved, modified):
+    src = ensure_see_all(src)
+
     def slug(key):
         return resolved[key]["slug"]
 
@@ -1059,15 +1331,15 @@ def main():
         (d / "index.html").write_text(
             article_page(a, r, arts, resolved, figs, modified), encoding="utf-8")
 
-    order = [("AI音楽ニュース", ["news", "platform", "copyright", "tools"]),
-             ("Sound & Creation", ["mastering", "atmos", "plugins", "books"]),
-             ("音響コラム", ["column"])]
+    order = [("news", GROUP_LABELS["news"], SECTION_MEMBERS["news"]),
+             ("sound", GROUP_LABELS["sound"], SECTION_MEMBERS["sound"]),
+             ("column", GROUP_LABELS["column"], SECTION_MEMBERS["column"])]
     by_section = []
-    for label, cats in order:
+    for gid, label, cats in order:
         items = [a for a in arts if a["cat"] in cats]
         items.sort(key=lambda x: resolved[x["key"]]["date"], reverse=True)
         if items:
-            by_section.append((label, items))
+            by_section.append((gid, label, items))
     (ROOT / "articles" / "index.html").write_text(
         archive_page(by_section, resolved, modified), encoding="utf-8")
 

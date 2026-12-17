@@ -97,18 +97,33 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第12回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第12回</span>
-      <h1>ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="歯擦音が4〜10kHz、とくに5〜8kHzにピークを持つボーカルのスペクトルと、Split-bandディエッサーが5kHz以上の高域だけを2〜4dB下げ、アタック0.5〜2ms・リリース20〜50msで戻る様子を示す模式図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第12回</span>
+          <h1>ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">歯擦音は、一瞬だけ高い</a></li>
+            <li><a href="#sec-2">EQで削るか、ディエッサーで下げるか</a></li>
+            <li><a href="#sec-3">WidebandとSplit-band — 2つの型</a></li>
+            <li><a href="#sec-4">実務の順序 — 探す、測る、決める</a></li>
+            <li><a href="#sec-5">チェーンのどこに置くか</a></li>
+            <li><a href="#sec-6">数値の出発点</a></li>
+            <li><a href="#sec-7">AI生成ボーカルの歯擦音</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="歯擦音が4〜10kHz、とくに5〜8kHzにピークを持つボーカルのスペクトルと、Split-bandディエッサーが5kHz以上の高域だけを2〜4dB下げ、アタック0.5〜2ms・リリース20〜50msで戻る様子を示す模式図" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="24" font-size="12" font-weight="700" fill="#2F5D50">ディエッサーと歯擦音 — 刺さる帯域だけを、刺さる瞬間だけ下げる</text>
 
       <text x="40" y="46" font-size="9.5" fill="#68746E">ボーカルのスペクトル（模式）</text>
@@ -179,28 +194,28 @@
       <line x1="20" y1="174" x2="34" y2="174" stroke="#68746E" stroke-width="3"/>
       <text x="40" y="177" font-size="7.5" fill="#68746E">Wideband：全体を下げる。「サ」が「シャ」に</text>
     </svg><figcaption>図12　歯擦音は4〜10kHz、とくに5〜8kHzに短いピークとして現れます。右はSplit-bandの動作で、5kHz以上の高域だけを2〜4dB下げ、アタック0.5〜2ms・リリース20〜50msで戻します（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、M/S処理で芯と広がりを分ける話を書きました。今日はその続きで、ボーカルの歯擦音の話です。「サ」「シ」「ス」が刺さる。6kHzを削ると、声全体が曇る。ディエッサーをかけても、なぜか耳につく。この3つは、よく同じ場所で起きます。</p>
 
-          <h4>歯擦音は、一瞬だけ高い</h4>
+          <h4 id="sec-1">歯擦音は、一瞬だけ高い</h4>
           <p>歯擦音（しさつおん）は、歯の間から息を擦らせて出す音です。日本語なら「サ」「シ」「ス」「セ」「ソ」、「シャ」「シュ」「ショ」、「ツ」、英語なら s、sh、z、ts。空気の流れが狭い隙間を通ることで、広い帯域にノイズが立ちます。エネルギーが集まるのは4〜10kHz、とくに5〜8kHzです。</p>
           <p>母音は、声帯の振動が共鳴して、長く続く音です。子音は違います。数十ミリ秒の、短い出来事です。だから、平均の音量では見えません。メーターはおとなしいのに、耳だけが痛い。録音したボーカルを聴いて「なんだか刺さる」と感じるとき、多くの場合はこの短いピークが原因です。</p>
           <p>耳の感度も関係します。人の聴覚は2〜5kHzあたりが最も敏感で、5〜8kHzの短いピークは「大きい」ではなく「痛い」として届きます。しかも、歯擦音は曲の中で何度も繰り返されます。1回なら気にならない音が、30回重なると曲の印象になります。</p>
           <p>厄介なのは、この帯域が工程の途中で大きくなりやすいことです。マイクの特性、プリアンプ、コンプレッサー、サチュレーション、リバーブ。どれも歯擦音を持ち上げる方向に働くことがあります。とくにコンプレッサーは、サ行の瞬間だけ大きくゲインを下げ、そのあと戻す。この動きが、歯擦音の前後を強調します。</p>
 
-          <h4>EQで削るか、ディエッサーで下げるか</h4>
+          <h4 id="sec-2">EQで削るか、ディエッサーで下げるか</h4>
           <p>最初に思いつくのは、EQで6kHzあたりを削ることです。これは、効きます。ただし、全部に効きます。サ行にも、母音にも、息づかいにも。−4dBも削ると、声の明るさが落ち、前に出ていたボーカルが奥に引きます。歯擦音が消えた代わりに、声が曇る。よくある交換条件です。</p>
           <p>ディエッサーは、そこを分けます。決めた帯域のレベルが、しきい値を超えたときだけ、ゲインを下げる。サ行の瞬間だけ下がり、母音のときは何もしない。だから、明るさを残したまま、刺さる部分だけを抑えられます。</p>
           <p>仕組みは、コンプレッサーとほぼ同じです。違うのは、見ている帯域と、下げる帯域を別にできること。検出は5〜8kHzのシャープな音を拾い、処理は5kHz以上を下げる。この分離が、ディエッサーの使いやすさの中心にあります。</p>
 
-          <h4>WidebandとSplit-band — 2つの型</h4>
+          <h4 id="sec-3">WidebandとSplit-band — 2つの型</h4>
           <p>ディエッサーには、大きく2つの型があります。<b>Wideband</b>は、歯擦音を検出したとき、信号全体のゲインを下げます。昔ながらの方式で、ラップや語りのように歯擦音が密な素材では自然に聴こえます。ただし、下げる量が多くなると「サ」が「シャ」に寄り、さらに進むと「ハ」のように抜けます。いわゆるリスプ（lisp）です。</p>
           <p><b>Split-band</b>は、5kHz以上だけを下げます。母音の芯と低中域はそのまま残るので、声の輪郭が崩れにくい。最近のプラグインの多くは、こちらを標準にしています。クロスオーバーは4〜6kHz、傾斜は12dB/oct程度が扱いやすい出発点です。クロスオーバーが低すぎると母音の明るさまで下がり、高すぎると歯擦音が残ります。</p>
           <p>どちらも、かけすぎれば同じ問題に行き着きます。歯擦音が消えると、子音が聞き取れなくなり、歌詞が曖昧になる。「サ」と「タ」の区別がつかない。「ス」と「ツ」が同じに聴こえる。日本語のボーカルでは、ここが分かれ目です。英語より子音の数が少ないぶん、1つの子音を消すと意味が変わります。</p>
 
-          <h4>実務の順序 — 探す、測る、決める</h4>
+          <h4 id="sec-4">実務の順序 — 探す、測る、決める</h4>
           <p>私が現場でやっている順序です。特別なことはありませんが、順番を守ると失敗が減ります。</p>
           <p><b>1. 探す。</b>まず、ディエッサーのListen（検出帯域だけを聴く）モードを使い、5.5〜8.5kHzをゆっくり動かします。曲全体ではなく、最も刺さるサ行の1音で。この曲の歯擦音が、どの周波数に集まっているかを見ます。6.5kHzに強い山がある曲もあれば、7.8kHzに寄っている曲もあります。人やマイクによって、違います。</p>
           <p><b>2. 測る。</b>しきい値を、そのピークがかかる直前まで上げます。常時かかっている状態から始めると、母音まで下がって、何をしているか分からなくなります。ゲインリダクションのメーターを見て、最も強いサ行で3dB、平均的なサ行で1dB以下になるあたりが目安です。</p>
@@ -208,7 +223,7 @@
           <p><b>4. 比べる。</b>バイパスで、同じ音量のまま行き来します。10分聴くと耳が慣れて、もっと欲しくなります。この循環に入ると、最終的にリスプになります。最初の判断を、30秒以内に。</p>
           <p><b>5. 言葉で確かめる。</b>「サシスセソ」「しっかり」「つづく」「すこしずつ」。処理の前後で、同じ箇所を聴きます。歯擦音が減ったか。子音は残っているか。息の感じは残っているか。この3つを、言葉にして確認します。</p>
 
-          <h4>チェーンのどこに置くか</h4>
+          <h4 id="sec-5">チェーンのどこに置くか</h4>
           <p>置き場所で、結果が変わります。基本は4か所です。</p>
           <p><b>コンプレッサーの前。</b>サ行でコンプが大きく動くのを防ぎます。前段で軽く整えておくと、コンプのポンピングが減り、ボーカル全体が安定します。</p>
           <p><b>コンプレッサーの後。</b>コンプが持ち上げた歯擦音を拾います。前と後ろの2段に、薄く分けて置くのが、私のいつもの形です。前で2dB、後ろで1〜2dB。1台で6dB下げるより、2台で分けるほうが自然になります。</p>
@@ -216,18 +231,18 @@
           <p><b>リバーブとディレイの前。</b>センドの前に処理しないと、残響の中で「シャー」が伸びます。歯擦音は残響の立ち上がりを刺激し、尾を硬くします。センド前に置くか、センド・リターン側にもう1台置く。どちらでも構いませんが、後段だけに頼ると、すでに送った分は戻せません。</p>
           <p>EQとの関係も決めておきます。EQで+2dB持ち上げた帯域は、ディエッサーで戻す。先にEQ、後にディエッサー。逆にすると、下げた帯域を持ち上げ直すことになります。</p>
 
-          <h4>数値の出発点</h4>
+          <h4 id="sec-6">数値の出発点</h4>
           <p>迷ったときのための出発点です。検出帯域は5.5〜8.5kHz、処理帯域は5kHz以上（Split-band）。リダクションは2〜4dB、最大6dB。アタック0.5〜2ms、リリース20〜50ms。クロスオーバー4〜6kHz、12dB/oct。しきい値は、最も強いサ行で3dB、平均的なサ行で1dB以下。これは正解ではなく、耳で詰めるためのスタートです。</p>
           <p>数値は、曲によって動きます。バラードでボーカルが近い曲は、2dBでも足ります。ロックでギターが厚い曲は、4dB必要になることがあります。測ってから、聴く。順番は変わりません。</p>
 
-          <h4>AI生成ボーカルの歯擦音</h4>
+          <h4 id="sec-7">AI生成ボーカルの歯擦音</h4>
           <p>Sunoなどで作ったボーカルは、高域が密で、6〜9kHzに金属的な硬さが出ることがあります。人間のボーカルよりも、歯擦音の形が毎回同じ。揺らぎがないぶん、ディエッサーが同じ場所で同じだけかかり、機械的に聴こえることがあります。</p>
           <p>ここでWidebandを深くかけると、リスプが目立ちます。人間なら「言い間違い」に見えるものが、AIでは「作りの粗」として聴こえるからです。Split-bandで2段に分け、特定の共振（6.5kHzなど）には狭いQのノッチを当てる。ダイナミックEQを併用して、刺さる瞬間だけを下げる。この組み合わせが扱いやすいと思います。</p>
           <p>高域を足すときの順番も大事です。8〜12kHzを持ち上げて空気感を足すと、歯擦音も一緒に上がります。先にディエッサー、後で空気。逆にすると、上げた分を後から削ることになります。</p>
           <p>確認は、スマートフォンのスピーカー、モノラル、128kbps程度の圧縮音源で行います。AIの歯擦音は、圧縮しても残りやすい。ヘッドホンだけで整えると、配信で聴いたときに驚くことがあります。</p>
           <p>ただし、これはAIらしさを消すための処理ではありません。刺さるから下げる。結果として整う。順番はいつも音が先です。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-8">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>バイパスで比べて、歯擦音は減り、子音と息は残っているか。「サ」が「シャ」になっていないか</li>
             <li>しきい値は、サ行のときだけかかっているか。母音の間もメーターが動いていないか</li>
@@ -237,46 +252,84 @@
           <div class="mag-cta">次回（第13回）は「リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。歯擦音の帯域、ディエッサーの方式（Wideband／Split-band）、アタックとリリースの目安、センド前処理についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-12-deesser-sibilance-control/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方&url=https://audioguys.jp/articles/column-12-deesser-sibilance-control/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-12-deesser-sibilance-control/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方&url=https://audioguys.jp/articles/column-12-deesser-sibilance-control/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
           <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">歯擦音は、一瞬だけ高い</a></li>
+            <li><a href="#sec-2">EQで削るか、ディエッサーで下げるか</a></li>
+            <li><a href="#sec-3">WidebandとSplit-band — 2つの型</a></li>
+            <li><a href="#sec-4">実務の順序 — 探す、測る、決める</a></li>
+            <li><a href="#sec-5">チェーンのどこに置くか</a></li>
+            <li><a href="#sec-6">数値の出発点</a></li>
+            <li><a href="#sec-7">AI生成ボーカルの歯擦音</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -326,5 +379,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

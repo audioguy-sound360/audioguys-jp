@@ -97,18 +97,35 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">著作権・収益</a><span>›</span>
       <span aria-current="page">LICENSING &amp; ATTRIBUTION · COVER STORY</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">LICENSING &amp; ATTRIBUTION · COVER STORY</span>
-      <h1>1曲10ドルの前払い、配信サービスを問わず — LANDRが開いたインディーズのAI学習ライセンス</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.11 · 読了 11分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">LICENSING &amp; ATTRIBUTION · COVER STORY</span>
+          <h1>1曲10ドルの前払い、配信サービスを問わず — LANDRが開いたインディーズのAI学習ライセンス</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.11 · 読了 11分</p>
+          <details class="toc-inline">
+            <summary>目次（全10項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 12月10日 — 「配信」と「学習ライセンス」が、別の決定になった</a></li>
+            <li><a href="#sec-2">2. 仕組み — 10ドルは「報酬」ではなく「前受け」</a></li>
+            <li><a href="#sec-3">3. 数字で見る</a></li>
+            <li><a href="#sec-4">4. 誰が参加できるのか — 「100%の権利」という関門</a></li>
+            <li><a href="#sec-5">5. なぜ12月10日だったのか — 2年半の積み上げ</a></li>
+            <li><a href="#sec-6">6. 需要側 — 57%と74%は、別の集団の数字</a></li>
+            <li><a href="#sec-7">7. 比較 — 5つの道は、何を取引しているか</a></li>
+            <li><a href="#sec-8">8. エンジニアの視点 — 提出するのは「配信マスター」ではない</a></li>
+            <li><a href="#sec-9">9. 注意したいこと</a></li>
+            <li><a href="#sec-10">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は、韓国のノイチューンがK-POPのカタログをAIリミックスに開いた話を追いました。同じ週、TIDALは完全AI生成曲の削除を始め、YouTubeは購読収益から外し、日本ではTuneCore Japanが承認モデルを2つに絞りました。止める、外す、絞る。道具が揃った12月10日、カナダのLANDRが逆向きの扉を開けます。ディストリビューターを問わず、1曲10ドルの前払いで、自分の曲をAI学習にライセンスできる。今日はその条件を、契約と数字の側から読みます。</p>
 
@@ -124,20 +141,20 @@
             </ul>
           </div>
 
-          <h4>1. 12月10日 — 「配信」と「学習ライセンス」が、別の決定になった</h4>
+          <h4 id="sec-1">1. 12月10日 — 「配信」と「学習ライセンス」が、別の決定になった</h4>
           <p>LANDRはモントリオールに拠点を置く音楽プラットフォームです。マスタリング、配信、プラグイン、サンプルパックをひとつにつなぎ、世界800万人以上のミュージシャンが利用していると同社は説明します。AIマスタリングの草分けとして名前を知った人も多いはずです。</p>
           <p>12月10日、そのLANDRが「Fair Trade AI Access」を発表しました。中身は1行で書けます。自社のオプトイン型AI学習ライセンス「Fair Trade AI」に、LANDRの配信を使っていないアーティストも参加できるようにした、というものです。参加は無料で、LANDR Distributionの契約も要りません。</p>
           <p>なぜこれが大きいか。これまで、AI学習に曲を出すかどうかは、配信先の選択と結びついていました。SymphonicならSoniloとの契約、TuneCore Japanなら承認モデルの制限、LANDRならFair Trade AI。配信を移さないと、学習ライセンスのテーブルに着けない構造です。LANDRはその結びつきを切りました。「アーティストは、AIライセンスの判断を配信先の選択と結びつけるべきではない」というのが同社の説明です。</p>
           <p>技術的にも、配信と学習は分かれます。提出した曲はFair Trade AIのデータセットにだけ加わり、ストアへ再配信されることはありません。Spotify、Apple Music、その他の配信先の表示も、収益も、これまでどおりです。配信はそのまま、学習用のデータセットにも同じ音が入る。ここは誤解しやすい点なので、先に書いておきます。</p>
 
-          <h4>2. 仕組み — 10ドルは「報酬」ではなく「前受け」</h4>
+          <h4 id="sec-2">2. 仕組み — 10ドルは「報酬」ではなく「前受け」</h4>
           <p>お金の流れは3段です。第一に、審査に通った曲1曲につき10ドルのアドバンス。第二に、プログラム全体の純収益の25%を参加者で分ける継続分配。第三に、その分配からアドバンスを相殺する、という順番です。</p>
           <p>10ドルは「支払われた報酬」ではありません。recoupable advance、つまり将来受け取る分配の前払いです。相殺が終わるまでは、受け取った分が先に引かれます。LANDRの説明では、審査に通らない曲、音質基準を満たさない曲、AI生成物は支払い対象になりません。提出したすべての曲に10ドルが付くわけではなく、選ばれた曲にだけ付きます。支払いは月次で処理され、LANDRアカウントのDistribution > Fair Tradeから出金する形です。</p>
           <p>分配の計算は、曲数で割る方式です。LANDRが受け取る純収益の25%が参加者全体の取り分で、その中で各アーティストは、自分がデータセットに寄与した曲数の割合を受け取ります。公式FAQには例があります。自分の曲が1万曲のうちの1曲なら、25%の1万分の1。曲が増えるほど、1曲あたりは薄くなります。</p>
           <p>3万人以上が参加していると発表されている現時点で、この単価は小さいと考えるのが自然です。10ドルは、その分配の前受けとして先に払われる。だから「10ドルもらえる」と読むより、「10ドルを借りて、24か月のあいだ分配を待つ」と読むほうが実態に近い。</p>
           <p>拘束期間もここにあります。前払いを受けた曲は、相殺が完了するか、最大24か月のどちらか早い時点まで、データセットに残る必要があります。回収前に抜けたい場合は返金が必要で、申請はサポート経由になります。前払いを受けていない曲は、いつでも将来のライセンスから外れられます。</p>
 
-          <h4>3. 数字で見る</h4>
+          <h4 id="sec-3">3. 数字で見る</h4>
           <div class="stat-row">
             <div class="stat"><b>$10</b><span>対象曲1曲あたりの前払い。将来の分配から相殺されます</span></div>
             <div class="stat"><b>25%</b><span>LANDRのAIライセンス純収益のうち、参加者全体に分配される割合</span></div>
@@ -147,7 +164,7 @@
           <p>3つの数字は、それぞれ別のことを示しています。10ドルは入口の価格。25%は取り分の割合。57%は、リスナーのプレイリストにすでに入っている現実です。入口の価格が安いからといって、話が小さいわけではありません。0ドルで学習されていた曲に、はじめて値段が付いた、というのがこの制度の位置づけです。</p>
           <p>ただ、25%という数字は、額面では判断できません。何を「純収益」から引くのか、AI開発者との契約単価はいくらか、その定義は非公開です。10ドルと25%だけでは、1曲の価値は計算できません。</p>
 
-          <h4>4. 誰が参加できるのか — 「100%の権利」という関門</h4>
+          <h4 id="sec-4">4. 誰が参加できるのか — 「100%の権利」という関門</h4>
           <p>条件を並べると、この制度が誰に向いているかが見えます。</p>
           <p>第一に、録音（マスター）と著作権（作曲・作詞）の両方を、100%保有・管理していること。カバー曲は不可。他社のパブリッシャーが管理する曲、レーベルがマスターの全部または一部を持つ曲も不可です。LANDRの公式FAQは「出版社やレーベルと契約しているなら、Fair Tradeには参加できない可能性が高い」と明記しています。共同作曲やフィーチャリング、サンプリングを含む曲は、権利の持ち分が分かれるため、基本的に対象外になります。</p>
           <p>第二に、AI生成物は全部でも一部でも不可。SunoやUdioで作った曲、それらで作った素材を混ぜた曲は対象外です。</p>
@@ -155,7 +172,7 @@
           <p>この3つを並べると、対象ははっきりします。自分で録って、自分で書いて、権利を外に出していない独立系アーティスト。逆に、レーベル契約のあるアーティスト、作家として出版社に預けている曲、共同制作の多い曲は、最初から入れません。日本の制作現場でいえば、受託制作の納品物はほぼ対象外です。権利が発注者にあるからです。</p>
           <p>日本からの参加可否、税務の扱い、支払いの通貨は、今回の発表では明示されていません。LANDRアカウントがあれば参加できる、という以上の地域条件は確認できませんでした。</p>
 
-          <h4>5. なぜ12月10日だったのか — 2年半の積み上げ</h4>
+          <h4 id="sec-5">5. なぜ12月10日だったのか — 2年半の積み上げ</h4>
           <p>この制度は、急に生まれたものではありません。2024年7月、LANDRの配信を使うアーティスト向けのオプトイン制度として始まりました。2026年7月には100万ドルの前払い基金を設け、参加者の分配率を20%から25%へ引き上げています。そして12月10日、配信先を問わず開放しました。</p>
           <p>2年半動いていたことは、小さくありません。12月3日に契約を発表したSonilo×Symphonicも、12月9日のノイチューン×RBWも、始まったばかりで分配の実績がありません。LANDRは、すでに複数のAI開発者と契約し、収益が発生していると説明しています。額は非公開ですが、運用の実績があるプログラムを広げた、という順番が違います。</p>
           <p>当事者の言葉を並べます。パスカル・ピロンCEO（共同創業者）は「インディーズのアーティストは、AIの発展における重要な経済的主体であるべきです。Fair Trade AIで、どの音楽をライセンスするかをアーティストが決め、AI企業がそれを大規模に取得し、使われた分がアーティストに支払われる。そのためのインフラをつくりました」と述べています。</p>
@@ -163,7 +180,7 @@
           <p>AI開発者側のコメントも出ています。ElevenLabsの音楽事業開発リード、デレク・コーノワイヤー氏は「AI音楽技術の進化は、人間の創造性への敬意の上にあるべきです。アーティストがその未来を形づくる声を持ち、生み出した価値を分かち合う機会を持つべきです」とし、音楽プロダクト責任者のジュリエット・ロルニック氏は「品質の高いライセンス済み音楽で学習することが、モデルが楽曲構造を理解し、スタジオ品質の音を出し、創作意図に繊細に応える助けになります」と述べています。</p>
           <p>ドイツのインディーズ・アーティスト、トム・ウェストボーン氏のコメントは、短いですが示唆的です。「LANDRのAIプログラムは、自分の音楽に注いできた創造性とエネルギーが認められる機会です。アーティスティックな自由へ向かう一歩に加われることを誇りに思います」。</p>
 
-          <h4>6. 需要側 — 57%と74%は、別の集団の数字</h4>
+          <h4 id="sec-6">6. 需要側 — 57%と74%は、別の集団の数字</h4>
           <p>同じ週、聴く側のデータも出ました。12月8日、DeezerがIpsosと共同で行った調査のフランス結果と自社データを公表しています。調査は10月9〜14日、8か国9,000人（フランスは1,000人、うち音楽ストリーミング利用者692人）が対象です。</p>
           <p>目を引くのは2つの数字の並びです。他社のストリーミングサービスから移ってきた新規会員5万3,000人以上のうち、57%のプレイリストに、完全AI生成曲が少なくとも1曲入っていました。一方、世界の利用者の74%（フランスは77%）は「自分のプレイリストに完全AI生成曲はない」と考えています。</p>
           <p>ただし、この2つは同じ集団の数字ではありません。57%はDeezerが自社の検出ツールで数えた移籍者の実測値で、曲数や再生回数は示されていません。74%はIpsosの意識調査です。しかもDeezerはこの検出ツールを業界に販売しており、SACEMとは1月に商用契約を結んでいます。自分が売る道具で測った数字と、意識を聞いた数字を並べても、差の大きさは測れません。フランスでは88%（AI補助曲は90%）が明確なラベルを求め、49%が完全AI生成曲を除外するフィルターを望んでいます。</p>
@@ -172,7 +189,7 @@
           <p>そして12月11日、ニュージーランドのオフィシャル・チャートが、生成AIを使った録音の掲載基準を公表しました。12月14日からRule 4.4として適用され、実質的に人間が制作したものか、再生・チャート操作の懸念がないか、法令に違反していないか、の3点を満たす曲だけが対象になります。不適格と判断されれば、過去にさかのぼって順位を取り消すこともある。音楽賞の対象にもなりません。</p>
           <p>排除、表示、そして許諾。12月の2週間で、3つの道が同時に整いました。LANDRの制度は、そのうちの3つ目に、値段を付けた最初の大規模な例です。</p>
 
-          <h4>7. 比較 — 5つの道は、何を取引しているか</h4>
+          <h4 id="sec-7">7. 比較 — 5つの道は、何を取引しているか</h4>
           <div class="table-scroll">
           <table class="art-table" style="min-width:700px;">
             <tr><th>項目</th><th>LANDR Fair Trade AI Access</th><th>Neutune MixAudio（RBW）</th><th>Sonilo×Symphonic</th><th>無許諾学習（現状）</th><th>TIDAL・YouTube</th></tr>
@@ -188,7 +205,7 @@
           <p class="table-src">出典：LANDR公式・GlobeNewswire（2026.12.10）、Music Business Worldwide（2026.12.10）、Music Week（2026.12.10）、Music Ally Japan（2026.12.3）、WIRED（2026.12.6）、YouTube公式ブログ（2026.12.4）。</p>
           <p>5つのうち、権利者が「はい」と言って入るのは3つ。その3つのうち、配信を移さずに参加でき、金額が公開されているのはLANDRだけです。逆に言えば、10ドルという数字が公開されているのは、分配の実額が出ていないからでもあります。</p>
 
-          <h4>8. エンジニアの視点 — 提出するのは「配信マスター」ではない</h4>
+          <h4 id="sec-8">8. エンジニアの視点 — 提出するのは「配信マスター」ではない</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>この制度が現場に持ち込むのは、新しい判断と、新しい成果物です。判断は「この曲の権利は100%自分か」。成果物は「学習用に提出する音源」。この2つは、これまでの制作フローの中にまだ場所がありません。</p>
@@ -200,7 +217,7 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>9. 注意したいこと</h4>
+          <h4 id="sec-9">9. 注意したいこと</h4>
           <ul class="check">
             <li>10ドルは報酬ではなく、将来の分配から相殺される前払い（アドバンス）です。受け取っても、その分は先に引かれます。</li>
             <li>すでに3万人以上が参加しています。25%は参加者全体の取り分で、1曲あたりは寄与曲数で割るため、曲が増えるほど薄くなります。実額は非公開です。</li>
@@ -213,7 +230,7 @@
             <li>EU AI Act第50条の12月2日という期限は、域内でサービスを提供する生成AI事業者のラベル義務です。日本の制作側に直接の義務を課すものではありません。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-10">まとめ</h4>
           <p>12月10日の発表は、派手な数字ではありません。1曲10ドル、25%、24か月。どれも小さい。けれど、意味は大きい。無断で学習されていた曲に、はじめて「はい」と「いくら」が付いたからです。</p>
           <p>同じ週に、止める側はもっと強くなりました。TIDALは約2,900万曲の削除を進め、YouTubeは収益を外し、チャートは掲載基準を作る。排除の道具は、もう十分に揃っています。その中で、排除以外の道を選べる場所が、少しずつ増えています。LANDR、ノイチューン、Sonilo。どれも条件は不完全で、金額は非公開です。それでも、選べることは、交渉の出発点になります。</p>
           <p>制作側が今日できることは、昨日と同じです。権利書類を揃え、素のマスターとステムを残し、どの曲が100%自分のものかを棚卸しする。ライセンスの話が来たときに、その場で出せる状態にしておく。10ドルを受け取るかどうかは、そのあとで決めればいい。マスタリング、権利書類の整備、リリースごとの記録管理のご相談は、下のリンクからどうぞ。</p>
@@ -240,35 +257,75 @@
 
           <div class="hashtags">#AI音楽 #AImusic #LANDR #FairTradeAI #AIライセンス #音楽著作権 #インディーズ #ElevenLabs #Deezer #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=1曲10ドルの前払い、配信サービスを問わず — LANDRが開いたインディーズのAI学習ライセンス&url=https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=1曲10ドルの前払い、配信サービスを問わず — LANDRが開いたインディーズのAI学習ライセンス&url=https://audioguys.jp/articles/landr-fair-trade-ai-access-advance/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
                 <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
                 <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 12月10日 — 「配信」と「学習ライセンス」が、別の決定になった</a></li>
+            <li><a href="#sec-2">2. 仕組み — 10ドルは「報酬」ではなく「前受け」</a></li>
+            <li><a href="#sec-3">3. 数字で見る</a></li>
+            <li><a href="#sec-4">4. 誰が参加できるのか — 「100%の権利」という関門</a></li>
+            <li><a href="#sec-5">5. なぜ12月10日だったのか — 2年半の積み上げ</a></li>
+            <li><a href="#sec-6">6. 需要側 — 57%と74%は、別の集団の数字</a></li>
+            <li><a href="#sec-7">7. 比較 — 5つの道は、何を取引しているか</a></li>
+            <li><a href="#sec-8">8. エンジニアの視点 — 提出するのは「配信マスター」ではない</a></li>
+            <li><a href="#sec-9">9. 注意したいこと</a></li>
+            <li><a href="#sec-10">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -318,5 +375,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

@@ -97,18 +97,30 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第4回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第4回</span>
-      <h1>トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="サンプル値は0dBFS以下でも、D/A変換後の復元波形が0dBFSを超えるインターサンプルピークと、−1.0dBTPの天井を示す模式図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第4回</span>
+          <h1>トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全5項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">ラウドネスとピークは、測っているものが違う</a></li>
+            <li><a href="#sec-2">サンプルピークとトゥルーピーク</a></li>
+            <li><a href="#sec-3">なぜ−14 LUFSでも歪むのか</a></li>
+            <li><a href="#sec-4">設計 — −1.0 dBTPの天井をどう使うか</a></li>
+            <li><a href="#sec-5">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="サンプル値は0dBFS以下でも、D/A変換後の復元波形が0dBFSを超えるインターサンプルピークと、−1.0dBTPの天井を示す模式図" font-family="'Noto Sans JP', sans-serif">
       <text x="56" y="26" font-size="12" font-weight="700" fill="#2F5D50">① 波形で見る</text>
       <text x="470" y="26" font-size="12" font-weight="700" fill="#2F5D50">② 目盛りで見る</text>
 
@@ -194,28 +206,28 @@
       <text x="150" y="56" font-size="8.5" font-weight="700" fill="#7E6C4F">ピーク +0.8 dBTP</text>
       <text x="24" y="178" font-size="9" fill="#68746E">LUFS は平均、dBTP は瞬間の最大値。</text>
     </svg><figcaption>図4　サンプル値はすべて 0 dBFS 以下でも、点と点の間で復元波形が上に膨らむ（インターサンプルピーク）。天井を −1.0 dBTP に置くと、符号化後の上振れまで含めた余裕が残ります（ピーク付近を拡大した模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>「−14 LUFSに合わせる時代だから、マスターはもう少し上げても大丈夫」。そう説明されることが増えました。けれど、配信の音量基準と、音が歪むかどうかは、別の話です。今日は、ラウドネスの数字の裏側にある「ピーク」の話をします。</p>
-          <h4>ラウドネスとピークは、測っているものが違う</h4>
+          <h4 id="sec-1">ラウドネスとピークは、測っているものが違う</h4>
           <p>LUFS（LKFS）は、人が感じる音量を表す指標です。周波数による聴感の補正（K特性）をかけ、時間方向に平均し、ゲートをかけて静かな部分を除いた「番組全体の平均的な大きさ」です。一方、ピークは波形の瞬間的な最大値です。平均と最大では、比べる意味がまったく違います。</p>
           <p>ですから「−14 LUFSに正規化されるから、ピークはいくつでもいい」という説明は、半分だけ正しい。平均が同じでも、波形の詰まり方（クレストファクター）は違います。強くリミッティングした音は、平均が同じでも瞬間的な山が鋭く、再生環境によって歪みやすくなります。</p>
-          <h4>サンプルピークとトゥルーピーク</h4>
+          <h4 id="sec-2">サンプルピークとトゥルーピーク</h4>
           <p>デジタルの音は、1秒間に44,100回（44.1kHz）の点として記録されます。メーターが示す「サンプルピーク」は、この点のうちいちばん大きい値です。ところが、D/A変換のあとに耳に届く波形は、点と点の間を滑らかにつないだ線です。この線は、点より高くまで盛り上がることがあります。</p>
           <p>点と点の間で生まれる、この見えない山を「インターサンプルピーク（ISP）」と呼びます。この山まで含めて測った最大値が「トゥルーピーク（dBTP）」です。ITU-R BS.1770-4では、4倍以上のオーバーサンプリングで波形を推定してトゥルーピークを測る方法が示されています。</p>
           <p>サンプルピークが−0.1 dBFSに収まっていても、トゥルーピークは+0.5〜+1.0 dBTPに届くことがあります。高域が多い素材、強くリミッティングした素材、そして後述する圧縮音源の復号後ほど、この差は広がります。</p>
-          <h4>なぜ−14 LUFSでも歪むのか</h4>
+          <h4 id="sec-3">なぜ−14 LUFSでも歪むのか</h4>
           <p>理由は3つあります。</p>
           <p>ひとつは、正規化されない再生経路があること。配信のラウドネス正規化は、対応したアプリでの再生に限られます。動画広告、ショート動画のフィード、ローカルファイル、DJソフト、放送、ゲーム——音量がそのまま出る場所では、マスターのピークがそのままD/A変換に入ります。</p>
           <p>ふたつめは、圧縮符号化（AAC、MP3など）による波形の変化です。非可逆圧縮は波形を変えるため、復号した音のピークが元のマスターを上回ることがあります。エンコーダとデコーダの内部で振幅が振り切れると、再生前に歪みが確定してしまいます。正規化はその後に音量を下げるだけなので、歪みは消えません。</p>
           <p>みっつめは、D/A変換そのものの余裕です。0 dBFSに近い信号は、再生機器のアナログ段や内蔵のリミッターで歪むことがあります。機器ごとに余裕は違いますが、納品仕様が−1 dBTPを求めるのは、この余裕を確保するためです。</p>
-          <h4>設計 — −1.0 dBTPの天井をどう使うか</h4>
+          <h4 id="sec-4">設計 — −1.0 dBTPの天井をどう使うか</h4>
           <p>実務では、マスターの天井を−1.0 dBTPに置くのが標準的な考え方です。配信ガイドラインの多くが、この値を上限として推奨しています。−1.0という数字は、圧縮符号化による上振れ（0.3〜0.5 dB程度）と、再生機器の余裕をあらかじめ差し引いた値です。</p>
           <p>手順は3つです。まず、トゥルーピーク対応のリミッター（4倍以上のオーバーサンプリングで検出するもの）を使い、天井を−1.0 dBTPに設定する。次に、書き出したファイルをトゥルーピーク・メーターで測り直す。最後に、配信に使う形式（AAC 256kbpsなど）へ変換したあとのファイルでもう一度測る。この3段目を飛ばすと、マスターでは−1.0だったものが、配信ファイルで−0.4になることがあります。</p>
           <p>ラウドネスを上げたいときは、天井を動かすのではなく、リミッターの手前でどれだけ音圧を作るかを調整します。天井を0に近づけて数dB稼ぐのは、歪みを後工程に先送りしているだけで、聴き手の環境では戻ってきません。</p>
           <p>AIで作った音源は、この点で少し注意が必要です。生成された音は高域の成分が多く、トランジェントが揃いすぎていることがあります。同じラウドネスまで上げても、ISPの出方が人の演奏より大きくなりやすい。マスタリングの段で、天井だけでなく、高域のピークの出方を見ておくと安心です。</p>
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-5">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>マスターの天井は−1.0 dBTP。サンプルピークの表示だけで判断しない</li>
             <li>配信形式（AACなど）に変換したあとのファイルでも、トゥルーピークを測り直す</li>
@@ -225,45 +237,80 @@
           <div class="mag-cta">次回（第5回）は「モニター音量と聴取時間の設計 — 大きい音が判断を狂わせるとき」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第4巻・第5巻より抜粋・再構成。ITU-R BS.1770-4（2015）のトゥルーピーク測定法、一般的な配信ガイドラインの推奨値を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-04-true-peak-headroom/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由&url=https://audioguys.jp/articles/column-04-true-peak-headroom/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-04-true-peak-headroom/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由&url=https://audioguys.jp/articles/column-04-true-peak-headroom/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">ラウドネスとピークは、測っているものが違う</a></li>
+            <li><a href="#sec-2">サンプルピークとトゥルーピーク</a></li>
+            <li><a href="#sec-3">なぜ−14 LUFSでも歪むのか</a></li>
+            <li><a href="#sec-4">設計 — −1.0 dBTPの天井をどう使うか</a></li>
+            <li><a href="#sec-5">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -313,5 +360,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

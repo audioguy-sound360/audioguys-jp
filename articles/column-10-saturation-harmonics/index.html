@@ -97,18 +97,31 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第10回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第10回</span>
-      <h1>サチュレーションと倍音 — 「太さ」と「歪み」の境界線</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="基本波f0に偶数次（2f・4f）と奇数次（3f・5f）の倍音が加わるスペクトルと、入力に対して出力が飽和するソフトクリップの伝達曲線の模式図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第10回</span>
+          <h1>サチュレーションと倍音 — 「太さ」と「歪み」の境界線</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">太くするとは、倍音を足すこと</a></li>
+            <li><a href="#sec-2">偶数次と奇数次 — 2つの性格</a></li>
+            <li><a href="#sec-3">実務の順序 — レベル、並列、積み方</a></li>
+            <li><a href="#sec-4">数値の出発点</a></li>
+            <li><a href="#sec-5">AI生成音源に、サチュレーションを掛けるとき</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="基本波f0に偶数次（2f・4f）と奇数次（3f・5f）の倍音が加わるスペクトルと、入力に対して出力が飽和するソフトクリップの伝達曲線の模式図" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">サチュレーション — 偶数次と奇数次の倍音</text>
 
       <text x="40" y="50" font-size="9.5" fill="#68746E">倍音の並び（模式）</text>
@@ -178,25 +191,25 @@
       <text x="150" y="168" font-size="7" fill="#68746E">まず音量を揃えて聴く（模式図）</text>
       <text x="20" y="184" font-size="7.5" fill="#68746E">並列15〜35%、バスはTHD 0.5〜1.5%以内から。</text>
     </svg><figcaption>図10　倍音の並びと、飽和の形。偶数次（2f・4f）は基音に協和して厚みになり、奇数次（3f・5f）は輪郭と前進感をつくります。右はソフトクリップの入出力で、入力に対して出力は飽和します（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、サイドチェインで「沈む時間」を設計する話を書きました。今日はその続きで、音を太くする話です。サチュレーション。聞いたことはあるけれど、どこまでが味で、どこからが歪みなのか。その境界線を、倍音の側から見ます。</p>
 
-          <h4>太くするとは、倍音を足すこと</h4>
+          <h4 id="sec-1">太くするとは、倍音を足すこと</h4>
           <p>音の「太さ」は、音量ではありません。同じ音量でも太く聴こえる音と、細く聴こえる音があります。違いをつくっているのは、基音（f0）に対して、どれだけの倍音が、どの順番で、どれくらいの量だけ乗っているかです。</p>
           <p>サチュレーションは、この倍音を足す処理です。正確には、波形を非線形に歪ませることで、元の周波数の整数倍の成分を新しく生み出します。真空管、テープ、トランス、トランジスタ。名前は違っても、やっていることは同じです。波の形を少し崩して、倍音を増やす。</p>
           <p>だからサチュレーションは、EQとは別の道具です。EQは、すでにある帯域を上げ下げする。サチュレーションは、なかった成分を足す。音量を上げずに存在感を出す、という使い方ができるのは、この違いがあるからです。</p>
           <p>ここで1つ、大事な前提を置きます。「太い」と「歪んでいる」は、足した倍音の量と次数で決まります。少なければ太く、多ければ歪む。同じ処理が、量で性格を変える。これが、この道具が難しい理由です。</p>
 
-          <h4>偶数次と奇数次 — 2つの性格</h4>
+          <h4 id="sec-2">偶数次と奇数次 — 2つの性格</h4>
           <p>倍音には、偶数次のものと奇数次のものがあります。2倍、4倍、6倍が偶数次。3倍、5倍、7倍が奇数次です。この2つは、耳当たりがはっきり違います。</p>
           <p><b>偶数次（2f・4f）。</b>オクターブ上、2オクターブ上の成分です。基音と協和するので、濁りにくい。音は丸く、暖かく、厚くなる。真空管やクラスAの回路、テープの一部が、この性格を持ちます。声やベースの「胴」が増える感じ、と言えば近いかもしれません。量を増やしても破綻しにくいのが特徴です。</p>
           <p><b>奇数次（3f・5f）。</b>3倍音はオクターブ＋完全5度、5倍音は2オクターブ＋長3度。協和はしますが、偶数次より輪郭が強い。音は密度を増し、前に出る。テープ、トランス、トランジスタの歪みが、こちらを多く含みます。ギターやドラムの「食いつき」は、この成分で出ます。ただし増やしすぎると、3〜6kHzがざらつき、金管のような硬さ、耳に刺さる感じが出ます。</p>
           <p>実際の機器は、どちらか一方ではありません。テープは3次が主ですが、2次も含みます。真空管は2次が主ですが、3次も出ます。プラグインで「Tube」「Tape」「Transformer」を選ぶとき、私たちが選んでいるのは、この配合の違いです。</p>
           <p>聴き分けのコツは、帯域で聞くことです。偶数次が増えると、100〜300Hzの胴と、500Hz〜1kHzの丸さが変わります。奇数次が増えると、1〜3kHzの輪郭と、3〜6kHzの粗さが変わります。同じ「太くする」でも、どこが変わるかで、どちらが効いているか分かります。</p>
 
-          <h4>実務の順序 — レベル、並列、積み方</h4>
+          <h4 id="sec-3">実務の順序 — レベル、並列、積み方</h4>
           <p>サチュレーションで失敗するのは、ほぼ5つの場面です。レベルを合わせずに聴く。かけすぎる。どこに掛けるかを決めずに掛ける。帯域を選ばない。オーバーサンプリングを切ったままにする。順番に整理します。</p>
           <p><b>1. ゲインステージング。</b>サチュレーションは、入力レベルで倍音の量が変わります。強く叩けば歪み、弱ければほとんど何も起きない。だから、かける前とかけた後で、音量を揃えて聴く必要があります。揃えずに比べると、大きい方が良く聴こえて、かけすぎに気づけません。プラグインにドライ／ウェットのミックスがあれば、まずそれで揃える。無ければ、出力のトリムで揃えます。</p>
           <p><b>2. 並列（パラレル）。</b>原音を残したまま、歪ませた信号を下に混ぜる方法です。私は15〜35%のブレンドから始めます。原音のダイナミクスとトランジェントが残り、足した分だけ密度が増す。インサートで100%かけるより、失敗が少なく、後から戻せます。低域に掛けるときは、位相を必ず確認してください。ブレンド量が増えると、低域の芯が痩せることがあります。</p>
@@ -204,17 +217,17 @@
           <p><b>4. 帯域を選ぶ。</b>マルチバンドのサチュレーションなら、掛ける帯域を選べます。100〜300Hzに2次を足せば厚み、1〜3kHzに3次を足せば輪郭。全帯域に同じように掛けると、どこが効いているか分からなくなります。EQの前にかけるか、後にかけるかでも結果は変わります。先に掛けて倍音を作り、後で整える順番が、扱いやすいと思います。</p>
           <p><b>5. オーバーサンプリング。</b>強く歪ませると、高域が折り返してエイリアシングが出ます。耳につく濁りやシャリつきの原因が、これのことがあります。プラグインのオーバーサンプリングをオンにすると、減ることが多い。特に3次を強く掛けるときは確認してください。</p>
 
-          <h4>数値の出発点</h4>
+          <h4 id="sec-4">数値の出発点</h4>
           <p>現場で迷ったときの出発点を置いておきます。トラック単位なら、ピークで−6〜−3dBFSあたりまで入力し、出力を元のレベルに戻す。パラレルのブレンドは15〜35%。ミックスバスはTHD 0.5〜1.5%以内。2次中心なら100〜300Hzの厚み、3次中心なら1〜3kHzの輪郭を見る。これは正解ではなく、耳で詰めるためのスタートです。</p>
           <p>判断は、音量を揃えて、バイパスで行います。掛けた直後は「太くなった」と感じますが、10分後には耳が慣れて、もっと欲しくなります。この循環に入ると、最終的に全体が歪みます。掛ける前と後を、同じ音量で、同じ小節で行き来する。差が「太さ」なら残し、差が「大きさ」なら、それはレベルが合っていません。</p>
 
-          <h4>AI生成音源に、サチュレーションを掛けるとき</h4>
+          <h4 id="sec-5">AI生成音源に、サチュレーションを掛けるとき</h4>
           <p>生成した音源は、最初からスペクトルが密で、倍音も埋まっていることが多い。多くの曲を学習した結果、各帯域がほどよく埋まった、平均的な音像になっているからです。ここに強いサチュレーションを足すと、足す場所がありません。</p>
           <p>特に、全体のバスに強い奇数次のサチュレーションを掛けると、3〜6kHzがすぐに破綻します。もともと倍音が多いところに、さらに奇数次を重ねるからです。耳には「迫力が出た」ではなく「痛くなった」として届きます。</p>
           <p>対処は3つです。第一に、掛ける帯域を下に寄せる。100〜300Hzの偶数次で胴を足し、中高域には掛けない。第二に、マルチバンドで、低中域だけに薄く掛ける。第三に、パラレルで少量だけ混ぜる。どれも「足りないところに、足りない分だけ」という同じ発想です。</p>
           <p>仕上げた後は、モノラルと小音量で確認してください。倍音を足すと、ステレオでは華やかに聴こえても、モノラルで粗さが目立つことがあります。また、生成物らしさの手がかりの一つが、揃いすぎた倍音の構造です。サチュレーションで揺らぎを足すと、人の演奏に近づくことがあります。ただし、それを目的にしないこと。音が良くなるから、結果としてそうなる。順番は、いつも音が先です。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-6">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>掛ける前と後で、音量を揃えたか。揃えずに「太くなった」と感じたら、それは大きくなっただけかもしれない</li>
             <li>増やしているのは偶数次か、奇数次か。変わる帯域（胴か、輪郭か、粗さか）を言葉にできるか</li>
@@ -224,46 +237,82 @@
           <div class="mag-cta">次回（第11回）は「ステレオイメージとM/S処理 — 広がりを崩さず芯を残す」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第3巻・第5巻より抜粋・再構成。倍音の次数と協和、回路による倍音構成の違い、パラレル処理とTHDについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-10-saturation-harmonics/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=サチュレーションと倍音 — 「太さ」と「歪み」の境界線&url=https://audioguys.jp/articles/column-10-saturation-harmonics/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-10-saturation-harmonics/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=サチュレーションと倍音 — 「太さ」と「歪み」の境界線&url=https://audioguys.jp/articles/column-10-saturation-harmonics/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
           <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">太くするとは、倍音を足すこと</a></li>
+            <li><a href="#sec-2">偶数次と奇数次 — 2つの性格</a></li>
+            <li><a href="#sec-3">実務の順序 — レベル、並列、積み方</a></li>
+            <li><a href="#sec-4">数値の出発点</a></li>
+            <li><a href="#sec-5">AI生成音源に、サチュレーションを掛けるとき</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -313,5 +362,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

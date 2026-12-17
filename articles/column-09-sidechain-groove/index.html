@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第9回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第9回</span>
-      <h1>サイドチェインとグルーヴ — 沈む時間をデザインする</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="キック4発と、それに合わせて2〜4dB沈み、次のキックまでに戻るベースのゲイン曲線を示した図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第9回</span>
+          <h1>サイドチェインとグルーヴ — 沈む時間をデザインする</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">サイドチェインは、レベルではなく時間の話</a></li>
+            <li><a href="#sec-2">テンポを、ミリ秒に直す</a></li>
+            <li><a href="#sec-3">数値の出発点</a></li>
+            <li><a href="#sec-4">ゴーストキック — 聴こえないキックで時間を動かす</a></li>
+            <li><a href="#sec-5">曲線のかたち — リニアか、エクスポネンシャルか</a></li>
+            <li><a href="#sec-6">AI生成トラックに、サイドチェインを掛けるとき</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="キック4発と、それに合わせて2〜4dB沈み、次のキックまでに戻るベースのゲイン曲線を示した図" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">サイドチェイン — 沈む時間のデザイン</text>
 
       <text x="40" y="50" font-size="9.5" fill="#68746E">キック（トリガー）</text>
@@ -177,36 +191,36 @@
       <text x="186" y="164" font-size="7.5" fill="#7E6C4F">2〜4dB沈む</text>
       <text x="186" y="176" font-size="7.5" fill="#2F5D50">次のキックまでに戻す</text>
     </svg><figcaption>図9　サイドチェインの時間設計。キック（上）に合わせてベースのゲイン（下）が2〜4dB沈み、アタック1〜10msで下がって、リリース80〜200msで次のキックまでに戻ります。120BPMでは4分音符が500ms（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、コンプレッサーのアタックで音の頭を残す話を書きました。今日はその続き、リリースの話です。サイドチェインです。キックが鳴ったらベースを沈める。やり方は知っていても、なぜその設定なのかを説明できる人は多くありません。</p>
 
-          <h4>サイドチェインは、レベルではなく時間の話</h4>
+          <h4 id="sec-1">サイドチェインは、レベルではなく時間の話</h4>
           <p>サイドチェイン・コンプレッションは「キックが鳴ったらベースを下げる」と説明されます。半分は正しい。下げる量は2〜4dBで、それ以上動かすことはあまりありません。実際に設計しているのは時間です。キックが鳴ってから、ベースが何dB下がり、何msそこに留まり、どんな曲線で戻るか。この3つでグルーヴが決まります。</p>
           <p>下げる量だけを大きくすると、音は沈むのではなく抜けます。ベースが消えた瞬間、曲の重心が動いて、キックだけが残る。これはこれで強い手法ですが、四つ打ちの曲で全体にかけると、低域が脈打つというより欠けて聴こえます。沈む時間が長すぎると、今度は戻りが遅れて次のキックに間に合わない。耳には「ポンピング」ではなく「詰まり」として届きます。</p>
 
-          <h4>テンポを、ミリ秒に直す</h4>
+          <h4 id="sec-2">テンポを、ミリ秒に直す</h4>
           <p>ここで算数をします。120BPMの4分音符は500ms。8分音符は250ms、16分音符は125msです。90BPMなら4分音符が667ms。同じリリース設定でも、テンポが変わればキックの間隔が変わる。だから「80msで決まり」という設定は存在しません。</p>
           <p>基準は、キックの間隔の1/3〜1/2です。キックが4分音符に来る曲なら、間隔は500ms。リリースが80〜200msなら、次のキックまでに十分戻ります。8分や16分でキックが詰まる曲では、間隔が250ms、125msになる。同じ200msのリリースでは、戻り切る前に次のキックが来て、ゲインが下がりっぱなしになる。詰まった曲では、リリースを短くするか、トリガーを間引くか。設定より先に、曲のテンポを確認します。</p>
 
-          <h4>数値の出発点</h4>
+          <h4 id="sec-3">数値の出発点</h4>
           <p>現場で迷ったときの出発点を置いておきます。リダクションは2〜4dB。レシオは2:1〜4:1。アタックは1〜10msで、キックのトランジェントを捉えるほど速く、クリックが出ない程度。リリースは80〜200ms。ニーはソフト。これは正解ではなく、耳で詰めるためのスタートです。</p>
           <p>アタックを速くしすぎると、キックの頭でゲインが動いて、ベースのアタックまで削られます。遅くしすぎると、キックが通りすぎてから下がるので、沈みが聴こえません。1〜10msの範囲で、キックが鳴った瞬間に一番深く沈む点を探します。</p>
 
-          <h4>ゴーストキック — 聴こえないキックで時間を動かす</h4>
+          <h4 id="sec-4">ゴーストキック — 聴こえないキックで時間を動かす</h4>
           <p>ミュートしたキックのチャンネルをトリガーにする方法があります。ゴーストキックです。聴こえるキックとは別のリズムでダッキングをかけると、グルーヴを意図的に前へ出したり、後ろへ引いたりできます。8分の裏にトリガーを置けば、ベースが裏拍で沈んで、曲が前へ転がる。ダウンビートだけに掛ければ、重く沈む。トリガーは「聴こえる音」ではなく「時間の指示」として使う、という発想です。</p>
           <p>注意点は2つあります。トリガーの音量が0でも、サイドチェイン入力として機能するかはプラグインによります。キックのバスから送りを取る場合は、ミュートではなく、出力先だけを外す形にします。もう1つは、ゴーストを入れすぎると、ベースが常に揺れて落ち着かなくなること。まずは1小節に1〜2か所から始めて、増やすかどうかを耳で決めます。</p>
 
-          <h4>曲線のかたち — リニアか、エクスポネンシャルか</h4>
+          <h4 id="sec-5">曲線のかたち — リニアか、エクスポネンシャルか</h4>
           <p>戻りの曲線には、直線的なものと指数的なものがあります。指数的な方が自然に聴こえやすく、直線的だと機械的に感じることがあります。ただし、リダクションが浅い（2dB前後）ときは、差がほとんど分かりません。深く沈めるほど、戻りの曲線が聴こえます。4dBを超えると、ベースが息を吸うように聴こえ始めます。</p>
           <p>判断は、必ずバイパスで行います。サイドチェインを掛けた状態で何時間も作業していると、沈みがない方が物足りなく感じます。これは耳が慣れただけのことが多い。掛ける前と後を、同じ音量で、同じ小節で行き来する。掛けた方が良いと感じないなら、掛けない方が正解です。</p>
 
-          <h4>AI生成トラックに、サイドチェインを掛けるとき</h4>
+          <h4 id="sec-6">AI生成トラックに、サイドチェインを掛けるとき</h4>
           <p>生成した曲は、ダイナミクスが平らに出てくることが多い。だからサイドチェインで生気を足したくなります。ただし、過剰なダッキングは低域を殺し、モノラルで位相を揺らします。掛けた後に、モノラル・サミングと低域の相関を必ず確認してください。ベースの音量を時間で動かす処理なので、ステレオとモノで低域の残り方が変わります。</p>
           <p>ステム分離してベースだけに掛ける場合、トリガーは原曲のキックを使ってください。分離したベースは、元のキックと数msずれていることがあります。分離したキックをトリガーにすると、沈む瞬間と実際のキックがずれて、低域が痩せます。分離したステムを扱うときは、位相の基準を原曲に置きます。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-7">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>バイパスで戻したとき、本当に良くなっているか。掛けたまま長時間聴いていないか</li>
             <li>リリースが、テンポのキック間隔の中で終わっているか。次のキックの前に戻っているか</li>
@@ -216,46 +230,83 @@
           <div class="mag-cta">次回（第10回）は「サチュレーションと倍音 — 「太さ」と「歪み」の境界線」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第2巻・第4巻より抜粋・再構成。サイドチェインの時間設定、ゴーストキック、位相の確認についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-09-sidechain-groove/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=サイドチェインとグルーヴ — 沈む時間をデザインする&url=https://audioguys.jp/articles/column-09-sidechain-groove/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-09-sidechain-groove/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=サイドチェインとグルーヴ — 沈む時間をデザインする&url=https://audioguys.jp/articles/column-09-sidechain-groove/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
           <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">サイドチェインは、レベルではなく時間の話</a></li>
+            <li><a href="#sec-2">テンポを、ミリ秒に直す</a></li>
+            <li><a href="#sec-3">数値の出発点</a></li>
+            <li><a href="#sec-4">ゴーストキック — 聴こえないキックで時間を動かす</a></li>
+            <li><a href="#sec-5">曲線のかたち — リニアか、エクスポネンシャルか</a></li>
+            <li><a href="#sec-6">AI生成トラックに、サイドチェインを掛けるとき</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -305,5 +356,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

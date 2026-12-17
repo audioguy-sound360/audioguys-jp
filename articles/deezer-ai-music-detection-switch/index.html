@@ -97,18 +97,31 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">プラットフォーム政策</a><span>›</span>
       <span aria-current="page">PLATFORM · 検出技術</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">PLATFORM · 検出技術</span>
-      <h1>「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 6分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">PLATFORM · 検出技術</span>
+          <h1>「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 6分</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 何ができるようになったのか</a></li>
+            <li><a href="#sec-2">2. 数字で見る</a></li>
+            <li><a href="#sec-3">3. クリエイターが最も迷う質問</a></li>
+            <li><a href="#sec-4">4. エンジニアの視点 — 検出は「痕跡」を見ている</a></li>
+            <li><a href="#sec-5">5. まだ決まっていないこと</a></li>
+            <li><a href="#sec-6">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">AI音楽をめぐる議論は「禁止するかどうか」から、「どう見せるか」へ移ってきました。Deezerが導入したリスナー向けのスイッチと、それを支える検出技術を整理します。</p>
 
@@ -122,7 +135,7 @@
             </ul>
           </div>
 
-          <h4>1. 何ができるようになったのか</h4>
+          <h4 id="sec-1">1. 何ができるようになったのか</h4>
           <p>Deezerは、アップロードされた音源にAI生成の疑いがあるかを自動で判定し、タグを付けます。タグが付いた音源は、レコメンドや編集部が選ぶプレイリストから外れる仕組みです。加えて、リスナー側が検索結果からAI音楽を隠せるスイッチを提供しています。</p>
           <table class="art-table">
             <tr><th>項目</th><th>Deezerでの扱い</th></tr>
@@ -134,7 +147,7 @@
           </table>
           <p class="table-src">出典：Music Business Worldwide（2026.10.19）ほか、Deezer発表内容</p>
 
-          <h4>2. 数字で見る</h4>
+          <h4 id="sec-2">2. 数字で見る</h4>
           <div class="stat-row">
             <div class="stat"><b>約9万</b><span>1日に届く合成音源の数（報道）</span></div>
             <div class="stat"><b>99.8%</b><span>Deezerが主張する検出精度</span></div>
@@ -142,7 +155,7 @@
           </div>
           <p>1日に届く音源のうち合成音源が約9万曲——これはDeezerが検出とタグ付けを自動化せざるを得なかった理由でもあります。人手で一件ずつ確認する規模ではありません。</p>
 
-          <h4>3. クリエイターが最も迷う質問</h4>
+          <h4 id="sec-3">3. クリエイターが最も迷う質問</h4>
           <div class="qna">
             <p class="q"><span class="mark">Q.</span> 検索から隠されると、収益はゼロになりますか。</p>
             <p class="a"><span class="mark">A.</span> いいえ。検索での非表示とロイヤルティの支払いは別の仕組みです。すでに再生されている音源や、プレイリスト外のリンク経由の再生は残ります。ただし、新しく聴く人との接点は減るため、長期的な発見性には影響します。</p>
@@ -152,7 +165,7 @@
             <p class="a"><span class="mark">A.</span> 各社の説明では、AIを道具として使った楽曲は許容されます。問題になるのは「完全AI生成」の判定です。ただし判定基準は公開されておらず、今後「相当部分をAIで作った音楽」へ対象が広がる可能性も示されています。</p>
           </div>
 
-          <h4>4. エンジニアの視点 — 検出は「痕跡」を見ている</h4>
+          <h4 id="sec-4">4. エンジニアの視点 — 検出は「痕跡」を見ている</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>Deezerの研究チームが2025年に発表した論文（ISMIR 2025）は、生成モデルが音を合成する最終段で行うアップサンプリングが、周波数軸に一定間隔の微小なピークを残すと指摘しています。検出器はこの「痕跡」を見ている可能性が高いと考えられます。</p>
@@ -160,14 +173,14 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>5. まだ決まっていないこと</h4>
+          <h4 id="sec-5">5. まだ決まっていないこと</h4>
           <ul class="check">
             <li>検索から隠す対象に含まれる「関連アーティスト」の範囲は、まだ定義されていません。</li>
             <li>韓国での適用時期は未確認です（グローバル展開は年内予定とされています）。</li>
             <li>タグをアーティスト側が外せるかどうかは、明確にされていません。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-6">まとめ</h4>
           <p>「禁止」ではなく「見えなくする」という中間的な選択肢は、プラットフォームとリスナーの負担を分け合う設計です。制作側にできることは変わらず、AIを使った範囲を正確に知らせ、人の作業を記録しておくことです。</p>
 
           <div class="sources">
@@ -179,35 +192,71 @@
           </div>
           <div class="hashtags">#AI音楽 #AImusic #Deezer #AI音楽検出 #音楽配信 #AI作曲 #音楽ニュース #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/deezer-ai-music-detection-switch/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地&url=https://audioguys.jp/articles/deezer-ai-music-detection-switch/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/deezer-ai-music-detection-switch/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=「検索から隠す」という選択肢 — DeezerのスイッチとAI音楽検出の現在地&url=https://audioguys.jp/articles/deezer-ai-music-detection-switch/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/deezer-ipsos-ai-music-survey/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">74%は「ない」と思っている — Deezer×Ipsos調査と、日本の46%</span></a></li>
                 <li><a href="/articles/tunecore-japan-ai-review-c2pa/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた</span></a></li>
                 <li><a href="/articles/cd-baby-distrokid-ai-distribution-review/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 何ができるようになったのか</a></li>
+            <li><a href="#sec-2">2. 数字で見る</a></li>
+            <li><a href="#sec-3">3. クリエイターが最も迷う質問</a></li>
+            <li><a href="#sec-4">4. エンジニアの視点 — 検出は「痕跡」を見ている</a></li>
+            <li><a href="#sec-5">5. まだ決まっていないこと</a></li>
+            <li><a href="#sec-6">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -257,5 +306,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

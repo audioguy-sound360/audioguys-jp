@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第15回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第15回</span>
-      <h1>ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左はヘッドホンで直接音だけが左右の耳に届き、体で感じる低域とクロスフィードがないことを示す模式図。右はスピーカーで左右の音が両耳に混ざり、部屋の定在波と初期反射が加わることを示す模式図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第15回</span>
+          <h1>ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">ヘッドホンで分かること</a></li>
+            <li><a href="#sec-2">スピーカーで分かること</a></li>
+            <li><a href="#sec-3">行き来する順番</a></li>
+            <li><a href="#sec-4">レベルを揃える</a></li>
+            <li><a href="#sec-5">レファレンス曲を1曲決める</a></li>
+            <li><a href="#sec-6">AI生成の低域で気をつけること</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左はヘッドホンで直接音だけが左右の耳に届き、体で感じる低域とクロスフィードがないことを示す模式図。右はスピーカーで左右の音が両耳に混ざり、部屋の定在波と初期反射が加わることを示す模式図" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="24" font-size="12" font-weight="700" fill="#2F5D50">ヘッドホンとスピーカー — 低域はどこで確かめるか</text>
 
       <text x="40" y="46" font-size="9.5" fill="#68746E">ヘッドホン：直接音だけが届く</text>
@@ -192,38 +206,38 @@
       <line x1="20" y1="178" x2="32" y2="178" stroke="#68746E" stroke-width="3"/>
       <text x="38" y="181" font-size="7.5" fill="#68746E">基準曲と交互に、共通部分を信じる</text>
     </svg><figcaption>図15　左はヘッドホンで直接音だけが左右の耳に届き、体で感じる低域とクロスフィードがない状態。右はスピーカーで左右の音が両耳に混ざり、部屋の定在波と初期反射が加わる状態です（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
 <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、キックとベースがぶつかる位相の話を書きました。今回は、その低域をどこで確かめるかです。ヘッドホンで聴くと、低域がよく見える。スピーカーに戻すと、量が足りない。逆に、スピーカーで決めた低域を、ヘッドホンで聴くと薄い。この往き来から抜けるには、どちらか一方を信じるのをやめて、順番を決めるほうが早いです。</p>
 
-          <h4>ヘッドホンで分かること</h4>
+          <h4 id="sec-1">ヘッドホンで分かること</h4>
           <p>ヘッドホンは、直接音が耳に届きます。左右が混ざらず、部屋の影響も入りません。だから、細かいところが見えます。ノイズ、歪み、ステムの漏れ、息継ぎ、編集の継ぎ目。低域でいえば、60Hz以下の濁りや、キックのあとに残るサブの裾が聴き取りやすい。密閉型なら、40Hz以下の成分も量として聴こえます。</p>
           <p>分からないのは、体で感じる成分です。胸や腹に来る20〜80Hzの圧は、ヘッドホンでは再現されません。左右のクロスフィードもありません。片方の耳には片方の音だけが届くので、スピーカーで起きる打ち消しが、そのままでは再現されない。第14回で書いた位相のずれは、ヘッドホンでは「聴こえない」ことが多いです。</p>
           <p>もう一つ、装着で低域の量が変わります。イヤーパッドの密閉が甘いと、低域が痩せる。頭の形やメガネのツルでも変わります。だから、ヘッドホン1本で低域の「量」を決めないでください。ヘッドホンは粗を探す道具で、量を決める道具ではありません。</p>
 
-          <h4>スピーカーで分かること</h4>
+          <h4 id="sec-2">スピーカーで分かること</h4>
           <p>スピーカーは、部屋を通って音が届きます。定在波、初期反射、左右の干渉が入る。クロスフィードがあるので、両方の耳に両方の音が届き、低域の打ち消しが実際に起きます。体で感じる成分もあります。キックが来たときに、床や机がわずかに振動する。あの感じは、ヘッドホンでは分かりません。</p>
           <p>その代わり、部屋の癖が加わります。定在波の山と谷で、40〜80Hzの量は場所によって変わります。リスニングポジションを数十センチ動かすだけで、低域が出たり引っ込んだりする。だからスピーカー1組だけで基準の値を決めるのも危ない。</p>
           <p>つまり、どちらも単独では決められません。2つの環境で同じように聴こえる部分を、共通部分として信じる。片方だけでしか聴こえない現象は、その環境の癖として扱う。この切り分けが、往き来の目的です。</p>
 
-          <h4>行き来する順番</h4>
+          <h4 id="sec-3">行き来する順番</h4>
           <p>順番を決めます。第一に、スピーカーで曲全体と低域の量を決める。キックとベースのバランス、曲の重心、サビで低域が前に出るか。第二に、ヘッドホンに切り替えて粗を探す。濁り、漏れ、継ぎ目、ノイズ。第三に、スピーカーに戻して、小さい音量で確認する。第四に、モノで聴く。第五に、レファレンス曲と交互に聴く。</p>
           <p>ヘッドホンで見つけた問題は、ヘッドホンで直して、スピーカーで確かめる。逆も同じです。ヘッドホンだけで「もっと太く」と上げると、スピーカーでは唸る。スピーカーだけで「低域が足りない」と足すと、ヘッドホンでは濁る。直す場所と、確かめる場所を分けてください。</p>
 
-          <h4>レベルを揃える</h4>
+          <h4 id="sec-4">レベルを揃える</h4>
           <p>切り替える前に、音量を揃えます。大きいほうが良く聴こえるからです。ヘッドホンは能率が高く、小さなボリュームでも大きく聴こえます。スピーカーは部屋で減衰します。同じ曲を同じ大きさで切り替えないと、判断は環境の差になります。ラウドネスを測って合わせるか、レファレンス曲の同じフレーズで耳を慣らしてから切り替えてください。第5回で書いた聴取音量の考え方と同じです。</p>
           <p>小さい音量も、必ず一度通します。大きい音では低域が持ち上がって聴こえるので、量の判断が甘くなります。小さい音で低域が消えるなら、実際に薄い可能性が高い。小さい音でも芯が残るなら、低域の土台はできています。</p>
 
-          <h4>レファレンス曲を1曲決める</h4>
+          <h4 id="sec-5">レファレンス曲を1曲決める</h4>
           <p>低域の量と質の基準になる曲を、1曲決めます。毎回同じ曲です。ジャンルが変わるときは2〜3曲。自分の曲を聴いたあとに基準曲を聴くと、耳が慣れて差が分からなくなるので、交互に、短く切り替えます。</p>
           <p>最後に、スマートフォンのスピーカーでも一度聴いてください。低域が出ない機器で、キックとベースのどちらが残るか。両方が消えるなら、低域に頼りすぎています。片方だけ残るなら、その曲の重心がどちらにあるかが分かります。ヘッドホンとモニターの2つだけで決めた低域は、この3つ目で崩れることがあります。</p>
 
-          <h4>AI生成の低域で気をつけること</h4>
+          <h4 id="sec-6">AI生成の低域で気をつけること</h4>
           <p>生成音源は、低域が常に埋まりがちです。ヘッドホンで聴くと、整って聴こえる。ところがスピーカーに戻すと、量が足りないか、逆に過剰に感じる。同じモデルがキックとベースを同時に作っているので、単体では揃っているのに、部屋では合わない。この差が出やすいのが生成音源の低域です。</p>
           <p>ステム分離をしたあとは、低域が二重になります。第14回で書いたとおり、分離の誤差でキックのステムにベースの低域が残る。ヘッドホンで分離後のステムを確認し、スピーカーで合わせて確かめる。分離しただけで終わらせず、必ず2つの環境に戻してください。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-7">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>スピーカーとヘッドホンの音量を揃えて切り替えたか。大きいほうに引っ張られていないか</li>
             <li>小さい音量とモノ、片側で確認したか。片側で低域が消えていないか</li>
@@ -233,45 +247,82 @@
           <div class="mag-cta">次回（第16回）は「モニターの置き方と定在波 — 測ってから動かす」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ヘッドホンとスピーカーでの低域の聴こえ方の違い、レベル合わせ、レファレンス曲の使い方についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-15-headphone-speaker-low-end/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか&url=https://audioguys.jp/articles/column-15-headphone-speaker-low-end/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-15-headphone-speaker-low-end/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか&url=https://audioguys.jp/articles/column-15-headphone-speaker-low-end/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#2E4A62" href="https://audioguysplugins.com/?lang=jp#p02" target="_blank" rel="noopener"><i></i><span class="no">02</span> Spatial Reverb</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
                 <li><a href="/articles/column-13-reverb-space-depth/"><span class="r-cat">音響コラム</span><span class="r-title">リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">ヘッドホンで分かること</a></li>
+            <li><a href="#sec-2">スピーカーで分かること</a></li>
+            <li><a href="#sec-3">行き来する順番</a></li>
+            <li><a href="#sec-4">レベルを揃える</a></li>
+            <li><a href="#sec-5">レファレンス曲を1曲決める</a></li>
+            <li><a href="#sec-6">AI生成の低域で気をつけること</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+              <li><a href="/articles/column-13-reverb-space-depth/"><span class="r-cat">音響コラム</span><span class="r-title">リバーブと空間の奥行き — ボーカルを浮かせず馴染ませる</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -321,5 +372,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

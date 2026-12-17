@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第11回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第11回</span>
-      <h1>ステレオイメージとM/S処理 — 広がりを崩さず芯を残す</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="Mid（L＋Rの芯）とSide（L−Rの広がり）の関係を示すステレオ・フィールドと、Sideの120Hz以下ハイパス・8〜12kHzの空気・Midの2〜4kHzの輪郭を示す帯域設計の模式図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第11回</span>
+          <h1>ステレオイメージとM/S処理 — 広がりを崩さず芯を残す</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">広がりは「差」でできている</a></li>
+            <li><a href="#sec-2">モノラルで消えるもの、残るもの</a></li>
+            <li><a href="#sec-3">実務の3原則</a></li>
+            <li><a href="#sec-4">数値の出発点</a></li>
+            <li><a href="#sec-5">ワイドナーを使うときの順番</a></li>
+            <li><a href="#sec-6">AI生成音源のM/S</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="Mid（L＋Rの芯）とSide（L−Rの広がり）の関係を示すステレオ・フィールドと、Sideの120Hz以下ハイパス・8〜12kHzの空気・Midの2〜4kHzの輪郭を示す帯域設計の模式図" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="24" font-size="12" font-weight="700" fill="#2F5D50">ステレオイメージとM/S処理 — 芯と広がりを分ける</text>
 
       <text x="40" y="46" font-size="9.5" fill="#68746E">ステレオ・フィールド（上から見た模式）</text>
@@ -177,44 +191,44 @@
 
       <text x="20" y="178" font-size="7.5" fill="#68746E">芯はMidに置き、モノラルで確認する（模式図）。</text>
     </svg><figcaption>図11　Mid（芯）とSide（広がり）。Sideは左右の差の信号で、モノラルにすると消えます。右は帯域設計の目安で、Sideは120Hz以下をハイパスし、8〜12kHzに+0.5〜1.5dB。コリレーションは+0.3〜+0.7を確認します（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>前回は、サチュレーションで倍音を足す話を書きました。今日はその続きで、広がりの話です。ステレオイメージと、M/S処理。ワイドナーを足したら芯が痩せた、モノラルにしたら音が薄くなった。そういう経験があるなら、原因はたいてい同じ場所にあります。</p>
 
-          <h4>広がりは「差」でできている</h4>
+          <h4 id="sec-1">広がりは「差」でできている</h4>
           <p>ステレオの信号は、2つの見方で表せます。左右（L/R）と、中央と差（M/S）です。MidはLとRの和、SideはLとRの差。式にすれば、M = (L + R) / 2、S = (L − R) / 2。足して2で割るか、引いて2で割るか。それだけの違いです。</p>
           <p>大事なのは、M/Sが新しい音ではなく、同じ音の別の表し方だということです。足し引きを変えているだけで、情報は増えていません。だからM/Sでできることは、L/Rでできることと同じです。違うのは、どちらが扱いやすいか、という点です。</p>
           <p>Sideには、左右で違う成分だけが入ります。センターに置いたボーカル、キック、ベースは、LとRがほぼ同じなので、引き算すると消える。左右に広げたギター、アンビエンス、リバーブの尾は、左右で違うのでSideに残る。つまりSideは広がりの信号で、Midは芯の信号です。</p>
           <p>もう一つ、レベルについて。L/RからM/Sに変換すると、同じ音でも数値の見え方が変わります。MidはLとRの平均なので、センターの音はL/Rで見るより大きく見え、Sideは差なので小さく見えます。メーターの数字だけを追うと、どれくらい広がっているかを勘違いします。聴感と、モノラルでの残り方で確かめてください。</p>
 
-          <h4>モノラルで消えるもの、残るもの</h4>
+          <h4 id="sec-2">モノラルで消えるもの、残るもの</h4>
           <p>モノラル再生は、LとRを足して1本にします。このとき、Sideの成分は打ち消し合って消えます。位相が揃っていればきれいに消え、揃っていなければ一部だけ残る。どちらにしても、Sideに頼った広がりは、モノラルでは当てにできません。</p>
           <p>電話、スマートスピーカー、店舗のBGM、クラブの一部。再生環境は、ステレオばかりではありません。だから、モノラルで芯が残るかどうかは、広がりの好みより前に、最低限の条件です。</p>
           <p>厄介なのは、Sideに遅延やオールパス（位相を回す処理）が入っている場合です。モノラルにすると、特定の周波数だけが打ち消し合います。コムフィルタリングです。ステレオでは気持ちよく広がって聴こえた音が、モノラルでは薄い、こもる、に変わります。ワイドナーの多くは、この遅延と位相を使っています。</p>
 
-          <h4>実務の3原則</h4>
+          <h4 id="sec-3">実務の3原則</h4>
           <p>現場で守っているのは、3つだけです。</p>
           <p><b>1. 120Hz以下（目安は100〜150Hz）のSideは、切る。</b>低域は、定位の手がかりが少ない帯域です。キックとベースはセンターに置くのが基本で、Sideに低域が残っていると、モノラルで位相が揺れ、芯が痩せます。Sideだけにハイパスをかけ、100〜150Hz以下を落とす。これで低域がモノ化され、キックとベースの中心と位相が安定します。</p>
           <p><b>2. MidとSideの役割を、帯域で分ける。</b>Midには芯を残します。ボーカルとスネアの輪郭は2〜4kHz。Sideには空気と空間を置きます。8〜12kHzに+0.5〜1.5dB。同じ帯域でMidとSideを同時に持ち上げると、芯と広がりがぶつかって、どちらも立たなくなります。</p>
           <p><b>3. ワイドナーは、過用しない。</b>広げる量を増やすほど、モノラルでの損失と、位相の揺れが増えます。ステレオで広いと感じるのは、たいていSideのレベルが上がっているだけです。広さは、Midを削るのではなく、Sideの配置で作ります。</p>
 
-          <h4>数値の出発点</h4>
+          <h4 id="sec-4">数値の出発点</h4>
           <p>迷ったときの出発点です。Sideのハイパスは100〜150Hz、傾斜は12dB/oct。Sideの空気は8〜12kHzに+0.5〜1.5dB。Midの2〜4kHzは、触りすぎない。コリレーション・メーターは+0.3〜+0.7。Sideのレベルは、原音と行き来しながら、必要なら−3dBまで下げる。これは正解ではなく、耳で詰めるためのスタートです。</p>
           <p>コリレーション・メーターの読み方も添えます。+1は左右が同じ（モノラルと同じ）、0は無相関、−1は完全な逆相です。+0.3〜+0.7は、広がりがあり、モノラルでも破綻しにくい範囲。常時0を下回るなら、モノラルで消える量が多い。逆に+0.9を超えて張り付くなら、広がりはほとんどありません。</p>
           <p>数値は目安です。同じ+0.5でも、キックの入ったバスと、ボーカルのバスでは意味が違います。測ってから、聴く。順番は変わりません。</p>
 
-          <h4>ワイドナーを使うときの順番</h4>
+          <h4 id="sec-5">ワイドナーを使うときの順番</h4>
           <p>使うなら、順番を決めます。まずMidを決める。ボーカル、キック、ベースのセンターが決まっていないと、広げる基準がありません。次にSideの低域を切る。そして必要ならSideの高域を少し上げる。ワイドナーは最後、しかも少量から。最後にモノラルと小音量で確認します。</p>
           <p>オールパス型のワイドナーは、定位を変えずに広げますが、位相を回します。ステレオでは自然に聴こえ、モノラルでは薄くなる。ハース効果を使うタイプは、片側を数ミリ秒遅らせますが、モノラルではコムフィルタリングが出ます。どちらも、モノラル・チェックを前提に使う道具です。</p>
           <p>私がよくやるのは、ワイドナーを挿したまま、モノラル・ボタンを行き来する方法です。行き来して、芯が残っている方を選ぶ。ステレオで広いだけの設定は、ここで落ちます。</p>
 
-          <h4>AI生成音源のM/S</h4>
+          <h4 id="sec-6">AI生成音源のM/S</h4>
           <p>生成した音源は、Sideの低域が不必要に広いことがあります。左右の定位が曖昧なまま低域が広がり、モノラルにするとキックとベースの芯が痩せる。まずコリレーションを見て、+0.3〜+0.7の範囲から外れていたら、Sideの低域を整理します。100〜150Hz以下のSideハイパスだけで、多くの場合は戻ります。</p>
           <p>高域の位相が散っていることもあります。8〜12kHzのSideがばらつくと、ステレオでは華やかに聴こえ、モノラルでは息が抜けたように聴こえます。Sideの高域を持ち上げる前に、モノラルで一度確認してください。上げる必要がないことも多いです。</p>
           <p>ただし、これはAIらしさを消すための処理ではありません。音が良くなるから、結果として整う。順番はいつも音が先です。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-7">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>モノラルにしたとき、ボーカルとキックとベースが残っているか。Sideを上げた分だけ消えていないか</li>
             <li>コリレーションが+0.3〜+0.7の範囲にあるか。常時0を下回っていないか</li>
@@ -224,46 +238,83 @@
           <div class="mag-cta">次回（第12回）は「ディエッサーと歯擦音の制御 — 耳に刺さらないボーカルの作り方」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第3巻・第5巻より抜粋・再構成。M/Sの基礎、モノラル互換性、コムフィルタリング、コリレーションの目安についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-11-stereo-image-ms-processing/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=ステレオイメージとM/S処理 — 広がりを崩さず芯を残す&url=https://audioguys.jp/articles/column-11-stereo-image-ms-processing/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-11-stereo-image-ms-processing/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=ステレオイメージとM/S処理 — 広がりを崩さず芯を残す&url=https://audioguys.jp/articles/column-11-stereo-image-ms-processing/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
           <a class="chip chip--sm" style="--pc:#3F7273" href="https://audioguysplugins.com/?lang=jp#p06" target="_blank" rel="noopener"><i></i><span class="no">06</span> Spatial Upmix</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">広がりは「差」でできている</a></li>
+            <li><a href="#sec-2">モノラルで消えるもの、残るもの</a></li>
+            <li><a href="#sec-3">実務の3原則</a></li>
+            <li><a href="#sec-4">数値の出発点</a></li>
+            <li><a href="#sec-5">ワイドナーを使うときの順番</a></li>
+            <li><a href="#sec-6">AI生成音源のM/S</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -313,5 +364,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

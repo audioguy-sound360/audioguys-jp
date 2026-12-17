@@ -97,18 +97,31 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第3回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第3回</span>
-      <h1>部屋の響きを読む — 初期反射と残響がモニタリングを決める</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 262" role="img" aria-label="直接音・初期反射・後期残響の時間軸（インパルス応答）の模式図" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第3回</span>
+          <h1>部屋の響きを読む — 初期反射と残響がモニタリングを決める</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">部屋が音に加える3つの時間</a></li>
+            <li><a href="#sec-2">初期反射が定位と明瞭度を決める</a></li>
+            <li><a href="#sec-3">残響時間だけでは足りない — 低域の減衰を見る</a></li>
+            <li><a href="#sec-4">測る — インパルス応答を一度取ってみる</a></li>
+            <li><a href="#sec-5">直す — 配置が先、吸音は後</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 262" role="img" aria-label="直接音・初期反射・後期残響の時間軸（インパルス応答）の模式図" font-family="'Noto Sans JP', sans-serif">
       <rect x="118" y="26" width="182" height="170" rx="6" fill="#F6EFDD" opacity="0.55"/>
       <rect x="300" y="26" width="364" height="170" rx="6" fill="#EEF3EF"/>
 
@@ -173,23 +186,23 @@
 
       <text x="14" y="174" font-size="9.5" fill="#68746E">反射は位置を、残響は奥行きを決めます。</text>
     </svg><figcaption>図3　直接音・初期反射・後期残響の時間軸（インパルス応答）。初期反射は定位と明瞭度を、後期残響は広がりと距離感を決めます。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>「スタジオでは良かったのに、家で聴くと音がにじむ」「同じプロジェクトなのに、部屋を変えたら低音が増えた」。ミックスの相談で、この種の違和感は珍しくありません。原因の多くはミックスではなく、聴いている部屋そのものです。</p>
           <p>スピーカーから耳に届く音は、直接音だけではありません。壁、机、天井で反射した音が、数ミリ秒から数秒の遅れで重なっています。部屋は、こちらの意図に関係なく、常にひとつのエフェクトをかけている——そう考えると、モニタリングの見え方が変わります。</p>
-          <h4>部屋が音に加える3つの時間</h4>
+          <h4 id="sec-1">部屋が音に加える3つの時間</h4>
           <p>反射を時間で分けると、大きく3つになります。直接音（0ミリ秒）、初期反射（数ミリ秒からおよそ80ミリ秒）、後期残響（それ以降）。この3つが、聴き手に届く音の位置と広がりを決めています。</p>
           <p>初期反射は、壁や机、天井から返ってくる最初の反射です。後期残響は、反射を何度も繰り返した結果として残る、方向感のない響きの層です。ホールなら2秒前後、小さなスタジオなら0.2〜0.4秒程度が目安になります。</p>
-          <h4>初期反射が定位と明瞭度を決める</h4>
+          <h4 id="sec-2">初期反射が定位と明瞭度を決める</h4>
           <p>人が音の方向を判断するとき、最初に届いた音を基準にします。これをプレシデンス効果（先行音効果）と呼びます。最初の反射が直接音からおよそ20ミリ秒以内、レベル差が10dB程度までなら、人はそれを別の音として聴かず、直接音と一体化して知覚します。方向も直接音の側に寄ります。</p>
           <p>この性質は、モニタリングでは両刃の剣です。初期反射が適度に散らばっていれば、音像は自然に厚みを増します。逆に、左右の壁や机から同じタイミングで強い反射が返ってくると、音像はにじみ、定位はぼやけます。「センターが定まらない」「奥行きが浅い」と感じるとき、まず疑うべきはこの初期反射です。</p>
           <p>放送向けの基準は、この点を数値で縛っています。欧州放送連合（EBU）のリスニングルーム指針（Tech 3276）では、直接音から15ミリ秒以内に届く反射は、1〜8kHzのすべての帯域で直接音より10dB以上低く抑えることが求められています。20ミリ秒を大きく超える反射は、別の音として分離して聴こえます。机の上のノートPCの画面や後ろの壁からの反射がこれにあたり、ディレイやコムフィルターのような色づきとして現れます。</p>
-          <h4>残響時間だけでは足りない — 低域の減衰を見る</h4>
+          <h4 id="sec-3">残響時間だけでは足りない — 低域の減衰を見る</h4>
           <p>部屋の指標としてよく使われるのが残響時間（RT60）です。音が止まったあと、音圧が60dB下がるまでの時間を指します。EBUのTech 3276では、200Hzから4kHzの1/3オクターブ帯域の平均（Tm）を0.2〜0.4秒の範囲に収めること、体積100m³あたり0.25秒を基準に部屋の大きさで調整することが示されています。</p>
           <p>ただし、RT60は中域の平均値です。小さな部屋では、低域だけが極端に長く残ることがよくあります。250Hz以下の残響が中高域より長いと、ベースやキックが「もこもこ」と重なり、ミックスの低域判断を誤らせます。定在波（室モード）による山と谷も、同じ帯域で数dBの凹凸をつくります。</p>
           <p>ですから、部屋を見るときは「残響時間」と「低域の減衰」を分けて確認します。中域の響きが整っていても、低域が0.6秒残る部屋では、いくらミックスを詰めても家では崩れます。</p>
-          <h4>測る — インパルス応答を一度取ってみる</h4>
+          <h4 id="sec-4">測る — インパルス応答を一度取ってみる</h4>
           <p>部屋の性質は、インパルス応答（IR）を測ると一目で分かります。スピーカーからスイープ信号を出し、マイクで録った応答を逆畳み込みする方法が一般的です。測定用のソフトウェアは無料のものもあり、数十分あれば自室の性格が数字で見えます。</p>
           <ul class="check">
             <li>時間軸の波形（ETC：エネルギー時間曲線）で、直接音から20ミリ秒以内にどのくらいの反射が入っているか</li>
@@ -197,11 +210,11 @@
             <li>明瞭度の指標（C50・C80）で、音楽的な抜けが残っているか</li>
           </ul>
           <p>この3つが分かれば、対策の順番も決まります。逆に、周波数特性だけを眺めてイコライザーで直そうとすると、定在波の谷は埋められないまま、別の帯域が歪みます。</p>
-          <h4>直す — 配置が先、吸音は後</h4>
+          <h4 id="sec-5">直す — 配置が先、吸音は後</h4>
           <p>最初に手を入れるべきは、吸音材の量ではなくスピーカーの位置です。壁から離す距離、左右の対称性、スピーカーと聴取位置がつくる三角形。これだけで初期反射の到来時間とレベルは大きく変わります。机の反射が強い場合は、机の角度やスピーカーの高さを数センチ変えるだけでも効果があります。</p>
           <p>吸音は、直接音の近くではなく、初期反射が返ってくる面に入れます。左右の壁の第一次反射点、机の上面、天井。後壁は吸音よりも拡散の方が扱いやすく、響きを殺さずに反射の偏りを散らせます。低域は、コーナーに置く低域吸音（バストラップ）の効果が大きく、まずは4隅のうち2隅から試すのが現実的です。</p>
           <p>ヘッドホンでの確認は、部屋の影響を外した基準になります。スピーカーとヘッドホンで同じ判断ができるなら、そのミックスは部屋に依存していません。逆に差が大きい項目は、部屋の影響を受けている可能性が高いので、判断を保留します。</p>
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-6">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>直接音から20ミリ秒以内の反射が、左右で偏っていないか（ETCで確認）</li>
             <li>RT60が中域で0.2〜0.4秒に収まり、低域が跳ねていないか</li>
@@ -211,45 +224,81 @@
           <div class="mag-cta">次回（第4回）は「トゥルーピークとヘッドルーム — −14 LUFSでも歪む理由」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第3巻・第5巻より抜粋・再構成。EBU Tech 3276（Listening conditions for the assessment of sound programme material, 1998）。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-03-room-reflections-monitoring/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=部屋の響きを読む — 初期反射と残響がモニタリングを決める&url=https://audioguys.jp/articles/column-03-room-reflections-monitoring/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-03-room-reflections-monitoring/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=部屋の響きを読む — 初期反射と残響がモニタリングを決める&url=https://audioguys.jp/articles/column-03-room-reflections-monitoring/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#2E4A62" href="https://audioguysplugins.com/?lang=jp#p02" target="_blank" rel="noopener"><i></i><span class="no">02</span> Spatial Reverb</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">部屋が音に加える3つの時間</a></li>
+            <li><a href="#sec-2">初期反射が定位と明瞭度を決める</a></li>
+            <li><a href="#sec-3">残響時間だけでは足りない — 低域の減衰を見る</a></li>
+            <li><a href="#sec-4">測る — インパルス応答を一度取ってみる</a></li>
+            <li><a href="#sec-5">直す — 配置が先、吸音は後</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -299,5 +348,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

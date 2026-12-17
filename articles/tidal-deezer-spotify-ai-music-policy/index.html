@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">プラットフォーム政策</a><span>›</span>
       <span aria-current="page">PLATFORM POLICY · COVER STORY</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">PLATFORM POLICY · COVER STORY</span>
-      <h1>TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 8分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">PLATFORM POLICY · COVER STORY</span>
+          <h1>TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.03 · 読了 8分</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 何が発表されたか — TIDALの「AI Music Is Banned」</a></li>
+            <li><a href="#sec-2">2. 数字で見る — 削除対象は約2,700万曲</a></li>
+            <li><a href="#sec-3">3. プラットフォーム別・基準の比較</a></li>
+            <li><a href="#sec-4">4. クリエイターが最も迷う質問</a></li>
+            <li><a href="#sec-5">5. エンジニアの視点 — 検出器は何を聴いているのか</a></li>
+            <li><a href="#sec-6">6. まだ決まっていないこと</a></li>
+            <li><a href="#sec-7">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。SunoやUdioで曲を作り、配信まで進めたことはありますか。同じ曲でも、リリースする場所によって扱いが大きく変わり始めています。</p>
 
@@ -122,12 +136,12 @@
             </ul>
           </div>
 
-          <h4>1. 何が発表されたか — TIDALの「AI Music Is Banned」</h4>
+          <h4 id="sec-1">1. 何が発表されたか — TIDALの「AI Music Is Banned」</h4>
           <p>11月25日、TIDALは12月9日より完全AI生成音楽の新規納品を拒否し、すでに登録された楽曲も削除すると発表しました。TIDALは24bit/192kHzのロスレスとDolby Atmosを扱う定額制ストリーミングサービスです。公式マガジンに「AI Music Is Banned」と題した記事を掲載し、方針を明らかにしています。</p>
           <p>TIDALは6月から完全AI生成の楽曲にラベルを付け、ロイヤルティを支払わない運用を続けてきました。今回はその一歩先、プラットフォームから外す段階に踏み込んだ形です。同社が示した数字では、直近90日に届いた楽曲の43%が完全AI生成と判定され、11月6日には1日の受付の60%以上が完全AI生成だったといいます。</p>
           <p>判定にはフランスの音響研究機関IRCAMの子会社、IRCAM Amplifyの技術を用い、納品メタデータに「AIツールのみで制作」と記された音源は自動的に拒否されます。</p>
 
-          <h4>2. 数字で見る — 削除対象は約2,700万曲</h4>
+          <h4 id="sec-2">2. 数字で見る — 削除対象は約2,700万曲</h4>
           <div class="stat-row">
             <div class="stat"><b>2,700万</b><span>削除対象とされる曲数</span></div>
             <div class="stat"><b>6.3%</b><span>カタログに占める割合</span></div>
@@ -136,7 +150,7 @@
           <p class="table-src">出典：TIDAL 公式発表（2026.11.25）、Forbes（2026.11.25）／数値はいずれも発表時点のもの</p>
           <p>削除対象の大半は、登録はされているものの実際には聴かれていない曲です。つまり今回の措置は、リスナーの再生体験というより、納品とカタログ管理の側に大きな影響を与えます。配信を代行するディストリビューターにとっては、預かった音源がプラットフォーム側で一括して外れる事態になり得ます。</p>
 
-          <h4>3. プラットフォーム別・基準の比較</h4>
+          <h4 id="sec-3">3. プラットフォーム別・基準の比較</h4>
           <table class="art-table">
             <tr><th>項目</th><th>TIDAL</th><th>Deezer</th><th>Spotify</th></tr>
             <tr><td>完全AI生成</td><td>12月9日から納品拒否・削除</td><td>アップロード時に自動タグ、推薦・編集プレイリストから除外</td><td>禁止していない</td></tr>
@@ -148,7 +162,7 @@
           <p class="table-src">出典：TIDAL 公式発表（2026.11.25）、Music Business Worldwide（2026.10.19）、Spotify 発表（2025.09.25）</p>
           <p>3社に共通しているのは、「AIを道具として使った音楽」は止めていないという点です。差が出るのは、最初から最後までAIが作った音楽をどこまで受け入れるか。TIDALは受け入れず、Deezerは受け入れるが目立たせず、Spotifyは受け入れて表示で判断をリスナーに委ねる——整理するとこうなります。</p>
 
-          <h4>4. クリエイターが最も迷う質問</h4>
+          <h4 id="sec-4">4. クリエイターが最も迷う質問</h4>
           <div class="qna">
             <p class="q"><span class="mark">Q.</span> AIを少しでも使ったら、私の曲も全部消えてしまいますか。</p>
             <p class="a"><span class="mark">A.</span> いいえ。TIDALは「AIツールの助けを借りたが、成果物の全体がAIではない曲」はプラットフォームに残ると明言しています。Spotifyも、AIを責任をもって使うアーティストを不利に扱わないとしています。ただしTIDALは検出技術が向上すれば「相当部分をAIで作った音楽」まで表示対象を広げると予告しており、いまの許容範囲がそのまま続くとは限りません。</p>
@@ -164,7 +178,7 @@
             <li>配信業者の異議申し立て手続きと、テイクダウン時の連絡経路を事前に確認する</li>
           </ul>
 
-          <h4>5. エンジニアの視点 — 検出器は何を聴いているのか</h4>
+          <h4 id="sec-5">5. エンジニアの視点 — 検出器は何を聴いているのか</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>IRCAM Amplifyは判定の原理を公開していません。手がかりになるのは、Deezerの研究チームが2025年に発表した論文（ISMIR 2025）です。生成モデルは音を合成する最終段で信号を複数回アップサンプリングしますが、その過程が周波数軸に一定間隔の微小なピークを残すといいます。研究チームはこの痕跡だけでSunoとUdioの音源をほぼ100%判別できたと報告しました。</p>
@@ -173,7 +187,7 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>6. まだ決まっていないこと</h4>
+          <h4 id="sec-6">6. まだ決まっていないこと</h4>
           <p>ここで、現時点で未確定の点も整理しておきます。</p>
           <ul class="check">
             <li>TIDALは誤判定された曲の異議申し立て手続きをまだ公開していません。Deezerは配信業者を通じた申し立てを案内し、5営業日以内に回答がなければDeezerへ直接問い合わせる流れです。</li>
@@ -181,7 +195,7 @@
             <li>韓国音楽著作権協会のAI音楽登録基準は8月の施行後に撤回され、韓国国内の基準は再び議論中です。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-7">まとめ</h4>
           <p>AI音楽の受け入れ方はプラットフォームごとに違いますが、方向はひとつに集まりつつあります。「AIが全部作った音楽」は徐々に居場所を失い、「人がAIを道具として使った音楽」は記録と申告を前提に受け入れられる。制作の現場では、この前提がすでに始まっています。</p>
           <p>みなさんは、AI音楽をプラットフォームが別扱いすることについて、どう思いますか。次回もAI音楽の動きを整理してお届けします。</p>
 
@@ -203,35 +217,72 @@
 
           <div class="hashtags">#AI音楽 #AImusic #TIDAL #Deezer #Spotify #Suno #Udio #AI作曲 #AI音楽著作権 #音楽配信 #音楽ニュース #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準&url=https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=TIDALは削除、Deezerは検索から隠す、Spotifyは表示 — AI音楽、プラットフォームで分かれる基準&url=https://audioguys.jp/articles/tidal-deezer-spotify-ai-music-policy/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/deezer-ipsos-ai-music-survey/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">74%は「ない」と思っている — Deezer×Ipsos調査と、日本の46%</span></a></li>
                 <li><a href="/articles/tunecore-japan-ai-review-c2pa/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた</span></a></li>
                 <li><a href="/articles/cd-baby-distrokid-ai-distribution-review/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 何が発表されたか — TIDALの「AI Music Is Banned」</a></li>
+            <li><a href="#sec-2">2. 数字で見る — 削除対象は約2,700万曲</a></li>
+            <li><a href="#sec-3">3. プラットフォーム別・基準の比較</a></li>
+            <li><a href="#sec-4">4. クリエイターが最も迷う質問</a></li>
+            <li><a href="#sec-5">5. エンジニアの視点 — 検出器は何を聴いているのか</a></li>
+            <li><a href="#sec-6">6. まだ決まっていないこと</a></li>
+            <li><a href="#sec-7">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -281,5 +332,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

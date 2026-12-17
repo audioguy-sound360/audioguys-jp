@@ -97,18 +97,33 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">プラットフォーム政策</a><span>›</span>
       <span aria-current="page">DISTRIBUTION &amp; POLICY · COVER STORY</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">DISTRIBUTION &amp; POLICY · COVER STORY</span>
-      <h1>手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.09 · 読了 10分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">DISTRIBUTION &amp; POLICY · COVER STORY</span>
+          <h1>手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.09 · 読了 10分</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 11月24日に、入り口の条件が変わった</a></li>
+            <li><a href="#sec-2">2. 数字で見る — 承認は2つ、証明書は14KB、壊れるのは1バイト</a></li>
+            <li><a href="#sec-3">3. 証明書の中身 — C2PAは「何を、どこに」書いているか</a></li>
+            <li><a href="#sec-4">4. 何が起きたか — 3週間の記録</a></li>
+            <li><a href="#sec-5">5. 比較 — 入り口と出口は、何を読んでいるか</a></li>
+            <li><a href="#sec-6">6. エンジニアの視点 — 署名は書き出しで消える。ならば、何を残すか</a></li>
+            <li><a href="#sec-7">7. 注意したいこと</a></li>
+            <li><a href="#sec-8">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は、AIで作った曲かどうかを誰が決めるのかという話を追いました。今日は、その判定が日本の配信の入り口で実際にどう動いているかを見ます。TIDALが完全AI生成曲の削除を始める今日、日本では削除より手前の「受け付けるかどうか」で、別の選別が起きています。</p>
 
@@ -124,14 +139,14 @@
             </ul>
           </div>
 
-          <h4>1. 11月24日に、入り口の条件が変わった</h4>
+          <h4 id="sec-1">1. 11月24日に、入り口の条件が変わった</h4>
           <p>TuneCore Japanは2026年11月24日付で「チューンコアジャパンディストリビューションサービス利用規約」を改定し、AIを使ったリリースに関するガイドラインを新しくしました（新規利用者は11月10日から適用）。第5条では、コンテンツ制作にAIを使う場合の条件として6項目を挙げています。適切にライセンスされた、または著作権の消滅した学習データだけで開発されたモデルを使うこと。サービスの利用条件を守ること。他人の声や外見を無断で模倣しないこと。大量生成スパムをしないこと。AI使用の有無を申告すること。そして、同社が定める条件とガイドラインを守ること。</p>
           <p>あわせて、提出されたすべてのコンテンツを外部の第三者の検出システムで分析できること、条件を満たさないと判断した場合はリリースを承認しない、あるいは配信を中止・停止できること、AI使用の情報を配信先ストアに提供できることが明記されました。申告に虚偽があれば、差し戻しやアカウント停止の対象になるとも書かれています。</p>
           <p>ガイドラインが「現在承認済みのパートナーやツール」として挙げているのは、Google Flow Music（Lyria）とSuno V6の2つです。Sunoは「旧バージョンは対象外」と明記されています。なぜV6だけなのかは、親会社の契約にあります。Believeは9月8日、Sunoとの戦略的提携を発表しました。Sunoが業界パートナーと作る新しいモデル（V6以降）の出力は、BelieveとTuneCoreから配信できる。それ以前のモデルの曲は、配信対象にならない。TuneCore Japanの承認リストは、この契約の線をそのまま引いたものです。</p>
           <p>申告は、ジャケット画像・音源・作詞・作曲に分かれています。AIのマスタリングやミキシング（iZotope Ozone、LANDRなど）、ピッチ補正やノイズ除去、VOCALOIDなどの音声合成ソフトは「AI使用」に含まれません。人が作った音を整える使い方と、中身を生成する使い方を分けているわけです。</p>
           <p>もう一つ、実務に効く点があります。事前の判定は行わない、とFAQに書かれています。出してみるまで、通るかどうかは分かりません。生成に使ったサービス名・バージョン・生成日が分かる画面と、商用利用できるプランの領収書を保管しておくこと。審査の過程で確認を求められる場合がある、というのが同社の案内です。</p>
 
-          <h4>2. 数字で見る — 承認は2つ、証明書は14KB、壊れるのは1バイト</h4>
+          <h4 id="sec-2">2. 数字で見る — 承認は2つ、証明書は14KB、壊れるのは1バイト</h4>
           <div class="stat-row">
             <div class="stat"><b>2ツール</b><span>TuneCore Japanが承認済みとする生成AI。Google Flow Music（Lyria）とSuno V6</span></div>
             <div class="stat"><b>約14KB</b><span>Sunoが音源に付けるC2PA証明書の大きさ。4分のMP3（5.7MB）の0.3%未満</span></div>
@@ -141,7 +156,7 @@
           <p>2ツールという数字は、条件の厳しさをそのまま表しています。Sunoを使っていればよいのではなく、V6で生成したのでなければなりません。旧バージョンで作った素材をV6で編集し直した曲も、検出システムが提出音源を分析する以上、元の生成部分が条件を満たさなければ承認されない場合がある、とFAQは書いています。</p>
           <p>14KBと1バイトという数字は、別のことを示しています。証明書は小さい。だから簡単に失われる。そして、失われても音はまったく変わらない。審査に出すファイルと、Sunoが署名したファイルは、多くの場合で別物です。</p>
 
-          <h4>3. 証明書の中身 — C2PAは「何を、どこに」書いているか</h4>
+          <h4 id="sec-3">3. 証明書の中身 — C2PAは「何を、どこに」書いているか</h4>
           <p>12月6日、テクノエッジの松尾公也氏が、Sunoの音源に埋め込まれた証明書を開けて公開しました。Suno Credentialsは、波形を分析する検出器ではありません。ファイルに付いたC2PA（Content Credentials）の来歴情報を読む道具です。同氏は自作のAI楽曲判別ツール「Blush」に読み取り機能を足し、中身を確認しました。</p>
           <p>構造は標準どおりでした。MP3では、ファイル先頭のID3タグの中、GEOBという枠にMIMEタイプ「application/c2pa」で入っています。WAVでは、音の本体の後ろに「C2PA」という名前のRIFFチャンクとして付きます。どちらも14KB足らず。4分のMP3が5.7MBですから、ファイル全体の0.3%にも満たない大きさです。</p>
           <p>中身はJUMBFという入れ子の箱で、4つの添え書き（assertion）と、その一覧のハッシュ、署名が入っています。添え書きは、学習済みモデルの生成物であることを示す「trainedAlgorithmicMedia」、コンテンツID・作成日時・Suno, Inc.・Suno・v6を含む来歴、指紋方式「com.suno.fingerprint.v4」とコンテンツID、そして証明書以外の全バイトのSHA-256です。署名はES256で、発行者はSuno自身のルート認証局、DigiCertの時刻印が付きます。生成に使われたのは、C2PAの参照実装c2pa-rsの0.89.0でした。</p>
@@ -160,7 +175,7 @@
           <p>いちばん効くのは最後の2行です。音にまったく手を加えない無変換コピーでも、ffmpegがC2PAの枠を運ばないため証明書は消えます。そして、Sunoから落としたファイルをSuno Studioに読み込んで書き出すと、そもそも付いてきません。DAWに読み込んで書き出せば消え、マスタリングすれば消える。普通に曲を作るだけで、証明書は失われるということです。</p>
           <p>だからこれは、AIを「見つける」仕組みではなく、AIを使ったと「正直に言う」仕組みだと、松尾氏は書いています。あるときは強い証拠になり、ないときは何の証拠にもなりません。人の録音と、DAWを通ったAI音源は、メタデータの上では区別がつかない。</p>
 
-          <h4>4. 何が起きたか — 3週間の記録</h4>
+          <h4 id="sec-4">4. 何が起きたか — 3週間の記録</h4>
           <p>ここからは、クリエイターが公開している記録を並べます。個別の経緯はそれぞれの投稿によるもので、TuneCore Japanは公に説明していません。</p>
           <p>11月25日、UnderDogRecordsがEP『揺れるDream Catcher』を申請しました。Sunoの有料プランで作り、歌詞は本人の作詞、AI使用も申告済み。翌26日の結果は「利用規約を満たしていない音源生成AIサービスで制作された楽曲の可能性が高い」。断定ではないのに、配信はできない、という文面でした。</p>
           <p>問い合わせへの27日の回答は、外部の第三者の検出システムで分析した結果、ライセンス状況が確認できないモデルの使用が検出された、検出されたサービス名やバージョン、登録可能なモデルは案内しない、制作過程の資料を送っても結果は変わらない、というものでした。指示に従って音源を差し替えて再提出すると、28日には今度は「配信をお受け付けできないコンテンツ」。理由として複数アカウントの可能性、ストア条件不適合の可能性、第三者権利音源の可能性、当社が不適当と判断、の4つが並び、どれに当たるかは特定されませんでした。</p>
@@ -172,7 +187,7 @@
           <p>12月7日14時28分、青木氏のアコースティック版が配信手続きに入りました。Suno Studioで編集した音源を、Suno V6のRemasterにかけたところ、Suno CredentialsでV6の来歴が表示されるようになった。その音源を出したところ通った、という経緯です。音は変わる処理なので、仕上がりを聴いて確認してほしい、という注記付きでした。</p>
           <p>12月8日には、Suno Studioだけで編集したV6の曲に正式な却下が届いた、という投稿がありました。その前の投稿では、未加工のV6のダウンロードが3回目の差し戻しになり、検出の詳細は開示しない、制作の証明を出しても結果は変わらない、という案内を受けたとしています。Sunoは8日、問題に取り組んでいるとメールで回答。TuneCore Japanからの回答は、その時点ではありませんでした。</p>
 
-          <h4>5. 比較 — 入り口と出口は、何を読んでいるか</h4>
+          <h4 id="sec-5">5. 比較 — 入り口と出口は、何を読んでいるか</h4>
           <div class="table-scroll">
           <table class="art-table" style="min-width:700px;">
             <tr><th>項目</th><th>TuneCore Japan</th><th>TIDAL</th><th>YouTube</th><th>JASRAC・KOMCA</th></tr>
@@ -188,7 +203,7 @@
           <p>並べると、読んでいるものが違います。TIDALとYouTubeは音そのものと申告、TuneCore Japanは「承認されたモデルの出力だと機械が確認できるか」、管理団体は「人の創作的寄与が説明できるか」。同じ曲が、4か所で別の理由で止まり得ます。</p>
           <p>制作側から見ると、TuneCore Japanの審査はもっとも厄介です。出口のTIDALは、止められたら異議を申し立てられる。YouTubeは、除外されても公開はできる。TuneCore Japanは、通らなければ配信そのものが始まらず、しかも理由の詳細と是正手段が示されない。入り口で止まるということは、あとの工程がすべて止まるということです。</p>
 
-          <h4>6. エンジニアの視点 — 署名は書き出しで消える。ならば、何を残すか</h4>
+          <h4 id="sec-6">6. エンジニアの視点 — 署名は書き出しで消える。ならば、何を残すか</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>この問題を技術的に整理すると、1文になります。Sunoが署名するファイルと、配信先に届くファイルは、別のオブジェクトである、と。C2PAのハッシュは「証明書以外の全バイト」に結びついています。したがって、マスタリングやステム分離、再書き出しは、メタデータの世界では「改ざん」ではなく「別のファイルの誕生」です。私たちが音を良くするために行う作業は、来歴の側から見れば消去に当たります。</p>
@@ -199,7 +214,7 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>7. 注意したいこと</h4>
+          <h4 id="sec-7">7. 注意したいこと</h4>
           <ul class="check">
             <li>個々の差し戻しはクリエイターの公開報告で、TuneCore Japanは経緯を公に説明していません。投稿の内容は各氏の主張です。</li>
             <li>検出システムの仕様（C2PAか、電子透かし、音響分析、複合か）は非公開です。来歴情報の消失が差し戻しの原因だと断定はできません。</li>
@@ -209,7 +224,7 @@
             <li>承認リストと条件は変わります。契約・ガイドラインの最新版を確認してください。配信先ストアの基準は、ディストリビューターの承認より優先される場合があります。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-8">まとめ</h4>
           <p>今週わかったのは、配信の入り口が「音楽を聴く場所」から「証明書を読む場所」に変わりつつある、ということでした。読む側は音を聴かず、ファイルの末尾14KBを見る。けれどその14KBは、私たちが音を良くする最初の工程で消える。ルールと技術が、まだ噛み合っていません。</p>
           <p>制作側にできることは、限られています。未加工のダウンロードを残す。提出前にSuno Credentialsで確認する。生成画面と領収書とセッションを保存する。来歴を残したい曲は、SunoのRemasterで仕上げ直す経路も試す。そして、審査に合わせて音を歪めない。配信前のチェックやマスタリング、リリースごとの記録整備のご相談は、下のリンクからどうぞ。</p>
 
@@ -237,35 +252,73 @@
 
           <div class="hashtags">#AI音楽 #AImusic #TuneCoreJapan #Suno #C2PA #ContentCredentials #音楽配信 #AI生成音楽 #著作権 #音楽ニュース #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/tunecore-japan-ai-review-c2pa/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた&url=https://audioguys.jp/articles/tunecore-japan-ai-review-c2pa/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/tunecore-japan-ai-review-c2pa/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた&url=https://audioguys.jp/articles/tunecore-japan-ai-review-c2pa/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/deezer-ipsos-ai-music-survey/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">74%は「ない」と思っている — Deezer×Ipsos調査と、日本の46%</span></a></li>
                 <li><a href="/articles/cd-baby-distrokid-ai-distribution-review/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」</span></a></li>
                 <li><a href="/articles/youtube-ai-music-demonetization/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 11月24日に、入り口の条件が変わった</a></li>
+            <li><a href="#sec-2">2. 数字で見る — 承認は2つ、証明書は14KB、壊れるのは1バイト</a></li>
+            <li><a href="#sec-3">3. 証明書の中身 — C2PAは「何を、どこに」書いているか</a></li>
+            <li><a href="#sec-4">4. 何が起きたか — 3週間の記録</a></li>
+            <li><a href="#sec-5">5. 比較 — 入り口と出口は、何を読んでいるか</a></li>
+            <li><a href="#sec-6">6. エンジニアの視点 — 署名は書き出しで消える。ならば、何を残すか</a></li>
+            <li><a href="#sec-7">7. 注意したいこと</a></li>
+            <li><a href="#sec-8">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -315,5 +368,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

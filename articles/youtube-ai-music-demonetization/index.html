@@ -97,18 +97,33 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">プラットフォーム政策</a><span>›</span>
       <span aria-current="page">PLATFORM POLICY · COVER STORY</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">PLATFORM POLICY · COVER STORY</span>
-      <h1>YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.05 · 読了 9分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">PLATFORM POLICY · COVER STORY</span>
+          <h1>YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.05 · 読了 9分</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 何が発表されるのか — 購読プールからの除外</a></li>
+            <li><a href="#sec-2">2. 数字で見る</a></li>
+            <li><a href="#sec-3">3. 声のディープフェイク検知 — Content ID のすき間を埋める</a></li>
+            <li><a href="#sec-4">4. 比較 — 4つの動きを並べる</a></li>
+            <li><a href="#sec-5">5. 許諾という道 — Sonilo×Symphonicの契約</a></li>
+            <li><a href="#sec-6">6. エンジニアの視点 — 線は「人の関与」で引かれる</a></li>
+            <li><a href="#sec-7">7. 注意したいこと</a></li>
+            <li><a href="#sec-8">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日は欧州と米国で同時に動いた法廷の手続を追いました。今日は、配信の入り口そのものが動いた週を整理します。世界最大の動画プラットフォームが、AIで作った曲への支払いを止めようとしています。</p>
 
@@ -123,13 +138,13 @@
             </ul>
           </div>
 
-          <h4>1. 何が発表されるのか — 購読プールからの除外</h4>
+          <h4 id="sec-1">1. 何が発表されるのか — 購読プールからの除外</h4>
           <p>Varietyが12月4日に報じた内容は、大きく2つです。ひとつは、完全AI生成の楽曲をプラットフォームの広い範囲で「収益化しない（demonetize）」という方針。もうひとつは、アーティストが自分の声の無断クローンを検知できるツールの導入です。</p>
           <p>影響が大きいのは、購読ロイヤルティプールからの除外です。YouTube PremiumとYouTube Musicの購読料は、これまで再生数に応じて権利者とクリエイターに分配されてきました。完全AI生成曲がこのプールから外れると、購読者がその曲をどれだけ聴いても、制作者には分配が発生しません。</p>
           <p>残る収益源は広告だけになります。ただしYouTubeの収益化ガイドラインは、広告収益の分配を受けるには「オリジナルで真正な（original / authentic）」コンテンツであることを求めています。プロンプトから生成しただけの曲がこの要件を満たすかは、判断が分かれるところです。「禁止」ではなく「支払わない」という形で、実質的に居場所を狭める設計だと読めます。</p>
           <p>報道によれば、発表は12月7日（月）。YouTubeはコメントを拒否し、ユニバーサルとソニーの担当者も同様、ワーナーの広報は取材に応じていません。対象範囲や金額の詳細は、正式発表を待って確認する必要があります。</p>
 
-          <h4>2. 数字で見る</h4>
+          <h4 id="sec-2">2. 数字で見る</h4>
           <div class="stat-row">
             <div class="stat"><b>1.5億人</b><span>Premium・Musicの購読者数（2026年10月時点）</span></div>
             <div class="stat"><b>5,000万曲</b><span>Spotifyが2026年にレコメンドから除外したAIの「スロップ」</span></div>
@@ -139,13 +154,13 @@
           <p>1億5,000万人という規模は、AI音楽の収益を考えるうえで無視できません。購読プールの総額が変わらないなら、外れる曲が増えるほど、残った曲（＝人の手が入った曲）の1再生あたりの分配は相対的に厚くなります。プラットフォームにとっては、分配の総額を増やさずに「本物」の側へ原資を寄せる措置です。</p>
           <p>5,000万曲という数字は、Spotifyが今年、レコメンドからAIの「スロップ（粗悪な大量生成物）」を外した規模です。除外・非表示・削除と、各社の動詞は違っても、方向は同じところへ向かっています。</p>
 
-          <h4>3. 声のディープフェイク検知 — Content ID のすき間を埋める</h4>
+          <h4 id="sec-3">3. 声のディープフェイク検知 — Content ID のすき間を埋める</h4>
           <p>2つ目の柱が、声のディープフェイク検知です。YouTubeはすでに、AIで生成された人物の肖像（見た目）を報告できるツールを持っています。今回報じられたのは、その音声版。アーティストが、自分の許可なく声を模した動画を見つけられるようにするものです。</p>
           <p>ここで押さえておきたいのは、既存のContent IDとの違いです。Content IDは録音物と楽曲（著作権）を指紋のように照合する仕組みで、声そのものは対象ではありません。声は著作権ではなく、パブリシティ権や肖像、あるいは不正競争の領域にまたがります。だからこそ権利者にとっては、「曲は使われていないのに、声だけが使われている」ケースが長く盲点でした。</p>
           <p>独立系では、Vermillioのように、名前・声・肖像の無断利用を確認する技術を提供する企業も出ています。プラットフォーム自身がこの機能を持つ意味は大きく、権利者側の申請の手間と、被害の可視化の速度が変わります。</p>
           <p>3メジャーが支持している点も重要です。レーベルとプラットフォームが、訴訟で争う領域（学習と生成）と、協力する領域（声の無断利用の検知）を分け始めている。この線引きは、制作側の実務にも影響します。</p>
 
-          <h4>4. 比較 — 4つの動きを並べる</h4>
+          <h4 id="sec-4">4. 比較 — 4つの動きを並べる</h4>
           <div class="table-scroll">
           <table class="art-table">
             <tr><th>項目</th><th>YouTube（報道）</th><th>TIDAL</th><th>Spotify</th><th>Sonilo×Symphonic</th></tr>
@@ -160,14 +175,14 @@
           <p class="table-src">出典：Variety（2026.12.4）、TIDAL 公式発表（2026.11.25）、Spotify 発表（2025.9／2026.10）、Music Ally Japan（2026.12.3）。YouTubeの欄は報道時点の内容で、正式発表により変わる可能性があります。</p>
           <p>並べると、4つの立場がはっきり分かれます。YouTubeは「支払わない」、TIDALは「置かない」、Spotifyは「表示してリスナーに委ねる」。そしてSonilo×Symphonicは「同意を得て使う」。前の3つが流通と収益の側で線を引くのに対し、最後のひとつだけが、学習の入り口で線を引いています。</p>
 
-          <h4>5. 許諾という道 — Sonilo×Symphonicの契約</h4>
+          <h4 id="sec-5">5. 許諾という道 — Sonilo×Symphonicの契約</h4>
           <p>12月3日、AI音楽スタートアップのSoniloが、インディペンデント向けディストリビューターのSymphonicとライセンス契約を結んだと発表しました。Symphonicが配信するアーティストやレーベルの音源を、Soniloが自社の生成モデルの学習に使えるという内容です。</p>
           <p>注目すべきは条件です。楽曲を提供するかどうかは任意で、アーティストと権利者はオプトインできます。使われた場合は権利者に報酬が支払われ、Soniloは利用状況のアトリビューション・レポートを提供します。無断スクレイピングへの対抗策として、同意・透明性・公正な対価の3点を契約に落とした形です。</p>
           <p>Soniloは元TikTok幹部が設立した企業で、ショート動画やショートドラマを作るクリエイターや企業向けに、テキストや動画素材からAI音楽・効果音を生成する技術を提供しています。これまでMusical AI、SourceAudio、Sureel、Shutterstockと提携し、いずれもオプトイン方式の学習とクレジット表示で契約してきました。</p>
           <p>Symphonicのホルヘ・ブレアCEOは「AIがアーティストにとって本当の機会になるのは、同意・透明性・公正な支払いに基づいて構築された場合だけだ」と述べています。</p>
           <p>ただし、分配率、最低保証、契約期間は開示されていません。Soniloは主要な権利管理団体とも、マスターと出版の契約を最終調整中としています。条件の実態は、これから出てくる数字で判断するしかありません。</p>
 
-          <h4>6. エンジニアの視点 — 線は「人の関与」で引かれる</h4>
+          <h4 id="sec-6">6. エンジニアの視点 — 線は「人の関与」で引かれる</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>4つの動きに共通する線は、ひとつです。人の手がどこまで入っているか。YouTubeは「完全AI生成」を外し、TIDALは「AIを道具として使った曲」を残すと明言しています。Soniloの契約も、権利者が「使ってよい」と決めた音源だけを対象にしています。制作側にとっては、AIをどこで使ったかを説明できることが、そのまま収益の条件になります。</p>
@@ -176,7 +191,7 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>7. 注意したいこと</h4>
+          <h4 id="sec-7">7. 注意したいこと</h4>
           <ul class="check">
             <li>YouTubeの内容は匿名の関係者2人による報道で、同社はコメントを拒否しています。12月7日の正式発表と一致するかは未確認です。</li>
             <li>「プラットフォームの広い範囲で」とされ、全面ではありません。Short、通常動画、YouTube Musicのどこまでが対象かは公表されていません。</li>
@@ -185,7 +200,7 @@
             <li>TIDALの12月9日禁止は既報のとおりで、誤判定時の異議申し立て手続きはまだ公開されていません。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-8">まとめ</h4>
           <p>同じ週に、排除（YouTube・TIDAL）、表示（Spotify）、許諾（Sonilo×Symphonic）が並びました。どれが標準になるかは、まだ決まっていません。ただ、どの道を選んでも制作側に求められるのは同じです。AIをどこに使ったかを記録し、人の判断を音に残し、配信先の区分に合わせて正確に申告する。</p>
           <p>制度が固まるのを待つより、今日の案件から記録を習慣にしておく。それが結局、いちばん安い保険になります。AI音源の仕上げやマスタリングのご相談は、下のリンクからどうぞ。</p>
 
@@ -205,35 +220,73 @@
 
           <div class="hashtags">#AI音楽 #AImusic #YouTube #AI生成音楽 #ディープフェイク #TIDAL #Spotify #Suno #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/youtube-ai-music-demonetization/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ&url=https://audioguys.jp/articles/youtube-ai-music-demonetization/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/youtube-ai-music-demonetization/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=YouTube、完全AI生成曲を収益プールから外す — 1.5億人の購読料から切り離し、声のディープフェイク検知へ&url=https://audioguys.jp/articles/youtube-ai-music-demonetization/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/deezer-ipsos-ai-music-survey/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">74%は「ない」と思っている — Deezer×Ipsos調査と、日本の46%</span></a></li>
                 <li><a href="/articles/tunecore-japan-ai-review-c2pa/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">手をかけた曲が、落ちる — TuneCore Japanの審査は「音」ではなく「来歴」を見ていた</span></a></li>
                 <li><a href="/articles/cd-baby-distrokid-ai-distribution-review/"><span class="r-cat">プラットフォーム政策</span><span class="r-title">配信の入り口で線を引く — CD BabyのAI審査と、DistroKidが問う「二重基準」</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 何が発表されるのか — 購読プールからの除外</a></li>
+            <li><a href="#sec-2">2. 数字で見る</a></li>
+            <li><a href="#sec-3">3. 声のディープフェイク検知 — Content ID のすき間を埋める</a></li>
+            <li><a href="#sec-4">4. 比較 — 4つの動きを並べる</a></li>
+            <li><a href="#sec-5">5. 許諾という道 — Sonilo×Symphonicの契約</a></li>
+            <li><a href="#sec-6">6. エンジニアの視点 — 線は「人の関与」で引かれる</a></li>
+            <li><a href="#sec-7">7. 注意したいこと</a></li>
+            <li><a href="#sec-8">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -283,5 +336,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

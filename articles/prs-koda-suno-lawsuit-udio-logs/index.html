@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#news">著作権・収益</a><span>›</span>
       <span aria-current="page">COPYRIGHT &amp; LEGAL · COVER STORY</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">COPYRIGHT &amp; LEGAL · COVER STORY</span>
-      <h1>PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く</h1>
-      <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.04 · 読了 7分</p>
-      <div class="modal-body article-body">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">COPYRIGHT &amp; LEGAL · COVER STORY</span>
+          <h1>PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く</h1>
+          <p class="byline">AUDIOGUYS.JP 編集部 · 2026.12.04 · 読了 7分</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">1. 何が発表されたか — PRS、Kodaの訴訟に参加</a></li>
+            <li><a href="#sec-2">2. 数字で見る — 54億ドル、200万人、94%</a></li>
+            <li><a href="#sec-3">3. 同じ週の米国 — Udioに「プロンプトと出力ログ」の提出命令</a></li>
+            <li><a href="#sec-4">4. 何が争点か — 「学習」と「出力」</a></li>
+            <li><a href="#sec-5">5. エンジニアの視点 — 「ログを残す」が実務になる</a></li>
+            <li><a href="#sec-6">6. 注意したいこと</a></li>
+            <li><a href="#sec-7">まとめ</a></li>
+            </ol>
+          </details>
+          <div class="modal-body article-body">
 
           <p class="modal-lead">こんにちは。AUDIOGUYS.JP 編集部です。昨日はプラットフォームごとに分かれたAI音楽の扱いを整理しました。今日はその裏側、欧州と米国で同時に動いている法廷の手続を追います。</p>
 
@@ -123,13 +137,13 @@
             </ul>
           </div>
 
-          <h4>1. 何が発表されたか — PRS、Kodaの訴訟に参加</h4>
+          <h4 id="sec-1">1. 何が発表されたか — PRS、Kodaの訴訟に参加</h4>
           <p>12月2日、英国の著作権管理団体PRS for Musicは、デンマークのKodaがSunoに対して起こした訴訟に加わると発表しました。審理はデンマーク東部高等裁判所で行われています。訴えの内容は、Sunoが権利者の許諾と対価なしに著作権で保護された楽曲を学習に使い、サービスを運営しているというものです。</p>
           <p>PRSは参加によって、会員の楽曲を証拠として追加します。公表資料で挙げられているのは、a-ha「Take on Me」、Coldplay「Fix You」、Oasis「Wonderwall」、Wham!「Last Christmas」の4曲です。Kodaの訴訟はすでに進行中で、PRSは新たに訴えを起こすのではなく既存の手続に加わる形を選びました。PRSは、会員の権利を執行するうえでこれが最も実効的な方法だと説明しています。</p>
           <p>PRS for Musicは190,000人の会員を抱える団体で、2025年には約10億7,000万ポンドの使用料を分配し、約12億4,000万ポンドを徴収したと発表資料に記しています。単独の団体ではなく、国境を越えて足並みを揃える動きが始まった、と読むべきでしょう。</p>
           <p>PRSのベン・マコーウェン・ウィルソンCEOは声明で「音楽は、採掘されるための単なるデータではない」と述べています。Kodaのグローム・アリルセンCEOは、学習データの透明性、権利者の許諾、公正な対価の3点を繰り返し求める姿勢を示しました。</p>
 
-          <h4>2. 数字で見る — 54億ドル、200万人、94%</h4>
+          <h4 id="sec-2">2. 数字で見る — 54億ドル、200万人、94%</h4>
           <div class="stat-row">
             <div class="stat"><b>54億ドル</b><span>Sunoの企業価値（PRS発表の記述）</span></div>
             <div class="stat"><b>200万人</b><span>有料購読者数</span></div>
@@ -138,7 +152,7 @@
           <p class="table-src">出典：PRS for Music 発表（2026.12.2）／企業価値・購読者数は同発表の記述、94%はTIDALの集計として同発表が引用した数値</p>
           <p>3つ目の数字が、制作の現場にいちばん近い数字です。TIDALでAIバッジが付いた曲の94%がSuno由来という集計は、前日の記事で扱ったTIDALのAI音楽削除が、実質的にSunoの生成物の扱いを決める作業でもあったことを示します。プラットフォームの政策と法廷の争点が、同じ企業を軸に重なっているわけです。</p>
 
-          <h4>3. 同じ週の米国 — Udioに「プロンプトと出力ログ」の提出命令</h4>
+          <h4 id="sec-3">3. 同じ週の米国 — Udioに「プロンプトと出力ログ」の提出命令</h4>
           <p>米国では12月1日付で、ニューヨーク南部地区連邦地方裁判所のジャネット・A・バルガス判事が、Udioに対してプロンプトと出力ログのサンプルを12月18日までにソニーミュージックへ提出するよう命じました。ログとは、利用者がUdioに入力したプロンプトと、それに対して生成された曲の記録です。</p>
           <p>この命令は、ソニーミュージックとアリスタ系の2レーベルが2024年6月に起こした訴訟のなかで出されました。両者は11月18日の共同書面で期限の延期を求め、裁判所はこれを認めています。抽出するサンプルの設計には中立的な統計専門家が関与しており、どの範囲を代表サンプルとするかの調整が続いています。</p>
           <p>ここで押さえておきたいのは、これは侵害の認定ではないという点です。提出されるのは証拠の一部で、サンプルの規模も公表されていません。ソニーとUdioの双方が、サンプルを見たうえで追加の証拠を求める権利を留保しています。</p>
@@ -151,12 +165,12 @@
           </table>
           <p class="table-src">出典：PRS for Music（2026.12.2）、Music Business Worldwide（2026.12.2）、米国ニューヨーク南部地区連邦地方裁判所 令状（2026.12.1付）</p>
 
-          <h4>4. 何が争点か — 「学習」と「出力」</h4>
+          <h4 id="sec-4">4. 何が争点か — 「学習」と「出力」</h4>
           <p>Suno側の主張は、今回のPRS発表では示されていません。一方、Udioは訴訟への答弁で、学習はフェアユースだと主張し、既存の歌詞を含むプロンプトや、特定アーティストの声に似すぎる出力を防ぐフィルターを実装したと説明しています。</p>
           <p>背景には、各国で分かれた司法の判断があります。ドイツではGEMAが2026年7月、ミュンヘン地方裁判所の一審でSunoに対する勝訴判決を得ました。カナダではSOCANが2026年9月、連邦裁判所に訴訟を提起しています。</p>
           <p>米国では、ユニバーサルが2025年10月にUdioと和解してライセンス契約を結び、ワーナーも翌月に続きました。ソニーは現在もUdioを訴えている唯一のメジャーです。和解と訴訟が並ぶ構図そのものが、AI音楽のライセンス市場の現在地を示しています。</p>
 
-          <h4>5. エンジニアの視点 — 「ログを残す」が実務になる</h4>
+          <h4 id="sec-5">5. エンジニアの視点 — 「ログを残す」が実務になる</h4>
           <div class="engineer">
             <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
             <p>この二つの動きは、制作の現場にひとつの実務を突きつけます。生成の記録を残すことです。使ったプロンプト、モデルとバージョン、生成日、書き出したステム。権利者側が「何がどう生成されたか」をログで立証しようとしているのなら、制作側も同じ種類の記録を持っておく方が、後で説明できます。</p>
@@ -165,7 +179,7 @@
             <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
           </div>
 
-          <h4>6. 注意したいこと</h4>
+          <h4 id="sec-6">6. 注意したいこと</h4>
           <ul class="check">
             <li>いずれも判決ではなく、審理・証拠開示の途中の手続です。結論は出ていません。</li>
             <li>企業価値54億ドルと有料購読者200万人はPRS発表の記述で、算定時点は明示されていません。</li>
@@ -174,7 +188,7 @@
             <li>各国の判断は分かれています。ドイツの一審と米国の進行中の事件を、同じものとして扱うことはできません。</li>
           </ul>
 
-          <h4>まとめ</h4>
+          <h4 id="sec-7">まとめ</h4>
           <p>許諾なき学習をめぐる争いは、「訴えるかどうか」から「何を証拠にするか」へ進んでいます。制作側にできるのは、AIの使い方を記録すること、出力を人の判断で整えること、必要な場面で正確に申告すること。この3つです。</p>
           <p>制度が固まるのを待つのではなく、記録を習慣にしておくこと。それが結局、いちばん安い保険になります。AI音源の仕上げや、生成物の音質についてのご相談は、下のリンクからどうぞ。</p>
 
@@ -193,35 +207,72 @@
 
           <div class="hashtags">#AI音楽 #AImusic #Suno #Udio #PRSforMusic #Koda #GEMA #SOCAN #著作権 #AI音楽著作権 #音楽ニュース #AUDIOGUYS</div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く&url=https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=PRSがKodaのSuno訴訟に参加、米国ではUdioにログ提出命令 — AI音楽の法廷が同時に動く&url=https://audioguys.jp/articles/prs-koda-suno-lawsuit-udio-logs/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
                 <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
                 <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">1. 何が発表されたか — PRS、Kodaの訴訟に参加</a></li>
+            <li><a href="#sec-2">2. 数字で見る — 54億ドル、200万人、94%</a></li>
+            <li><a href="#sec-3">3. 同じ週の米国 — Udioに「プロンプトと出力ログ」の提出命令</a></li>
+            <li><a href="#sec-4">4. 何が争点か — 「学習」と「出力」</a></li>
+            <li><a href="#sec-5">5. エンジニアの視点 — 「ログを残す」が実務になる</a></li>
+            <li><a href="#sec-6">6. 注意したいこと</a></li>
+            <li><a href="#sec-7">まとめ</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/spotify-ai-remix-payments-google-lyria-4/"><span class="r-cat">著作権・収益</span><span class="r-title">Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表</span></a></li>
+              <li><a href="/articles/nilv-sound-trademark-ai-remix-walls/"><span class="r-cat">著作権・収益</span><span class="r-title">声を商標に登録しても、守りきれない — NILVの1000億ドル予測と、リミックスを外に出さない2つの戦略</span></a></li>
+              <li><a href="/articles/suno-v6-1-ai-label-recording-lawsuit/"><span class="r-cat">著作権・収益</span><span class="r-title">歌詞は人が書いた、それでもその録音は「AI生成」 — 7月10日のラベル基準と、Suno v6.1が直した音</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -271,5 +322,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

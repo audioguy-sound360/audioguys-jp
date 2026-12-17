@@ -97,18 +97,32 @@
     </div>
   </header>
 
-  <main class="wrap article-wrap">
+  <main class="wrap article-shell">
     <nav class="crumb" aria-label="パンくず">
       <a href="/">ホーム</a><span>›</span>
       <a href="/#column">音響コラム</a><span>›</span>
       <span aria-current="page">音響コラム · 第6回</span>
     </nav>
 
-    <article class="article-page">
-      <span class="cat" style="color: var(--c2);">音響コラム · 第6回</span>
-      <h1>パンニングとステレオ音像 — センターの余白が奥行きをつくる</h1>
-      <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
-        <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ステレオ・フィールドの模式図。中央の軸にボーカル・キック・ベースを置き、軸の左右15〜30%を余白として空け、ギターとキーボードを左右35〜45%、アンビエンスを左右80%前後に配置する" font-family="'Noto Sans JP', sans-serif">
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第6回</span>
+          <h1>パンニングとステレオ音像 — センターの余白が奥行きをつくる</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">すべてがセンターに集まると、音像は平らになる</a></li>
+            <li><a href="#sec-2">まず、センターを決める</a></li>
+            <li><a href="#sec-3">センターのすぐ外側を、空けておく</a></li>
+            <li><a href="#sec-4">LCRと、中間の使い分け</a></li>
+            <li><a href="#sec-5">パンニングの直後にやる、モノラル・チェック</a></li>
+            <li><a href="#sec-6">AI音源で、とくに気をつけたいこと</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ステレオ・フィールドの模式図。中央の軸にボーカル・キック・ベースを置き、軸の左右15〜30%を余白として空け、ギターとキーボードを左右35〜45%、アンビエンスを左右80%前後に配置する" font-family="'Noto Sans JP', sans-serif">
       <text x="40" y="26" font-size="12" font-weight="700" fill="#2F5D50">ステレオ・フィールドとセンターの余白</text>
 
       <text x="100" y="50" font-size="9.5" fill="#68746E">L</text>
@@ -182,39 +196,39 @@
       <text x="20" y="162" font-size="8" fill="#68746E">センターの左右15〜30%を空けると、前後の差が出ます。</text>
       <text x="20" y="178" font-size="8" fill="#68746E">Guitar・Keysは35〜45%、Ambienceは80%前後へ。</text>
     </svg><figcaption>図6　ステレオ・フィールドの考え方。中心軸にはボーカル・キック・ベースを置き、そのすぐ外側の15〜30%は空けておきます。ギターやキーボードは35〜45%、アンビエンスは80%前後へ。余白が、リバーブを足さずに前後の距離感をつくります（模式図）。</figcaption></figure>
-      <div class="modal-body article-body">
+          <div class="modal-body article-body">
 
           <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
           <p>ミックスがどうも窮屈に聴こえる、音が前に出てこない。プラグインを足しても変わらない、というとき、原因は帯域や音量ではなく、置き場所であることがよくあります。今日はパンニングの話、とくに「空ける」という判断について書きます。</p>
 
-          <h4>すべてがセンターに集まると、音像は平らになる</h4>
+          <h4 id="sec-1">すべてがセンターに集まると、音像は平らになる</h4>
           <p>ミックスが窮屈に聴こえる最も多い原因は、すべての楽器をセンター（ファントム・センター）の近くに集めてしまうことです。DAWのパンを動かすのが面倒で、あるいはモノラル再生を心配するあまり、全部を中央に置く。すると何が起きるか。音は重なり、同じ帯域を取り合い、音量を上げても分離は良くなりません。</p>
           <p>センターというのは、左右のスピーカーから同じ音を同じレベルで出すことで、その中間に像をつくる仕組みです。二つのスピーカーが同じ帯域を同時に鳴らすので、センターに置いた音が増えるほど、その帯域は混みます。ボーカル、キック、ベース、スネア。この4つだけで、センターの低域と中域はかなり埋まります。そこにギターもキーボードもコーラスも重なれば、いくらEQで削っても、聴き手には「何かが鳴っている」以上の情報が届きません。</p>
 
-          <h4>まず、センターを決める</h4>
+          <h4 id="sec-2">まず、センターを決める</h4>
           <p>パンニングの第一歩は、左右に振ることではなく、センターに残すものを決めることです。基準は「その曲の骨格かどうか」。ボーカル（または主役の楽器）、キック、ベース、そしてスネア。この4つはセンターに置きます。理由は定位の安定です。センターにある音は、聴き手がどこにいても同じ位置に聴こえます。骨格が動かないから、その上に置いた他の音が動いて見える。</p>
           <p>ここで大事なのは、センターに置く音を「太く」することではなく、「重ならない」ようにすることです。キックとベースが同じ帯域でぶつかるなら、パンではなく帯域か時間で分けます。ボーカルとスネアが同じ帯域で競るなら、側圧（コンプ）の使い方か、スネアの定位を数%ずらす。センターは、置く場所であると同時に、整理する場所です。</p>
 
-          <h4>センターのすぐ外側を、空けておく</h4>
+          <h4 id="sec-3">センターのすぐ外側を、空けておく</h4>
           <p>ここが今日の主題です。センター軸の左右、おおよそ15〜30%の区間を、意図的に空けておきます。何も置かない。これを「ポケット」と呼ぶことにします。</p>
           <p>なぜ空けると奥行きが出るのか。音像の前後感は、音量、帯域、残響、そして左右の広がりの組み合わせで決まります。センターに骨格が密集していると、その外側に何もない状態になります。逆に、外側に少し空間があると、センターの音は「手前の塊」として認識され、外側に置いた音は「少し後ろ」に聴こえます。リバーブを足さなくても、距離の手がかりが一つ増えるわけです。</p>
           <p>実務では、15〜30%という幅を厳密に守る必要はありません。要は、センターの塊のすぐ隣に音を置かないこと。コード楽器やコーラスを「少しだけ」左右に振ると、たいていこのポケットを埋めてしまいます。10%や20%という中途半端な位置は、センターの塊と区別がつきにくく、分離にも広がりにも貢献しません。</p>
 
-          <h4>LCRと、中間の使い分け</h4>
+          <h4 id="sec-4">LCRと、中間の使い分け</h4>
           <p>パンニングの設計には、大きく二つの考え方があります。ひとつはLCR（Left・Center・Right）で、思い切って3点に置く。もうひとつは中間の位置を積極的に使う方法です。どちらが正しいということはなく、曲と編成で選びます。</p>
           <p>LCRの利点は、定位がはっきりすることと、モノラルにしたときの変化が読みやすいことです。左・中央・右の3点なら、センターに置いたものが残り、左右に置いたものはモノラルで半分ずつ混ざる。何がどうなるかが予測できます。ロックやバンド編成で、楽器の数を絞って空間を活かしたいときに効きます。</p>
           <p>中間（おおよそ15〜45%）を使うのは、もっと細かい配置が必要なときです。オーケストラ、映画音楽、あるいは多くの要素を重ねるポップス。弦のセクションを左右に広げ、管を少し内側に、パーカッションを外側に。この中間の使い方は、LCRだけでは埋まらない密度をつくれます。ただし、中途半端な位置は先ほどのポケットと競合するので、「センターのすぐ隣」だけは避けます。</p>
 
-          <h4>パンニングの直後にやる、モノラル・チェック</h4>
+          <h4 id="sec-5">パンニングの直後にやる、モノラル・チェック</h4>
           <p>パンを動かしたら、その場でモノラルにします。これは面倒ですが、省くと後で必ず戻ってきます。理由は、左右に同じ素材を少しずらして置くと、モノラルで打ち消し合うことがあるからです。ダブリングしたギター、ステレオに広げたシンセ、位相の違う二本のマイク。左右に振ったときは気持ちよく聴こえても、モノラルにすると特定の帯域が消えたり、レベルが大きく落ちたりします。</p>
           <p>確認するのは3点です。ひとつは、モノラルにしたときのレベル低下が極端でないこと。ふたつめは、特定の帯域（とくに中低域）が消えていないこと。みっつめは、センターに置いたボーカルやキックが、モノラルでも同じ位置に聴こえること。スマートフォンのスピーカー、時計、ポータブルスピーカー。多くの聴き手は、実質モノラルに近い環境で聴いています。</p>
           <p>位相が疑わしいときは、片側のトラックの極性を反転して確認します。反転して音量が増えるなら、元の状態で何かが打ち消されています。コーラスのダブリングやアンビエンスで起きやすいので、広げた直後に一度試す習慣をつけると、後工程が楽になります。</p>
 
-          <h4>AI音源で、とくに気をつけたいこと</h4>
+          <h4 id="sec-6">AI音源で、とくに気をつけたいこと</h4>
           <p>生成した音源は、ステレオの広がりがあらかじめ作り込まれていることがあります。ステムに分かれていない場合、パンニングをやり直すことはできません。だから、生成の段階で「センターに置きたいもの」を意識してプロンプトに入れるか、ステム分離してから配置を組み直すことになります。</p>
           <p>また、生成物は位相の関係が不自然なことがあります。左右の広がりが過剰で、モノラルにすると急に痩せる。これは検出ツールが見る「AIらしさ」の一つでもあります。仕上げの段階でモノラル・チェックを通し、必要ならサイド成分を抑えて、センターの密度を戻す。配信の審査でも、モノラルでの破綻は音声検査の対象になります。</p>
 
-          <h4>現場で使う3つのチェック</h4>
+          <h4 id="sec-7">現場で使う3つのチェック</h4>
           <ul class="check">
             <li>センターに残すのは骨格だけ（ボーカル・キック・ベース・スネア）。それ以外は必ず外へ出す</li>
             <li>センター軸の左右15〜30%は空ける。コード楽器は35〜45%、アンビエンスは80%前後へ</li>
@@ -224,46 +238,83 @@
           <div class="mag-cta">次回（第7回）は「EQは引くから始める — マスキングを解く3つの帯域」をお届けします。</div>
           <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』第1巻・第3巻より抜粋・再構成。ファントム・センターとLCR配置、モノラル・サミング時の位相干渉についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
         
-      </div>
+          </div>
 
-      <div class="article-share">
-        <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-06-panning-stereo-depth/" target="_blank" rel="noopener">はてなブックマーク</a>
-        <a href="https://twitter.com/intent/tweet?text=パンニングとステレオ音像 — センターの余白が奥行きをつくる&url=https://audioguys.jp/articles/column-06-panning-stereo-depth/" target="_blank" rel="noopener">Xで共有 ↗</a>
-        <a href="/articles/">記事アーカイブ</a>
-        <a href="/">トップへ</a>
-      </div>
-    </article>
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-06-panning-stereo-depth/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=パンニングとステレオ音像 — センターの余白が奥行きをつくる&url=https://audioguys.jp/articles/column-06-panning-stereo-depth/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
 
-    <section class="plugin-chips">
-      <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
-      <h2>この記事の工程で使うプラグイン</h2>
-      <div class="chips">
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
           <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
           <a class="chip chip--sm" style="--pc:#3F7273" href="https://audioguysplugins.com/?lang=jp#p06" target="_blank" rel="noopener"><i></i><span class="no">06</span> Spatial Upmix</a>
-      </div>
-      <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
-        <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
-    </section>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
 
-    <section class="related">
-      <h2>関連記事</h2>
-      <ul>
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
                 <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
                 <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
                 <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
-      </ul>
-    </section>
+          </ul>
+        </section>
 
-    <section class="article-cta">
-      <h2>AUDIOGUYS の制作ツール・サービス</h2>
-      <ul>
-        <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
-        <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
-        <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
-      </ul>
-    </section>
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
 
-    <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">すべてがセンターに集まると、音像は平らになる</a></li>
+            <li><a href="#sec-2">まず、センターを決める</a></li>
+            <li><a href="#sec-3">センターのすぐ外側を、空けておく</a></li>
+            <li><a href="#sec-4">LCRと、中間の使い分け</a></li>
+            <li><a href="#sec-5">パンニングの直後にやる、モノラル・チェック</a></li>
+            <li><a href="#sec-6">AI音源で、とくに気をつけたいこと</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+              <li><a href="/articles/column-14-sub-bass-kick-phase/"><span class="r-cat">音響コラム</span><span class="r-title">サブベースとキックの共存 — 60Hz以下の位相と整理</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
   </main>
   <footer id="company">
     <div class="wrap foot-grid">
@@ -313,5 +364,29 @@
     <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
   </footer>
 
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>
