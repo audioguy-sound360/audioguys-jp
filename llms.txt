@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [Sunoが9割、でも「完全AI」申告は12.65%へ — SIQA年間報告とAFM訴訟拡大、プロンプト不要「Spin」の境界](https://audioguys.jp/articles/siqa-2026-report-afm-lawsuit-suno-spin/) — 2026-12-19 · 著作権・収益
+- [第18回 測定の作法 — マイク、スイープ、平均の取り方](https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/) — 2026-12-19 · 音響コラム
 - [詞を書いた人間を、表示は「非人間」と呼ぶ — 1億8,000万ドルの反トラスト訴訟と、9社の配信ルール](https://audioguys.jp/articles/ai-label-antitrust-180m-distributor-rules/) — 2026-12-18 · 著作権・収益
 - [第17回 ルーム補正とEQ — 補正の前と後に測る](https://audioguys.jp/articles/column-17-room-correction-eq/) — 2026-12-18 · 音響コラム
 - [Spotify「AIリミックス」3つの対価と、Google「Lyria 4」が変える制作の境界 — 12月15・16日の2つの発表](https://audioguys.jp/articles/spotify-ai-remix-payments-google-lyria-4/) — 2026-12-17 · 著作権・収益

@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第18回 測定の作法 — マイク、スイープ、平均の取り方 | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第18回。無指向性マイクの向きと校正、スイープの音量と長さ、15〜20cm以内の3〜5点をパワー平均する手順を整理し、1点の測定で谷が数センチ動く理由から、AI音源を測って確かめる3点までを解説します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/" />
+  <meta property="og:title" content="第18回 測定の作法 — マイク、スイープ、平均の取り方 | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第18回。無指向性マイクの向きと校正、スイープの音量と長さ、15〜20cm以内の3〜5点をパワー平均する手順を整理し、1点の測定で谷が数センチ動く理由から、AI音源を測って確かめる3点までを解説します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-18-measurement-basics-mic-sweep-averaging.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第18回 測定の作法 — マイク、スイープ、平均の取り方 | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第18回 測定の作法 — マイク、スイープ、平均の取り方 | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第18回。無指向性マイクの向きと校正、スイープの音量と長さ、15〜20cm以内の3〜5点をパワー平均する手順を整理し、1点の測定で谷が数センチ動く理由から、AI音源を測って確かめる3点までを解説します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-18-measurement-basics-mic-sweep-averaging.png" />
+  <meta property="article:published_time" content="2026-12-19" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/#article",
+        "headline": "第18回 測定の作法 — マイク、スイープ、平均の取り方",
+        "description": "『バランス・エンジニアの手帖』第18回。無指向性マイクの向きと校正、スイープの音量と長さ、15〜20cm以内の3〜5点をパワー平均する手順を整理し、1点の測定で谷が数センチ動く理由から、AI音源を測って確かめる3点までを解説します。",
+        "image": ["https://audioguys.jp/assets/og/column-18-measurement-basics-mic-sweep-averaging.png"],
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第18回 測定の作法 — マイク、スイープ、平均の取り方", "item": "https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第18回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第18回</span>
+          <h1>第18回 測定の作法 — マイク、スイープ、平均の取り方</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">測る前に、マイクを選ぶ</a></li>
+            <li><a href="#sec-2">置き場所を決める — 高さと、反射</a></li>
+            <li><a href="#sec-3">スイープの音と長さを決める</a></li>
+            <li><a href="#sec-4">1点で測ると、数センチで谷が動く</a></li>
+            <li><a href="#sec-5">15〜20cmの中で、3〜5点を平均する</a></li>
+            <li><a href="#sec-6">スムージングと、時間の見方</a></li>
+            <li><a href="#sec-7">AI音源を、測って確かめる3つの点</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左は聴取位置を中心に15〜20センチの範囲へ3〜5点を置き、マイクを90度で立てる平面図。右は1点だけで測ったときに深い谷が出るカーブと、5点を平均すると谷が浅く残るカーブの比較" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">測定の作法 — マイク、スイープ、平均の取り方</text>
+
+      <rect x="40" y="46" width="300" height="170" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="62" font-size="9" fill="#68746E">5点で測る（平面図）</text>
+
+      <line x1="79" y1="192" x2="190" y2="118" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 3"/>
+      <line x1="301" y1="192" x2="190" y2="118" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 3"/>
+
+      <circle cx="190" cy="118" r="34" fill="none" stroke="#C3A46B" stroke-width="1.1" stroke-dasharray="4 3"/>
+      <circle cx="190" cy="96" r="2.2" fill="#7E6C4F"/>
+      <circle cx="172" cy="128" r="2.2" fill="#7E6C4F"/>
+      <circle cx="208" cy="128" r="2.2" fill="#7E6C4F"/>
+      <circle cx="190" cy="140" r="2.2" fill="#7E6C4F"/>
+      <circle cx="190" cy="118" r="3.2" fill="#2F5D50"/>
+
+      <line x1="197" y1="115" x2="228" y2="110" stroke="#C3A46B" stroke-width="0.8"/>
+      <text x="231" y="108" font-size="8" font-weight="700" fill="#7E6C4F">マイク（90°）</text>
+      <text x="231" y="124" font-size="8" fill="#68746E">半径15〜20cm</text>
+
+      <rect x="58" y="196" width="42" height="12" rx="2" fill="#4F7D6C"/>
+      <rect x="280" y="196" width="42" height="12" rx="2" fill="#4F7D6C"/>
+      <text x="79" y="205" font-size="8" fill="#F7F9F7" text-anchor="middle">L</text>
+      <text x="301" y="205" font-size="8" fill="#F7F9F7" text-anchor="middle">R</text>
+
+      <rect x="356" y="46" width="324" height="170" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="368" y="62" font-size="9" fill="#68746E">1点だけで測ったときと、5点の平均（模式図）</text>
+      <line x1="368" y1="132" x2="668" y2="132" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="4 3"/>
+
+      <path d="M 368 120 C 378 120 384 74 396 74 C 408 74 414 182 428 182 C 440 182 446 104 458 104 C 470 104 478 132 490 132 C 502 132 508 84 520 84 C 532 84 540 122 554 122 C 568 122 576 112 590 112 C 604 112 614 128 630 128 C 646 128 658 118 668 118" fill="none" stroke="#C3A46B" stroke-width="1.4"/>
+      <circle cx="428" cy="182" r="2.4" fill="#C3A46B"/>
+      <text x="436" y="188" font-size="8" font-weight="700" fill="#7E6C4F">深い谷</text>
+      <text x="360" y="70" font-size="8" font-weight="700" fill="#7E6C4F">1点だけ</text>
+
+      <path d="M 368 116 C 396 110 412 138 440 134 C 468 130 486 100 516 102 C 546 104 566 122 596 118 C 626 114 650 112 668 112" fill="none" stroke="#2F5D50" stroke-width="2"/>
+      <text x="596" y="100" font-size="8" font-weight="700" fill="#2F5D50">5点の平均</text>
+
+      <text x="368" y="200" font-size="7" fill="#68746E">20Hz</text>
+      <text x="440" y="200" font-size="7" fill="#68746E">100Hz</text>
+      <text x="520" y="200" font-size="7" fill="#68746E">1kHz</text>
+      <text x="638" y="200" font-size="7" fill="#68746E">10kHz</text>
+
+      <text x="40" y="234" font-size="8.5" fill="#2F5D50">1点は数センチで谷が動く。5点を平均すると、共通の山と谷だけが残ります。</text>
+      <text x="40" y="248" font-size="8" fill="#68746E">同じ位置・同じ音量で3回以上スイープし、パワー平均で読みます（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="左は聴取位置のまわりに3〜5点を置き、マイクを90度で立てる平面図。右は1点の測定で深い谷が出るカーブと、平均すると谷が浅くなるカーブ" font-family="'Noto Sans JP', sans-serif">
+      <text x="16" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">5点で測り、平均する — マイクは90°</text>
+
+      <rect x="12" y="28" width="148" height="76" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="28" y1="90" x2="86" y2="62" stroke="#DCE5DE" stroke-width="0.9" stroke-dasharray="3 2"/>
+      <line x1="144" y1="90" x2="86" y2="62" stroke="#DCE5DE" stroke-width="0.9" stroke-dasharray="3 2"/>
+      <circle cx="86" cy="62" r="24" fill="none" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 2"/>
+      <circle cx="86" cy="44" r="2" fill="#7E6C4F"/>
+      <circle cx="74" cy="70" r="2" fill="#7E6C4F"/>
+      <circle cx="98" cy="70" r="2" fill="#7E6C4F"/>
+      <circle cx="86" cy="80" r="2" fill="#7E6C4F"/>
+      <circle cx="86" cy="62" r="2.8" fill="#2F5D50"/>
+      <rect x="18" y="88" width="20" height="8" rx="2" fill="#4F7D6C"/>
+      <rect x="134" y="88" width="20" height="8" rx="2" fill="#4F7D6C"/>
+      <text x="28" y="95" font-size="6.5" fill="#F7F9F7" text-anchor="middle">L</text>
+      <text x="144" y="95" font-size="6.5" fill="#F7F9F7" text-anchor="middle">R</text>
+
+      <rect x="168" y="28" width="160" height="76" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="176" y1="66" x2="320" y2="66" stroke="#DCE5DE" stroke-width="0.8" stroke-dasharray="3 2"/>
+      <path d="M 176 62 C 182 62 186 44 194 44 C 202 44 206 86 214 86 C 222 86 226 56 236 56 C 246 56 250 70 260 70 C 270 70 274 52 284 52 C 294 52 298 64 308 64" fill="none" stroke="#C3A46B" stroke-width="1.3"/>
+      <path d="M 176 60 C 200 56 214 72 230 68 C 246 64 258 50 272 52 C 286 54 304 64 320 60" fill="none" stroke="#2F5D50" stroke-width="1.8"/>
+      <text x="172" y="40" font-size="7" font-weight="700" fill="#7E6C4F">1点</text>
+      <text x="292" y="42" font-size="7" font-weight="700" fill="#2F5D50">平均</text>
+
+      <text x="16" y="118" font-size="7.5" fill="#2F5D50">観測点は、聴取位置を中心に15〜20cm以内へ3〜5点。</text>
+      <text x="16" y="132" font-size="7.5" fill="#2F5D50">マイクは90°（天井向き）、高さは耳とツイーターの軸。</text>
+      <text x="16" y="148" font-size="7.5" fill="#68746E">1点だけだと、数センチのずれで谷の位置が変わります。</text>
+      <text x="16" y="162" font-size="7.5" fill="#68746E">3〜5点を平均すると、共通の山と谷だけが残ります。</text>
+      <text x="16" y="176" font-size="7.5" fill="#68746E">同じ音量・同じ長さで、3回以上スイープします。</text>
+    </svg><figcaption>図18　左は聴取位置を中心に15〜20cmの範囲へ3〜5点を置き、マイクを90度で立てる平面図です。右は1点だけで測ったときに深い谷が出るカーブ（金）と、5点を平均すると谷が浅く残るカーブ（緑）の比較です（模式図）。</figcaption></figure>
+          <div class="modal-body article-body">
+
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+                    <p>前回は、ルーム補正を入れる前に測る話でした。今回は、その測定そのものの手順です。マイクをどう選び、どこに置き、どんな音を出し、何点で測るか。ここが揃っていないと、同じ部屋を測っても、日によって違うカーブが出ます。補正の値が変わるたびに音が変わり、何を聴いているのか分からなくなります。</p>
+                    <p>測定は、部屋を採点する作業ではありません。どこを動かせば音が変わり、どこを動かしても変わらないかを見つける作業です。そのために、毎回同じ条件で測れる形を作ります。</p>
+
+                    <h4 id="sec-1">測る前に、マイクを選ぶ</h4>
+                    <p>まず、マイクです。部屋の応答を測るときは、無指向性のマイクを使います。ボーカル用の単一指向性のマイクは、近くで声を拾うために作られています。近づけると低域が持ち上がり、軸から外れた高域が落ちます。部屋の音をそのまま拾う目的には向きません。</p>
+                    <p>校正ファイルが付いた測定用のマイクを選びます。同じ型番でも、高域の感度は個体ごとに数dB違います。校正ファイルには、0度と90度の補正が入っていることが多いです。マイクを立てる向きに合わせて、読み込む方を選びます。校正を読み込まないと、マイク自身のクセを部屋のクセとして補正してしまいます。</p>
+                    <p>マイクの向きは、2通りあります。90度、つまり天井に向ける置き方と、0度、スピーカーの正面に向ける置き方です。90度は、左右のスピーカーから来る音を同じ条件で拾いやすく、水平面の平均になります。0度は、軸上の応答をそのまま測れます。どちらでも構いませんが、決めたら毎回同じ向きにします。向きを変えたら、校正ファイルの0度と90度も入れ替えます。</p>
+
+                    <h4 id="sec-2">置き場所を決める — 高さと、反射</h4>
+                    <p>高さは、耳の高さに合わせます。座ったときの耳の高さを測り、マイクのカプセルをそこに置きます。スピーカーのツイーターの軸と、耳の高さが揃っていれば、そこが基準になります。立ち位置や椅子の高さが変われば、測る高さも変わります。</p>
+                    <p>置く場所は、左右のスピーカーと正三角形になる頂点、つまり聴取位置です。頭の位置ではなく、耳の位置です。頭は前後に動きますが、測るのは1点なので、いちばんよく聴く位置を決めて、そこに置きます。</p>
+                    <p>マイクスタンドの反射を避けます。スタンドとマイクの間に吸音材を巻く、スタンドを机の後ろに置く。机の天板は強い反射を作ります。マイクを天板のすぐ上に置くと、天板の反射が測定に入ります。マイクとスピーカーの間に体を置かないことも同じです。測るときは後ろに下がるか、横にずれます。</p>
+                    <p>空調と、PCのファンも止めます。冷蔵庫や照明のハムは、50Hzや60Hzの山として測定に出ます。部屋のモードと見分けがつかなくなります。</p>
+
+                    <h4 id="sec-3">スイープの音と長さを決める</h4>
+                    <p>信号は、対数スイープを使います。20Hzから20kHzまで、周波数が時間とともに上がる信号です。長さは5〜10秒が目安です。短いと低域の分解が落ち、暗騒音に埋もれます。長いと、部屋の残響が次の周波数に重なります。同じ長さで測れば、前と後を比べられます。</p>
+                    <p>音量は、部屋の暗騒音より十分に上で、歪まない範囲に置きます。目安は75〜80dBです。普段モニターを聴く音量より、少し大きい程度。音が割れると、割れた分が測定に入ります。書き出しのピークには余裕を残します。</p>
+                    <p>左右は、単独と合算の両方を測ります。単独は、それぞれのスピーカーの応答です。合算は、2本の音が干渉した結果を含みます。補正の判断には単独を、聴感の確認には合算を使います。</p>
+                    <p>同じ設定で3回以上測り、平均します。1回の測定は、暗騒音とタイミングで数dB動きます。3回を平均すると、その動きが薄まります。マイクを動かしたら、回数もやり直しです。</p>
+
+                    <h4 id="sec-4">1点で測ると、数センチで谷が動く</h4>
+                    <p>1点の測定は、その1点の応答です。数センチ動かすと、谷の位置と深さが変わります。10kHzの波長は3.4cmです。1cmのずれは、位相でおよそ100度になります。直接音と反射音が重なる場所では、その100度で合成の仕方が変わります。</p>
+                    <p>低域でも同じです。100Hzの波長は3.4mありますが、壁からの反射が重なる条件は、数センチから十数センチの移動で変わります。深い谷が1点だけに見えるとき、それは部屋の性質ではなく、その点の偶然かもしれません。</p>
+                    <p>人が聴くとき、頭は数センチ動きます。息を吸うたびに、耳の位置は変わります。1点の谷を深く埋めた補正は、その1点のための補正です。だから、谷を全部は埋めません。</p>
+
+                    <h4 id="sec-5">15〜20cmの中で、3〜5点を平均する</h4>
+                    <p>そこで、複数点の平均です。聴取位置を中心に、前後左右へ15〜20cmの範囲で、3〜5点を測ります。中心、前、後ろ、左、右。椅子に座ったまま、頭が届く範囲です。</p>
+                    <p>平均は、パワー平均で取ります。各点のエネルギーを足して、点数で割る形です。複素数のまま平均すると、点ごとに違う位相が打ち消し合い、干渉でできた谷が見えなくなります。ソフトの空間平均は、パワー平均が多いです。どちらで平均しているかは、結果の読み方を変えます。</p>
+                    <p>平均すると、どの点でも共通して出る山と谷だけが残ります。1点だけの鋭い谷は薄まります。これは、実際の部屋のモードを見るための操作です。狭い部屋で点を増やしすぎると、平均が平らに寄りすぎて、聴こえ方と離れます。3〜5点で足ります。</p>
+                    <p>左右のスピーカーの応答も、1点ずつ測って並べます。片側だけが壁に近いと、低域の量が変わります。平均のカーブが揃っていても、定位が揃うとは限りません。</p>
+
+                    <h4 id="sec-6">スムージングと、時間の見方</h4>
+                    <p>周波数応答を見るとき、スムージングを決めます。細かくしすぎると、谷を1つずつ追いかけて、全体の傾向を見失います。傾向は1/6オクターブで読み、狭い谷は1/24オクターブで確かめます。可変のスムージングなら、低域を細かく、高域を滑らかにできます。</p>
+                    <p>時間の見方も足します。ウォーターフォールを200〜300msの範囲で見ると、低域がどれだけ残るかが分かります。50Hzの1周期は20msです。300msは、その15周期分になります。山が同じ高さでも、減衰が遅い部屋は鳴って聴こえます。補正のEQでは、この遅れは変わりません。</p>
+                    <p>インパルス応答を見れば、最初の反射が何ミリ秒後に届くかも読めます。反射の時間が分かると、どこに吸音を足すか、どこを動かすかの順番が決まります。</p>
+
+                    <h4 id="sec-7">AI音源を、測って確かめる3つの点</h4>
+                    <p>生成した音源を仕上げるとき、測定は判断の補助になります。次の3つを確かめます。</p>
+                    <p>1つ目は、低域の量です。40〜80Hzの山が、音源の低域なのか、部屋のモードなのかを分けます。別の曲に替えても同じ位置に山が出れば、部屋の側です。ヘッドホンで聴いても同じ量なら、音源の側です。AIの音源は低域が詰まっていることが多く、部屋の山と重なると二重になります。</p>
+                    <p>2つ目は、8〜12kHzです。AIの音源は、この帯域が均一に詰まっていることがあります。部屋の高域の谷を補正で埋めると、詰まった高域がさらに出ます。補正の前と後で、この帯域がどこまで上がったかを見ます。</p>
+                    <p>3つ目は、聴く位置です。10cm動かしても同じ判断になるか、を確かめます。1点だけで整った応答は、その点のための音です。前後にずらして、低域の量とセンターの定位が保たれるかを見ます。</p>
+
+                    <h4 id="sec-8">現場で使う3つのチェック</h4>
+                    <ul class="check">
+                      <li>マイクの向き（0度か90度）と校正ファイル、高さ（耳・ツイーター軸）を揃えたか</li>
+                      <li>スイープの音量・長さ・回数を決め、左右の単独と合算を分けて残したか</li>
+                      <li>15〜20cmの中で3〜5点を測り、パワー平均で山と谷を読んだか</li>
+                    </ul>
+                    <p>測定の条件を決めておくと、補正の値が変わったときに、何が変わったのかを追えます。マイクを替えたのか、置き場所を変えたのか、スイープの音量を変えたのか。条件が揃っていれば、カーブの違いは部屋の違いになります。</p>
+                    <p>測る目的は、部屋を判定することではありません。動かせるものを動かす前に、どこが動くのかを知ることです。谷が数センチで動くなら、その谷は補正より配置で扱います。何点で測っても動かない山なら、それは部屋の性格です。補正は、そこに小さく触れるだけにします。</p>
+                    <div class="mag-cta">次回（第19回）は「リファレンス音源の聴き方 — 耳の基準を保つ」をお届けします。</div>
+                    <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。測定用マイクの校正、対数スイープ、空間平均、スムージング、ウォーターフォールについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第18回 測定の作法 — マイク、スイープ、平均の取り方&url=https://audioguys.jp/articles/column-18-measurement-basics-mic-sweep-averaging/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-17-room-correction-eq/"><span class="r-cat">音響コラム</span><span class="r-title">第17回 ルーム補正とEQ — 補正の前と後に測る</span></a></li>
+                <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+                <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">測る前に、マイクを選ぶ</a></li>
+            <li><a href="#sec-2">置き場所を決める — 高さと、反射</a></li>
+            <li><a href="#sec-3">スイープの音と長さを決める</a></li>
+            <li><a href="#sec-4">1点で測ると、数センチで谷が動く</a></li>
+            <li><a href="#sec-5">15〜20cmの中で、3〜5点を平均する</a></li>
+            <li><a href="#sec-6">スムージングと、時間の見方</a></li>
+            <li><a href="#sec-7">AI音源を、測って確かめる3つの点</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-17-room-correction-eq/"><span class="r-cat">音響コラム</span><span class="r-title">第17回 ルーム補正とEQ — 補正の前と後に測る</span></a></li>
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+              <li><a href="/articles/column-15-headphone-speaker-low-end/"><span class="r-cat">音響コラム</span><span class="r-title">ヘッドホンとスピーカーの往き来 — 低域をどう確かめるか</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
