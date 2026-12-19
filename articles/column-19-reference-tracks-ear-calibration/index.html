@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第19回 リファレンス音源の聴き方 — 耳の基準を保つ | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第19回。レファレンス音源を選ぶ3つの条件、作業曲と±0.5dB以内でレベルをそろえる手順、15〜20分ごとに20〜30秒だけ切り替える聴き方、4つの帯域のチェックとAI音源の注意を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/" />
+  <meta property="og:title" content="第19回 リファレンス音源の聴き方 — 耳の基準を保つ | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第19回。レファレンス音源を選ぶ3つの条件、作業曲と±0.5dB以内でレベルをそろえる手順、15〜20分ごとに20〜30秒だけ切り替える聴き方、4つの帯域のチェックとAI音源の注意を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-19-reference-tracks-ear-calibration.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第19回 リファレンス音源の聴き方 — 耳の基準を保つ | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第19回 リファレンス音源の聴き方 — 耳の基準を保つ | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第19回。レファレンス音源を選ぶ3つの条件、作業曲と±0.5dB以内でレベルをそろえる手順、15〜20分ごとに20〜30秒だけ切り替える聴き方、4つの帯域のチェックとAI音源の注意を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-19-reference-tracks-ear-calibration.png" />
+  <meta property="article:published_time" content="2026-12-20" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/#article",
+        "headline": "第19回 リファレンス音源の聴き方 — 耳の基準を保つ",
+        "description": "『バランス・エンジニアの手帖』第19回。レファレンス音源を選ぶ3つの条件、作業曲と±0.5dB以内でレベルをそろえる手順、15〜20分ごとに20〜30秒だけ切り替える聴き方、4つの帯域のチェックとAI音源の注意を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-19-reference-tracks-ear-calibration.png"],
+        "datePublished": "2026-12-20",
+        "dateModified": "2026-12-20",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第19回 リファレンス音源の聴き方 — 耳の基準を保つ", "item": "https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第19回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第19回</span>
+          <h1>第19回 リファレンス音源の聴き方 — 耳の基準を保つ</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全7項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">なぜレファレンスが要るか — 耳はすぐ慣れる</a></li>
+            <li><a href="#sec-2">レベルをそろえる — ±0.5dB以内で比べる</a></li>
+            <li><a href="#sec-3">3〜4曲を選ぶ — 同じジャンルの、人の手の入った曲</a></li>
+            <li><a href="#sec-4">15〜20分ごとに、20〜30秒だけ切り替える</a></li>
+            <li><a href="#sec-5">4つの帯域で見る — 前へ出るか、量と輪郭があるか</a></li>
+            <li><a href="#sec-6">AI音源だけで耳の基準を作らない</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左は作業曲とレファレンス曲のレベルをプラスマイナス0.5dB以内にそろえる図。右は50〜80Hzの低域、ボーカル、2〜4kHzのプレゼンス、8〜12kHzのエアと歯擦音の4つの帯域で、作業曲とレファレンス曲の応答を比べる模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">リファレンス音源の聴き方 — 耳の基準を保つ</text>
+
+      <rect x="40" y="46" width="280" height="170" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="62" font-size="9" fill="#68746E">レベルをそろえる（±0.5dB以内）</text>
+
+      <text x="52" y="83" font-size="8" fill="#68746E">作業曲</text>
+      <rect x="112" y="74" width="174" height="14" rx="3" fill="#2F5D50"/>
+      <text x="52" y="107" font-size="8" fill="#68746E">レファレンス</text>
+      <rect x="112" y="98" width="174" height="14" rx="3" fill="#C3A46B"/>
+      <line x1="286" y1="70" x2="286" y2="118" stroke="#7E6C4F" stroke-width="1" stroke-dasharray="3 2"/>
+      <text x="190" y="128" font-size="7.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">同じ区間・LUFSかRMSで合わせる</text>
+
+      <text x="52" y="150" font-size="7.5" fill="#68746E">同じ役割の区間（サビなど）を、同じ経路で再生する。</text>
+      <text x="52" y="166" font-size="7.5" fill="#68746E">1dBの差で、低域と高域の量の感じ方が変わる。</text>
+      <text x="52" y="194" font-size="8" font-weight="700" fill="#2F5D50">15〜20分ごとに、20〜30秒だけ切り替える。</text>
+
+      <rect x="336" y="46" width="344" height="170" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="348" y="62" font-size="9" fill="#68746E">比べる4つの帯域（模式図）</text>
+
+      <rect x="366" y="94" width="34" height="56" fill="#2F5D50" opacity="0.12"/>
+      <rect x="438" y="94" width="44" height="56" fill="#C3A46B" opacity="0.20"/>
+      <rect x="520" y="94" width="32" height="56" fill="#2F5D50" opacity="0.12"/>
+      <rect x="612" y="94" width="36" height="56" fill="#2F5D50" opacity="0.12"/>
+
+      <text x="383" y="80" font-size="7.5" font-weight="700" fill="#2F5D50" text-anchor="middle">50〜80Hz</text>
+      <text x="383" y="90" font-size="7" fill="#68746E" text-anchor="middle">低域の量と輪郭</text>
+      <text x="460" y="80" font-size="7.5" font-weight="700" fill="#7E6C4F" text-anchor="middle">ボーカル</text>
+      <text x="460" y="90" font-size="7" fill="#68746E" text-anchor="middle">前に出るか</text>
+      <text x="536" y="80" font-size="7.5" font-weight="700" fill="#2F5D50" text-anchor="middle">2〜4kHz</text>
+      <text x="536" y="90" font-size="7" fill="#68746E" text-anchor="middle">プレゼンス</text>
+      <text x="630" y="80" font-size="7.5" font-weight="700" fill="#2F5D50" text-anchor="middle">8〜12kHz</text>
+      <text x="630" y="90" font-size="7" fill="#68746E" text-anchor="middle">エアと歯擦音</text>
+
+      <line x1="348" y1="150" x2="668" y2="150" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 348 138 C 356 138 364 118 380 118 C 396 118 404 134 420 134 C 430 134 440 126 458 126 C 476 126 486 136 500 136 C 510 136 516 112 534 112 C 552 112 560 132 578 132 C 590 132 598 116 618 116 C 636 116 652 128 668 128" fill="none" stroke="#C3A46B" stroke-width="1.4"/>
+      <path d="M 348 136 C 358 136 366 104 382 104 C 398 104 406 138 422 138 C 432 138 442 118 460 118 C 478 118 488 132 502 132 C 512 132 518 100 536 100 C 554 100 562 140 580 140 C 592 140 600 104 620 104 C 638 104 654 134 668 134" fill="none" stroke="#2F5D50" stroke-width="1.8"/>
+
+      <line x1="354" y1="170" x2="376" y2="170" stroke="#2F5D50" stroke-width="1.8"/>
+      <text x="380" y="173" font-size="7.5" fill="#68746E">作業曲</text>
+      <line x1="424" y1="170" x2="446" y2="170" stroke="#C3A46B" stroke-width="1.4"/>
+      <text x="450" y="173" font-size="7.5" fill="#68746E">レファレンス</text>
+      <text x="348" y="196" font-size="7.5" fill="#68746E">レベルをそろえ、20〜30秒だけ切り替えて同じ区間を見る。</text>
+
+      <text x="40" y="234" font-size="8.5" fill="#2F5D50">耳は15〜20分で慣れる。動かない物差しを1つ外に置いて、同じ音量で比べます。</text>
+      <text x="40" y="248" font-size="8" fill="#68746E">AI曲だけを基準にすると、高域と低域の密度の基準がずれます（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="左は作業曲とレファレンス曲のレベルをそろえる図。右は50〜80Hzの低域、ボーカル、2〜4kHzのプレゼンス、8〜12kHzのエアと歯擦音の4つの帯域を示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="16" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">レベルをそろえて、4つの帯域で比べる</text>
+
+      <rect x="12" y="28" width="148" height="76" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="20" y="42" font-size="7" fill="#68746E">±0.5dB以内にそろえる</text>
+      <rect x="20" y="48" width="128" height="12" rx="2" fill="#2F5D50"/>
+      <text x="24" y="57" font-size="6.5" fill="#F7F9F7">作業曲</text>
+      <rect x="20" y="66" width="128" height="12" rx="2" fill="#C3A46B"/>
+      <text x="24" y="75" font-size="6.5" fill="#F7F9F7">レファレンス</text>
+      <text x="20" y="94" font-size="6.5" fill="#68746E">同じ区間をLUFSかRMSで測る</text>
+
+      <rect x="168" y="28" width="160" height="76" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="172" y="42" font-size="6.5" fill="#68746E">4つの帯域（模式図）</text>
+      <line x1="176" y1="90" x2="320" y2="90" stroke="#DCE5DE" stroke-width="0.8"/>
+      <rect x="180" y="54" width="18" height="36" fill="#2F5D50" opacity="0.12"/>
+      <rect x="210" y="54" width="26" height="36" fill="#C3A46B" opacity="0.20"/>
+      <rect x="252" y="54" width="18" height="36" fill="#2F5D50" opacity="0.12"/>
+      <rect x="296" y="54" width="20" height="36" fill="#2F5D50" opacity="0.12"/>
+      <path d="M 176 84 C 182 84 186 66 189 66 C 194 66 197 86 202 86 C 206 86 212 68 223 68 C 234 68 240 84 248 84 C 252 84 256 58 261 58 C 266 58 270 84 276 84 C 282 84 286 56 304 56 C 310 56 316 80 320 80" fill="none" stroke="#2F5D50" stroke-width="1.5"/>
+
+      <text x="16" y="118" font-size="7.5" fill="#2F5D50">① 50〜80Hz 低域の量と輪郭　② ボーカル 前に出るか</text>
+      <text x="16" y="132" font-size="7.5" fill="#2F5D50">③ 2〜4kHz プレゼンス　④ 8〜12kHz エアと歯擦音</text>
+      <text x="16" y="148" font-size="7.5" fill="#68746E">15〜20分ごとに、20〜30秒だけレファレンスへ切り替える。</text>
+      <text x="16" y="162" font-size="7.5" fill="#68746E">同じジャンルの、人の手で仕上げた3〜4曲を基準にする。</text>
+      <text x="16" y="176" font-size="7.5" fill="#68746E">AI曲だけで比べると、密度の基準がずれていきます。</text>
+    </svg><figcaption>図19　左は作業曲とレファレンス曲のレベルを±0.5dB以内にそろえる様子です。右は比較で見る4つの帯域（50〜80Hzの低域、ボーカルの前に出方、2〜4kHzのプレゼンス、8〜12kHzのエアと歯擦音）と、作業曲とレファレンス曲の模式的な応答です。</figcaption></figure>
+          <div class="modal-body article-body">
+
+
+          <p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+                    <p>前回は、部屋を測る手順でした。今回は、測ったあとに聴くときの話です。モニターの応答が分かっても、耳が同じ状態でい続けるとは限りません。作業を始めて20分もすると、さっきは明るく聴こえた音が、もう普通に聴こえます。低域を少し持ち上げただけなのに、曲全体が大きく聴こえる。そういうとき、何を基準に戻るかを決めておくのが、レファレンス音源です。</p>
+                    <p>レファレンスは、好みの曲を流すためのものではありません。同じジャンルのプロのミックスとマスターを、固定した物差しとして置くものです。第18回と同じで、比べる条件を毎回そろえることで、はじめて差が見えます。</p>
+
+                    <h4 id="sec-1">なぜレファレンスが要るか — 耳はすぐ慣れる</h4>
+                    <p>耳は、聴き続けている音に合わせて基準を動かします。これを聴覚の順応と呼びます。高域がきつめの曲を15分聴けば、その高域が普通になります。そこで自分の曲に戻ると、同じバランスでも暗く聴こえ、つい高域を足したくなります。逆に、低域の少ない曲を聴き続けると、自分の曲の低域が過剰に感じられます。</p>
+                    <p>音の大きさも判断を狂わせます。音圧を上げると、低域と高域が実際より豊かに聴こえます。等ラウドネス曲線で知られる性質です。レファレンスより1dBでも大きい曲は、量が同じでも立派に聴こえます。だから、レファレンスと自分の曲は、耳ではなく数字で同じ音量にそろえます。</p>
+                    <p>レファレンスがないと、調整のたびに「さっきより良くなった気がする」を繰り返します。基準が耳の中で動くからです。動かない基準を1つ外に置くと、変わったのか、聴き方が変わったのかを分けられます。</p>
+
+                    <h4 id="sec-2">レベルをそろえる — ±0.5dB以内で比べる</h4>
+                    <p>最初に音量です。作業曲とレファレンス曲を、同じ区間で、同じ経路で再生します。比べるのは、サビなど同じ役割の部分です。曲の頭とサビを比べても、編成が違うので判断できません。</p>
+                    <p>音量は、聴感ではなく測定で合わせます。比べる区間のLUFS（またはRMS）を測り、作業曲とレファレンス曲の差を±0.5dB以内にします。0.5dB以内なら、量の判断を歪めません。1dBを超えると、低域と高域の印象が変わり始めます。</p>
+                    <p>配信サービスの再生時の正規化は、当てにしません。サービスによって目標のレベルも測定の窓も違います。DAWか測定プラグインで、同じ区間を直接測ります。</p>
+                    <p>レファレンス曲は、マスタリングの処理を通さずに聴きます。EQやコンプレッサーをかけたままレファレンスを流すと、自分の処理と相手の処理が混ざります。モニターの切り替え機能を使うときも、バイパスを確認してから比べます。</p>
+
+                    <h4 id="sec-3">3〜4曲を選ぶ — 同じジャンルの、人の手の入った曲</h4>
+                    <p>レファレンスは、たくさん要りません。3〜4曲で足ります。選び方は次の3つです。</p>
+                    <p>1つ目は、同じジャンルで、編成とテンポが近いことです。ロックのバラードを仕上げるのに、ダンスミュージックを基準にすると、低域の量も高域の明るさも桁が違います。</p>
+                    <p>2つ目は、人の手でミックスとマスタリングされた市販曲を選ぶことです。プロのエンジニアが仕上げた基準曲は、判断の物差しになります。AIで生成した曲しか持っていない場合は、後の章で書くように、レファレンスとは別の扱いにします。</p>
+                    <p>3つ目は、性格の違う2曲を入れることです。密度の高い曲と、編成が少なくて余白の多い曲。両方と比べると、自分の曲が「詰めすぎているのか、薄いのか」を分けられます。</p>
+                    <p>選んだ曲は、しばらく固定します。毎回レファレンスを替えると、耳の零点も毎回動きます。少なくとも1つのプロジェクトが終わるまでは、同じ3〜4曲にします。</p>
+
+                    <h4 id="sec-4">15〜20分ごとに、20〜30秒だけ切り替える</h4>
+                    <p>聴くリズムも決めます。作業を始めて15〜20分たったら、レファレンス曲を20〜30秒だけ流し、すぐ自分の曲に戻ります。長く聴き込む必要はありません。耳の基準を、その曲の位置に一度戻す作業です。</p>
+                    <p>レファレンスを流す長さは、サビ1回分ほどで十分です。聴き込むと、逆にレファレンスの側に耳が慣れます。20〜30秒で切り替え、自分の曲の同じ区間へ戻ります。切り替えを数回繰り返すと、最初に気づかなかった差が見えてきます。</p>
+                    <p>作業の最後にも、もう一度同じ手順で比べます。最後の比較は、書き出したファイルで行います。DAWの中と書き出し後で、音量や高域の印象が変わることがあります。</p>
+
+                    <h4 id="sec-5">4つの帯域で見る — 前へ出るか、量と輪郭があるか</h4>
+                    <p>比べるときは、曲全体をぼんやり聴かず、見る場所を決めます。今回は4つです。</p>
+                    <p>1つ目は、ボーカルの前に出方です。レファレンスでは、ボーカルが伴奏の前に立って聴こえます。自分の曲でボーカルが沈む、あるいは前に出過ぎると感じたら、2〜4kHzよりも先に、ボーカルの帯域と伴奏の隙間を見ます。</p>
+                    <p>2つ目は、50〜80Hzの低域の量と輪郭です。量があるかだけでなく、音の輪郭が読めるかを見ます。レファレンスと比べて低域が大きく、輪郭がにじんでいるときは、キックとベースのどちらが厚いのかを分けます。</p>
+                    <p>3つ目は、2〜4kHzのプレゼンスです。声やスネアの芯、アタックの立ち上がりが聞こえる帯域です。ここが足りないと曲が後ろに下がり、出すぎると耳に刺さります。レファレンスでこの帯域がどれくらい前に出ているかを覚えておきます。</p>
+                    <p>4つ目は、8〜12kHzのエアと歯擦音です。高域の抜けと、サ行の刺さりを見ます。エアが足りないと曇って聴こえますが、上げすぎると歯擦音が先に立ちます。レファレンスの同じ単語、同じシンバルの位置で比べます。</p>
+
+                    <h4 id="sec-6">AI音源だけで耳の基準を作らない</h4>
+                    <p>AIで作った曲を仕上げるとき、注意が要ります。AIが生成した曲は、高域と低域の密度が詰まっていることが多いからです。8〜12kHzが均一に埋まり、低域も絶えず鳴っています。場合によっては、すでに大きな音で仕上がっています。</p>
+                    <p>そういう曲だけをレファレンスにすると、耳の基準が「詰まった音」の側に寄ります。人の手で整えられた市販曲と比べると、抜けや余白が足りなくても、それが普通に聴こえてしまいます。</p>
+                    <p>AIの曲を比べるのは、同じモデル、同じ世代の曲どうしにとどめます。生成した2つのテイクを選ぶときは、同じ条件の曲を並べるのが役に立ちます。マスタリングの基準には、同じジャンルの人のミックスとマスターを置きます。</p>
+                    <p>AI曲を仕上げるときに見るのは、「余分をどれだけ削るか」と「輪郭が残っているか」の2つです。レファレンスの物差しがあると、削りすぎたのか、まだ詰まっているのかを、耳の疲れと切り離して判断できます。</p>
+
+                    <h4 id="sec-7">現場で使う3つのチェック</h4>
+                    <ul class="check">
+                      <li>作業曲とレファレンス曲のレベルを、同じ区間・LUFSかRMSで±0.5dB以内にそろえたか</li>
+                      <li>同じジャンルの、人の手でミックス・マスタリングされた曲を3〜4曲選び、しばらく固定したか</li>
+                      <li>15〜20分ごとに20〜30秒だけ切り替え、4つの帯域を順に見たか</li>
+                    </ul>
+                    <p>測定の回と同じで、レファレンスは、部屋や機材の前にある最後の基準です。どのモニターでも、どのヘッドホンでも、同じ曲を同じ音量で聴けるようにしておくと、判断のぶれが小さくなります。</p>
+                    <p>耳は疲れますが、基準は疲れません。動かない物差しを決めておくことが、長い作業でも同じ判断を続ける方法です。</p>
+                    <div class="mag-cta">次回（第20回）は「ダイナミックEQとマルチバンド — 必要な時だけ動かす」をお届けします。</div>
+                    <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。レファレンス音源の選び方、ラウドネスをそろえた比較、聴覚の順応、帯域ごとの確認についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第19回 リファレンス音源の聴き方 — 耳の基準を保つ&url=https://audioguys.jp/articles/column-19-reference-tracks-ear-calibration/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-18-measurement-basics-mic-sweep-averaging/"><span class="r-cat">音響コラム</span><span class="r-title">第18回 測定の作法 — マイク、スイープ、平均の取り方</span></a></li>
+                <li><a href="/articles/column-17-room-correction-eq/"><span class="r-cat">音響コラム</span><span class="r-title">第17回 ルーム補正とEQ — 補正の前と後に測る</span></a></li>
+                <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">なぜレファレンスが要るか — 耳はすぐ慣れる</a></li>
+            <li><a href="#sec-2">レベルをそろえる — ±0.5dB以内で比べる</a></li>
+            <li><a href="#sec-3">3〜4曲を選ぶ — 同じジャンルの、人の手の入った曲</a></li>
+            <li><a href="#sec-4">15〜20分ごとに、20〜30秒だけ切り替える</a></li>
+            <li><a href="#sec-5">4つの帯域で見る — 前へ出るか、量と輪郭があるか</a></li>
+            <li><a href="#sec-6">AI音源だけで耳の基準を作らない</a></li>
+            <li><a href="#sec-7">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-18-measurement-basics-mic-sweep-averaging/"><span class="r-cat">音響コラム</span><span class="r-title">第18回 測定の作法 — マイク、スイープ、平均の取り方</span></a></li>
+              <li><a href="/articles/column-17-room-correction-eq/"><span class="r-cat">音響コラム</span><span class="r-title">第17回 ルーム補正とEQ — 補正の前と後に測る</span></a></li>
+              <li><a href="/articles/column-16-monitor-placement-standing-waves/"><span class="r-cat">音響コラム</span><span class="r-title">第16回 モニターの置き方と定在波 — 測ってから動かす</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
