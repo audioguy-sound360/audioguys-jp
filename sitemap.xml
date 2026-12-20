@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://audioguys.jp/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/"/>
@@ -11,15 +11,31 @@
   </url>
   <url>
     <loc>https://audioguys.jp/articles/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://audioguys.jp/editorial/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/ai-gospel-itunes-credit-gap-india-openai-appeal-zero-exit/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/ai-gospel-itunes-credit-gap-india-openai-appeal-zero-exit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/ai-gospel-itunes-credit-gap-india-openai-appeal-zero-exit/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-20-dynamic-eq-multiband/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-20-dynamic-eq-multiband/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-20-dynamic-eq-multiband/"/>
   </url>
   <url>
     <loc>https://audioguys.jp/articles/wise-music-suno-lawsuit-korea-ai-bill-badge-audit/</loc>

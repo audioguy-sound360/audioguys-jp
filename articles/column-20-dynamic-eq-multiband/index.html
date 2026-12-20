@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第20回。静的EQと動的EQの役割の違い、200〜400Hzの共鳴や3〜6kHzのざらつきに動的EQを使う場面、しきい値・レンジ・アタック・リリースの目安、マルチバンドの使いすぎへの注意を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-20-dynamic-eq-multiband/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-20-dynamic-eq-multiband/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-20-dynamic-eq-multiband/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-20-dynamic-eq-multiband/" />
+  <meta property="og:title" content="第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第20回。静的EQと動的EQの役割の違い、200〜400Hzの共鳴や3〜6kHzのざらつきに動的EQを使う場面、しきい値・レンジ・アタック・リリースの目安、マルチバンドの使いすぎへの注意を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-20-dynamic-eq-multiband.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第20回。静的EQと動的EQの役割の違い、200〜400Hzの共鳴や3〜6kHzのざらつきに動的EQを使う場面、しきい値・レンジ・アタック・リリースの目安、マルチバンドの使いすぎへの注意を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-20-dynamic-eq-multiband.png" />
+  <meta property="article:published_time" content="2026-12-21" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-20-dynamic-eq-multiband/#article",
+        "headline": "第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす",
+        "description": "『バランス・エンジニアの手帖』第20回。静的EQと動的EQの役割の違い、200〜400Hzの共鳴や3〜6kHzのざらつきに動的EQを使う場面、しきい値・レンジ・アタック・リリースの目安、マルチバンドの使いすぎへの注意を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-20-dynamic-eq-multiband.png"],
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-20-dynamic-eq-multiband/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす", "item": "https://audioguys.jp/articles/column-20-dynamic-eq-multiband/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第20回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第20回</span>
+          <h1>第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">静的EQと動的EQ — 何が違うか</a></li>
+            <li><a href="#sec-2">いつ静的に、いつ動的にするか — 共鳴が「時々」なら動的</a></li>
+            <li><a href="#sec-3">出発点の数値 — しきい値、レンジ、アタック、リリース</a></li>
+            <li><a href="#sec-4">マルチバンドコンプレッサー — 分けるほど崩れる</a></li>
+            <li><a href="#sec-5">AI生成音源で — 静的カットが全体を細くする</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="左は静的EQで200〜400Hzの共鳴をいつも同じだけ削る図。右はダイナミックEQがしきい値を超えた瞬間だけゲインを下げる図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">ダイナミックEQとマルチバンド — 必要な時だけ動かす</text>
+
+      <rect x="40" y="46" width="280" height="170" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="62" font-size="9" fill="#68746E">静的EQ — いつも同じだけ削る</text>
+
+      <line x1="52" y1="150" x2="308" y2="150" stroke="#DCE5DE" stroke-width="1"/>
+      <path d="M 52 142 C 80 142 92 136 104 132 C 118 126 122 98 144 98 C 166 98 172 130 192 134 C 214 138 246 142 308 142" fill="#2F5D50" fill-opacity="0.10" stroke="#2F5D50" stroke-width="1.6"/>
+      <path d="M 52 142 C 80 142 92 136 104 132 C 118 126 124 112 144 112 C 166 112 172 130 192 134 C 214 138 246 142 308 142" fill="none" stroke="#C3A46B" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+      <text x="144" y="88" font-size="7.5" font-weight="700" fill="#2F5D50" text-anchor="middle">共鳴（200〜400Hz）</text>
+      <line x1="144" y1="91" x2="144" y2="98" stroke="#2F5D50" stroke-width="0.8"/>
+      <text x="52" y="108" font-size="7.5" fill="#7E6C4F">削る量は常に同じ（例：−3dB）</text>
+      <text x="52" y="134" font-size="7" fill="#68746E">元の音</text>
+      <text x="182" y="127" font-size="7" fill="#7E6C4F">処理後</text>
+
+      <text x="52" y="170" font-size="7.5" fill="#68746E">曲全体にかかるので、共鳴がない瞬間も細くなる。</text>
+      <text x="52" y="184" font-size="7.5" fill="#68746E">低域のごみやマイクのクセなど、いつもある問題に向く。</text>
+      <line x1="52" y1="202" x2="74" y2="202" stroke="#2F5D50" stroke-width="1.6"/>
+      <text x="78" y="205" font-size="7" fill="#68746E">元の音</text>
+      <line x1="128" y1="202" x2="150" y2="202" stroke="#C3A46B" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <text x="154" y="205" font-size="7" fill="#68746E">静的EQの後</text>
+
+      <rect x="336" y="46" width="344" height="170" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="348" y="62" font-size="9" fill="#68746E">ダイナミックEQ — しきい値を超えた時だけ</text>
+
+      <line x1="352" y1="98" x2="664" y2="98" stroke="#7E6C4F" stroke-width="1" stroke-dasharray="3 2"/>
+      <text x="664" y="94" font-size="7.5" fill="#7E6C4F" text-anchor="end">しきい値</text>
+      <path d="M 352 126 C 362 120 370 124 380 122 C 390 120 392 80 406 78 C 420 76 424 122 438 122 C 455 122 462 128 480 126 C 498 124 506 126 516 124 C 526 122 528 74 544 74 C 560 74 564 124 580 124 C 596 124 606 120 614 118 C 622 116 624 92 634 90 C 644 88 648 118 664 120" fill="none" stroke="#2F5D50" stroke-width="1.6"/>
+      <path d="M 352 136 L 392 136 C 400 136 402 148 410 148 C 418 148 420 136 428 136 L 528 136 C 536 136 538 148 546 148 C 554 148 556 136 564 136 L 620 136 C 626 136 628 144 634 144 C 640 144 642 136 648 136 L 664 136" fill="none" stroke="#C3A46B" stroke-width="1.8"/>
+
+      <text x="352" y="160" font-size="7.5" fill="#7E6C4F">下げる量（レンジ −2〜−4dBの例）</text>
+      <text x="352" y="178" font-size="7.5" fill="#68746E">アタック 1〜10ms ／ リリース 50〜200ms</text>
+      <text x="352" y="192" font-size="7.5" fill="#68746E">しきい値はかかり始めに。レンジは1〜3dB（最大6dB）から。</text>
+      <line x1="352" y1="206" x2="374" y2="206" stroke="#2F5D50" stroke-width="1.6"/>
+      <text x="378" y="209" font-size="7" fill="#68746E">信号のレベル</text>
+      <line x1="442" y1="206" x2="464" y2="206" stroke="#C3A46B" stroke-width="1.8"/>
+      <text x="468" y="209" font-size="7" fill="#68746E">ゲインの動き</text>
+
+      <text x="40" y="234" font-size="8.5" fill="#2F5D50">いつも出ている音は静的EQ、時々出る音は動的EQ。必要な瞬間だけ下げます。</text>
+      <text x="40" y="248" font-size="8" fill="#68746E">マルチバンドは2〜3バンドまで。クロスオーバーの位相とバランスの変化に注意します（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="左は静的EQで共鳴をいつも同じだけ削る図。右はダイナミックEQがしきい値を超えた瞬間だけゲインを下げる図" font-family="'Noto Sans JP', sans-serif">
+      <text x="16" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">ダイナミックEQとマルチバンド — 必要な時だけ動かす</text>
+
+      <rect x="12" y="28" width="148" height="76" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="20" y="42" font-size="7" fill="#68746E">静的EQ（いつも削る）</text>
+      <line x1="20" y1="86" x2="152" y2="86" stroke="#DCE5DE" stroke-width="0.8"/>
+      <path d="M 20 80 C 36 80 44 78 52 74 C 60 70 62 54 78 54 C 94 54 98 74 110 76 C 124 78 138 80 152 80" fill="#2F5D50" fill-opacity="0.10" stroke="#2F5D50" stroke-width="1.3"/>
+      <path d="M 20 80 C 36 80 44 78 52 74 C 60 70 63 64 78 64 C 94 64 98 74 110 76 C 124 78 138 80 152 80" fill="none" stroke="#C3A46B" stroke-width="1.3" stroke-dasharray="3 2"/>
+      <text x="20" y="98" font-size="6.5" fill="#68746E">共鳴がない瞬間も細くなる</text>
+
+      <rect x="168" y="28" width="160" height="76" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="176" y="42" font-size="7" fill="#68746E">動的EQ（超えた時だけ）</text>
+      <line x1="176" y1="60" x2="320" y2="60" stroke="#7E6C4F" stroke-width="0.8" stroke-dasharray="3 2"/>
+      <text x="318" y="57" font-size="6" fill="#7E6C4F" text-anchor="end">しきい値</text>
+      <path d="M 176 74 C 186 70 196 74 206 72 C 214 70 216 50 226 50 C 236 50 238 72 248 72 C 262 72 272 76 284 72 C 292 70 294 48 302 48 C 310 48 312 72 320 72" fill="none" stroke="#2F5D50" stroke-width="1.3"/>
+      <path d="M 176 82 L 218 82 C 223 82 224 90 229 90 C 234 90 235 82 240 82 L 292 82 C 297 82 298 90 303 90 C 308 90 309 82 314 82 L 320 82" fill="none" stroke="#C3A46B" stroke-width="1.5"/>
+      <text x="176" y="98" font-size="6.5" fill="#68746E">超えた瞬間だけゲインを下げる</text>
+
+      <text x="16" y="118" font-size="7.5" fill="#2F5D50">共鳴がいつもあるなら静的EQ、時々なら動的EQ。</text>
+      <text x="16" y="132" font-size="7.5" fill="#2F5D50">出発点は、しきい値かかり始め、レンジ1〜3dB（最大6dB）。</text>
+      <text x="16" y="146" font-size="7.5" fill="#68746E">アタック1〜10ms、リリース50〜200ms。</text>
+      <text x="16" y="160" font-size="7.5" fill="#68746E">マルチバンドは2〜3バンドまで。クロスオーバーの位相と</text>
+      <text x="16" y="174" font-size="7.5" fill="#68746E">バランスの変化を、バイパスとモノラルで確かめます。</text>
+    </svg><figcaption>図20　左は静的EQで200〜400Hzの共鳴を曲全体にわたって同じだけ削る様子、右はダイナミックEQがしきい値を超えた瞬間だけゲインを下げる様子です。しきい値・レンジ・アタック・リリースの出発点も添えています（いずれも模式図）。</figcaption></figure>
+          <div class="modal-body article-body">
+
+<p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+                    <p>前回は、レファレンス音源を使って耳の基準を保つ話でした。今回は、EQとコンプレッサーのあいだにある道具の話です。ダイナミックEQと、マルチバンドコンプレッサーです。</p>
+                    <p>静的なEQは、選んだ帯域をいつも同じだけ動かします。ダイナミックEQは、必要な瞬間だけ動かします。名前は違っても、目的は同じです。曲のバランスを崩さずに、気になる場所だけを整えることです。その違いと使いどころを、現場の順番で整理します。</p>
+
+                    <h4 id="sec-1">静的EQと動的EQ — 何が違うか</h4>
+                    <p>静的なEQ（Static EQ）は、設定した帯域を、曲の最初から最後まで同じ量だけ下げたり上げたりします。100Hz以下のごみを落とす、マイクのクセで出る250Hzの厚みを削る、といった使い方です。問題が曲全体にあるなら、静的EQがいちばん素直で、予測しやすい道具です。</p>
+                    <p>動的EQ（Dynamic EQ）は、帯域ごとにレベルを見て、しきい値を超えたときだけゲインを動かします。コンプレッサーが全体のレベルを見るのに対して、動的EQは特定の帯域だけを見る、と考えると分かりやすいです。帯域を選んで、その中だけでコンプレッサーのように働く道具です。</p>
+                    <p>マルチバンドコンプレッサーも、帯域を分けるという点では近いです。違うのは、動的EQが1つのベル型フィルターの中だけでゲインを動かすのに対して、マルチバンドはクロスオーバーで信号を複数の帯域に分け、それぞれを独立したコンプレッサーで押さえることです。まとめて整える力は強いぶん、音のバランスを動かす範囲も広くなります。</p>
+
+                    <h4 id="sec-2">いつ静的に、いつ動的にするか — 共鳴が「時々」なら動的</h4>
+                    <p>見分け方は簡単です。曲を通して聴いて、気になる帯域が「いつも」出ているのか、「時々」出るのかを確かめます。いつも出ているなら静的EQ、時々なら動的EQです。</p>
+                    <p>たとえば、ボーカルの200〜400Hzです。サビの強い母音や、マイクに近づいたフレーズのときだけ、こもったような共鳴が膨らむことがあります。これを静的EQで削ると、共鳴が出ていない静かなフレーズまで痩せて、声の厚みがなくなります。動的EQなら、膨らんだ瞬間にだけ下がり、ほかの場所はそのまま残ります。</p>
+                    <p>同じように、ボーカルの3〜6kHzに、叫ぶような音程のときだけざらつきが出ることがあります。ディエッサーのように、特定の子音だけを見る帯域ではありませんが、しきい値を上げれば、力強いフレーズのときだけ軽く下げられます。ベースも同じです。低い特定の音だけが部屋や楽器の共鳴で唸ることがあります。1音ごとに膨らむなら、動的EQの出番です。</p>
+                    <p>反対に、曲全体が同じようにこもっている、低域のごみがずっと乗っている、という問題は静的EQのほうが確実です。動的EQは、しきい値の下では何もしないので、常にかかっている問題には向きません。</p>
+
+                    <h4 id="sec-3">出発点の数値 — しきい値、レンジ、アタック、リリース</h4>
+                    <p>迷ったときのための出発点です。まず、Listen（検出帯域だけを聴く）モードか、狭いQのブーストで、問題の周波数を探します。共鳴ならQは2〜6、広いざらつきなら0.7〜1.5くらいです。</p>
+                    <p>しきい値は、気になる瞬間にかかり始める位置にします。常にメーターが動いている状態から始めると、必要のない場所まで下がって、何をしているか分からなくなります。まずは「かかり始め」で止めます。</p>
+                    <p>レンジ（Range、動かす最大量）は1〜3dBから。最大でも6dBに抑えます。アタックは1〜10ms。速すぎると子音やアタックの頭が丸くなり、遅すぎると最初の膨らみを逃します。リリースは50〜200ms。音節や1音の長さより少し短めにすると、次の音に戻ります。ベースの低音のように長く伸びる音なら、100〜300msにします。</p>
+                    <p>マルチバンドコンプレッサーなら、レシオ2:1〜4:1、ゲインリダクション2〜4dBから始めます。動的EQと同じで、メーターを見て、必要な瞬間だけ動くように調整します。バイパスで、同じ音量のまま行き来して確かめます。</p>
+
+                    <h4 id="sec-4">マルチバンドコンプレッサー — 分けるほど崩れる</h4>
+                    <p>マルチバンドコンプレッサーは、便利ですが、使いすぎると音が変わります。理由は2つあります。</p>
+                    <p>1つ目は、クロスオーバーの位相です。帯域を分けるフィルターは、分割点の前後で位相を回します。帯域を足し戻したとき、元の波形と「同じ」にはなりません。クロスオーバーがボーカルの帯域や、芯になる200〜400Hzに重なると、音色が変わって聴こえることがあります。リニアフェイズ型にすれば位相のずれは減りますが、遅延とプリリンギングが付いてきます。</p>
+                    <p>2つ目は、バランスの変化です。帯域ごとに独立して圧縮するので、低域だけが下がれば全体は細くなり、高域だけが下がれば曇ります。自分では「整えた」つもりでも、曲の重心が動いています。使うなら2〜3バンドまで。クロスオーバーはボーカルの中心帯域を避け、バイパスとモノラルで確かめてから決めます。</p>
+                    <p>動的EQとの使い分けは、狙いで決めます。帯域全体のダイナミクスを整えたいならマルチバンド、1点の共鳴やざらつきだけを抑えたいなら動的EQです。</p>
+
+                    <h4 id="sec-5">AI生成音源で — 静的カットが全体を細くする</h4>
+                    <p>AIで生成した曲の仕上げでは、この違いがはっきり出ます。AIの曲は、スペクトラムが満遍なく埋まっていることが多く、低域も高域も途切れずに鳴っています。そこで200〜400Hzや3〜6kHzを静的EQで数dB削ると、どの瞬間も同じだけ削られ、全体的に細く、曇った音になります。抜けを作るつもりが、余白まで一緒に削ってしまうからです。</p>
+                    <p>動的EQなら、密度がはみ出した瞬間だけを下げられます。生成ボーカルの3〜6kHzの硬さがときどき顔を出すなら、しきい値を上げて1〜3dB、レンジを小さく取ります。サビで中低域が溜まるなら、ミックスバスやボーカルのバスに動的EQを1段。AIの低域はずっと詰まっているので、静的なカットより、マルチバンドの低域を浅く、ゆっくり効かせるほうが自然なことがあります。</p>
+                    <p>順番は、静的EQで全体のバランスを整えたあとです。動的EQは、静的な処理で直しきれない「時々」の部分に使います。そして、これは「AIらしさを消す」ための処理ではありません。聴いて気になる場所を、必要な時だけ下げる。結果として整う、という順番です。</p>
+
+                    <h4 id="sec-6">現場で使う3つのチェック</h4>
+                    <ul class="check">
+                      <li>その帯域は「いつも」出ているか、「時々」出るか。曲を通して聴いて分けたか</li>
+                      <li>動的EQのしきい値は、気になる瞬間にかかり始める位置にあるか。レンジ1〜3dB・アタック1〜10ms・リリース50〜200msから始めたか</li>
+                      <li>マルチバンドは使う帯域を2〜3に絞り、クロスオーバーとバイパス、モノラルでバランスの変化を確かめたか</li>
+                    </ul>
+                    <p>静的EQと動的EQは、どちらかが上というわけではありません。いつも出ている音は静的に、時々出る音は動的に。その切り分けができていると、削る量そのものが減ります。</p>
+                    <p>第19回で書いたレファレンスと同じで、判断の基準は外に置きます。バイパスを押したときに、音が自然に聴こえるか。そこが見分けるための最後の手段です。</p>
+                    <div class="mag-cta">次回（第21回）は「ミックスバスとリミッター — 最後の数dBを決める」をお届けします。</div>
+                    <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ダイナミックEQ、マルチバンドコンプレッサー、クロスオーバーの位相、しきい値とレンジの設定についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-20-dynamic-eq-multiband/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす&url=https://audioguys.jp/articles/column-20-dynamic-eq-multiband/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-19-reference-tracks-ear-calibration/"><span class="r-cat">音響コラム</span><span class="r-title">第19回 リファレンス音源の聴き方 — 耳の基準を保つ</span></a></li>
+                <li><a href="/articles/column-18-measurement-basics-mic-sweep-averaging/"><span class="r-cat">音響コラム</span><span class="r-title">第18回 測定の作法 — マイク、スイープ、平均の取り方</span></a></li>
+                <li><a href="/articles/column-17-room-correction-eq/"><span class="r-cat">音響コラム</span><span class="r-title">第17回 ルーム補正とEQ — 補正の前と後に測る</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">静的EQと動的EQ — 何が違うか</a></li>
+            <li><a href="#sec-2">いつ静的に、いつ動的にするか — 共鳴が「時々」なら動的</a></li>
+            <li><a href="#sec-3">出発点の数値 — しきい値、レンジ、アタック、リリース</a></li>
+            <li><a href="#sec-4">マルチバンドコンプレッサー — 分けるほど崩れる</a></li>
+            <li><a href="#sec-5">AI生成音源で — 静的カットが全体を細くする</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-19-reference-tracks-ear-calibration/"><span class="r-cat">音響コラム</span><span class="r-title">第19回 リファレンス音源の聴き方 — 耳の基準を保つ</span></a></li>
+              <li><a href="/articles/column-18-measurement-basics-mic-sweep-averaging/"><span class="r-cat">音響コラム</span><span class="r-title">第18回 測定の作法 — マイク、スイープ、平均の取り方</span></a></li>
+              <li><a href="/articles/column-17-room-correction-eq/"><span class="r-cat">音響コラム</span><span class="r-title">第17回 ルーム補正とEQ — 補正の前と後に測る</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
