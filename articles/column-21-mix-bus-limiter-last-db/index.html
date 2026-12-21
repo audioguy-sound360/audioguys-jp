@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第21回 ミックスバスとリミッター — 最後の数dBを決める | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第21回。ミックスバスの役割、バスコンプからリミッターまでの基本チェーン、出発点の数値、−1.0 dBTPの天井とラウドネスの考え方、AI生成音源に通すときの注意点を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/" />
+  <meta property="og:title" content="第21回 ミックスバスとリミッター — 最後の数dBを決める | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第21回。ミックスバスの役割、バスコンプからリミッターまでの基本チェーン、出発点の数値、−1.0 dBTPの天井とラウドネスの考え方、AI生成音源に通すときの注意点を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-21-mix-bus-limiter-last-db.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第21回 ミックスバスとリミッター — 最後の数dBを決める | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第21回 ミックスバスとリミッター — 最後の数dBを決める | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第21回。ミックスバスの役割、バスコンプからリミッターまでの基本チェーン、出発点の数値、−1.0 dBTPの天井とラウドネスの考え方、AI生成音源に通すときの注意点を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-21-mix-bus-limiter-last-db.png" />
+  <meta property="article:published_time" content="2026-12-22" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/#article",
+        "headline": "第21回 ミックスバスとリミッター — 最後の数dBを決める",
+        "description": "『バランス・エンジニアの手帖』第21回。ミックスバスの役割、バスコンプからリミッターまでの基本チェーン、出発点の数値、−1.0 dBTPの天井とラウドネスの考え方、AI生成音源に通すときの注意点を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-21-mix-bus-limiter-last-db.png"],
+        "datePublished": "2026-12-22",
+        "dateModified": "2026-12-22",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第21回 ミックスバスとリミッター — 最後の数dBを決める", "item": "https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第21回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第21回</span>
+          <h1>第21回 ミックスバスとリミッター — 最後の数dBを決める</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">ミックスバスは「大きくする場所」ではなく「まとまりと上限を整える場所」</a></li>
+            <li><a href="#sec-2">ミックスバスの基本チェーン — バスコンプ、EQ、サチュレーション、リミッター</a></li>
+            <li><a href="#sec-3">バスコンプの出発点 — レシオ1.5:1〜2:1、GR 1〜2dB</a></li>
+            <li><a href="#sec-4">リミッターの目標値とトゥルーピーク — −1.0 dBTP、GR 2〜4dB</a></li>
+            <li><a href="#sec-5">AI生成音源をミックスバスに通すとき</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="上段はミックスバスの基本チェーン（バスコンプ、EQ、サチュレーション、リミッター、−1.0 dBTPの上限）。下段は出力波形とトゥルーピークの天井、リミッターの目安を示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">ミックスバスとリミッター — 最後の数dBを決める</text>
+
+      <rect x="40" y="40" width="116" height="58" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="98" y="58" font-size="9" font-weight="700" fill="#2F5D50" text-anchor="middle">バスコンプ</text>
+      <text x="98" y="73" font-size="8" fill="#7E6C4F" text-anchor="middle">GR 1〜2dB</text>
+      <text x="98" y="88" font-size="7.5" fill="#68746E" text-anchor="middle">1.5:1〜2:1</text>
+
+      <text x="163" y="74" font-size="11" fill="#C3A46B" text-anchor="middle">→</text>
+
+      <rect x="171" y="40" width="116" height="58" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="229" y="58" font-size="9" font-weight="700" fill="#2F5D50" text-anchor="middle">EQ</text>
+      <text x="229" y="73" font-size="8" fill="#7E6C4F" text-anchor="middle">トーン調整</text>
+      <text x="229" y="88" font-size="7.5" fill="#68746E" text-anchor="middle">微小に整える</text>
+
+      <text x="294" y="74" font-size="11" fill="#C3A46B" text-anchor="middle">→</text>
+
+      <rect x="302" y="40" width="116" height="58" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="360" y="58" font-size="8" font-weight="700" fill="#2F5D50" text-anchor="middle">サチュレーション</text>
+      <text x="360" y="73" font-size="8" fill="#7E6C4F" text-anchor="middle">テープ／倍音</text>
+      <text x="360" y="88" font-size="7.5" fill="#68746E" text-anchor="middle">厚みを足す</text>
+
+      <text x="425" y="74" font-size="11" fill="#C3A46B" text-anchor="middle">→</text>
+
+      <rect x="433" y="40" width="116" height="58" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="491" y="58" font-size="9" font-weight="700" fill="#2F5D50" text-anchor="middle">リミッター</text>
+      <text x="491" y="73" font-size="8" fill="#7E6C4F" text-anchor="middle">GR 2〜4dB</text>
+      <text x="491" y="88" font-size="7.5" fill="#68746E" text-anchor="middle">トゥルーピーク</text>
+
+      <text x="556" y="74" font-size="11" fill="#C3A46B" text-anchor="middle">→</text>
+
+      <rect x="564" y="40" width="116" height="58" rx="4" fill="#EEF3EF" stroke="#2F5D50" stroke-width="1.2"/>
+      <text x="622" y="58" font-size="8.5" font-weight="700" fill="#2F5D50" text-anchor="middle">上限 −1.0 dBTP</text>
+      <text x="622" y="73" font-size="8" fill="#7E6C4F" text-anchor="middle">ピークの天井</text>
+      <text x="622" y="88" font-size="7.5" fill="#68746E" text-anchor="middle">配信向けの目安</text>
+
+      <rect x="40" y="112" width="640" height="106" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="128" font-size="8.5" fill="#68746E">出力波形とトゥルーピークの天井（模式図）</text>
+
+      <rect x="52" y="136" width="414" height="12" fill="#F6EFDD" opacity="0.6"/>
+      <line x1="52" y1="136" x2="466" y2="136" stroke="#DCE5DE" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <text x="466" y="134" font-size="7" fill="#68746E" text-anchor="end">0 dBFS</text>
+      <line x1="52" y1="148" x2="466" y2="148" stroke="#7E6C4F" stroke-width="1.1" stroke-dasharray="4 3"/>
+      <text x="52" y="145" font-size="7.5" fill="#7E6C4F">−1.0 dBTP（天井）</text>
+      <path d="M 52 196 L 58 184 L 64 196 L 70 176 L 78 196 L 86 164 L 94 190 L 102 180 L 110 196 L 118 156 L 126 188 L 134 174 L 142 196 L 150 162 L 158 192 L 166 178 L 174 196 L 182 154 L 190 190 L 198 172 L 206 196 L 214 180 L 222 196 L 230 158 L 238 188 L 246 174 L 254 196 L 262 166 L 270 192 L 278 182 L 286 196 L 294 156 L 302 190 L 310 176 L 318 196 L 326 164 L 334 192 L 342 180 L 350 196 L 358 154 L 366 188 L 374 172 L 382 196 L 390 178 L 398 192 L 406 162 L 414 190 L 422 176 L 430 196 L 438 168 L 446 192 L 454 184 L 462 196" fill="none" stroke="#2F5D50" stroke-width="1.4" stroke-linejoin="round"/>
+      <text x="466" y="212" font-size="7" fill="#68746E" text-anchor="end">時間 →</text>
+
+      <line x1="478" y1="122" x2="478" y2="208" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="488" y="134" font-size="8.5" font-weight="700" fill="#2F5D50">リミッターの目安</text>
+      <text x="488" y="150" font-size="7.5" fill="#68746E">・GR 2〜4dB 以内</text>
+      <text x="488" y="164" font-size="7.5" fill="#68746E">・−14 LUFS 前後は目安</text>
+      <text x="488" y="178" font-size="7.5" fill="#68746E">・歪み・パンピングの手前で止める</text>
+      <text x="488" y="192" font-size="7.5" fill="#68746E">・天井は −1.0 dBTP</text>
+      <text x="488" y="206" font-size="7.5" fill="#68746E">・バイパスでレベルを合わせて確認</text>
+
+      <text x="40" y="234" font-size="8.5" fill="#2F5D50">最後の数dBは「大きくする」ためではなく、まとまりと上限を整えるために使います。</text>
+      <text x="40" y="248" font-size="8" fill="#68746E">AI生成音源はすでに密度が高いので、バスコンプとリミッターでさらに押し潰さないようにします（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="上段はミックスバスの基本チェーン。下段は出力波形と−1.0 dBTPの天井、リミッターの目安を示す模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="16" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">ミックスバスとリミッター — 最後の数dB</text>
+
+      <rect x="12" y="26" width="56" height="40" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="40" y="39" font-size="6.5" font-weight="700" fill="#2F5D50" text-anchor="middle">バスコンプ</text>
+      <text x="40" y="51" font-size="5.8" fill="#7E6C4F" text-anchor="middle">GR 1〜2dB</text>
+      <line x1="69" y1="46" x2="75" y2="46" stroke="#C3A46B" stroke-width="1.2"/>
+
+      <rect x="76" y="26" width="56" height="40" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="104" y="39" font-size="6.5" font-weight="700" fill="#2F5D50" text-anchor="middle">EQ</text>
+      <text x="104" y="51" font-size="5.8" fill="#7E6C4F" text-anchor="middle">トーン調整</text>
+      <line x1="133" y1="46" x2="139" y2="46" stroke="#C3A46B" stroke-width="1.2"/>
+
+      <rect x="140" y="26" width="56" height="40" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="168" y="39" font-size="6" font-weight="700" fill="#2F5D50" text-anchor="middle">サチュレーション</text>
+      <text x="168" y="51" font-size="5.8" fill="#7E6C4F" text-anchor="middle">倍音・テープ</text>
+      <line x1="197" y1="46" x2="203" y2="46" stroke="#C3A46B" stroke-width="1.2"/>
+
+      <rect x="204" y="26" width="56" height="40" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="232" y="39" font-size="6.5" font-weight="700" fill="#2F5D50" text-anchor="middle">リミッター</text>
+      <text x="232" y="51" font-size="5.8" fill="#7E6C4F" text-anchor="middle">GR 2〜4dB</text>
+      <line x1="261" y1="46" x2="267" y2="46" stroke="#C3A46B" stroke-width="1.2"/>
+
+      <rect x="268" y="26" width="56" height="40" rx="3" fill="#EEF3EF" stroke="#2F5D50" stroke-width="1"/>
+      <text x="296" y="39" font-size="6.5" font-weight="700" fill="#2F5D50" text-anchor="middle">天井</text>
+      <text x="296" y="51" font-size="5.8" fill="#7E6C4F" text-anchor="middle">−1.0 dBTP</text>
+
+      <rect x="12" y="72" width="316" height="56" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="20" y1="88" x2="232" y2="88" stroke="#7E6C4F" stroke-width="1" stroke-dasharray="4 3"/>
+      <text x="20" y="84" font-size="6" fill="#7E6C4F">−1.0 dBTP（天井）</text>
+      <path d="M 20 116 L 24 110 L 28 116 L 32 104 L 36 116 L 42 112 L 48 116 L 54 100 L 60 114 L 66 106 L 72 116 L 78 95 L 84 114 L 90 106 L 96 116 L 102 99 L 108 114 L 114 108 L 120 116 L 126 104 L 132 114 L 138 100 L 144 116 L 150 106 L 156 116 L 162 96 L 168 114 L 174 104 L 180 116 L 186 99 L 192 114 L 198 106 L 204 116 L 210 100 L 216 114 L 222 108 L 228 116 L 232 116" fill="none" stroke="#2F5D50" stroke-width="1.3" stroke-linejoin="round"/>
+      <text x="238" y="88" font-size="6.5" font-weight="700" fill="#2F5D50">リミッター</text>
+      <text x="238" y="99" font-size="6" fill="#68746E">GR 2〜4dB</text>
+      <text x="238" y="110" font-size="5.8" fill="#68746E">−14 LUFS 前後</text>
+      <text x="238" y="121" font-size="5.8" fill="#68746E">歪みの手前で</text>
+
+      <text x="16" y="142" font-size="7.5" fill="#2F5D50">最後の数dBは、まとまりと上限を整えるために使います。</text>
+      <text x="16" y="155" font-size="7.5" fill="#68746E">バスコンプは GR 1〜2dB、リミッターは GR 2〜4dB が目安。</text>
+      <text x="16" y="168" font-size="7.5" fill="#68746E">天井は −1.0 dBTP。−14 LUFS 前後は目安で、無理に合わせません。</text>
+      <text x="16" y="181" font-size="7.5" fill="#68746E">AI音源は密度が高い。押し潰さず、天井と微調整に留めます（模式図）。</text>
+    </svg><figcaption>図21　上段はミックスバスの基本チェーン（バスコンプ→EQ→サチュレーション→リミッター→−1.0 dBTPの上限）、下段は出力波形とトゥルーピークの天井、リミッターの目安です（模式図）。</figcaption></figure>
+          <div class="modal-body article-body">
+
+<p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+        <p>前回は、ダイナミックEQとマルチバンドの使い分けを扱いました。今回は、ミックスの出口にあたるミックスバスと、その最後に置くリミッターです。</p>
+        <p>ミックスバスは、個々のトラックを束ねる最後の場所です。ここで数dB動かすと、曲全体の印象が変わります。だからこそ、何を目的に、どこまで動かすのかを決めてから触る必要があります。</p>
+
+        <h4 id="sec-1">ミックスバスは「大きくする場所」ではなく「まとまりと上限を整える場所」</h4>
+        <p>ミックスバスにリミッターを挿すと、音は大きくなります。ただ、大きさを稼ぐためにバスで押し込むと、個々のトラックで作った余白や、曲の起伏が削られます。ミックスバスは、音量を上げる場所ではなく、曲全体のまとまりと、出力の上限を整える場所です。</p>
+        <p>まとまりとは、周波数バランスとダイナミクスの一貫性です。低域が締まり、中域の芯が揃い、高域が耳に刺さらない。曲を通して聴いたときに、声と楽器が同じ部屋で鳴って聴こえる。バスの処理は、その状態を裏側から支える作業です。</p>
+        <p>上限は、配信に載せるときに超えてはいけない線です。デジタルのピークは0 dBFSが天井ですが、符号化や再生機器の変換で、サンプルとサンプルの間のピークが持ち上がることがあります。このため、配信向けの書き出しでは、真のピーク（トゥルーピーク）で天井を決めます。</p>
+
+        <h4 id="sec-2">ミックスバスの基本チェーン — バスコンプ、EQ、サチュレーション、リミッター</h4>
+        <p>ミックスバスのチェーンは、前から順に、バスコンプレッサー → トーンを整えるEQ → サチュレーション（またはテープ） → トゥルーピーク・リミッター、という並びが出発点になります。</p>
+        <p>バスコンプレッサーは、曲全体のレベルをわずかに揃えて、声と楽器の距離を整えます。EQは、バス全体で見えてきた帯域の偏りを微調整します。サチュレーションは、低域から中域に倍音を足して、密度と厚みを出します。リミッターは、最後に、天井を超えるピークだけを抑えます。</p>
+        <p>順番には理由があります。コンプで整えてからEQで見通しを確かめると、圧縮で出てきた帯域の膨らみも見えます。サチュレーションは倍音を足す処理なので、EQのあとに置くと、足した倍音をEQで削らずに済みます。リミッターは、その前の段で作った音を崩さないように、最後に置きます。</p>
+        <p>処理を入れるほど、音は変わります。だから現場では、1段入れるごとにバイパスで聴き比べます。バイパスしたときに音量が同じになっていることも確かめます。大きいほうが良いと感じるのは、音ではなく音量に反応していることが多いからです。</p>
+
+        <h4 id="sec-3">バスコンプの出発点 — レシオ1.5:1〜2:1、GR 1〜2dB</h4>
+        <p>バスコンプは、個々のトラックで使うコンプレッサーとは役割が違います。かけ始めの設定は、レシオ1.5:1〜2:1、アタック10〜30ms、リリースはオートまたは80〜150ms、ゲインリダクション（GR）は1〜2dBです。</p>
+        <p>アタックを10〜30msとやや遅くするのは、ドラムやベースのアタックの頭を残すためです。リリースを80〜150msにすると、曲のテンポに合わせて戻り、ポンピングが目立ちにくくなります。レシオは低めにして、曲全体のダイナミクスを大きく変えないようにします。GR 1〜2dBは、メーターでは小さく見えるかもしれませんが、バス全体では十分に聴こえる変化です。</p>
+        <p>しきい値は、曲の最も大きい部分でGRが1〜2dB動く位置にします。静かな部分で動かないこと、大きな部分で動きすぎないことが目安です。バイパスと行き来するときは、コンプのあとの音をレベルマッチして、同じ音量で比べます。レベルマッチをしないと、コンプを入れたほうが良いと感じやすくなります。</p>
+        <p>2段目、3段目を使う場合も、合計のGRを1〜2dBに収めます。ミックスバスで3dB以上揃えようとすると、個々のトラックの動きが透明に見えなくなり、曲の温度が下がります。</p>
+
+        <h4 id="sec-4">リミッターの目標値とトゥルーピーク — −1.0 dBTP、GR 2〜4dB</h4>
+        <p>リミッターの天井（シーリング）は、配信向けであれば −1.0 dBTP を目安にします。ピークをこの線の下に収めておけば、あとで符号化されたときや、再生機器で変換されたときの持ち上がりにも余裕が残ります。</p>
+        <p>ラウドネスの目標を −14 LUFS 前後に置くことはありますが、これは目安です。曲の性格によって、もう少し静かに聴かせたいものも、密度を聴かせたいものもあります。目標に届かせるためにリミッターで押し込むと、歪みやポンピングが出ます。GRは2〜4dB以内を目安に、歪みやパンピングが出る手前で止めます。</p>
+        <p>確かめ方の順番は、次のとおりです。まず、リミッターの前段でピークを整え、リミッターに仕事をさせすぎないようにします。次に、リミッターのGRメーターを見ながら、最も大きいサビでGRが2〜4dBを超えていないか確認します。最後に、トゥルーピークメーターで天井を超えていないか確かめます。サンプルではない、実際のピークの表示を使います。</p>
+        <p>ラウドネスは、目標より「どう鳴るか」を優先します。−14 LUFS前後に近づけるための引き算は、リミッターではなく、ミックスバスの前の段で決めます。低域を整え、センターを揃え、不要な帯域を引く。そのぶんが、最後の数dBの余白になります。</p>
+
+        <h4 id="sec-5">AI生成音源をミックスバスに通すとき</h4>
+        <p>AIで生成した音源は、すでに圧縮され、密度が高い状態で出てくることが多いです。ダイナミクスが平坦で、低域も高域も途切れずに鳴っている。そのままミックスバスでバスコンプやリミッターを強くかけると、押し潰れて、さらに疲れる音になります。</p>
+        <p>だから、AI生成音源にバスの処理を足すときは、目的を絞ります。まず、上限の管理です。−1.0 dBTPの天井を作り、ピークだけを抑えます。次に、低域と高域の微小な整えです。低域の量と輪郭を少しだけ整理し、高域の刺さりや硬さを1〜2dB程度だけ調整します。サチュレーションは、倍音が足りない場合に限って、少量をパラレルで足します。</p>
+        <p>バスコンプは、必要ないことも多いです。曲がすでに均一に鳴っているなら、バイパスして、リミッターの前の段でピークを整えるだけで十分なことがあります。何段もの処理を重ねるより、1段ずつバイパスで確かめて、必要ないものは外します。</p>
+        <p>そして、これは「AIらしさを消す」ための処理ではありません。聴いて気になる場所を、必要な時だけ下げる、抑える。前回の動的EQと同じ順番です。</p>
+
+        <h4 id="sec-6">現場で使う3つのチェック</h4>
+        <ul class="check">
+          <li>ミックスバスの処理は、大きくするためではなく、まとまりと上限を整えるために使ったか</li>
+          <li>バスコンプはレシオ1.5:1〜2:1・アタック10〜30ms・リリース80〜150ms・GR 1〜2dBから始め、バイパスとレベルマッチで確かめたか</li>
+          <li>リミッターは天井 −1.0 dBTP、GR 2〜4dBを目安に、歪みやパンピングが出る手前で止めたか</li>
+        </ul>
+        <p>ミックスバスの最後の数dBは、曲の印象を決める場所です。同時に、どこまで動かしたかを説明できるようにしておく場所でもあります。</p>
+        <p>第20回で書いたのと同じで、判断の基準は外に置きます。バイパスを押したときに、音が自然に聴こえるか。目標の数字に合わせるのではなく、その音を聴いて決める。それが、最後の数dBを見分けるための手段です。</p>
+        <div class="mag-cta">次回（第22回）は「書き出しと納品の最終確認 — フォーマット、ラウドネス、メタデータ」をお届けします。</div>
+        <div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ミックスバスのチェーン、バスコンプレッサー、トゥルーピーク・リミッター、ラウドネスの目標値に関する一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第21回 ミックスバスとリミッター — 最後の数dBを決める&url=https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#C8A049" href="https://audioguysplugins.com/?lang=jp#p03" target="_blank" rel="noopener"><i></i><span class="no">03</span> De-Artifact Mastering</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-20-dynamic-eq-multiband/"><span class="r-cat">音響コラム</span><span class="r-title">第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす</span></a></li>
+                <li><a href="/articles/column-19-reference-tracks-ear-calibration/"><span class="r-cat">音響コラム</span><span class="r-title">第19回 リファレンス音源の聴き方 — 耳の基準を保つ</span></a></li>
+                <li><a href="/articles/column-18-measurement-basics-mic-sweep-averaging/"><span class="r-cat">音響コラム</span><span class="r-title">第18回 測定の作法 — マイク、スイープ、平均の取り方</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">ミックスバスは「大きくする場所」ではなく「まとまりと上限を整える場所」</a></li>
+            <li><a href="#sec-2">ミックスバスの基本チェーン — バスコンプ、EQ、サチュレーション、リミッター</a></li>
+            <li><a href="#sec-3">バスコンプの出発点 — レシオ1.5:1〜2:1、GR 1〜2dB</a></li>
+            <li><a href="#sec-4">リミッターの目標値とトゥルーピーク — −1.0 dBTP、GR 2〜4dB</a></li>
+            <li><a href="#sec-5">AI生成音源をミックスバスに通すとき</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-20-dynamic-eq-multiband/"><span class="r-cat">音響コラム</span><span class="r-title">第20回 ダイナミックEQとマルチバンド — 必要な時だけ動かす</span></a></li>
+              <li><a href="/articles/column-19-reference-tracks-ear-calibration/"><span class="r-cat">音響コラム</span><span class="r-title">第19回 リファレンス音源の聴き方 — 耳の基準を保つ</span></a></li>
+              <li><a href="/articles/column-18-measurement-basics-mic-sweep-averaging/"><span class="r-cat">音響コラム</span><span class="r-title">第18回 測定の作法 — マイク、スイープ、平均の取り方</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
