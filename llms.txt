@@ -60,6 +60,7 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [韓国KOMCA、AI活用曲の信託登録を再開 — 2027年1月4日施行、「人間が主導した領域」だけ](https://audioguys.jp/articles/komca-ai-music-trust-registration-rule/) — 2026-12-22 · 著作権・収益
 - [Deezerが「AI音楽フィルター」を有効化 — 4,200万曲の除外、約10億ドルの提訴、2つの年報が映す供給と聴取の差](https://audioguys.jp/articles/deezer-ai-filter-wise-1b-suno-anthropic-two-reports/) — 2026-12-22 · 著作権・収益
 - [iTunes 1位にAIゴスペル、Apple MusicはAI記載なし — 「出口ゼロ」の154曲とインド法廷の逆風](https://audioguys.jp/articles/ai-gospel-itunes-credit-gap-india-openai-appeal-zero-exit/) — 2026-12-21 · 著作権・収益
 - [第21回 ミックスバスとリミッター — 最後の数dBを決める](https://audioguys.jp/articles/column-21-mix-bus-limiter-last-db/) — 2026-12-22 · 音響コラム
