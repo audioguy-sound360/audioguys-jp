@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [「メタデータに改ざん防止のAI表示を」— 米著作権局に228件の意見、Suno Studio 2.1とMureka V9.6](https://audioguys.jp/articles/usco-streaming-fraud-inquiry-ai-metadata-suno-mureka/) — 2026-12-23 · 著作権・収益
+- [第22回 書き出しと納品の最終確認 — フォーマット、ラウドネス、メタデータ](https://audioguys.jp/articles/column-22-export-delivery-final-check/) — 2026-12-23 · 音響コラム
 - [韓国KOMCA、AI活用曲の信託登録を再開 — 2027年1月4日施行、「人間が主導した領域」だけ](https://audioguys.jp/articles/komca-ai-music-trust-registration-rule/) — 2026-12-22 · 著作権・収益
 - [Deezerが「AI音楽フィルター」を有効化 — 4,200万曲の除外、約10億ドルの提訴、2つの年報が映す供給と聴取の差](https://audioguys.jp/articles/deezer-ai-filter-wise-1b-suno-anthropic-two-reports/) — 2026-12-22 · 著作権・収益
 - [iTunes 1位にAIゴスペル、Apple MusicはAI記載なし — 「出口ゼロ」の154曲とインド法廷の逆風](https://audioguys.jp/articles/ai-gospel-itunes-credit-gap-india-openai-appeal-zero-exit/) — 2026-12-21 · 著作権・収益
