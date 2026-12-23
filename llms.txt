@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [検知スコアは「断定しない」— JASRAC KENDRIXにAI楽曲検知、21モデルの監査、8,000ユーロを300ユーロにしたドイツの市場](https://audioguys.jp/articles/jasrac-kendrix-ai-detection-audit-christmas-market/) — 2026-12-24 · 著作権・収益
+- [第23回 ステムとマルチの納品 — 相手が読み込める形で渡す](https://audioguys.jp/articles/column-23-stem-multitrack-delivery/) — 2026-12-24 · 音響コラム
 - [「メタデータに改ざん防止のAI表示を」— 米著作権局に228件の意見、Suno Studio 2.1とMureka V9.6](https://audioguys.jp/articles/usco-streaming-fraud-inquiry-ai-metadata-suno-mureka/) — 2026-12-23 · 著作権・収益
 - [第22回 書き出しと納品の最終確認 — フォーマット、ラウドネス、メタデータ](https://audioguys.jp/articles/column-22-export-delivery-final-check/) — 2026-12-23 · 音響コラム
 - [韓国KOMCA、AI活用曲の信託登録を再開 — 2027年1月4日施行、「人間が主導した領域」だけ](https://audioguys.jp/articles/komca-ai-music-trust-registration-rule/) — 2026-12-22 · 著作権・収益
