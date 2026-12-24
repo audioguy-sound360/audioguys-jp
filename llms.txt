@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [「大手と和解しても、出力の責任は消えない」— Udio提訴、Spotifyの3層報酬とオプトアウト、韓国KOMCAのSuno交渉](https://audioguys.jp/articles/udio-zanther-lawsuit-spotify-remix-pay-komca-suno/) — 2026-12-25 · 著作権・収益
+- [第24回 空間音響への展開 — ステレオ・ミックスを7.1.4に広げる](https://audioguys.jp/articles/column-24-spatial-audio-stereo-to-714/) — 2026-12-25 · 音響コラム
 - [検知スコアは「断定しない」— JASRAC KENDRIXにAI楽曲検知、21モデルの監査、8,000ユーロを300ユーロにしたドイツの市場](https://audioguys.jp/articles/jasrac-kendrix-ai-detection-audit-christmas-market/) — 2026-12-24 · 著作権・収益
 - [第23回 ステムとマルチの納品 — 相手が読み込める形で渡す](https://audioguys.jp/articles/column-23-stem-multitrack-delivery/) — 2026-12-24 · 音響コラム
 - [「メタデータに改ざん防止のAI表示を」— 米著作権局に228件の意見、Suno Studio 2.1とMureka V9.6](https://audioguys.jp/articles/usco-streaming-fraud-inquiry-ai-metadata-suno-mureka/) — 2026-12-23 · 著作権・収益
