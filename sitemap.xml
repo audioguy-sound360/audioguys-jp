@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://audioguys.jp/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/"/>
@@ -11,15 +11,31 @@
   </url>
   <url>
     <loc>https://audioguys.jp/articles/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://audioguys.jp/editorial/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/afm-ai-lawsuit-youtube-kr-disclosure-tidal-grissom/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/afm-ai-lawsuit-youtube-kr-disclosure-tidal-grissom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/afm-ai-lawsuit-youtube-kr-disclosure-tidal-grissom/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-25-mastering-ab-comparison/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-25-mastering-ab-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-25-mastering-ab-comparison/"/>
   </url>
   <url>
     <loc>https://audioguys.jp/articles/udio-zanther-lawsuit-spotify-remix-pay-komca-suno/</loc>

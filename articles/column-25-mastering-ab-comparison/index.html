@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第25回。マスタリング前後の比較で、統合LUFSで音量を0.1〜0.2dB以内にそろえる手順と、低域・中域・ダイナミクス・ステレオ像の4つの軸、モノラルと小さな音量での確認、AI音源での注意点を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-25-mastering-ab-comparison/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-25-mastering-ab-comparison/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-25-mastering-ab-comparison/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-25-mastering-ab-comparison/" />
+  <meta property="og:title" content="第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第25回。マスタリング前後の比較で、統合LUFSで音量を0.1〜0.2dB以内にそろえる手順と、低域・中域・ダイナミクス・ステレオ像の4つの軸、モノラルと小さな音量での確認、AI音源での注意点を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-25-mastering-ab-comparison.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第25回。マスタリング前後の比較で、統合LUFSで音量を0.1〜0.2dB以内にそろえる手順と、低域・中域・ダイナミクス・ステレオ像の4つの軸、モノラルと小さな音量での確認、AI音源での注意点を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-25-mastering-ab-comparison.png" />
+  <meta property="article:published_time" content="2026-12-26" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-25-mastering-ab-comparison/#article",
+        "headline": "第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する",
+        "description": "『バランス・エンジニアの手帖』第25回。マスタリング前後の比較で、統合LUFSで音量を0.1〜0.2dB以内にそろえる手順と、低域・中域・ダイナミクス・ステレオ像の4つの軸、モノラルと小さな音量での確認、AI音源での注意点を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-25-mastering-ab-comparison.png"],
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-25-mastering-ab-comparison/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する", "item": "https://audioguys.jp/articles/column-25-mastering-ab-comparison/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第25回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第25回</span>
+          <h1>第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">まず音量をそろえる — 統合ラウドネスで0.1〜0.2dB以内へ</a></li>
+            <li><a href="#sec-2">4つの軸で比べる — 低域、中域、ダイナミクス、ステレオ像</a></li>
+            <li><a href="#sec-3">モノラルと小さな音量で確かめる</a></li>
+            <li><a href="#sec-4">1行のメモに残す — 「サビでスネアが0.5歩下がった」</a></li>
+            <li><a href="#sec-5">AI生成音源と分離ステムでは、聴く時間を短く区切る</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="マスタリング前後の比較。左は統合ラウドネスで前後の音量をそろえる手順、右は低域の輪郭・中域の抜けと声の距離・ダイナミクスとアタック・ステレオ像と奥行きの4つの軸、下段はモノラルと小さな音量での確認と1行のメモをまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">マスタリング前後の比較 — 音量をそろえてから、4つの軸で聴く</text>
+
+      <rect x="40" y="32" width="300" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">レベルをそろえる（統合LUFS）</text>
+
+      <rect x="52" y="58" width="118" height="30" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="111" y="77" font-size="8.5" font-weight="700" fill="#2F5D50" text-anchor="middle">ミックス（前）</text>
+      <line x1="172" y1="73" x2="196" y2="73" stroke="#C3A46B" stroke-width="1.4"/>
+      <path d="M 192 69 L 200 73 L 192 77" fill="none" stroke="#C3A46B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="200" y="58" width="124" height="30" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="262" y="77" font-size="8.5" font-weight="700" fill="#2F5D50" text-anchor="middle">マスター（後）</text>
+
+      <rect x="52" y="96" width="118" height="10" rx="2" fill="#DCE5DE"/>
+      <rect x="52" y="96" width="96" height="10" rx="2" fill="#2F5D50"/>
+      <rect x="200" y="96" width="124" height="10" rx="2" fill="#DCE5DE"/>
+      <rect x="200" y="96" width="96" height="10" rx="2" fill="#C3A46B"/>
+      <text x="52" y="120" font-size="7.5" fill="#68746E">同じ区間・同じ再生機器で測り、0.1〜0.2dB以内にそろえる。</text>
+      <text x="52" y="134" font-size="7.5" fill="#68746E">片方は下げる方向で合わせ、音量をそろえてから聴く。</text>
+      <text x="52" y="152" font-size="7.5" fill="#2F5D50">音量が違うと、大きい方が良く聴こえる（等ラウドネス曲線）。</text>
+      <text x="52" y="168" font-size="7.5" fill="#68746E">そろえないと、「良くなった」ではなく「大きくなった」を聴く。</text>
+
+      <rect x="352" y="32" width="328" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="364" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">4つの軸で聴く — 良い／悪いではなく、どこがどう変わったか</text>
+
+      <circle cx="374" cy="66" r="7" fill="#2F5D50"/>
+      <text x="374" y="68.5" font-size="7.5" font-weight="700" fill="#F7F9F7" text-anchor="middle">1</text>
+      <text x="388" y="69" font-size="8.2" font-weight="700" fill="#2F5D50">低域の輪郭 — キックのアタック、ベースの音程</text>
+      <line x1="364" y1="80" x2="668" y2="80" stroke="#DCE5DE" stroke-width="0.9"/>
+
+      <circle cx="374" cy="93" r="7" fill="#2F5D50"/>
+      <text x="374" y="95.5" font-size="7.5" font-weight="700" fill="#F7F9F7" text-anchor="middle">2</text>
+      <text x="388" y="96" font-size="8.2" font-weight="700" fill="#2F5D50">中域の抜け・声の距離 — ボーカルが前か奥か</text>
+      <line x1="364" y1="107" x2="668" y2="107" stroke="#DCE5DE" stroke-width="0.9"/>
+
+      <circle cx="374" cy="120" r="7" fill="#2F5D50"/>
+      <text x="374" y="122.5" font-size="7.5" font-weight="700" fill="#F7F9F7" text-anchor="middle">3</text>
+      <text x="388" y="123" font-size="8.2" font-weight="700" fill="#2F5D50">ダイナミクス・アタック — スネアの頭、曲の呼吸</text>
+      <line x1="364" y1="134" x2="668" y2="134" stroke="#DCE5DE" stroke-width="0.9"/>
+
+      <circle cx="374" cy="147" r="7" fill="#2F5D50"/>
+      <text x="374" y="149.5" font-size="7.5" font-weight="700" fill="#F7F9F7" text-anchor="middle">4</text>
+      <text x="388" y="150" font-size="8.2" font-weight="700" fill="#2F5D50">ステレオ像・奥行き — 左右の広がり、モノラルの芯</text>
+      <line x1="364" y1="161" x2="668" y2="161" stroke="#DCE5DE" stroke-width="0.9"/>
+
+      <text x="364" y="175" font-size="7.5" fill="#68746E">軸を1つ決めて、その音だけを聴く。これを4回繰り返す。</text>
+
+      <text x="40" y="200" font-size="8.5" fill="#2F5D50">モノラルと小さな音量でも確かめ、1行のメモに残す — 例：「サビでスネアが0.5歩下がった」</text>
+      <text x="40" y="216" font-size="8" fill="#68746E">順番は、大きめの音量のステレオ → モノラル → 小さな音量。同じ小節から同じ長さだけ切り替える。</text>
+      <text x="40" y="232" font-size="8" fill="#68746E">AI生成音源・分離ステムはダイナミクスが狭く、強く掛けるとトランジェントがすぐ平らになる。20〜30秒で区切る（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="マスタリング前後の比較。左は統合ラウドネスで音量をそろえる図、右は4つの軸の一覧をまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="14" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">マスタリング前後の比較 — 音量をそろえて4つの軸で聴く</text>
+      <text x="14" y="29" font-size="8" fill="#7E6C4F">統合LUFSで0.1〜0.2dB以内にそろえてから切り替える</text>
+
+      <rect x="12" y="38" width="150" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="18" y="50" font-size="7.5" font-weight="700" fill="#2F5D50">レベルをそろえる</text>
+      <text x="18" y="64" font-size="6.8" font-weight="700" fill="#2F5D50">ミックス（前）</text>
+      <rect x="18" y="68" width="138" height="8" rx="2" fill="#DCE5DE"/>
+      <rect x="18" y="68" width="112" height="8" rx="2" fill="#2F5D50"/>
+      <text x="18" y="90" font-size="6.8" font-weight="700" fill="#2F5D50">マスター（後）</text>
+      <rect x="18" y="94" width="138" height="8" rx="2" fill="#DCE5DE"/>
+      <rect x="18" y="94" width="112" height="8" rx="2" fill="#C3A46B"/>
+      <text x="18" y="115" font-size="6.5" fill="#68746E">同じ区間・同じ機器で測定</text>
+      <text x="18" y="127" font-size="6.5" fill="#68746E">片方は下げる方向で合わせる</text>
+      <text x="18" y="139" font-size="6.5" fill="#2F5D50">大きい方が良く聴こえる</text>
+      <text x="18" y="151" font-size="6.5" fill="#2F5D50">（等ラウドネス曲線）</text>
+
+      <rect x="170" y="38" width="158" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="178" y="50" font-size="7.5" font-weight="700" fill="#2F5D50">4つの軸で聴く</text>
+
+      <circle cx="185" cy="63" r="5.5" fill="#2F5D50"/>
+      <text x="185" y="65" font-size="6.5" font-weight="700" fill="#F7F9F7" text-anchor="middle">1</text>
+      <text x="195" y="65.5" font-size="7" font-weight="700" fill="#2F5D50">低域の輪郭</text>
+      <line x1="178" y1="73" x2="320" y2="73" stroke="#DCE5DE" stroke-width="0.8"/>
+
+      <circle cx="185" cy="86" r="5.5" fill="#2F5D50"/>
+      <text x="185" y="88" font-size="6.5" font-weight="700" fill="#F7F9F7" text-anchor="middle">2</text>
+      <text x="195" y="88.5" font-size="7" font-weight="700" fill="#2F5D50">中域の抜け・声の距離</text>
+      <line x1="178" y1="96" x2="320" y2="96" stroke="#DCE5DE" stroke-width="0.8"/>
+
+      <circle cx="185" cy="109" r="5.5" fill="#2F5D50"/>
+      <text x="185" y="111" font-size="6.5" font-weight="700" fill="#F7F9F7" text-anchor="middle">3</text>
+      <text x="195" y="111.5" font-size="7" font-weight="700" fill="#2F5D50">ダイナミクス・アタック</text>
+      <line x1="178" y1="119" x2="320" y2="119" stroke="#DCE5DE" stroke-width="0.8"/>
+
+      <circle cx="185" cy="132" r="5.5" fill="#2F5D50"/>
+      <text x="185" y="134" font-size="6.5" font-weight="700" fill="#F7F9F7" text-anchor="middle">4</text>
+      <text x="195" y="134.5" font-size="7" font-weight="700" fill="#2F5D50">ステレオ像・奥行き</text>
+      <text x="178" y="152" font-size="6.3" fill="#68746E">1軸ずつ聴き、これを4回繰り返す</text>
+
+      <text x="14" y="171" font-size="7.2" fill="#2F5D50">モノラルと小さな音量でも確かめ、1行のメモに残す。</text>
+      <text x="14" y="183" font-size="7.2" fill="#68746E">例：「サビでスネアが0.5歩下がった」。AI音源は20〜30秒で区切る。</text>
+    </svg><figcaption>図25　左は統合ラウドネスでミックス（前）とマスター（後）の音量を0.1〜0.2dB以内にそろえる手順。右は低域の輪郭・中域の抜けと声の距離・ダイナミクスとアタック・ステレオ像と奥行きの4つの軸。下段にモノラルと小さな音量での確認、1行のメモの例、AI音源の注意を示す。</figcaption></figure>
+          <div class="modal-body article-body">
+
+<p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+
+<p>前回は、ステレオのミックスを7.1.4の空間音響に広げる話を扱いました。今回のテーマは、マスタリングをした前と後を、どう比べるかです。「音が太くなった」「明るくなった」「迫力が出た」。納品のときにこう答えたくなる気持ちはわかります。ただ、その「良くなった」は、言葉にできるでしょうか。</p>
+<p>前後を比べて「良くなった」と感じるとき、その多くは、音が大きくなっただけで起きています。同じ音でも、少し大きい方が良く聴こえる。これは耳の性質で、等ラウドネス曲線として知られています。だから、比較の前に音量をそろえないと、私たちは「良くなった」ではなく「大きくなった」を聴いていることになります。</p>
+
+<h4 id="sec-1">まず音量をそろえる — 統合ラウドネスで0.1〜0.2dB以内へ</h4>
+<p>マスタリング前後の比較の第一歩は、音量をそろえることです。ピークではなく、曲全体の統合ラウドネス（Integrated LUFS）で測ります。前のミックスとマスタリング後のマスターを、同じ区間、同じ再生機器で、0.1〜0.2dB以内に合わせます。</p>
+<p>ラウドネスメーターは、再生を止めて測り直すと読みがわずかに動きます。同じ曲を2回通しで測り、2回の値がそろったことを確かめてから、その値を使います。合わせ方のこつは、片方の音を下げる方向で合わせることです。上げる方向で合わせると、ピークの頭打ちや再生系のクセで、かえって比較の条件がずれます。</p>
+<p>音量をそろえたら、いよいよ4つの軸で比べます。</p>
+
+<h4 id="sec-2">4つの軸で比べる — 低域、中域、ダイナミクス、ステレオ像</h4>
+<p>「良い／悪い」ではなく、どこがどう変わったかを、4つの軸に分けて言葉にします。すべてを一度に聴こうとすると、いちばん目立つ変化（ふつうは音量と低域）に引っ張られます。軸を1つ決めて、そこだけを聴く。これを4回繰り返します。</p>
+<p>1つ目は低域の輪郭です。キックのアタック、ベースの音程、キックとベースの隙間を見ます。マスタリングで低域を持ち上げると、量は増えても輪郭がぼけて、ベースの音程がわかりにくくなることがあります。逆に、低域の中心を少し整理しただけで、キックの芯が見え、ベースが前に出ることがあります。</p>
+<p>2つ目は中域の抜けと、声の距離です。ボーカルが前に出たのか、奥に下がったのか。楽器の重なりの間が空いたのか、詰まったのか。マスタリングのEQで中域を持ち上げると、声は近くなりますが、同時に耳の疲れも増えます。</p>
+<p>3つ目はダイナミクスとアタックです。サビでスネアの頭が残っているか、ギターのストロークの粒が立っているか。リミッターを強く掛けると、音量は上がりますが、打楽器の立ち上がりが平らになり、曲の呼吸が浅くなります。</p>
+<p>4つ目はステレオ像と奥行きです。左右の広がり、センターの芯、前後の奥行き。マスタリングでM/S処理を掛けると、左右は広くなりますが、センターのボーカルが痩せることがあります。モノラルに落としたときに芯が残っているかも、この軸で確かめます。</p>
+
+<h4 id="sec-3">モノラルと小さな音量で確かめる</h4>
+<p>4つの軸は、ふつうの音量のステレオだけで聴くと、聴き逃すことがあります。モノラルに落として聴くと、左右に広げていた音の打ち消しや、センターの痩せが見つかります。小さな音量で聴くと、大きな音量では気づかない低域の濁りや、中域の詰まりが顔を出します。</p>
+<p>順番は、大きめの音量で全体の印象を見る、モノラルで芯を確かめる、小さな音量で細部を確かめる。この3つを、同じ区間で切り替えます。切り替えは、曲の同じ小節から同じ長さだけ聴きます。曲全体を何度も通すと、耳が慣れて、変化がわからなくなります。</p>
+
+<h4 id="sec-4">1行のメモに残す — 「サビでスネアが0.5歩下がった」</h4>
+<p>聴いた結果は、その場で1行のメモに残します。うまく書けないときは、「0.5歩」のような自分の尺度でかまいません。たとえば「サビでスネアが0.5歩下がった」「2番のAメロで声が一歩前に出た」「ベースのEの音が明瞭になった」「サビのシンバルが少し丸くなった」。このように、どの場所の、どの楽器が、どう変わったかを書きます。</p>
+<p>書き方は自由ですが、良い点と悪い点を1つずつ書くのがこつです。片方だけだと、耳が良い方向に引っ張られます。「良くなった」とだけ書いたメモは、翌日読むと何もわかりません。「サビのスネアが0.5歩下がったが、ボーカルの輪郭ははっきりした」と書けば、次の判断材料になります。</p>
+
+<h4 id="sec-5">AI生成音源と分離ステムでは、聴く時間を短く区切る</h4>
+<p>AIで生成した音源や、分離ツールで作ったステムからマスタリングする場合は、少し違う注意が要ります。生成音源は、もともとダイナミクスが狭く、高域も詰まっています。そこに強めのリミッターを掛けると、トランジェントがすぐに平らになり、音が潰れた感じになりやすいのです。</p>
+<p>この場合、音量をそろえる幅を狭く（0.1dB以内）して、一度に聴く長さを短くします。20〜30秒の区間を切り替えて、すぐに元に戻す。何度も往復すると耳が疲れ、「明るい方が良い」という思い込みだけで判断するようになります。疲れを感じたら、いったん休んでから、メモを読んで聴き直します。</p>
+<p>分離ステムは、もとのミックスに戻してから比べます。ステム単体で「良くなった」と感じても、合わせると変わっていないことがあります。マスタリング前後の比較は、必ず同じ素材（元のミックスと、マスターファイル）を、同じ音量で並べて行います。</p>
+
+<h4 id="sec-6">現場で使う3つのチェック</h4>
+<ul class="check">
+  <li>比べる前に、統合ラウドネス（Integrated LUFS）で前後の音量を0.1〜0.2dB以内にそろえたか</li>
+  <li>低域の輪郭・中域の抜けと声の距離・ダイナミクスとアタック・ステレオ像と奥行きの4つの軸で、モノラルと小さな音量でも確認したか</li>
+  <li>1行のメモに、どの場所の・どの楽器が・どう変わったかを書き、良い点と悪い点を1つずつ残したか</li>
+</ul>
+<p>マスタリングは、音を「良くする」作業ではなく、曲の意図を届く形に整える作業です。「良くなった」を言葉で説明できれば、クライアントにも、翌日の自分にも、何を変えたのかを伝えられます。</p>
+<div class="mag-cta">次回（第26回）は「テイクの選び方とコンピング — 残す部分を先に決める」をお届けします。</div>
+<div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。等ラウドネス曲線、統合ラウドネスの測定、モノラル再生と音量を下げた確認についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-25-mastering-ab-comparison/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する&url=https://audioguys.jp/articles/column-25-mastering-ab-comparison/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
+          <a class="chip chip--sm" style="--pc:#3F7273" href="https://audioguysplugins.com/?lang=jp#p06" target="_blank" rel="noopener"><i></i><span class="no">06</span> Spatial Upmix</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-24-spatial-audio-stereo-to-714/"><span class="r-cat">音響コラム</span><span class="r-title">第24回 空間音響への展開 — ステレオ・ミックスを7.1.4に広げる</span></a></li>
+                <li><a href="/articles/column-23-stem-multitrack-delivery/"><span class="r-cat">音響コラム</span><span class="r-title">第23回 ステムとマルチの納品 — 相手が読み込める形で渡す</span></a></li>
+                <li><a href="/articles/column-22-export-delivery-final-check/"><span class="r-cat">音響コラム</span><span class="r-title">第22回 書き出しと納品の最終確認 — フォーマット、ラウドネス、メタデータ</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">まず音量をそろえる — 統合ラウドネスで0.1〜0.2dB以内へ</a></li>
+            <li><a href="#sec-2">4つの軸で比べる — 低域、中域、ダイナミクス、ステレオ像</a></li>
+            <li><a href="#sec-3">モノラルと小さな音量で確かめる</a></li>
+            <li><a href="#sec-4">1行のメモに残す — 「サビでスネアが0.5歩下がった」</a></li>
+            <li><a href="#sec-5">AI生成音源と分離ステムでは、聴く時間を短く区切る</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-24-spatial-audio-stereo-to-714/"><span class="r-cat">音響コラム</span><span class="r-title">第24回 空間音響への展開 — ステレオ・ミックスを7.1.4に広げる</span></a></li>
+              <li><a href="/articles/column-23-stem-multitrack-delivery/"><span class="r-cat">音響コラム</span><span class="r-title">第23回 ステムとマルチの納品 — 相手が読み込める形で渡す</span></a></li>
+              <li><a href="/articles/column-22-export-delivery-final-check/"><span class="r-cat">音響コラム</span><span class="r-title">第22回 書き出しと納品の最終確認 — フォーマット、ラウドネス、メタデータ</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
