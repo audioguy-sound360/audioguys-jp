@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://audioguys.jp/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/"/>
@@ -11,15 +11,31 @@
   </url>
   <url>
     <loc>https://audioguys.jp/articles/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://audioguys.jp/editorial/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/alibaba-happyshrimp-distrovibe-ai-proof-suno-llm/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/alibaba-happyshrimp-distrovibe-ai-proof-suno-llm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/alibaba-happyshrimp-distrovibe-ai-proof-suno-llm/"/>
+  </url>
+  <url>
+    <loc>https://audioguys.jp/articles/column-26-take-selection-comping/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-26-take-selection-comping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-26-take-selection-comping/"/>
   </url>
   <url>
     <loc>https://audioguys.jp/articles/afm-ai-lawsuit-youtube-kr-disclosure-tidal-grissom/</loc>

@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [「声・アプリ・配給の証拠」が同時に動き出す — アリババHappyShrimp 2.0／Happy Xiami、DistroVibeの証拠PDF、Suno訴訟の外部LLM併用主張](https://audioguys.jp/articles/alibaba-happyshrimp-distrovibe-ai-proof-suno-llm/) — 2026-12-27 · 著作権・収益
+- [第26回 テイクの選び方とコンピング — 残す部分を先に決める](https://audioguys.jp/articles/column-26-take-selection-comping/) — 2026-12-27 · 音響コラム
 - [「契約は結んだ、だが演奏家の取り分は？」— 米音楽家労組の拡大請求を一旦棄却、韓国配給向けAI申告義務、TIDAL削除を巡る訴状期限とNotNoiseの線引き](https://audioguys.jp/articles/afm-ai-lawsuit-youtube-kr-disclosure-tidal-grissom/) — 2026-12-26 · 著作権・収益
 - [第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する](https://audioguys.jp/articles/column-25-mastering-ab-comparison/) — 2026-12-26 · 音響コラム
 - [「大手と和解しても、出力の責任は消えない」— Udio提訴、Spotifyの3層報酬とオプトアウト、韓国KOMCAのSuno交渉](https://audioguys.jp/articles/udio-zanther-lawsuit-spotify-remix-pay-komca-suno/) — 2026-12-25 · 著作権・収益
