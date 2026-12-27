@@ -7,8 +7,270 @@
     <description>AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。</description>
     <language>ja</language>
     <copyright>© 2026 AUDIOGUY INC.</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:00:00 +0900</lastBuildDate>
     <generator>build_articles.py</generator>
+    <item>
+      <title>ファイルの中の印を、だれが読むのか — カリフォルニアAI透明性法の1月1日、Sibylle Baier名義の「Feel the Fire」、Suno Spinのリミックス既定</title>
+      <link>https://audioguys.jp/articles/california-ai-transparency-provenance-baier-suno-spin/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/california-ai-transparency-provenance-baier-suno-spin/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>著作権・収益</category>
+      <description>2027年1月1日から、米カリフォルニア州の大規模プラットフォームはファイルに埋め込まれたAI来歴データを検出し示す義務を負います。Sibylle Baier名義の曲の表示と、Suno Spinのリミックス既定も整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/california-ai-transparency-provenance-baier-suno-spin.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[
+<p class="modal-lead">2027年1月1日、米カリフォルニア州のAI透明性法（カリフォルニアAI透明性法）のうち、大規模オンラインプラットフォームに義務を課す条文が動き出します。配信されるコンテンツに埋め込まれた来歴データを検出し、利用者に見せる。音を聴いてAIかどうかを当てるのではなく、ファイルが持つ印を読む設計です。同じ週、ドイツのフォーク歌手Sibylle Baierさんのページに、YouTubeだけが「Made with AI」とラベルを付けた曲が現れました。Sunoでは「Spin」をめぐり、リミックスを既定で許可する設定への反発が上がっています。</p>
+
+<div class="summary-box">
+  <span class="label">この記事の要点</span>
+  <ul>
+    <li>2027年1月1日から、カリフォルニア州の「大規模オンラインプラットフォーム」は、配信するコンテンツに埋め込まれた来歴データを検出し、利用者が確かめられる画面で示す義務を負います。対象は公開型のソーシャルメディア、ファイル共有、大量メッセージング、単独型の検索エンジンで、直近12か月の月間ユニーク利用者が200万人を超えたものです。法律は音楽ストリーミングサービスを名指ししていません。</li>
+    <li>法律が求めるのは来歴データを読むことで、音を聴いてAIかどうかを推測することではありません。対象は、標準化機関が定めた広く採用された仕様に準拠するか、相互運用できるデータに限られます。画面に出すのは、来歴データの有無、生成・実質的に改変したAIシステムか撮影機器の名前、デジタル署名の有無です。プラットフォームは、技術的に可能な範囲で、知りながら来歴データや署名を削除してはならないとされています。</li>
+    <li>AIシステムを作る事業者には2026年8月2日から、画像・映像・音声に潜在的な開示を埋め込む義務があります。中身は、事業者名、システムの名称とバージョン、作成・改変の日時、一意の識別子、作成か改変かです。9月30日に署名されたSB 1000で、月間100万ユーザーを超えるという適用の下限が外れ、小さなツールも対象になりました。違反は1件5,000ドルで、違反が続く日は1日ごとに1件と数えます。</li>
+    <li>The AI Musicpreneurのテスト（11月23日）では、Suno v6で作ったMP3をAdobeのContent Credentialsチェッカーに通すと、「Suno Inc.が発行したAIツールで作成」と読めました。同じファイルをTikTokのAIチェッカーは見つけられませんでした。TikTokとByteDanceの自社ツールの印しか読まないためです。SunoはCredentialsページで、これからダウンロードする曲にC2PAのメタデータを付けると説明しています。</li>
+    <li>12月28日、The AI Musicpreneurは、Sibylle Baierさんのページに「Feel the Fire」（12月21日付）が載り、YouTubeだけが「Made with AI」と表示し、Spotify、Apple Music、Deezerの3社にはAIの表示がないと報じました。誰が配信したかは確認されていません。SpotifyのArtist Profile Protectionは、通知から28日以内に名前を外せる仕組みです。</li>
+    <li>Sunoの「Spin」をめぐり、12月26日に利用者の反発が報じられました。Spinは「リミックスを許可している曲」から始められます。新しい曲は許可が既定でオンで、Sunoは公式Xアカウントの返信で、曲の「manage song」からallow remixを切れば制御できると答えました。許可した曲のリミックスは共同所有になり、加入プランに関係なく非商用に限られます。</li>
+  </ul>
+</div>
+
+<h4>1. 3つの動き — ファイルの印、名前の横の表示、リミックスの既定値</h4>
+<p>この記事で扱うのは、12月27日にPrompted Musicが、12月28日にThe AI Musicpreneurが解説したカリフォルニアAI透明性法のプラットフォーム義務、12月28日にThe AI Musicpreneurが報じたSibylle Baier名義の曲、そして12月26日から27日にかけて報じられたSuno Spinのリミックス設定です。国も立場も違いますが、共通するのは、AIで作られた曲で「ファイルに何が書かれていて、だれがそれを見られるか」が、印の有無やサービスの既定値で変わるという構図です。</p>
+<p>3つは動く場所が違います。ファイルの中の印を読むのはプラットフォームです。アーティストの名前の横に何を出すかを決めるのは配信サービスです。だれが曲をリミックスできるかを決めるのは制作ツールの既定値です。はじめに、1月1日から始まる法律の側から見ます。</p>
+
+<h4>2. カリフォルニアAI透明性法 — 1月1日から、プラットフォームが来歴データを読む</h4>
+<p>カリフォルニア州ビジネス・プロフェッション法典の第25章（22757条〜22757.6条）が、カリフォルニアAI透明性法（California AI Transparency Act）です。2024年に成立し、2025年の改正でプラットフォームと撮影機器の条文が加わりました。2026年9月30日、ニューサム知事は2つの改正法案に署名しました。プラットフォームを対象にするAB 2713（第856章）と、AI事業者の側を厳しくするSB 1000（第861章）です。</p>
+<p>法律の適用は段階を踏みます。章全体は2026年8月2日に動き出し、AI事業者が作る画像・映像・音声に潜在開示を入れる義務（22757.3条）などが始まりました。2027年1月1日から動くのは、大規模オンラインプラットフォームに関する22757.3.1条と、AIモデルをダウンロードできる「GenAI hosting platform」に関する22757.3.2条です。撮影機器のメーカーに関する22757.3.3条は2028年1月1日からになります。</p>
+<p>22757.3.1条がプラットフォームに求めるのは、3つです。1つ目は、配信するコンテンツに、標準化機関の広く採用された仕様に準拠する来歴データが埋め込まれているか、添付されているかを検出すること。2つ目は、その内容を利用者に信頼できる形で示す画面を用意することです。来歴データがあるか、どのAIシステムまたは撮影機器が生成・実質的に改変したか、デジタル署名があるか、を見せます。3つ目は、利用者が来歴データの中身を確かめられるようにすることです。画面に直接出す、来歴データ付きのファイルをダウンロードさせる、第三者のサイトやアプリへのリンクを出す、のいずれかで足ります。</p>
+<p>もう1つ、22757.3.1条(b)は、プラットフォームが技術的に可能な範囲で、システム来歴データやデジタル署名を「知りながら」削除してはならないと定めます。アップロードされた時点、配信されている時点、ダウンロードされる時点のいずれも対象です。</p>
+
+<h4>3. 読むのは印だけ — 音を聴いて推測しない、印がなければ何も起きない</h4>
+<p>法律の定義も確認しておきます。来歴データ（provenance data）は、デジタルコンテンツの出所と変更の履歴を示す情報で、標準化機関が定めた広く採用された仕様に準拠するか、相互運用できる形式のものです。システム来歴データ（system provenance data）は、特定の利用者と合理的に結び付けられない来歴データで、生成に使われた機器・システム・サービスの種類か、コンテンツの真正性に関する情報を含むものを指します。</p>
+<p>ここが大事な点です。プラットフォームの仕事は、来歴データを読み取ることであって、曲を聴いてAI製かどうかを当てることではありません。法律は「広く採用された仕様」に合わないデータには何もするよう求めていません。だから印が見つからなくても、その曲が人間の手だけで作られた証拠にはなりません。The AI MusicpreneurとPrompted Musicは、どちらもこの点を丁寧に書いています。</p>
+<p>誰が対象になるかも限定されています。「大規模オンラインプラットフォーム」の定義（22757.1条(i)）は、公開型のソーシャルメディア、ファイル共有、大量メッセージング、単独型の検索エンジンで、コンテンツを自分で作っていない利用者に配信し、直近12か月の月間ユニーク利用者が200万人を超えたものです。ブロードバンドと電気通信サービスは除かれます。音楽ストリーミングサービスは名指しされていません。The AI Musicpreneurは、YouTubeとTikTokは当てはまると読んでいますが、法律家の見解ではないと注記し、SpotifyとApple Musicの扱いははっきりしないとしています。Prompted Musicも、ストリーミングサービスが定義に合うかどうかは推測しないと書いています。</p>
+<p>違反したときの制裁金は、1件5,000ドルです。違反が続く日は、1日ごとに別の違反として数えます（22757.4条）。訴えを起こせるのは州の司法長官、市の弁護士、郡の弁護士です。個人が訴えることはできません。AIシステムを補助技術用と偽って表示した場合（22757.3条(d)）は1件5万ドルで、こちらは2029年1月1日までの時限です（22757.4.1条）。</p>
+
+<h4>4. AI事業者の側 — 8月2日から開示は始まっている</h4>
+<p>22757.3条は、AIシステムを作る事業者（covered provider）に、技術的に可能な範囲で、自社システムが作成・改変した画像・映像・音声に潜在的な開示を入れることを求めます。開示が伝えるのは、事業者名、AIシステムの名称とバージョン情報、作成・改変の日時、一意の識別子、システムが作成したのか改変したのか、です。2029年1月1日からは、補助技術用として主に機能する設計かどうかも加わります。</p>
+<p>開示は「永久に、または取り除いたり改ざんしたりするのが極めて難しい」ものであること、事業者が無料で提供する確認ツールと互換性があること、広く認められた業界標準に準拠または相互運用できることが条件です。事業者は無料の確認ツール（disclosure verification tool）も用意しなければなりません。ファイルをアップロードするかURLを渡すと、システム来歴データを出力する仕組みで、API経由でも使える必要があります（22757.2条）。</p>
+<p>2026年9月30日に成立したSB 1000は、この義務の適用範囲を広げました。それまでは月間利用者100万人を超えるシステムに限っていましたが、下限を外し、カリフォルニア州内でだれでも使えるAIシステムを対象にしました。あわせて「AI検出ツール」という言い方を「開示確認ツール」に改め、作成か改変かの情報を開示に含めることや、第三者の確認ツールを使う選択肢も加えています。</p>
+<p>何が「軽微な改変」に当たらないかも決まっています。22757.1条(l)は軽微な改変を8つに限ります。明るさ・コントラスト・色の変更、シャープネス、彩度、ファイルサイズの変更、拡大縮小、トリミング、ファイル形式の変換、音声のノイズ除去と背景雑音の除去です。AIマスタリングやEQ、ステム分離、ピッチ補正は、この8項目に入っていません。WhoSungの解説はその通りに読んでいますが、マスタリングツールがGenAIシステムによる「改変」に当たるのかは法律に書かれていないとしています。</p>
+<p>海の外にも同じ方向の規則があります。The AI MusicpreneurとWhoSungによると、欧州連合のAI法第50条は2026年8月2日から、AI事業者に音声を含むAI生成を機械可読な形で示すことを求めています。カリフォルニアは、その中で何を軽微な改変とみなすかを8項目に列挙した形です。</p>
+
+<h4>5. ファイルにはすでに印が入っている — Suno v6のMP3、Adobeで読めてTikTokで読めない</h4>
+<p>The AI MusicpreneurのChristopher Wieduwilt氏は、11月23日、Suno v6で作った曲をMP3でダウンロードし、Adobeの無料のContent Credentialsチェッカー（verify.contentauthenticity.org）にアップロードしました。チェッカーはファイルを「AIツールで作られた」と読み、発行者を「Suno Inc.」と表示しました。同じ日、TikTokの公開AIチェッカーに同じMP3をかけても、何も見つかりませんでした。TikTokのチェッカーはTikTokとByteDanceの自社ツールが付けた印しか読まないためです。1月1日から、大規模プラットフォームは自社の印だけで済ませるわけにいきません。</p>
+<p>Adobeのチェッカーは、Sunoの署名を「unrecognized（認識されていない発行者）」とも表示しました。SunoがAdobeの信頼済み発行者リストに載っていないためです。法律は、こうした印をプラットフォームがどう扱うべきかを定めていません。</p>
+<p>Sunoは「Suno Credentials」のページで、Sunoからダウンロードした曲には「Sunoで作られたAI生成コンテンツだと分かるメタデータを付ける」と書いています。中身はC2PAというオープンな業界標準に基づきます。対象はこれからダウンロードする曲で、すでにダウンロード済みの曲には適用されません。同じページでは、ファイルをアップロードするか公開リンクを渡すとSunoのC2PA証明書の有無を判定するツールと、無料の開発者向けAPI（判定結果は verified_suno、no_suno_provenance、inconclusive の3つ）も公開しています。</p>
+<p>ほかのツールも似た動きです。WhoSungがまとめたところでは、Stability AIは、APIと製品から出すWAV・MP3に「配信前にC2PAのマニフェストで署名する」とヘルプに書いています。ただしC2PAのメタデータはファイルに埋め込まれるが、失われない保証はないとして、形式変換、C2PAを保たないソフトでの編集、再圧縮・再処理するプラットフォームへのアップロードなどを、印が消える経路に挙げています。オープンウェイトのモデルは出力に自動でC2PAを付けないとも書いています。ElevenLabsの音楽生成APIには sign_with_c2pa という項目がありますが、既定はオフで、MP3に限られます。</p>
+<p>プラットフォームの側も先に動いています。YouTubeは、ファイルのC2PAデータが完全AIと示している場合に付けるラベルは、一度付いたら外せない「permanent」なものだと説明しています（The AI Musicpreneur）。Sunoの利用規約（9月3日発効）も、Sunoが出力に付けるフィンガープリントやウォーターマーク、メタデータを、来歴をごまかす目的で削除・改変・隠ぺいすることを禁じています。</p>
+
+<h4>6. Sibylle Baier名義の「Feel the Fire」 — 配信3社は無表示、YouTubeだけ「Made with AI」</h4>
+<p>12月28日、The AI Musicpreneurは、ドイツのフォーク歌手Sibylle Baierさんのアーティストページに、新しいシングル「Feel the Fire」が載っていると報じました。曲は2分で、12月21日付です。Spotifyでは月間10万2,487人のリスナーがいるプロフィールで、唯一のアルバム「Colour Green」の直前に表示されています。Apple Musicでは最新リリースとトップ曲に並び、Deezerにもあります。</p>
+<p>3つの配信ページのどれにも、AIが使われた可能性を示す表示はありません。Deezerは自社の検出器が印を付けたリリースに注意書きを出すサービスですが、この曲には出ていません。AIのラベルがあるのはYouTubeだけです。YouTubeの自動生成アップロードには「Made with AI」と表示され、Symphonic Distribution経由で12月23日に上がり、チャンネル名は「Release - Topic」、12月27日時点で116回再生されています。クレジットはDulci Mariさんがプロデューサー、作曲、作詞で、Baierさんはアーティストとしてだけ名前があります。YouTubeのラベルは音声か映像のどちらかに対するものなので、それだけで声がAIだと決まるわけではありません。</p>
+<p>誰がこの曲を出したのかは確認されていません。Baierさん本人、家族、配信会社のいずれからも声明は見つかっていない、と記事は書いています。偽物か、別のアーティストとの取り違えか、家族が同意したものか、分かりません。Baierさんは1970年代初めに自宅で録った「Colour Green」が2006年に初めて世に出た歌手で、公式サイトのニュースは2016年10月31日が最後です。</p>
+<p>配信サービスにできることは限られています。Spotifyは2026年11月17日、Artist Profile Protectionをすべてのアーティストに開放しました。有効にすると、アーティスト名義で配信されるリリースごとにチームへ通知が届きます。既定の設定では、だれも答えないままリリースは公開され、名前を外せる期間は28日です。12月21日付のこの曲なら、2027年1月18日ごろが区切りになります。ただし対象はSpotifyだけで、Apple MusicとDeezerはそれぞれ別に報告する必要があります。Spotifyは、ツールを有効にする前に公開されたリリースにも同じ手順が使えるかは示していません。同じような例として、10月にGemma Hayesさんのページへ偽のシングルが載った件と、6月にBridgit Mendlerさんのページへ偽のEPが1週間載った件があります。</p>
+
+<h4>7. Suno Spinの反発 — リミックスは既定でオン、切るのは1曲ずつ</h4>
+<p>Sunoは12月17日、スマートフォンアプリ（iOS・Android）で「Spin」を公開しました。曲を聴きながらタップやスワイプで操作し、新しい曲が続いていく機能です。12月26日、ニューヨーク・タイムズの記者Mike Isaac氏がXに、初期の利用者が「自分のAI曲がほかの利用者に勝手にリミックスされて新しいAI曲にされる」と怒っていると投稿しました。12月27日時点で8,100件のいいねが付いています。</p>
+<p>Spinは「リミックスできる曲」のどれからでも始められます。Sunoのヘルプセンターは、新しい曲ではリミックスが既定でオンになると説明しています。切り替えるには、曲の「More Actions（…）」メニューから「Manage」を選び「Allow remixes」をオフにします。Sunoの公式アカウント（@suno）は12月26日、Xである利用者への返信でmanage songからallow remixを切れば、だれがスピンを始められるかも管理できると答え、分かりやすくなるよう今後も改善するとしました。ライブラリ全体をまとめて切るスイッチは、The AI Musicpreneurは確認できていないとしています。</p>
+<p>リミックスを許可した曲の扱いも、規約に書かれています。Sunoの利用規約（9月3日発効）は、許可した場合のリミックスを「著作権が生じる範囲で、作成者とリミックスした利用者が共同で平等に所有する共同著作物」と定めます。利用は「合法的で個人的な非商用」に限られ、加入しているプランや、許可されたダウンロードかどうかに関係ありません。ヘルプセンターのRemix FAQは、許可しても権利を手放すことにはならず、自分が書いた歌詞は自分のものだと説明します。また、ほかの人が作った曲のリミックスは商用利用できず、自分の曲のリミックスは有料のダウンロードクレジットで商用化できるとしています。Spinには、曲を着想として使う「Inspired By」と、メロディーと歌詞をより多く残す「Cover」の2種類があります。</p>
+
+<h4>8. 3つの動きを並べる</h4>
+<div class="table-scroll">
+<table class="art-table" style="min-width:760px;">
+  <tr><th>動き</th><th>誰が・いつ</th><th>何を求めるか・何が変わるか</th><th>制作側が確認する点</th></tr>
+  <tr><td>カリフォルニアAI透明性法（22757.3.1条）</td><td>カリフォルニア州／AB 2713・SB 1000を2026年9月30日署名、プラットフォームの義務は2027年1月1日から</td><td>月間200万人超の大規模オンラインプラットフォームが来歴データを検出し、AIシステム名や撮影機器名、デジタル署名の有無を示す。技術的に可能な範囲で、知りながら削除することを禁止</td><td>書き出したファイルにC2PAの印が残っているか、Content Credentials Verifyで確かめる。配信会社のAI申告と内容をそろえる</td></tr>
+  <tr><td>Sibylle Baier名義「Feel the Fire」</td><td>2026年12月21日付。YouTubeはSymphonic Distribution経由で12月23日アップロード／The AI Musicpreneurが12月28日報道</td><td>YouTubeだけ「Made with AI」。Spotify・Apple Music・Deezerの3社はAIの表示なし。SpotifyのArtist Profile Protectionは通知から28日以内に名前を外せる</td><td>アーティストページの保護設定と通知の宛先を確認し、配信会社にアーティストキーを渡しておく</td></tr>
+  <tr><td>Suno Spinのリミックス既定</td><td>Suno／Spinは12月17日公開、12月26日に反発の投稿とSunoの返信</td><td>新規曲は「Allow remixes」が既定でオン。オンの間は他の利用者がSpinを始められる。許可した曲のリミックスは共同所有で非商用のみ</td><td>公開している曲の「Allow remixes」を1曲ずつ確認する（More Actions→Manage）</td></tr>
+</table>
+</div>
+<p class="table-src">出典：カリフォルニア州ビジネス・プロフェッション法典 第25章、知事室（2026.9.30）、Prompted Music（2026.12.27）、The AI Musicpreneur（2026.12.28）、WhoSung（2026.12.3）、Suno Help Center、Suno Credentials。</p>
+<p>並べると、3つは印との距離が違います。カリフォルニアの法律は、ファイルの中の印をプラットフォームが読んで見せることを求めます。Sibylle Baier名義の曲は、YouTubeだけが印を読んでラベルを付け、配信3社のページには何も出ていません。SunoのSpinは、印ではなく「リミックスを許可するか」という設定が、他人の曲をどう使えるかを決めています。共通するのは、作った本人が知らないうちに、ファイルや既定値が先に語っているという点です。</p>
+
+<h4>9. 数字で見る — 2027年1月1日、5,000ドル、200万人</h4>
+<div class="stat-row">
+  <div class="stat"><b>2027年1月1日</b><span>大規模オンラインプラットフォームの義務（22757.3.1条）が動き出す日。AI事業者の開示義務は2026年8月2日から始まっています</span></div>
+  <div class="stat"><b>5,000ドル</b><span>違反1件あたりの民事制裁金。違反が続く日は1日ごとに1件と数えます（22757.4条）</span></div>
+  <div class="stat"><b>200万人</b><span>「大規模オンラインプラットフォーム」の目安。直近12か月の月間ユニーク利用者が200万人を超えたもの</span></div>
+</div>
+<p class="table-src">出典：カリフォルニア州ビジネス・プロフェッション法典 22757.1条・22757.3.1条・22757.4条</p>
+
+<h4>10. エンジニアとクリエイターの実務 — ファイルの印、申告、既定値をそろえて確かめる</h4>
+<div class="engineer">
+  <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
+  <p>今週の3つは、制作の現場では「ファイルに何が書かれていて、それを自分で説明できるか」につながります。</p>
+  <p>第一に、書き出す前に来歴データの有無を確かめます。AdobeのContent Credentials VerifyかSunoのC2PA確認ツールに書き出したファイルを通し、結果をリリースメモに残します。DAWで編集して再書き出しすると、C2PAの連鎖が切れることがあります。Stability AIのヘルプが挙げるように、形式の変換、C2PAを保たないソフトでの編集、再圧縮も印が失われる経路です。配信会社に出すファイルは、どの工程を通ったかを書いておきます。</p>
+  <p>第二に、配信会社に出すAIの申告と、ファイルの中の印を一致させます。配信会社のAI欄で「AI支援」か「完全AI生成」を選ぶとき、ファイルが示す内容と食い違うと、あとから説明が要ります。ElevenLabsの音楽APIを使うなら、sign_with_c2pa が既定でオフであることも覚えておきます。</p>
+  <p>第三に、アーティストページの保護を確認します。SpotifyのArtist Profile Protectionは通知から28日で名前を外す期限が来るので、通知の宛先を自分のチームにし、配信会社にアーティストキーを渡しておきます。Apple MusicとDeezerは別の窓口になるので、担当を決めておきます。</p>
+  <p>第四に、Sunoに公開している曲の「Allow remixes」を確認します。既定でオンなので、公開した曲は1曲ずつ見ます。切ったかどうかをメモし、リミックスを許可する曲は、共同所有・非商用という規約の条件と、自分のリリース方針が合っているかを見ます。</p>
+  <p>第五に、印を消さないことです。Sunoの規約も、法律も、来歴をごまかす目的でメタデータを消すことを認めていません。編集で印が外れた場合は、外れたことを記録し、配信会社の申告で補います。</p>
+  <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
+</div>
+
+<ul class="check">
+  <li>書き出したファイルをContent Credentials VerifyかSunoのC2PA確認ツールで調べ、来歴データが残っているか確かめたか</li>
+  <li>配信会社のAI申告、クレジット、ファイルの中の印が同じ内容を指しているか</li>
+  <li>Sunoに公開している曲の「Allow remixes」と、SpotifyのArtist Profile Protectionの設定を確認したか</li>
+</ul>
+
+<h4>11. 注意したいこと</h4>
+<ul class="check">
+  <li>カリフォルニアAI透明性法は、カリフォルニア州ビジネス・プロフェッション法典 第25章（22757条〜22757.6条）。2024年9月19日にSB 942（第291章）が署名されて成立し、2025年のAB 853（第674章）でプラットフォームと撮影機器の条文が加わった。2026年9月30日にAB 2713（第856章）とSB 1000（第861章）が署名された。章の適用開始は2026年8月2日、22757.3.1条（大規模オンラインプラットフォーム）と22757.3.2条（GenAI hosting platform）は2027年1月1日、22757.3.3条（撮影機器）は2028年1月1日から。</li>
+  <li>「大規模オンラインプラットフォーム」の定義は22757.1条(i)。公開型のソーシャルメディア、ファイル共有、大量メッセージング、単独型の検索エンジンで、自分で作っていない利用者にコンテンツを配信し、直近12か月の月間ユニーク利用者が200万人を超えるもの。ブロードバンドと電気通信サービスは除く。音楽ストリーミングサービスは名指しされていない。どのサービスが当てはまるかを断定した公式の見解は見つかっていない。</li>
+  <li>法律が求めるのは来歴データの検出と表示で、音を聴いてのAI判定ではない。対象は「広く採用された仕様」に準拠・相互運用できるデータに限られ、印がなければ何も起きない。印がないことは人間が作った証拠にならない（Prompted Music、The AI Musicpreneur）。画面に示すのは、来歴データの有無、生成・実質的に改変したAIシステムまたは撮影機器の名前、デジタル署名の有無。利用者が中身を確かめる方法は、画面に直接出す、来歴データ付きファイルをダウンロードさせる、第三者のサイトやアプリへのリンクのいずれか（22757.3.1条(a)）。</li>
+  <li>プラットフォームは、技術的に可能な範囲で、システム来歴データやデジタル署名を「知りながら」削除してはならない（22757.3.1条(b)）。一方で、広く採用された仕様に合わないデータには何かをする義務はない（WhoSung）。違反は1件5,000ドルで、違反が続く日は1日ごとに1件。訴えを起こせるのは州司法長官、市の弁護士、郡の弁護士で、個人はできない（22757.4条、The AI Musicpreneur）。補助技術用と偽る表示（22757.3条(d)）は1件5万ドル（22757.4.1条、2029年1月1日まで）。</li>
+  <li>AI事業者の義務は2026年8月2日から。潜在開示に含めるのは、事業者名、システムの名称とバージョン、日時、一意の識別子、作成か改変か。開示は「永久に、または取り除いたり改ざんしたりするのが極めて難しい」もの、確認ツールと互換、業界標準に準拠または相互運用できることが条件（22757.3条(a)）。SB 1000は2026年9月30日に署名され、その日から効力を持つ。それまでの「月間100万人超」の下限を外し、カリフォルニア州内でだれでも使えるAIシステムを対象にした。作成か改変かの情報の追加、「開示確認ツール」への言い換え、第三者の確認ツールを使う選択肢もSB 1000による（WhoSung）。</li>
+  <li>軽微な改変の8項目は、明るさ・コントラスト・色、シャープネス、彩度、ファイルサイズの変更、拡大縮小、トリミング、ファイル形式の変換、音声のノイズ除去と背景雑音の除去（22757.1条(l)）。AIマスタリング、EQ、ステム分離、ピッチ補正はこの項目に入っていない。ただし、それらが「GenAIシステムによる改変」に当たるかは法律に書かれていない（WhoSung）。EUのAI法第50条は2026年8月2日からAI事業者に音声を含むAI生成の表示を求めている（The AI Musicpreneur）。</li>
+  <li>Suno v6のMP3のテストはThe AI MusicpreneurのChristopher Wieduwilt氏が11月23日に行い、12月28日の記事で公表した。AdobeのContent Credentials Verifyは「AIツールで作成、発行はSuno Inc.」と読み、同じファイルをTikTokの公開AIチェッカーは読めなかった。AdobeのチェッカーはSunoの署名を「unrecognized」と表示した。</li>
+  <li>Sunoは「Suno Credentials」で、これからダウンロードする曲にC2PAに基づくメタデータを付けると説明する。すでにダウンロード済みの曲は対象外。確認ツールの判定は verified_suno、no_suno_provenance、inconclusive の3つ。Stability AIはC2PAのメタデータはファイルに埋め込まれるが、失われない保証はないとし、形式変換、対応しないソフトでの編集、再圧縮するプラットフォームへのアップロードを、印が失われる経路に挙げる。ElevenLabsの音楽生成APIの sign_with_c2pa は既定でオフ、MP3のみ。YouTubeはC2PAデータに基づく完全AIのラベルを「permanent」で外せないと説明する（The AI Musicpreneur）。</li>
+  <li>「Feel the Fire」は2分、2026年12月21日付。Spotifyのプロフィールは月間10万2,487人。Apple Musicでは最新リリースとトップ曲に表示、Deezerにもある。3社ともAIの表示はない。YouTubeは「Made with AI」ラベルが付き、Symphonic Distribution経由で12月23日にアップロード、チャンネルは「Release - Topic」、12月27日時点で116回再生、クレジットはDulci Mari（プロデューサー・作曲・作詞）、Baierはアーティストのみ。</li>
+  <li>誰が「Feel the Fire」を配信したかは確認されていない。Baier本人、家族、配信会社からの声明は見つかっていない（The AI Musicpreneur、12月28日）。表紙の名前は「Sibylle baier」と小文字のbで書かれている。SpotifyのArtist Profile Protectionは2026年11月17日に全アーティストへ開放。既定では、だれも答えないままリリースが公開され、名前を外せるのは28日以内。12月21日付から数えて2027年1月18日ごろが区切り。Spotifyだけで、Apple MusicとDeezerは別。ツールを有効にする前に公開されたリリースに使えるかは示されていない。</li>
+  <li>Suno Spinは12月17日にiOS・Androidアプリで公開。12月26日にMike Isaac氏（ニューヨーク・タイムズ）がXに投稿し、12月27日時点で8,100件のいいね。Sunoの公式アカウント（@suno）は12月26日、Xの利用者への返信で、manage songからallow remixを切るよう案内した。The AI Musicpreneurは12月27日時点で公の回答は見つからないとしており、記載が一致しない。新しい曲はリミックスが既定でオン、2025年5月21日以前の曲は既定でオフ（The AI MusicpreneurがSunoの古いヘルプを引用）。切る手順は More Actions（…）→ Manage → Allow remixes。ライブラリ全体のスイッチは確認されていない。</li>
+  <li>Sunoの利用規約（2026年9月3日発効）は、リミックスを許可した場合、リミックスを「著作権が生じる範囲で、作成者とリミックスした利用者が共同で平等に所有する共同著作物」と定める。利用は「合法的で個人的な非商用」に限られ、加入プランや許容ダウンロードかどうかに関係しない。ヘルプセンターのRemix FAQは、許可しても権利は手放さず、歌詞は自分のもの、と説明する。ほかの人の曲のリミックスは商用利用できない。Spinには「Inspired By」と「Cover」の2種類があり、スタイル自体は著作権で守られず、メロディーや歌詞がコピーされたときに争いになる（The AI Musicpreneur）。</li>
+</ul>
+
+<div class="sources"><b>出典</b><a href="https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?article=&chapter=25.&division=8.&lawCode=BPC&part=&title=" target="_blank" rel="noopener">California Legislative Information「California Business and Professions Code, Chapter 25. AI Transparency Act (22757–22757.6)」</a>、<a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.1." target="_blank" rel="noopener">California Legislative Information「BPC § 22757.3.1」</a>、<a href="https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/" target="_blank" rel="noopener">Governor of California「California's nation-leading AI framework just got stronger」（2026.9.30）</a>、<a href="https://www.promptedmusic.com/news/california-ai-provenance-platforms-january-2027/" target="_blank" rel="noopener">Prompted Music「From Jan. 1, California makes big platforms show what provenance data says about AI」（2026.12.27）</a>、<a href="https://www.aimusicpreneur.com/ai-music-news/california-ai-transparency-act-platforms-ai-music-january-2027/" target="_blank" rel="noopener">The AI Musicpreneur「California AI Transparency Act: what changes for AI music uploads on January 1, 2027」（2026.12.28）</a>、<a href="https://whosung.com/guides/california-ai-transparency-act-ai-music/" target="_blank" rel="noopener">WhoSung「Does California make platforms show whether a song is AI?」</a>、<a href="https://www.aimusicpreneur.com/ai-music-news/sibylle-baier-ai-feel-the-fire/" target="_blank" rel="noopener">The AI Musicpreneur「Sibylle Baier: AI-labelled 'Feel the Fire' is on her Spotify, Apple Music and Deezer」（2026.12.28）</a>、<a href="https://www.aimusicpreneur.com/ai-tools-news/suno-spin-steer-ai-songs-with-sliders-mobile-app-december-2026/" target="_blank" rel="noopener">The AI Musicpreneur「Suno Spin backlash, explained: how to turn off Allow remixes, and who owns a remix」（2026.12.27更新）</a>、<a href="https://help.suno.com/en/articles/5663873" target="_blank" rel="noopener">Suno Help Center「Remix FAQ's」</a>、<a href="https://suno.com/suno-credentials" target="_blank" rel="noopener">Suno「Suno Credentials」</a>、<a href="https://suno.com/terms" target="_blank" rel="noopener">Suno「Terms of Service」（2026.9.3発効）</a>、<a href="https://artists.spotify.com/en/blog/introducing-artist-profile-protection" target="_blank" rel="noopener">Spotify for Artists「Introducing Artist Profile Protection」</a>、<a href="https://verify.contentauthenticity.org/" target="_blank" rel="noopener">Content Credentials Verify（Adobe）</a></div>
+<div class="mag-cta">次回は、1月4日から始まる韓国KOMCAの新基準と、1月1日以降に各プラットフォームが実際に表示をどう変えたかを追います。</div>
+<div class="hashtags">#AI音楽 #著作権 #AUDIOGUYS</div>
+        ]]></content:encoded>
+    </item>
+    <item>
+      <title>第27回 ピッチとタイミングの補正 — 直す前に残す線を決める</title>
+      <link>https://audioguys.jp/articles/column-27-pitch-timing-correction/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/column-27-pitch-timing-correction/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>音響コラム</category>
+      <description>『バランス・エンジニアの手帖』第27回。ピッチとタイミングの補正は、直す前に残す基準・直さない場所・直す量の上限の3つを決め、外れだけを50〜70%で寄せる手順と、AIボーカル・分離ステムの注意点を整理します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/column-27-pitch-timing-correction.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[<figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ピッチとタイミングの補正。左は直す前に残す基準・直さない場所・直す量の上限の3つを決めるパネル、右は補正前と補正後のピッチ曲線の比較、下段に同じ音量で通して聴く手順とAIボーカル・分離ステムの注意をまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">ピッチとタイミングの補正 — 直す前に残す線を決めてから直す</text>
+
+      <rect x="40" y="32" width="300" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">① 残す線を3つ決めてから直す</text>
+
+      <rect x="52" y="58" width="276" height="24" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="74" font-size="8" font-weight="700" fill="#2F5D50">残す基準</text>
+      <text x="318" y="74" font-size="7.5" fill="#68746E" text-anchor="end">前回の1行（例：サビの言葉が届く）</text>
+
+      <rect x="52" y="86" width="276" height="24" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="102" font-size="8" font-weight="700" fill="#2F5D50">直さない場所</text>
+      <text x="318" y="102" font-size="7.5" fill="#68746E" text-anchor="end">ビブラート・息・しゃくり・タメ</text>
+
+      <rect x="52" y="114" width="276" height="24" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="130" font-size="8" font-weight="700" fill="#2F5D50">直す量の上限</text>
+      <text x="318" y="130" font-size="7.5" fill="#68746E" text-anchor="end">±25セント・50〜70%／20〜40ms</text>
+
+      <text x="52" y="152" font-size="7.5" fill="#68746E">1フレーズに2〜3か所まで。それより多いときは、原因を先に疑う。</text>
+      <text x="52" y="166" font-size="7.5" fill="#68746E">直せるから直すのではなく、残す線を守るために、ここだけ直す。</text>
+      <text x="52" y="178" font-size="7.5" fill="#2F5D50">前後は同じ音量・モノラルで通して聴く。</text>
+
+      <rect x="352" y="32" width="328" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="364" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">② ピッチ ③ タイミング — 外れとアタックだけを直す</text>
+
+      <text x="364" y="61" font-size="7" fill="#9D4F39">補正前：±25セントを超えた外れ</text>
+      <rect x="364" y="76" width="146" height="24" fill="#EEF3EF"/>
+      <line x1="364" y1="88" x2="510" y2="88" stroke="#DCE5DE" stroke-width="0.9"/>
+      <polyline points="364,88 372,88 378,84 384,72 390,66 396,74 402,84 408,88 420,88 426,92 432,104 438,112 444,106 450,96 456,88 510,88" fill="none" stroke="#9D4F39" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="364" y="132" font-size="7" fill="#68746E">外れだけを候補にする</text>
+
+      <text x="518" y="61" font-size="7" fill="#2F5D50">補正後：50〜70%だけ寄せる</text>
+      <rect x="518" y="76" width="142" height="24" fill="#EEF3EF"/>
+      <line x1="518" y1="88" x2="660" y2="88" stroke="#DCE5DE" stroke-width="0.9"/>
+      <polyline points="518,88 526,88 532,85 538,78 544,77 550,82 556,86 562,88 572,88 578,90 582,98 588,104 594,99 600,91 606,88 660,88" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="518" y="132" font-size="7" fill="#68746E">ビブラート・息・しゃくりは残す</text>
+
+      <text x="364" y="148" font-size="7.5" fill="#68746E">ピッチ：±25セント超の外れだけ、50〜70%。アタックとリリースは触らない。</text>
+      <text x="364" y="160" font-size="7.5" fill="#68746E">タイミング：子音は残し、母音のアタックだけをグリッドへ（強さ50〜80%）。</text>
+      <text x="364" y="172" font-size="7.5" fill="#68746E">意図的なタメ（20〜40ms）とビブラートは残す。</text>
+
+      <text x="40" y="198" font-size="8.5" fill="#2F5D50">④ 同じ音量で通して聴き、直した数を数える — 1フレーズに2〜3か所を超えたら原因を先に疑う</text>
+      <text x="40" y="214" font-size="8" fill="#68746E">AIボーカルは音程もタイミングも均一。補正より先に、フレーズ前後の余白（20〜40ms）と強弱を足す。</text>
+      <text x="40" y="230" font-size="8" fill="#68746E">分離ステムは検出が乱れやすい。モノラルで確かめ、イベントを手で直す。元の無加工ファイルは別名で保存（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="ピッチとタイミングの補正。左は残す線を3つ決めるパネル、右は補正前と補正後のピッチ曲線の比較をまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="14" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">ピッチとタイミングの補正 — 直す前に残す線を決める</text>
+      <text x="14" y="29" font-size="8" fill="#7E6C4F">直すのは外れだけ。残す線を3つ決めてから</text>
+
+      <rect x="12" y="38" width="150" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="18" y="49" font-size="7.5" font-weight="700" fill="#2F5D50">① 残す線を3つ</text>
+      <rect x="18" y="54" width="138" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="65.5" font-size="6.3" font-weight="700" fill="#2F5D50" text-anchor="middle">残す基準：前回の1行</text>
+      <rect x="18" y="74" width="138" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="85.5" font-size="6.3" font-weight="700" fill="#2F5D50" text-anchor="middle">直さない：ビブラート・息・タメ</text>
+      <rect x="18" y="94" width="138" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="105.5" font-size="6.3" font-weight="700" fill="#2F5D50" text-anchor="middle">上限：±25セント・50〜70%</text>
+      <text x="18" y="122" font-size="6.5" fill="#68746E">1フレーズに2〜3か所まで</text>
+      <text x="18" y="134" font-size="6.5" fill="#2F5D50">④ 同じ音量で通して聴く</text>
+      <text x="18" y="148" font-size="6.5" fill="#68746E">AIボーカルは余白と強弱を足す</text>
+
+      <rect x="170" y="38" width="158" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="178" y="49" font-size="7.5" font-weight="700" fill="#2F5D50">② ピッチ ③ タイミング</text>
+      <rect x="178" y="57" width="142" height="28" fill="#EEF3EF"/>
+      <line x1="178" y1="71" x2="320" y2="71" stroke="#DCE5DE" stroke-width="0.8"/>
+      <polyline points="178,71 186,71 191,67 196,57 201,63 206,69 211,71 220,71 224,73 228,88 233,92 238,86 243,75 248,71 320,71" fill="none" stroke="#9D4F39" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="178,71 186,71 192,68 196,62 201,66 206,70 211,71 220,71 224,72 228,80 233,83 238,79 243,73 248,71 320,71" fill="none" stroke="#2F5D50" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="178" y="98" font-size="6.3" fill="#9D4F39">補正前：±25セントの外れ</text>
+      <text x="178" y="109" font-size="6.3" fill="#2F5D50">補正後：50〜70%に寄せる</text>
+      <text x="178" y="122" font-size="6.3" fill="#68746E">子音は残し、母音のアタックだけ</text>
+      <text x="178" y="134" font-size="6.3" fill="#68746E">強さは50〜80%、タメは残す</text>
+      <text x="178" y="146" font-size="6.3" fill="#68746E">ビブラート・息は触らない</text>
+
+      <text x="14" y="171" font-size="7.2" fill="#2F5D50">残す線を3つ決め、外れだけを直す。</text>
+      <text x="14" y="183" font-size="7.2" fill="#68746E">元の無加工ファイルは別名で保存（模式図）。</text>
+    </svg><figcaption>図27　左は直す前に残す基準・直さない場所・直す量の上限の3つを決める手順。右は補正前と補正後のピッチ曲線で、±25セントの外れだけを50〜70%に寄せ、ビブラートと息は残すことを示す。下段に同じ音量で通して聴く手順と、AIボーカル・分離ステムの注意をまとめる。</figcaption></figure>
+<p class="modal-lead"><p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p></p>
+
+<p>前回は、テイクの選び方とコンピングを扱いました。残す基準を1行で決め、フレーズの形・息づかいと間・子音とアタック・曲の流れの4つの軸で聴き、母音の上でクロスフェードする。今回のテーマは、そうしてつないだボーカルに掛けるピッチとタイミングの補正です。</p>
+<p>補正と聞くと、音程をきっちり合わせ、リズムをグリッドに揃える作業を思い浮かべます。ところが、現場でうまくいく補正は逆です。先に「どこを残すか」を決め、そこを傷つけない範囲で、目立つ外れだけを直します。直す前に、残す線を決める。今回はその順番を整理します。</p>
+
+<h4>直す前に、残す線を3つ決める</h4>
+<p>補正の画面を開く前に、メモでいいので3つ書きます。1つ目は、前回決めた「残す基準」の1行です。「サビの言葉がまっすぐ届くこと」でも「2番の静けさが保たれること」でも構いません。2つ目は、直さない場所です。ビブラート、息づかい、語尾のしゃくり、サビ前の意図的なタメ。3つ目は、直す量の上限です。ピッチならセントと割合、タイミングならミリ秒で書きます。</p>
+<p>この3つがあると、画面の前で迷う時間が減ります。基準がないまま補正を始めると、直せる場所がすべて気になって、気が付いたときには歌が平らになります。「直せるから直す」ではなく、「残す線を守るために、ここだけ直す」という考え方に変えるのが出発点です。</p>
+<p>直す場所の数も決めておきます。1フレーズに2〜3か所まで。それより多いときは、補正ではなく前の工程に原因があります。息が浅い、モニターの音量が大きすぎる、テンポが体に入っていない、録り直した方が早いことも少なくありません。</p>
+
+<h4>ピッチ補正 — 寄せるのは音の真ん中だけ、入り口と出口は残す</h4>
+<p>ピッチ補正のツールは、声の音程を検出してノートに分け、ノートの中心へ寄せます。画面の縦軸は半音、細かい目盛りはセントです。100セントで半音1つ、平均律の半音を12等分したものが100セントになります。</p>
+<p>最初に決めるのは、ターゲットの音程です。基準はA4=440 Hzの平均律が普通ですが、曲によっては少し低めに取ることもあります。プロジェクトの基準ピッチを確認してから、補正の設定も同じ値に合わせます。</p>
+<p>次に、直す場所を選びます。人の声は、まっすぐな音程の上でも±10〜20セントほど揺れています。これは自然な範囲で、直す必要はありません。±25セントを超えて、はっきり外れて聞こえる場所だけを候補にします。</p>
+<p>量は、100%ではなく50〜70%から始めます。ノートの中心にぴったり合わせるのではなく、外れの6割から7割を戻すイメージです。速いパッセージや音の切り替わりは多めでも構いませんが、ロングトーンは5割から7割に留め、わずかな揺れを残します。この揺れが、声の息づかいになります。</p>
+<p>アタックとリリースは触りません。子音から母音に入るときに下から上がる「しゃくり」や、音の終わりの落ち方は、言葉の勢いを作ります。ノートの前半はそのままにし、伸ばしている真ん中だけを寄せます。補正ツールの「ノートの境界を動かす」機能は、よほど音がずれているとき以外は使いません。</p>
+<p>ビブラートは残します。深さが20〜30セント以上、速さが毎秒4〜6回くらいのビブラートは、補正ツールの「プリザーブ（ビブラートを保持）」をオンにします。ビブラートを平らにすると、声が薄く、のっぺりして聞こえます。逆に、ビブラートが速すぎる、深すぎるときは、深さだけを2割ほど落とすと落ち着きます。</p>
+<p>息はピッチを持ちません。息に当たる部分は検出されたノートから外すか、イベントを削除します。息を無理に安定させると、機械のような息になります。ブレスが聞こえるのは、歌の一部です。</p>
+<p>声の質感も見ます。音程を大きく上げ下げしたときは、フォルマントの補正を一緒に掛けると、声の太さが保てます。ピッチだけを動かすと、声が細く、別人のように聞こえることがあります。</p>
+
+<h4>タイミング補正 — グリッドに合わせる前に、グリッドを決める</h4>
+<p>タイミング補正は、音のアタックをグリッド（拍の目盛り）に合わせる作業です。最初にテンポを確認します。60 BPMなら1拍は1,000ミリ秒、120 BPMなら500ミリ秒、1/16音符は125ミリ秒です。数字で見ると、数ミリ秒のずれがどのくらい小さいかが分かります。</p>
+<p>基準にするのは、メトロノームではなく、実際に鳴っているキックやベースのアタックです。キックのトランジェントを0として、声の母音のアタックが何ミリ秒前か後ろかを記録します。ここが早すぎれば、歌は急いで聞こえます。遅すぎれば、もたついて聞こえます。</p>
+<p>直すのは、母音のアタックだけです。「サ」「タ」「カ」の子音は、言葉の立ち上がりを作るので残します。子音の頭から切り、母音の始まりだけを数ミリ秒から数十ミリ秒動かします。子音まで動かすと、言葉が前に出たり引っ込んだりして、歌詞の明瞭さが変わります。</p>
+<p>強さ（strength）は50〜80%から。すべての音をグリッドの0に揃えると、歌は機械のように聞こえます。意図的な「タメ」は残します。サビの直前や、語尾を少し遅らせる20〜40ミリ秒の遅れは、曲の感情を作ります。</p>
+<p>グリッドの細かさは、曲のジャンルとフレーズで決めます。1/16を基本に、速いフレーズは1/32、ゆったりしたバラードは1/8でも足ります。スウィングは50〜55%の範囲で、跳ねる曲だけ触ります。グリッド自体が人間の演奏からずれている曲では、グリッドを先に直してから声を合わせます。</p>
+
+<h4>進める順番 — 5つのステップ</h4>
+<p>ここまでの内容を、5つの手順にまとめます。</p>
+<p>1つ目は、残す線を3つ書くこと。残す基準、直さない場所、直す量の上限です。</p>
+<p>2つ目は、材料を確かめること。テイクはドライに近い状態か、すでに補正が入っていないか、サンプルレートとビット数はそろっているか。すでに補正されたテイクにさらに補正を掛けると、揺れが消えて平らになります。</p>
+<p>3つ目は、ピッチを直すこと。±25セントを超えた外れだけを、50〜70%で寄せます。ビブラートと息は残します。</p>
+<p>4つ目は、タイミングを直すこと。子音は残し、母音のアタックだけをグリッドへ寄せます。強さは50〜80%で、意図的なタメは残します。</p>
+<p>5つ目は、通して聴くこと。同じ音量で、モノラルでも確かめます。元のテイクと比べ、直しすぎたらバイパスで戻します。</p>
+<p>ピッチを先にするか、タイミングを先にするかは、どちらでも構いません。ただ、片方を直すと、もう片方の聞こえ方が変わります。2つを交互に直すより、片方を決めてから次へ進む方がぶれません。迷ったら、ピッチを先にします。音程が決まると、言葉の置き場所が見やすくなるためです。</p>
+
+<h4>AI生成ボーカルと分離ステム — 補正より先に「揺らぎ」を足す</h4>
+<p>AI生成のボーカルは、最初から音程が正確で、揺れが少ない傾向があります。そこにピッチ補正を掛けると、さらに平らになります。人のテイクと同じように補正するのではなく、AIボーカルは「直す」より「足す」を先に考えます。</p>
+<p>タイミングも同じです。AIボーカルのアタックは均一で、人間の「タメ」がありません。補正で揃えるのではなく、フレーズの頭に20〜40ミリ秒の余白を足し、強弱を付け、語尾を少し伸ばします。これだけで、歌の呼吸が変わります。</p>
+<p>分離ステムは、音程の検出が不安定になります。伴奏の残りがピッチ検出を誤らせるためです。モノラルで確認し、伴奏が少ない場所で直します。検出が怪しい場所は、自動に任せずイベントを手で直します。</p>
+<p>補正ツールには遅延があります。リアルタイムでモニタリングしながらの処理は避け、オフラインで処理して書き出します。耳で聴きながら、何度も掛け直さない方がよい結果になります。</p>
+<p>元のファイルは必ず残します。生成直後の無加工のダウンロードと、補正後のファイルを別の名前で保存し、どちらを配信用にしたかをメモします。配信会社の審査で制作の記録を求められたとき、この2つがあると説明が楽になります。</p>
+
+<h4>現場で使う3つのチェック</h4>
+<ul class="check">
+  <li>補正を始める前に、残す基準・直さない場所・直す量の上限の3つを書いたか</li>
+  <li>ピッチは±25セントを超えた外れだけを50〜70%で直し、ビブラートと息を残したか。タイミングは子音を残し、母音のアタックだけをグリッドに合わせたか</li>
+  <li>直す前と同じ音量で通して聴き、直した場所の数と理由をメモに残したか</li>
+</ul>
+<p>補正は、演奏をなおす作業ではありません。残したいものを守る作業です。直す前に残す線を決めておくと、直す量が決まり、直したあとにも「なぜそこを直したか」を説明できます。</p>
+<div class="mag-cta">次回（第28回）は「ハモリとダブリング — 主旋律を消さずに厚みを足す」をお届けします。</div>
+<div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ピッチ補正、タイミング補正、AIボーカルの処理についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        ]]></content:encoded>
+    </item>
     <item>
       <title>「声・アプリ・配給の証拠」が同時に動き出す — アリババHappyShrimp 2.0／Happy Xiami、DistroVibeの証拠PDF、Suno訴訟の外部LLM併用主張</title>
       <link>https://audioguys.jp/articles/alibaba-happyshrimp-distrovibe-ai-proof-suno-llm/</link>

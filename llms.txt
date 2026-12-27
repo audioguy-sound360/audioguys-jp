@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [ファイルの中の印を、だれが読むのか — カリフォルニアAI透明性法の1月1日、Sibylle Baier名義の「Feel the Fire」、Suno Spinのリミックス既定](https://audioguys.jp/articles/california-ai-transparency-provenance-baier-suno-spin/) — 2026-12-28 · 著作権・収益
+- [第27回 ピッチとタイミングの補正 — 直す前に残す線を決める](https://audioguys.jp/articles/column-27-pitch-timing-correction/) — 2026-12-28 · 音響コラム
 - [「声・アプリ・配給の証拠」が同時に動き出す — アリババHappyShrimp 2.0／Happy Xiami、DistroVibeの証拠PDF、Suno訴訟の外部LLM併用主張](https://audioguys.jp/articles/alibaba-happyshrimp-distrovibe-ai-proof-suno-llm/) — 2026-12-27 · 著作権・収益
 - [第26回 テイクの選び方とコンピング — 残す部分を先に決める](https://audioguys.jp/articles/column-26-take-selection-comping/) — 2026-12-27 · 音響コラム
 - [「契約は結んだ、だが演奏家の取り分は？」— 米音楽家労組の拡大請求を一旦棄却、韓国配給向けAI申告義務、TIDAL削除を巡る訴状期限とNotNoiseの線引き](https://audioguys.jp/articles/afm-ai-lawsuit-youtube-kr-disclosure-tidal-grissom/) — 2026-12-26 · 著作権・収益

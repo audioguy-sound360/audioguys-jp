@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第27回 ピッチとタイミングの補正 — 直す前に残す線を決める | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第27回。ピッチとタイミングの補正は、直す前に残す基準・直さない場所・直す量の上限の3つを決め、外れだけを50〜70%で寄せる手順と、AIボーカル・分離ステムの注意点を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-27-pitch-timing-correction/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-27-pitch-timing-correction/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-27-pitch-timing-correction/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-27-pitch-timing-correction/" />
+  <meta property="og:title" content="第27回 ピッチとタイミングの補正 — 直す前に残す線を決める | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第27回。ピッチとタイミングの補正は、直す前に残す基準・直さない場所・直す量の上限の3つを決め、外れだけを50〜70%で寄せる手順と、AIボーカル・分離ステムの注意点を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-27-pitch-timing-correction.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第27回 ピッチとタイミングの補正 — 直す前に残す線を決める | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第27回 ピッチとタイミングの補正 — 直す前に残す線を決める | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第27回。ピッチとタイミングの補正は、直す前に残す基準・直さない場所・直す量の上限の3つを決め、外れだけを50〜70%で寄せる手順と、AIボーカル・分離ステムの注意点を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-27-pitch-timing-correction.png" />
+  <meta property="article:published_time" content="2026-12-28" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-27-pitch-timing-correction/#article",
+        "headline": "第27回 ピッチとタイミングの補正 — 直す前に残す線を決める",
+        "description": "『バランス・エンジニアの手帖』第27回。ピッチとタイミングの補正は、直す前に残す基準・直さない場所・直す量の上限の3つを決め、外れだけを50〜70%で寄せる手順と、AIボーカル・分離ステムの注意点を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-27-pitch-timing-correction.png"],
+        "datePublished": "2026-12-28",
+        "dateModified": "2026-12-28",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-27-pitch-timing-correction/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第27回 ピッチとタイミングの補正 — 直す前に残す線を決める", "item": "https://audioguys.jp/articles/column-27-pitch-timing-correction/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第27回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第27回</span>
+          <h1>第27回 ピッチとタイミングの補正 — 直す前に残す線を決める</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全6項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">直す前に、残す線を3つ決める</a></li>
+            <li><a href="#sec-2">ピッチ補正 — 寄せるのは音の真ん中だけ、入り口と出口は残す</a></li>
+            <li><a href="#sec-3">タイミング補正 — グリッドに合わせる前に、グリッドを決める</a></li>
+            <li><a href="#sec-4">進める順番 — 5つのステップ</a></li>
+            <li><a href="#sec-5">AI生成ボーカルと分離ステム — 補正より先に「揺らぎ」を足す</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ピッチとタイミングの補正。左は直す前に残す基準・直さない場所・直す量の上限の3つを決めるパネル、右は補正前と補正後のピッチ曲線の比較、下段に同じ音量で通して聴く手順とAIボーカル・分離ステムの注意をまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">ピッチとタイミングの補正 — 直す前に残す線を決めてから直す</text>
+
+      <rect x="40" y="32" width="300" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">① 残す線を3つ決めてから直す</text>
+
+      <rect x="52" y="58" width="276" height="24" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="74" font-size="8" font-weight="700" fill="#2F5D50">残す基準</text>
+      <text x="318" y="74" font-size="7.5" fill="#68746E" text-anchor="end">前回の1行（例：サビの言葉が届く）</text>
+
+      <rect x="52" y="86" width="276" height="24" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="102" font-size="8" font-weight="700" fill="#2F5D50">直さない場所</text>
+      <text x="318" y="102" font-size="7.5" fill="#68746E" text-anchor="end">ビブラート・息・しゃくり・タメ</text>
+
+      <rect x="52" y="114" width="276" height="24" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="130" font-size="8" font-weight="700" fill="#2F5D50">直す量の上限</text>
+      <text x="318" y="130" font-size="7.5" fill="#68746E" text-anchor="end">±25セント・50〜70%／20〜40ms</text>
+
+      <text x="52" y="152" font-size="7.5" fill="#68746E">1フレーズに2〜3か所まで。それより多いときは、原因を先に疑う。</text>
+      <text x="52" y="166" font-size="7.5" fill="#68746E">直せるから直すのではなく、残す線を守るために、ここだけ直す。</text>
+      <text x="52" y="178" font-size="7.5" fill="#2F5D50">前後は同じ音量・モノラルで通して聴く。</text>
+
+      <rect x="352" y="32" width="328" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="364" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">② ピッチ ③ タイミング — 外れとアタックだけを直す</text>
+
+      <text x="364" y="61" font-size="7" fill="#9D4F39">補正前：±25セントを超えた外れ</text>
+      <rect x="364" y="76" width="146" height="24" fill="#EEF3EF"/>
+      <line x1="364" y1="88" x2="510" y2="88" stroke="#DCE5DE" stroke-width="0.9"/>
+      <polyline points="364,88 372,88 378,84 384,72 390,66 396,74 402,84 408,88 420,88 426,92 432,104 438,112 444,106 450,96 456,88 510,88" fill="none" stroke="#9D4F39" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="364" y="132" font-size="7" fill="#68746E">外れだけを候補にする</text>
+
+      <text x="518" y="61" font-size="7" fill="#2F5D50">補正後：50〜70%だけ寄せる</text>
+      <rect x="518" y="76" width="142" height="24" fill="#EEF3EF"/>
+      <line x1="518" y1="88" x2="660" y2="88" stroke="#DCE5DE" stroke-width="0.9"/>
+      <polyline points="518,88 526,88 532,85 538,78 544,77 550,82 556,86 562,88 572,88 578,90 582,98 588,104 594,99 600,91 606,88 660,88" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="518" y="132" font-size="7" fill="#68746E">ビブラート・息・しゃくりは残す</text>
+
+      <text x="364" y="148" font-size="7.5" fill="#68746E">ピッチ：±25セント超の外れだけ、50〜70%。アタックとリリースは触らない。</text>
+      <text x="364" y="160" font-size="7.5" fill="#68746E">タイミング：子音は残し、母音のアタックだけをグリッドへ（強さ50〜80%）。</text>
+      <text x="364" y="172" font-size="7.5" fill="#68746E">意図的なタメ（20〜40ms）とビブラートは残す。</text>
+
+      <text x="40" y="198" font-size="8.5" fill="#2F5D50">④ 同じ音量で通して聴き、直した数を数える — 1フレーズに2〜3か所を超えたら原因を先に疑う</text>
+      <text x="40" y="214" font-size="8" fill="#68746E">AIボーカルは音程もタイミングも均一。補正より先に、フレーズ前後の余白（20〜40ms）と強弱を足す。</text>
+      <text x="40" y="230" font-size="8" fill="#68746E">分離ステムは検出が乱れやすい。モノラルで確かめ、イベントを手で直す。元の無加工ファイルは別名で保存（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="ピッチとタイミングの補正。左は残す線を3つ決めるパネル、右は補正前と補正後のピッチ曲線の比較をまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="14" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">ピッチとタイミングの補正 — 直す前に残す線を決める</text>
+      <text x="14" y="29" font-size="8" fill="#7E6C4F">直すのは外れだけ。残す線を3つ決めてから</text>
+
+      <rect x="12" y="38" width="150" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="18" y="49" font-size="7.5" font-weight="700" fill="#2F5D50">① 残す線を3つ</text>
+      <rect x="18" y="54" width="138" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="65.5" font-size="6.3" font-weight="700" fill="#2F5D50" text-anchor="middle">残す基準：前回の1行</text>
+      <rect x="18" y="74" width="138" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="85.5" font-size="6.3" font-weight="700" fill="#2F5D50" text-anchor="middle">直さない：ビブラート・息・タメ</text>
+      <rect x="18" y="94" width="138" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="105.5" font-size="6.3" font-weight="700" fill="#2F5D50" text-anchor="middle">上限：±25セント・50〜70%</text>
+      <text x="18" y="122" font-size="6.5" fill="#68746E">1フレーズに2〜3か所まで</text>
+      <text x="18" y="134" font-size="6.5" fill="#2F5D50">④ 同じ音量で通して聴く</text>
+      <text x="18" y="148" font-size="6.5" fill="#68746E">AIボーカルは余白と強弱を足す</text>
+
+      <rect x="170" y="38" width="158" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="178" y="49" font-size="7.5" font-weight="700" fill="#2F5D50">② ピッチ ③ タイミング</text>
+      <rect x="178" y="57" width="142" height="28" fill="#EEF3EF"/>
+      <line x1="178" y1="71" x2="320" y2="71" stroke="#DCE5DE" stroke-width="0.8"/>
+      <polyline points="178,71 186,71 191,67 196,57 201,63 206,69 211,71 220,71 224,73 228,88 233,92 238,86 243,75 248,71 320,71" fill="none" stroke="#9D4F39" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="178,71 186,71 192,68 196,62 201,66 206,70 211,71 220,71 224,72 228,80 233,83 238,79 243,73 248,71 320,71" fill="none" stroke="#2F5D50" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="178" y="98" font-size="6.3" fill="#9D4F39">補正前：±25セントの外れ</text>
+      <text x="178" y="109" font-size="6.3" fill="#2F5D50">補正後：50〜70%に寄せる</text>
+      <text x="178" y="122" font-size="6.3" fill="#68746E">子音は残し、母音のアタックだけ</text>
+      <text x="178" y="134" font-size="6.3" fill="#68746E">強さは50〜80%、タメは残す</text>
+      <text x="178" y="146" font-size="6.3" fill="#68746E">ビブラート・息は触らない</text>
+
+      <text x="14" y="171" font-size="7.2" fill="#2F5D50">残す線を3つ決め、外れだけを直す。</text>
+      <text x="14" y="183" font-size="7.2" fill="#68746E">元の無加工ファイルは別名で保存（模式図）。</text>
+    </svg><figcaption>図27　左は直す前に残す基準・直さない場所・直す量の上限の3つを決める手順。右は補正前と補正後のピッチ曲線で、±25セントの外れだけを50〜70%に寄せ、ビブラートと息は残すことを示す。下段に同じ音量で通して聴く手順と、AIボーカル・分離ステムの注意をまとめる。</figcaption></figure>
+          <div class="modal-body article-body">
+
+<p class="modal-lead"><p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p></p>
+
+<p>前回は、テイクの選び方とコンピングを扱いました。残す基準を1行で決め、フレーズの形・息づかいと間・子音とアタック・曲の流れの4つの軸で聴き、母音の上でクロスフェードする。今回のテーマは、そうしてつないだボーカルに掛けるピッチとタイミングの補正です。</p>
+<p>補正と聞くと、音程をきっちり合わせ、リズムをグリッドに揃える作業を思い浮かべます。ところが、現場でうまくいく補正は逆です。先に「どこを残すか」を決め、そこを傷つけない範囲で、目立つ外れだけを直します。直す前に、残す線を決める。今回はその順番を整理します。</p>
+
+<h4 id="sec-1">直す前に、残す線を3つ決める</h4>
+<p>補正の画面を開く前に、メモでいいので3つ書きます。1つ目は、前回決めた「残す基準」の1行です。「サビの言葉がまっすぐ届くこと」でも「2番の静けさが保たれること」でも構いません。2つ目は、直さない場所です。ビブラート、息づかい、語尾のしゃくり、サビ前の意図的なタメ。3つ目は、直す量の上限です。ピッチならセントと割合、タイミングならミリ秒で書きます。</p>
+<p>この3つがあると、画面の前で迷う時間が減ります。基準がないまま補正を始めると、直せる場所がすべて気になって、気が付いたときには歌が平らになります。「直せるから直す」ではなく、「残す線を守るために、ここだけ直す」という考え方に変えるのが出発点です。</p>
+<p>直す場所の数も決めておきます。1フレーズに2〜3か所まで。それより多いときは、補正ではなく前の工程に原因があります。息が浅い、モニターの音量が大きすぎる、テンポが体に入っていない、録り直した方が早いことも少なくありません。</p>
+
+<h4 id="sec-2">ピッチ補正 — 寄せるのは音の真ん中だけ、入り口と出口は残す</h4>
+<p>ピッチ補正のツールは、声の音程を検出してノートに分け、ノートの中心へ寄せます。画面の縦軸は半音、細かい目盛りはセントです。100セントで半音1つ、平均律の半音を12等分したものが100セントになります。</p>
+<p>最初に決めるのは、ターゲットの音程です。基準はA4=440 Hzの平均律が普通ですが、曲によっては少し低めに取ることもあります。プロジェクトの基準ピッチを確認してから、補正の設定も同じ値に合わせます。</p>
+<p>次に、直す場所を選びます。人の声は、まっすぐな音程の上でも±10〜20セントほど揺れています。これは自然な範囲で、直す必要はありません。±25セントを超えて、はっきり外れて聞こえる場所だけを候補にします。</p>
+<p>量は、100%ではなく50〜70%から始めます。ノートの中心にぴったり合わせるのではなく、外れの6割から7割を戻すイメージです。速いパッセージや音の切り替わりは多めでも構いませんが、ロングトーンは5割から7割に留め、わずかな揺れを残します。この揺れが、声の息づかいになります。</p>
+<p>アタックとリリースは触りません。子音から母音に入るときに下から上がる「しゃくり」や、音の終わりの落ち方は、言葉の勢いを作ります。ノートの前半はそのままにし、伸ばしている真ん中だけを寄せます。補正ツールの「ノートの境界を動かす」機能は、よほど音がずれているとき以外は使いません。</p>
+<p>ビブラートは残します。深さが20〜30セント以上、速さが毎秒4〜6回くらいのビブラートは、補正ツールの「プリザーブ（ビブラートを保持）」をオンにします。ビブラートを平らにすると、声が薄く、のっぺりして聞こえます。逆に、ビブラートが速すぎる、深すぎるときは、深さだけを2割ほど落とすと落ち着きます。</p>
+<p>息はピッチを持ちません。息に当たる部分は検出されたノートから外すか、イベントを削除します。息を無理に安定させると、機械のような息になります。ブレスが聞こえるのは、歌の一部です。</p>
+<p>声の質感も見ます。音程を大きく上げ下げしたときは、フォルマントの補正を一緒に掛けると、声の太さが保てます。ピッチだけを動かすと、声が細く、別人のように聞こえることがあります。</p>
+
+<h4 id="sec-3">タイミング補正 — グリッドに合わせる前に、グリッドを決める</h4>
+<p>タイミング補正は、音のアタックをグリッド（拍の目盛り）に合わせる作業です。最初にテンポを確認します。60 BPMなら1拍は1,000ミリ秒、120 BPMなら500ミリ秒、1/16音符は125ミリ秒です。数字で見ると、数ミリ秒のずれがどのくらい小さいかが分かります。</p>
+<p>基準にするのは、メトロノームではなく、実際に鳴っているキックやベースのアタックです。キックのトランジェントを0として、声の母音のアタックが何ミリ秒前か後ろかを記録します。ここが早すぎれば、歌は急いで聞こえます。遅すぎれば、もたついて聞こえます。</p>
+<p>直すのは、母音のアタックだけです。「サ」「タ」「カ」の子音は、言葉の立ち上がりを作るので残します。子音の頭から切り、母音の始まりだけを数ミリ秒から数十ミリ秒動かします。子音まで動かすと、言葉が前に出たり引っ込んだりして、歌詞の明瞭さが変わります。</p>
+<p>強さ（strength）は50〜80%から。すべての音をグリッドの0に揃えると、歌は機械のように聞こえます。意図的な「タメ」は残します。サビの直前や、語尾を少し遅らせる20〜40ミリ秒の遅れは、曲の感情を作ります。</p>
+<p>グリッドの細かさは、曲のジャンルとフレーズで決めます。1/16を基本に、速いフレーズは1/32、ゆったりしたバラードは1/8でも足ります。スウィングは50〜55%の範囲で、跳ねる曲だけ触ります。グリッド自体が人間の演奏からずれている曲では、グリッドを先に直してから声を合わせます。</p>
+
+<h4 id="sec-4">進める順番 — 5つのステップ</h4>
+<p>ここまでの内容を、5つの手順にまとめます。</p>
+<p>1つ目は、残す線を3つ書くこと。残す基準、直さない場所、直す量の上限です。</p>
+<p>2つ目は、材料を確かめること。テイクはドライに近い状態か、すでに補正が入っていないか、サンプルレートとビット数はそろっているか。すでに補正されたテイクにさらに補正を掛けると、揺れが消えて平らになります。</p>
+<p>3つ目は、ピッチを直すこと。±25セントを超えた外れだけを、50〜70%で寄せます。ビブラートと息は残します。</p>
+<p>4つ目は、タイミングを直すこと。子音は残し、母音のアタックだけをグリッドへ寄せます。強さは50〜80%で、意図的なタメは残します。</p>
+<p>5つ目は、通して聴くこと。同じ音量で、モノラルでも確かめます。元のテイクと比べ、直しすぎたらバイパスで戻します。</p>
+<p>ピッチを先にするか、タイミングを先にするかは、どちらでも構いません。ただ、片方を直すと、もう片方の聞こえ方が変わります。2つを交互に直すより、片方を決めてから次へ進む方がぶれません。迷ったら、ピッチを先にします。音程が決まると、言葉の置き場所が見やすくなるためです。</p>
+
+<h4 id="sec-5">AI生成ボーカルと分離ステム — 補正より先に「揺らぎ」を足す</h4>
+<p>AI生成のボーカルは、最初から音程が正確で、揺れが少ない傾向があります。そこにピッチ補正を掛けると、さらに平らになります。人のテイクと同じように補正するのではなく、AIボーカルは「直す」より「足す」を先に考えます。</p>
+<p>タイミングも同じです。AIボーカルのアタックは均一で、人間の「タメ」がありません。補正で揃えるのではなく、フレーズの頭に20〜40ミリ秒の余白を足し、強弱を付け、語尾を少し伸ばします。これだけで、歌の呼吸が変わります。</p>
+<p>分離ステムは、音程の検出が不安定になります。伴奏の残りがピッチ検出を誤らせるためです。モノラルで確認し、伴奏が少ない場所で直します。検出が怪しい場所は、自動に任せずイベントを手で直します。</p>
+<p>補正ツールには遅延があります。リアルタイムでモニタリングしながらの処理は避け、オフラインで処理して書き出します。耳で聴きながら、何度も掛け直さない方がよい結果になります。</p>
+<p>元のファイルは必ず残します。生成直後の無加工のダウンロードと、補正後のファイルを別の名前で保存し、どちらを配信用にしたかをメモします。配信会社の審査で制作の記録を求められたとき、この2つがあると説明が楽になります。</p>
+
+<h4 id="sec-6">現場で使う3つのチェック</h4>
+<ul class="check">
+  <li>補正を始める前に、残す基準・直さない場所・直す量の上限の3つを書いたか</li>
+  <li>ピッチは±25セントを超えた外れだけを50〜70%で直し、ビブラートと息を残したか。タイミングは子音を残し、母音のアタックだけをグリッドに合わせたか</li>
+  <li>直す前と同じ音量で通して聴き、直した場所の数と理由をメモに残したか</li>
+</ul>
+<p>補正は、演奏をなおす作業ではありません。残したいものを守る作業です。直す前に残す線を決めておくと、直す量が決まり、直したあとにも「なぜそこを直したか」を説明できます。</p>
+<div class="mag-cta">次回（第28回）は「ハモリとダブリング — 主旋律を消さずに厚みを足す」をお届けします。</div>
+<div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ピッチ補正、タイミング補正、AIボーカルの処理についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-27-pitch-timing-correction/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第27回 ピッチとタイミングの補正 — 直す前に残す線を決める&url=https://audioguys.jp/articles/column-27-pitch-timing-correction/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-26-take-selection-comping/"><span class="r-cat">音響コラム</span><span class="r-title">第26回 テイクの選び方とコンピング — 残す部分を先に決める</span></a></li>
+                <li><a href="/articles/column-25-mastering-ab-comparison/"><span class="r-cat">音響コラム</span><span class="r-title">第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する</span></a></li>
+                <li><a href="/articles/column-24-spatial-audio-stereo-to-714/"><span class="r-cat">音響コラム</span><span class="r-title">第24回 空間音響への展開 — ステレオ・ミックスを7.1.4に広げる</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">直す前に、残す線を3つ決める</a></li>
+            <li><a href="#sec-2">ピッチ補正 — 寄せるのは音の真ん中だけ、入り口と出口は残す</a></li>
+            <li><a href="#sec-3">タイミング補正 — グリッドに合わせる前に、グリッドを決める</a></li>
+            <li><a href="#sec-4">進める順番 — 5つのステップ</a></li>
+            <li><a href="#sec-5">AI生成ボーカルと分離ステム — 補正より先に「揺らぎ」を足す</a></li>
+            <li><a href="#sec-6">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-26-take-selection-comping/"><span class="r-cat">音響コラム</span><span class="r-title">第26回 テイクの選び方とコンピング — 残す部分を先に決める</span></a></li>
+              <li><a href="/articles/column-25-mastering-ab-comparison/"><span class="r-cat">音響コラム</span><span class="r-title">第25回 マスタリング前後の比較 — 「良くなった」を言葉で確認する</span></a></li>
+              <li><a href="/articles/column-24-spatial-audio-stereo-to-714/"><span class="r-cat">音響コラム</span><span class="r-title">第24回 空間音響への展開 — ステレオ・ミックスを7.1.4に広げる</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
