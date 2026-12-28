@@ -7,8 +7,280 @@
     <description>AI音楽と音響制作の実務マガジン。プラットフォーム政策、AI音源のマスタリング、Dolby Atmos / 空間音響、AUDIOGUYSプラグイン、著書『バランス・エンジニアの手帖』の音響コラムを日本語で発信します。</description>
     <language>ja</language>
     <copyright>© 2026 AUDIOGUY INC.</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:00:00 +0900</lastBuildDate>
     <generator>build_articles.py</generator>
+    <item>
+      <title>公式の名前の下で、AIはどう扱われるか — 故人Coolioの公式チャンネル、イスラエルKanのユーロビジョン2027、聖飢魔Ⅱの全編生成AI MV</title>
+      <link>https://audioguys.jp/articles/coolio-ai-channel-israel-kan-eurovision-seikima-ai-mv/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/coolio-ai-channel-israel-kan-eurovision-seikima-ai-mv/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>著作権・収益</category>
+      <description>2022年に亡くなったCoolioさんの公式YouTubeチャンネルにAIを使った投稿が相次ぎ、イスラエルKanは全曲AIのユーロビジョン応募を禁じつつAIボーカルを認めました。日本コロムビアは聖飢魔Ⅱの全編生成AI MVを公開します。</description>
+      <enclosure url="https://audioguys.jp/assets/og/coolio-ai-channel-israel-kan-eurovision-seikima-ai-mv.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[
+<p class="modal-lead">12月26日から28日にかけて、「公式」の名前が付いた3か所で、AIとの向き合い方がそれぞれの形で示されました。2022年に亡くなったラッパーCoolioさんの公式YouTubeチャンネルでは、遺産管理団体の下で、AIを使ったとみられる再編集版や、AIラベルの付いたShortsが上がっています。イスラエルの公共放送Kanはユーロビジョン2027の応募規則を公表し、全曲をAIで作った曲は禁じましたが、AIボーカルは認めました。日本では、日本コロムビアグループが聖飢魔Ⅱの全編生成AIによるミュージックビデオを公開しました。同じ「公式」でも、AIを条件付きで認める場所、きびしく線を引く場所、チームの名前で作る場所に分かれています。</p>
+
+<div class="summary-box">
+  <span class="label">この記事の要点</span>
+  <ul>
+    <li>Digital Music News（12月27日）は、Coolioさんの公式YouTubeチャンネルに、AIを使った低工数の再編集版やAIビジュアルが上がっていると報じました。アカウントは遺産管理団体と長年のマネジメントチームが管理し、マネージャーでサックス奏者のJarez Posey氏が率いています。遺産管理団体、Posey氏、YouTubeからコメントは得られていません。</li>
+    <li>「Gangsta's Paradise: Reimagined」として7月30日に上がったLo-Fi、Acoustic、Cinematicの3版に、AIラベルはありません。12月28日の時点で、新しいShorts 14本のうち6本にはYouTubeの「Made with AI」ラベルが付き、新しい通常投稿8本には付いていません。</li>
+    <li>イスラエルの公共放送Kanは12月28日、ユーロビジョン2027の応募を開きました。締め切りは2027年2月1日です。全曲をAIで作った曲は禁止で、制作の過程でAIツールを使うことは申告すれば認められます。審査を匿名にするため、応募音源では自分の声を使えず、AI生成のボーカルは認められます。</li>
+    <li>Kanの規則では、歌詞にヘブライ語を4行以上入れ、1人の作詞者は2曲まで、曲は3分以内とされています。規則に違反した作詞者には5万シェケルの補償条項がありますが、AI利用だけを狙ったものではありません。</li>
+    <li>日本コロムビアグループは12月26日18時、聖飢魔Ⅱ「押忍-Os-」のミュージックビデオを、全編で生成AIを使ったと発表しました。企画・脚本はCCOの青木俊樹氏、ディレクションはaicreataro氏、映像生成はSEIIIRU氏とLUCY氏、振付はZETO氏、制作進行は井上食堂氏です。使用したAIツールは公表されていません。</li>
+    <li>「押忍-Os-」は「ストリートファイター6」の新コスチューム「メカ本田」のテーマソングで、12月17日から配信されています。青木氏は「この作品はAIが自動でつくったものではありません」と述べ、ディレクター、AIアーティスト、振付師によるチームの作品だと位置づけました。</li>
+  </ul>
+</div>
+
+<h4>1. 3つの動き — 「公式」の名前の下で、AIとの距離はこれだけ違う</h4>
+<p>この記事で扱うのは、12月27日にDigital Music Newsが報じ、12月28日にThe AI MusicpreneurとPrompted Musicが確認したCoolioさんの公式YouTubeチャンネルの投稿、12月28日にYnetとIsrael National Newsが報じたイスラエルKanのユーロビジョン2027応募規則、そして12月26日に日本コロムビアグループが発表した聖飢魔Ⅱのミュージックビデオです。</p>
+<p>3つは、それぞれ違う立場の「公式」です。1つ目は、亡くなったアーティストの名前で、遺産管理団体が動かすチャンネル。2つ目は、国の代表曲を選ぶ公共放送の応募規則。3つ目は、レーベルが自ら発表する作品です。共通するのは、名前が公式だからといって、その中身がどう作られたかが分かるとは限らないという点です。誰が決めて、どこに表示され、どこまでが確認された事実なのかを、順に見ていきます。</p>
+
+<h4>2. Coolioの公式YouTubeチャンネル — 故人の名前で、だれが何を上げているか</h4>
+<p>Digital Music NewsのAshley King記者が12月27日付で報じたのは、Coolioさんの公式YouTubeチャンネルに上がるAI関連のコンテンツです。発端はRedditのスレッドでした。ファンの一部はアカウントが乗っ取られたと疑い、別のファンはCoolioさんのSpotifyのページでも同じようなことが起きていると指摘しています。乗っ取りの証拠は見つかっていません。チャンネルはCoolioさんの遺産管理団体と、長年のマネジメントチームが管理していると記事は伝えています。</p>
+<p>チームを率いるのは、Coolioさんのマネージャーでサックス奏者のJarez Posey氏です。2026年7月6日のTMZの報道（裁判資料）では、遺産の運営を担うJarel Posey氏が、銀行口座に24,385.60ドルあると報告したとされています。あわせて約14万ドルの州税・連邦税、女性Randa Davis氏からの約17万3,000ドルの債権請求、約1,400ドルの医療費の負債が挙がりました。HotNewHipHopは2023年4月、Coolioさんに遺言がなく、ラスベガスの判事がPosey氏を遺産の特別管理人に選んだと報じています。</p>
+<p>Digital Music Newsは、こうした投稿の背景に遺産の負債があるとみています。記事は「遺産管理団体は、アルゴリズムの反応を得るために、低工数のAI支援コンテンツへ意図的に移っているように見える」と書きました。これは同紙の見方で、遺産管理団体やPosey氏、YouTubeは記事に対してコメントしていません。同紙は、チャンネルの紹介文や動画の説明文が、公式のグッズ販売、チャンネルメンバーシップ、Posey氏自身のジャズのYouTubeチャンネルへ視聴者を案内している点も挙げています。</p>
+<p>具体的には、スピードを上げた版やオーケストラ版の「Gangsta's Paradise」などが、古いボーカルステムにAIのビジュアルや汎用の伴奏を重ねて出されています。ファンの多くは、金もうけのための失礼な行為だと批判したと同紙は伝えました。一方で、Coolioさんが亡くなる前に9枚目のスタジオアルバムを約75%まで完成させていたこと、遺作アルバム「Long Live Coolio」の発表が延期され続けていることも触れています。2023年には「TAG 'You It'」（Too $hort、DJ Wino）と「A Star Is Born」（Treach、MC Shan、DJ Wino）が公式の追悼シングルとして発表されました。</p>
+
+<h4>3. ラベルが付いたShortsと、付かなかった「Reimagined」</h4>
+<p>「Gangsta's Paradise: Reimagined」として7月30日に上がったのは、Lo-Fi、Acoustic、Cinematicの3版です。Cinematicの説明文は「an epic orchestral reimagining」とあり、AIへの言及はありません。Prompted Musicが12月28日に確認した再生回数は、Lo-Fiが9,884回、Cinematicが5,839回、Acousticが5,126回でした。元の公式の4Kミュージックビデオは、同じ日に322,849,331回です。</p>
+<p>YouTubeの「Made with AI」ラベルは、Shortsの側に付いていました。Prompted Musicがチャンネルの新しいShorts 14本を12月28日に調べたところ、6本にラベルがありました。内容は、鉛筆デッサン風のトリビュート3本、架空の「Gangsta's Paradise」ボードゲーム、スニーカーのコンセプトコレクション、「What If Coolio Lived 5 Different Lives?!」です。その説明文には「Created as a fictional AI-art tribute celebrating the legendary Coolio」とあります。The AI Musicpreneurも同じ6本を数え、ラベルの付いた6本の再生回数は570〜2,365回でした。11月2日と11月8日に上がった新しい鉛筆デッサン風のShorts 2本には、ラベルがありません。新しい通常投稿8本にも、ラベルは付いていません。</p>
+<p>逆の向きの投稿もあります。2026年10月23日に公開された「Power In My Soul」は、説明文に「REAL COOLIO VOCALS. NO AI VOCALS. NO VOICE CLONING.」と書いています。ただし、この記載を裏付ける独立した確認は見つかっていないと両社はしています。</p>
+<p>YouTubeのヘルプページは、実在の人物に似せた生成AIのコンテンツや、実質的にAIで改変したコンテンツの開示を作成者に求めています。その中には「音楽を動画の主役にする」コンテンツも含まれます。開示はアップロード時に作成者が行います。2026年5月27日のYouTubeのブログによれば、作成者が申告せず、YouTubeのシステムが実写的なAIの使用を検知した場合も、自動でラベルが付きます。ラベルは、AIが関わったことの手がかりになりますが、ラベルがないことはAIを使っていない証拠になりません。Prompted Musicも「ラベルはAIが関わったことを示すが、ラベルがないことは示さない」と書いています。</p>
+<p>The AI Musicpreneurは、遺産や関係者がAIの関与を説明した例として、Princeの遺産が「Calabama」でAIを疑われたときにホーン奏者3人の名前を公表した件と、Eva Cassidyさんのレーベルが、古いテープから声をAIで取り出しただけだと説明した件を挙げました。</p>
+
+<h4>4. イスラエルKan — 全曲AIは不可、AIボーカルは可</h4>
+<p>イスラエルの公共放送Kanは12月28日の午前、ユーロビジョン2027に送る代表曲の応募を開きました。本大会は2027年5月にブルガリアのブルガスで開かれます。Ynet（Ran Boker記者）とIsrael National Newsが同日、規則の内容を報じています。</p>
+<p>AIの扱いをYnetは、全曲をAIで作った曲は禁止するが、制作の過程でAIツールを使うことは申告すれば認めると伝えています。Israel National Newsは、審査を匿名で行うため、応募音源では自分の声も、身元が分かる声も使えないとしたうえで、AI生成のボーカルは認められると書いています。人が歌う代わりにAIの声を使うことが、選考の公平さを保つ手段として受け入れられた形です。</p>
+<p>応募の条件は、締め切りが2027年2月1日、1人の作詞者が書けるのは2曲まで、曲は3分以内、歌詞にはヘブライ語を4行以上入れることです。Ynetは、ヘブライ語の要件が前年の2倍に引き上げられたと伝えました。</p>
+<p>規則に違反した作詞者には、5万シェケルの補償を求める条項が新しく設けられました。Kanが損害を立証する必要はないとYnetは書いています。この条項はAI利用だけを対象にした罰則ではありません。あわせてKanは、歌詞・メロディー・アレンジの変更を作家の負担で求めることができ、従わなければ失格、異議申し立ての仕組みはなく、理由を示さずに応募を拒否することもできるとしています。過去2年にイスラエルのユーロビジョン楽曲の作成に関わった人物は応募できない「Keren Peles条項」も残り、イスラエルに応募した作詞者はほかの国を代表できないとされました。</p>
+<p>選考は、Kanの音楽局長Barak Itzkovitch氏が議長を務める専門委員会が1次審査で最大約40曲まで絞り、最終選考委員会が代表曲を決めます。イスラエルの曲は3月の特別番組で発表され、代表歌手は「The Next Star for Eurovision」で選ばれます。ただし、Kanが全曲AIの禁止をどう確認するのか、どれだけ人間が関われば「全曲AI」に当たらないのかは、どちらの報道も説明していません。</p>
+
+<h4>5. ユーロビジョン2027、国ごとに分かれたAIの線</h4>
+<p>ユーロビジョン全体で共通のAI規則はなく、各国の放送局が独自に定めています。ESCTodayが2026年10月に伝えたところでは、作詞におけるAIの扱いに統一ルールはありません。The AI Musicpreneurは12月28日、9局の規則を比べました。</p>
+<p>AIを一部認めるのは、イスラエル、ルーマニア、マルタ、ノルウェー、イタリアの5局です。中身は同じではありません。マルタのPBSは補助的な役割に限ってAIを認め、応募者は使った量を申告します。ルーマニアのTVRはAIを補助ツールとして認めますが、AIボーカルは失格です。ノルウェーのNRKは完全にAIで作った曲を断り、AIツールは認めますが、約1,500曲の応募の中に30〜50曲のAI曲があったと報じられました。イタリアのサンレモは、人間の寄与を置き換え、改変し、歪めるAIを禁じ、RAIはあらゆる技術で確認できるとしています。</p>
+<p>AIで作った曲を認めないのは、ドイツ、ギリシャ、アルバニアです。ドイツは「AIを使って作られた曲は認めない」とし、ギリシャのERTはAIに代表曲を作らせることを認めず、アルバニアのRTSHはあらゆる形のAIを禁じています。スウェーデンのSVTは作成方法の規則は設けておらず、人間が歌うことだけを求めています。2028年までに規則を見直す予定です。</p>
+<p>同じAIボーカルでも、イスラエルでは認められ、ルーマニアでは失格になります。複数の国に曲を送る作詞者は、応募する前に各国の規則を確認する必要があります。</p>
+
+<h4>6. 日本コロムビアと聖飢魔Ⅱ — 全編生成AIのミュージックビデオ</h4>
+<p>日本コロムビアグループ（NCG、代表取締役社長：佐藤俊介、本社：東京都渋谷区）は2026年12月26日18時、聖飢魔Ⅱの楽曲「押忍-Os-」の活動絵巻／ミュージックビデオを、全編で生成AIを活用して制作・公開したと発表しました。楽曲は12月17日から配信されている「ストリートファイター6」の新コスチューム「メカ本田」のテーマソングです。ビデオは聖飢魔Ⅱの公式YouTubeチャンネルに上がっています。</p>
+<p>作品は、すべてをテクノロジーに委ねたディストピアの東京を舞台に、人々が「押忍」の掛け声で自らの身体と声を取り戻していく物語です。重厚で実写的な生成映像を軸に、往年のゲーム機を思わせる8bitと16bitのピクセルアートの演出を随所に織り交ぜています。デーモン閣下のコメントによれば、作品の中には「2085」という年号も出てきます。</p>
+<p>NCGの発表は、制作体制を役割ごとに分けて示しています。企画・脚本はNCGのCCO（チーフクリエイティブオフィサー）の青木俊樹氏（AoKi¹⁰⁴）、制作進行は井上食堂氏、ディレクションはaicreataro氏、映像生成はSEIIIRU氏とLUCY氏、振付はZETO氏です。映像制作はNCG ENTERTAINMENTで、Creative Director／ProducerはAoki Toshiki氏、Assistant ProducerはMorisaki Mikio氏、Executive ProducerはImai Kazuyoshi氏が務めました。楽曲はPerformer・ArrangerがSEIKIMAⅡ、作詞がH.E. DEMON KAKKA、作曲がS.G. LUKE TAKAMURA、Mixing EngineerがMitsunori Tamanoi氏です。</p>
+<p>使用したAIツールの名前、制作にかかった期間、費用は公表されていません。SLOP TV Newsは、この3点が発表に含まれていないと指摘しています。NCGは、AIエンターテインメントのパートナークリエイターを募集し、法人向けの制作やタイアップの相談をNCG ENTERTAINMENTで受け付けています。</p>
+
+<h4>7. 「AIが自動でつくったものではない」— チームのクレジット</h4>
+<p>青木氏は発表の中で、「この作品はAIが自動でつくったものではありません。ディレクター、AIアーティスト、振付師。それぞれの持ち場で、全員が想いを重ねてつくり上げたチームの作品です」と述べました。あわせて、AIで映像をつくる自分たちがあえてこの世界を描いた理由として、「どれだけ技術が進んでも、最後に心を動かすのは人間の身体と声だと信じているからです」と書いています。</p>
+<p>全編が生成AIの映像でも、クレジットは「AIがひとりで作った」とは書かれていません。企画、脚本、ディレクション、映像生成、振付、制作進行というように、人間の役割が分けて書かれています。Coolioさんのチャンネルのように、だれが何を理由に上げたのかが見えにくい場所がある一方で、レーベルの発表では、役割の分担がそのまま公開の説明になっていました。</p>
+
+<h4>8. 3つの動きを並べる</h4>
+<div class="table-scroll">
+<table class="art-table" style="min-width:760px;">
+  <tr><th>動き</th><th>誰が・いつ</th><th>何をしたか・何が変わるか</th><th>制作側が確認する点</th></tr>
+  <tr><td>Coolio公式YouTubeチャンネルのAI投稿</td><td>Coolioさんの遺産管理団体と長年のマネジメントチーム（Jarez Posey氏が率いる）／Digital Music Newsが12月27日、The AI MusicpreneurとPrompted Musicが12月28日確認</td><td>古いボーカルステムにAIのビジュアルや汎用の伴奏を重ねた「Gangsta's Paradise: Reimagined」3版（7月30日）にAIラベルなし。新しいShorts 14本中6本に「Made with AI」ラベル</td><td>公式チャンネルの新しい投稿が新しい録音とは限らない。クレジット、説明文、AIラベルを見て、だれが管理しているかを確かめる</td></tr>
+  <tr><td>イスラエルKanのユーロビジョン2027応募規則</td><td>イスラエルの公共放送Kan／12月28日に公表、締め切りは2027年2月1日</td><td>全曲をAIで作った曲は禁止。制作中のAIツールは申告すれば可。匿名審査のためAIボーカルは可。ヘブライ語4行以上、規則違反は5万シェケル</td><td>国ごとに規則が違う。ルーマニアはAIボーカルで失格、イタリアは人間の寄与を置き換えるAIを禁止。締め切りと申告欄を確認する</td></tr>
+  <tr><td>聖飢魔Ⅱ「押忍-Os-」の全編生成AI MV</td><td>日本コロムビアグループ（NCG）／12月26日18時に公開、楽曲は12月17日配信</td><td>企画・脚本から映像生成、振付まで生成AIを使ったミュージックビデオ。CCOの青木俊樹氏、ディレクター、AIアーティスト、振付師、制作進行のクレジットを分けた。使用ツールは非公表</td><td>生成AIを使った映像でも、企画・脚本・ディレクション・映像生成・振付など、人間の役割を分けてクレジットに書く</td></tr>
+</table>
+</div>
+<p class="table-src">出典：Digital Music News（2026.12.27）、The AI Musicpreneur（2026.12.28）、Prompted Music（2026.12.28）、Ynet（2026.12.28）、Israel National News（2026.12.28）、日本コロムビアグループ（2026.12.26）、SLOP TV News（2026.12.28）。</p>
+<p>3つを並べると、「公式」という言葉が指している範囲がそれぞれ違います。Coolioさんのチャンネルは、亡くなった本人の名前で遺産管理団体が動かしています。Kanの規則は、国の代表曲を選ぶ手続きの側が作った条件です。聖飢魔Ⅱのビデオは、レーベルが作ったことと、チームの誰が何をしたかをセットで発表しています。制作する側にとっては、自分の名前で公開するとき、だれが何をしたかを説明できる形にしておくことが手がかりになります。</p>
+
+<h4>9. 数字で見る — 14本中6本、5万シェケル、12月26日</h4>
+<div class="stat-row">
+  <div class="stat"><b>14本中6本</b><span>Coolioさんの公式チャンネルの新しいShortsのうち、YouTubeの「Made with AI」ラベルが付いていた数（12月28日時点）。新しい通常投稿8本には付いていません</span></div>
+  <div class="stat"><b>5万シェケル</b><span>イスラエルKanのユーロビジョン2027応募規則で、違反した作詞者に求める補償額。Kanが損害を立証する必要はなく、AI利用だけを対象にしたものではありません</span></div>
+  <div class="stat"><b>2026年12月26日</b><span>日本コロムビアグループが聖飢魔Ⅱ「押忍-Os-」の全編生成AIによるミュージックビデオを公開した日（18時）。楽曲の配信は12月17日からです</span></div>
+</div>
+<p class="table-src">出典：Prompted Music・The AI Musicpreneur（2026.12.28）、Ynet（2026.12.28）、日本コロムビアグループ（2026.12.26）</p>
+
+<h4>10. エンジニアとクリエイターの実務 — 公式の名前で出る作品に、AIの関与をどう残すか</h4>
+<div class="engineer">
+  <div class="eng-label">AUDIOGUYS ENGINEER'S VIEW</div>
+  <p>今週の3つは、制作の現場では「公式の名前で出る作品に、AIの関与をどう記録し、どう示すか」につながります。</p>
+  <p>第一に、亡くなったアーティストや遺産管理のアカウントを見るときです。公式チャンネルの新しい投稿が、新しい録音とは限りません。クレジット、説明文、AIラベルを見て、古いボーカルステムを使った再編集かどうかを確かめます。自分の作品を残す立場なら、生前に「だれが、何を、どの名前で公開できるか」を書き残しておきます。Coolioさんは遺言を残しておらず、裁判所が遺産の管理者を決めました。</p>
+  <p>第二に、映像のクレジットです。全編が生成AIでも、企画・脚本・ディレクション・映像生成・振付・制作進行を分けて書くことができます（NCGの例）。使用したAIツール、プロンプト、素材、日付を制作メモに残します。ツール名を公表するかは別の判断ですが、社内の記録は残しておきます。</p>
+  <p>第三に、ラベルの読み方です。YouTubeの「Made with AI」は、作成者の申告と、2026年5月からの自動判定で付きます。ラベルがあることはAIが関わった手がかりになりますが、ラベルがないことはAIを使っていない証拠になりません。書き出し前の申告と、ファイルの中の来歴データ（C2PAなど）をそろえます。</p>
+  <p>第四に、コンテストや公募に出すときです。国や主催者で規則が違います。イスラエルKanは全曲AI不可・AIボーカル可、ルーマニアTVRはAIボーカルで失格、イタリアのサンレモは人間の寄与を置き換えるAIを禁じています。応募規約で「全曲AI」の線引きと申告欄を読み、プロジェクトファイル、修正履歴、プロンプトといった制作の記録を求められたら出せるようにします。</p>
+  <p>第五に、ミュージックビデオのクレジット欄です。映像の生成にAIを使った場合も、編集・ミックス・マスタリング・振付といった人間の役割をクレジットに残します。依頼する側も、発注書に使用ツールと役割分担を書いておくと、公開後の説明が楽になります。</p>
+  <p class="sig">技術検収 · AUDIOGUYS エンジニアチーム</p>
+</div>
+
+<ul class="check">
+  <li>公式チャンネルの新しい投稿は、クレジット・説明文・AIラベルを確認し、古い音源の再編集かどうかを見たか</li>
+  <li>生成AIを使った映像や音源の制作メモ（ツール、プロンプト、素材、日付）と、クレジットの役割分担を残したか</li>
+  <li>応募や公募の規則で、全曲AIの禁止、AIボーカルの扱い、申告の条件を確認したか</li>
+</ul>
+
+<h4>11. 注意したいこと</h4>
+<ul class="check">
+  <li>Coolioさんは2022年9月28日に死去（TMZ）。Digital Music Newsの12月27日の記事は、Redditで指摘されたAI関連コンテンツの増加を報じたもの。遺産管理団体、Jarez Posey氏、YouTubeからコメントは得られていない。記事は「遺産管理団体が、アルゴリズムの反応を狙って低工数のAI支援コンテンツへ意図的に移ったように見える」としているが、これは同紙の見方で、確認された事実ではない。</li>
+  <li>アカウントは遺産管理団体と長年のマネジメントチームが管理し、マネージャーでサックス奏者のJarez Posey氏が率いる（Digital Music News）。2026年7月6日のTMZの報道（裁判資料）では、遺産の運営を担うJarel Posey氏が、銀行口座に24,385.60ドル、約14万ドルの州税・連邦税、女性Randa Davis氏からの約17万3,000ドルの債権請求、約1,400ドルの医療費を報告したとされる。HotNewHipHopは2023年4月、Coolioさんに遺言がなく、ラスベガスの判事がPosey氏を遺産の特別管理人に選んだと報じた。</li>
+  <li>「Gangsta's Paradise: Reimagined」は7月30日に上がったLo-Fi、Acoustic、Cinematicの3版。Cinematicの説明文は「an epic orchestral reimagining」で、AIへの言及はない。12月28日時点の再生回数はPrompted MusicがLo-Fi 9,884回、Cinematic 5,839回、Acoustic 5,126回と確認（The AI Musicpreneurは5,122〜9,880回と表記）。元の公式4Kミュージックビデオは同日322,849,331回。</li>
+  <li>12月28日に確認された新しいShorts 14本のうち6本に「Made with AI」ラベル（Prompted MusicとThe AI Musicpreneurが同じ数を確認）。中身は鉛筆デッサン風のトリビュート3本、架空の「Gangsta's Paradise」ボードゲーム、スニーカーのコンセプトコレクション、「What If Coolio Lived 5 Different Lives?!」。説明文には「Created as a fictional AI-art tribute celebrating the legendary Coolio」とある。ラベルの付いた6本の再生回数は570〜2,365回。11月2日と11月8日の鉛筆デッサン風Shorts 2本にはラベルがない。新しい通常投稿8本にもラベルがない（The AI Musicpreneur）。</li>
+  <li>「Power In My Soul」は2026年10月23日公開。説明文に「REAL COOLIO VOCALS. NO AI VOCALS. NO VOICE CLONING.」とあるが、独立した確認は見つかっていない（The AI Musicpreneur、Prompted Music）。</li>
+  <li>YouTubeのヘルプページは、実在の人物に似せたAI生成・改変コンテンツの開示を作成者に求め、その中に「音楽を動画の主役にする」コンテンツも含む。開示はアップロード時に行う。2026年5月27日のYouTubeのブログは、作成者が申告せず、システムが実写的なAIの使用を検知した場合に自動でラベルを付けるとし、クリエイターはYouTube Studioで開示の状態を変更できるが、YouTubeの独自ツール（VeoやDream Screen）を使った場合や、C2PAのメタデータが生成AIだけで作られたと示す場合は開示が永久に残るとしている。ラベルがないことはAIを使っていない証拠にならない。The AI Musicpreneurは、Princeの遺産が「Calabama」でAIを疑われたときにホーン奏者3人の名前を公表した件、Eva Cassidyさんのレーベルが古いテープから声をAIで取り出したと説明した件も挙げた。</li>
+  <li>Digital Music Newsは、Coolioさんが死去時に9枚目のスタジオアルバムを約75%まで完成させていたこと、遺作アルバム「Long Live Coolio」が延期され続けていることを伝えている。2023年には「TAG 'You It'」（Too $hort、DJ Wino）と「A Star Is Born」（Treach、MC Shan、DJ Wino）が公式の追悼シングルとして発表された。</li>
+  <li>イスラエルKanの規則は2026年12月28日に公表された。応募締め切りは2027年2月1日、1人の作詞者は2曲まで、曲は3分以内、歌詞にヘブライ語を4行以上（Ynetは前年の2倍と表記）。全曲をAIで作った曲は禁止、制作の過程でAIツールを使うのは申告すれば可（Ynet）。審査を匿名にするため、自分の声や身元が分かる声は使えず、AI生成のボーカルは認められる（Israel National News）。</li>
+  <li>規則に違反した作詞者には5万シェケルの補償を求める条項が新設された。Kanが損害を立証する必要はなく、AI利用だけを狙った条項ではなく規則全体が対象。Kanは歌詞・メロディー・アレンジの変更を作家の負担で求められ、従わなければ失格。異議申し立ての仕組みはなく、Kanは理由を示さずに応募を拒否できる。過去2年にイスラエルのユーロビジョン楽曲の作成に関わった人物は応募できず（「Keren Peles条項」）、イスラエルに応募した作詞者はほかの国を代表できない（Ynet）。</li>
+  <li>1次審査はKanの音楽局長Barak Itzkovitch氏が議長を務める専門委員会が最大約40曲まで絞り、最終選考委員会が代表曲を決める。イスラエルの曲は3月の特別番組で発表され、代表歌手は「The Next Star for Eurovision」で選ばれる（Israel National News）。両報道は、Kanが全曲AIの禁止をどう確認するのか、どれだけ人間が関われば「全曲AI」に当たらないのかを説明していない。Kanの規則ページは読み込みできなかったとThe AI Musicpreneurは記している。</li>
+  <li>ユーロビジョン全体で共通のAI規則はなく、各国の放送局が独自に定めている（ESCToday、2026年10月）。The AI Musicpreneurは9局を比較し、AIを一部認めるのはイスラエル、ルーマニア、マルタ、ノルウェー、イタリアの5局、ドイツ、ギリシャ、アルバニアはAIで作った曲を認めず、スウェーデンは作成方法の規則がないとした。ルーマニアのTVRはAIを補助ツールとして認めるがAIボーカルは失格。ノルウェーのNRKは完全AI曲を断りつつAIツールは認め、約1,500曲の応募の中に30〜50曲のAI曲があったとされた。イタリアのサンレモは人間の寄与を置き換え・改変・歪めるAIを禁じ、RAIはあらゆる技術で確認できるとした。スウェーデンのSVTは人間が歌うことだけを求め、2028年までに規則を見直す予定とした。</li>
+  <li>日本コロムビアグループ（NCG、代表取締役社長：佐藤俊介、本社：東京都渋谷区）は2026年12月26日18時、聖飢魔Ⅱ「押忍-Os-」の活動絵巻／Music Videoを全編生成AIを活用して制作・公開した。楽曲は12月17日から配信されている「ストリートファイター6」の新コスチューム「メカ本田」のテーマソング。ビデオは聖飢魔Ⅱの公式YouTubeチャンネルに公開された。</li>
+  <li>MVは、すべてをテクノロジーに委ねたディストピアの東京を舞台に、人々が「押忍」の掛け声で身体と声を取り戻していく物語。重厚で実写的な生成映像を軸に、8bit・16bitのピクセルアートの演出を織り交ぜた。作中に「2085」という年号が出てくる（デーモン閣下のコメント）。使用したAIツールの名前、制作期間、費用は公表されていない。</li>
+  <li>スタッフは、企画・脚本がNCGのCCO 青木俊樹氏（AoKi¹⁰⁴）、制作進行が井上食堂氏、ディレクションがaicreataro氏、映像生成がSEIIIRU氏とLUCY氏、振付がZETO氏。Creative Director／ProducerはAoki Toshiki氏、Assistant ProducerはMorisaki Mikio氏、Executive ProducerはImai Kazuyoshi氏、映像制作はNCG ENTERTAINMENT。楽曲はPerformer・ArrangerがSEIKIMAⅡ、作詞がH.E. DEMON KAKKA、作曲がS.G. LUKE TAKAMURA、Mixing EngineerがMitsunori Tamanoi氏。青木氏は「この作品はAIが自動でつくったものではありません」と述べ、ディレクター、AIアーティスト、振付師がそれぞれの持ち場で作ったチームの作品だと位置づけた。NCGはAIエンターテインメントのパートナークリエイターを募集し、法人向けの制作やタイアップの相談をNCG ENTERTAINMENTで受け付けている。</li>
+</ul>
+
+<div class="sources"><b>出典</b><a href="https://www.digitalmusicnews.com/2026/12/27/coolio-youtube-account-ai-slop/" target="_blank" rel="noopener">Digital Music News「What the Heck Happened to Coolio's YouTube Account? Late Rapper's Channel Overridden with 'AI Slop'」（2026.12.27）</a>、<a href="https://www.aimusicpreneur.com/ai-music-news/coolio-ai/" target="_blank" rel="noopener">The AI Musicpreneur「Coolio's official channel is posting AI-assisted music. Who runs it, according to DMN?」（2026.12.28）</a>、<a href="https://www.promptedmusic.com/news/coolio-official-channel-ai-assisted/" target="_blank" rel="noopener">Prompted Music「Coolio's official YouTube channel is posting AI-labeled Shorts and 'Gangsta's Paradise: Reimagined' uploads」（2026.12.28）</a>、<a href="https://www.tmz.com/2026/07/06/coolio-left-behind-6-figure-debt/" target="_blank" rel="noopener">TMZ「Late Rapper Coolio Left Behind 6-Figure Debt」（2026.7.6）</a>、<a href="https://www.hotnewhiphop.com/668981-coolio-manager-estate-no-will" target="_blank" rel="noopener">HotNewHipHop「Coolio's Longtime Manager Takes Over His Estate With No Will In Sight」（2023.4.30）</a>、<a href="https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/" target="_blank" rel="noopener">YouTube「Improving AI labels for viewers and creators」（2026.5.27）</a>、<a href="https://support.google.com/youtube/answer/14328491?hl=en" target="_blank" rel="noopener">YouTube Help「Disclosing use of generative AI content」</a>、<a href="https://www.aimusicpreneur.com/ai-music-news/eurovision-2027-ai-rules-israel-kan/" target="_blank" rel="noopener">The AI Musicpreneur「Israel bars fully AI Eurovision 2027 songs but allows disclosed AI tools and AI vocals」（2026.12.28）</a>、<a href="https://www.promptedmusic.com/news/israel-eurovision-2027-ai-rules/" target="_blank" rel="noopener">Prompted Music「Israel bars fully AI songs from its Eurovision 2027 selection, but allows AI vocals」（2026.12.28）</a>、<a href="https://www.ynetnews.com/culture/article/hy4igqkgme" target="_blank" rel="noopener">Ynet「More Hebrew, less AI: Israel tightens Eurovision 2027 song submission rules」（2026.12.28）</a>、<a href="https://www.israelnationalnews.com/news/439753" target="_blank" rel="noopener">Israel National News「Eurovision 2027: Israel requires Hebrew lyrics, allows AI-assisted vocal recording」（2026.12.28）</a>、<a href="https://www.columbia.co.jp/press/details/20261226" target="_blank" rel="noopener">日本コロムビアグループ「聖飢魔Ⅱ『押忍-Os-』の全編生成AI活用MVを制作」（2026.12.26）</a>、<a href="https://www.youtube.com/watch?v=KTKNFUpieBk" target="_blank" rel="noopener">聖飢魔Ⅱ「押忍 -Os-」活動絵巻／Music Video（YouTube）</a>、<a href="https://sloptvnews.com/seikima-ii-ai-music-video-nippon-columbia/" target="_blank" rel="noopener">SLOP TV News「Nippon Columbia made a Seikima-II music video entirely with AI」（2026.12.28）</a></div>
+<div class="mag-cta">次回は、1月1日から動き出すカリフォルニアAI透明性法のプラットフォーム義務と、1月4日に施行される韓国KOMCAの新基準を、施行後の最初の動きとして追います。</div>
+<div class="hashtags">#AI音楽 #生成AI #AUDIOGUYS</div>
+        ]]></content:encoded>
+    </item>
+    <item>
+      <title>第28回 ハモリとダブリング — 主旋律を消さずに厚みを足す</title>
+      <link>https://audioguys.jp/articles/column-28-harmony-doubling-vocal-thickness/</link>
+      <guid isPermaLink="true">https://audioguys.jp/articles/column-28-harmony-doubling-vocal-thickness/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>音響コラム</category>
+      <description>『バランス・エンジニアの手帖』第28回。ハモリとダブリングで厚みを足す前に、役割・音程・定位・レベルを分け、主旋律の席を空ける手順を整理します。AIボーカルと分離ステムで均一な声を扱うときの注意も添えます。</description>
+      <enclosure url="https://audioguys.jp/assets/og/column-28-harmony-doubling-vocal-thickness.png" type="image/png" length="0" />
+      <content:encoded><![CDATA[<figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ハモリとダブリング。左は主旋律・ハモリ・ダブリング・アッドリブの4つの役割を分けるパネル、右はセンターの主旋律と左右のハモリ・ダブリングの定位イメージ、下段にモノラルで確認する手順とAIボーカル・分離ステムの注意をまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">ハモリとダブリング — 主旋律を消さずに厚みを足す</text>
+
+      <rect x="40" y="32" width="300" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">① 4つの役割を分ける</text>
+
+      <rect x="52" y="56" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="71" font-size="8" font-weight="700" fill="#2F5D50">主旋律（リード）</text>
+      <text x="322" y="71" font-size="7.5" fill="#68746E" text-anchor="end">センター・0 dB・いちばん前</text>
+
+      <rect x="52" y="80" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="95" font-size="8" font-weight="700" fill="#2F5D50">ハモリ</text>
+      <text x="322" y="95" font-size="7.5" fill="#68746E" text-anchor="end">左右20〜40%・−3〜−6 dB・3度/6度</text>
+
+      <rect x="52" y="104" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="119" font-size="8" font-weight="700" fill="#2F5D50">ダブリング</text>
+      <text x="322" y="119" font-size="7.5" fill="#68746E" text-anchor="end">左右60〜100%・−6〜−10 dB・別テイク</text>
+
+      <rect x="52" y="128" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="143" font-size="8" font-weight="700" fill="#2F5D50">アッドリブ</text>
+      <text x="322" y="143" font-size="7.5" fill="#68746E" text-anchor="end">左右へ・−6 dB以下・合いの手</text>
+
+      <text x="52" y="163" font-size="7.5" fill="#68746E">同じ定位・同じ音量に置くと、主旋律が埋もれる。</text>
+      <text x="52" y="175" font-size="7.5" fill="#2F5D50">センターは主旋律のもの。足す前に置き場所を決める。</text>
+
+      <rect x="352" y="32" width="328" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="364" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">② 定位のイメージ — 左右とレベルで席を空ける</text>
+
+      <rect x="362" y="60" width="86" height="32" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="405" y="73" font-size="7" font-weight="700" fill="#2F5D50" text-anchor="middle">ダブリング L</text>
+      <text x="405" y="85" font-size="6.6" fill="#68746E" text-anchor="middle">−6〜−10 dB</text>
+
+      <rect x="458" y="54" width="124" height="44" rx="3" fill="#2F5D50"/>
+      <text x="520" y="72" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">主旋律（リード）</text>
+      <text x="520" y="86" font-size="7.2" fill="#E8F0EC" text-anchor="middle">センター · 0 dB</text>
+
+      <rect x="592" y="60" width="86" height="32" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="635" y="73" font-size="7" font-weight="700" fill="#2F5D50" text-anchor="middle">ダブリング R</text>
+      <text x="635" y="85" font-size="6.6" fill="#68746E" text-anchor="middle">−6〜−10 dB</text>
+
+      <rect x="386" y="106" width="112" height="26" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="442" y="122" font-size="7" font-weight="700" fill="#2F5D50" text-anchor="middle">ハモリ L・−3〜−6 dB</text>
+
+      <rect x="526" y="106" width="112" height="26" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="582" y="122" font-size="7" font-weight="700" fill="#2F5D50" text-anchor="middle">ハモリ R・−3〜−6 dB</text>
+
+      <text x="364" y="147" font-size="7.3" fill="#68746E">左右は目安。センターは主旋律のもの。</text>
+      <text x="364" y="159" font-size="7.3" fill="#68746E">ハモリは3度・6度。ダブリングは別テイクで。</text>
+      <text x="364" y="171" font-size="7.3" fill="#2F5D50">主旋律の明るさを残し、ダブは150〜200Hzから下を切る。</text>
+
+      <text x="40" y="198" font-size="8.5" fill="#2F5D50">③ モノラルと小さな音量で通して聴く — 歌詞が聞こえるか、主旋律が前に出ているか</text>
+      <text x="40" y="214" font-size="8" fill="#68746E">AIボーカルのハモリとダブリングは均一。ピッチを数セント、タイミングを10〜25msずらして揺れを足す。</text>
+      <text x="40" y="230" font-size="8" fill="#68746E">AIの残響は二重にしない。分離ステムはモノラルで確かめ、元の無加工ファイルは別名で保存（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="ハモリとダブリング。左は4つの役割と定位・レベルのパネル、右は帯域と確認手順をまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+      <text x="14" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">ハモリとダブリング — 主旋律を消さずに厚みを足す</text>
+      <text x="14" y="29" font-size="8" fill="#7E6C4F">4つの役割を分け、主旋律の席を空ける</text>
+
+      <rect x="12" y="38" width="150" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="18" y="49" font-size="7.5" font-weight="700" fill="#2F5D50">① 4つの役割</text>
+      <rect x="18" y="54" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="65" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">主旋律：センター・0 dB</text>
+      <rect x="18" y="72" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="83" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">ハモリ：左右20〜40%・−3〜−6 dB</text>
+      <rect x="18" y="90" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="101" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">ダブ：左右60〜100%・−6〜−10 dB</text>
+      <rect x="18" y="108" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="119" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">アッドリブ：合いの手・−6 dB以下</text>
+      <text x="18" y="138" font-size="6.4" fill="#68746E">同じ定位・同じ音量に置くと埋もれる</text>
+      <text x="18" y="151" font-size="6.4" fill="#2F5D50">センターは主旋律のもの</text>
+
+      <rect x="170" y="38" width="158" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="178" y="49" font-size="7.5" font-weight="700" fill="#2F5D50">② 定位と帯域</text>
+      <text x="178" y="62" font-size="6.6" font-weight="700" fill="#2F5D50">主旋律　センター・0 dB</text>
+      <text x="178" y="74" font-size="6.4" fill="#68746E">ダブL/R　左右60〜100%・−6〜−10 dB</text>
+      <text x="178" y="86" font-size="6.4" fill="#68746E">ハモリL/R　左右20〜40%・−3〜−6 dB</text>
+      <text x="178" y="98" font-size="6.4" fill="#68746E">アッドリブ　左右・−6 dB以下</text>
+      <line x1="178" y1="104" x2="322" y2="104" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="178" y="116" font-size="6.4" fill="#9D4F39">主旋律の明るさ 2〜5kHz を残す</text>
+      <text x="178" y="128" font-size="6.4" fill="#68746E">ダブは150〜200Hzから下を切る</text>
+      <text x="178" y="140" font-size="6.4" fill="#68746E">ハモリは少し暗く、3度・6度</text>
+      <text x="178" y="152" font-size="6.4" fill="#68746E">モノラルで歌詞を確かめる</text>
+
+      <text x="14" y="171" font-size="7.2" fill="#2F5D50">役割を分け、主旋律を消さずに厚みを足す。</text>
+      <text x="14" y="183" font-size="7.2" fill="#68746E">AIは揺れを足し、残響は二重にしない（模式図）。</text>
+    </svg><figcaption>図28　左は主旋律・ハモリ・ダブリング・アッドリブの4つの役割と定位・レベルの目安。右はセンターの主旋律と左右のハモリ・ダブリングの配置イメージで、主旋律の明るさを残し、ダブリングは低域を切ることを示す。下段にモノラルで通して聴く手順と、AIボーカル・分離ステムの注意をまとめる。</figcaption></figure>
+<p class="modal-lead"><p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p></p>
+
+<p>前回は、ピッチとタイミングの補正を扱いました。残す線を決めてから、外れとアタックだけを直す。そうして整えた主旋律に、次は厚みを足したくなります。ハモリを重ね、同じメロディーを何本も重ねる。ところが、足すほど主旋律の言葉が遠くなり、サビで何を歌っているのか分からなくなることがあります。</p>
+<p>厚みは、足し算で増やすものではありません。主旋律の席を先に決め、その周りに置く場所を分ける作業です。今回は、ハモリとダブリングを、役割・音程・定位・帯域の順に整理します。</p>
+
+<h4>厚みを足す前に、4つの役割を分ける</h4>
+<p>ボーカルのトラックが増えてきたら、まず4つの役割に分けます。1つ目は主旋律（リード）です。歌詞を運び、いちばん前に立つ声。センターに置き、ほかの声より大きくします。2つ目はハモリ。主旋律と違う音程を歌い、その声を下から支えます。3つ目はダブリング。同じメロディーを、別のテイクで重ねる声です。4つ目はアッドリブ。合いの手や掛け声で、フレーズの間を埋めます。</p>
+<p>この4つを、同じ音量・同じ定位で置くと、主旋律は埋もれます。役割が違えば、レベルも定位も、掛ける処理も変わります。どれが主旋律で、どれが厚みなのかを先に決めておけば、何本重ねても歌の中心は残ります。</p>
+
+<h4>ハモリ — 音程は3度と6度から選ぶ</h4>
+<p>ハモリは、主旋律の上か下に、違う音を当てる声です。定番は3度と6度。コードに含まれる音を選び、主旋律と半音でぶつかる音は避けます。迷ったら、曲のコード進行を見ながら、主旋律のすぐ隣ではなく、2つ上か下の音を探します。</p>
+<p>声域も確認します。主旋律の上の3度に置くと高くなりすぎるときは、下の3度か6度にします。同じ音程を重ねるユニゾンは、ハモリではなくダブリングの仲間です。</p>
+<p>歌詞とリズムは、主旋律とそろえます。ハモリが遅れると、言葉が二重に聞こえて、何を歌っているのか分かりにくくなります。母音の立ち上がりだけをそろえ、子音は少し遅れても構いません。</p>
+<p>参考にする曲があるときは、サビでハモリがどの位置にいて、どれくらいの大きさで聞こえるかを確かめます。左右のどちらか一方にだけ寄っている曲も多く、正解は1つではありません。自分の主旋律よりハモリが目立つと思ったら、比率が逆です。</p>
+<p>本数は、2声までを基本にします。3声以上にすると、和音が厚くなる代わりに、主旋律の明るさが消えやすくなります。増やすのは、最後のサビや、曲の盛り上がりだけにします。</p>
+
+<h4>ダブリング — 同じメロディーを、別のテイクで</h4>
+<p>ダブリングは、同じメロディーを2回以上歌い、それを重ねて幅を出す手法です。大事なのは、同じテイクをコピーして重ねても厚みは増えないという点です。波形が同じものを2つ足しても、同じ音が2倍になるだけで、幅は出ません。</p>
+<p>別のテイクを録り、左と右に分けて置きます。目安は、左に60〜100%、右に60〜100%。センターには主旋律を残します。レベルは主旋律より6〜10 dB低くします。ダブリングが主旋律と同じ大きさだと、コーラスに聞こえ、歌詞が二重になります。</p>
+<p>左右に置いた2本は、モノラルで合わせたときに確かめます。2本のタイミングがぴったり同じだと、位相がぶつかって、モノラルで声が痩せることがあります。10〜30ミリ秒ほどの自然なずれは、幅を作る味方になります。逆に、揃えすぎたと感じたら、片方をほんの少しだけ動かします。</p>
+<p>ダブリングの低域は切ります。150〜200 Hzより下は、主旋律とベースに任せます。子音の「サ」「タ」はダブリングのほうが目立つことがあるので、ディエッサーを少し強めに掛けます。リバーブとディレイは、主旋律と同じバスに送ります。別々の残響を掛けると、同じ声が違う部屋にいるように聞こえます。</p>
+
+<h4>帯域と定位 — 主旋律の席を空ける</h4>
+<p>声が重なると、いちばん混むのは明るさの帯域です。主旋律の言葉が立つ2〜5 kHzあたりを、ハモリとダブリングでは少しだけ削ります。ディップを深くしすぎるのではなく、2〜4 dBほどを目安に、主旋律が通る道を作ります。</p>
+<p>ハモリは少し暗くします。ハイシェルフを下げるか、ディエッサーを少し強めに掛けて、主旋律の明るさを先に取っておきます。ダブリングは、低域を切ったうえで、左右に広げます。</p>
+<p>定位の目安は、主旋律がセンター、ハモリが左右20〜40%、ダブリングが左右60〜100%です。センターは主旋律のものです。ハモリまでセンターに置くと、同じ帯域でぶつかり、歌詞が聞き取りにくくなります。</p>
+<p>アッドリブは、フレーズの切れ目やサビの後ろに入れる短い声です。左右へ振り、レベルはハモリよりさらに下げます。主旋律が息を継ぐ場所に短く入れると、歌の流れを止めずに厚みを足せます。</p>
+
+<h4>AI生成ボーカルと分離ステムの場合</h4>
+<p>AI生成のボーカルは、ハモリもダブリングも、声質とタイミングが均一です。別のテイクを重ねても、同じ声が2回鳴っているように聞こえ、幅が出にくくなります。そこは、わずかにピッチを数セントずらす、タイミングを10〜25ミリ秒ずらす、息の量や強弱を変えるなどで、人の揺れを足します。</p>
+<p>AIのハモリを別に生成するときは、主旋律と違う声質にするか、同じ声のままにするかを先に決めます。同じ声のままなら、主旋律との違いは音程だけになるので、定位とレベルで離します。</p>
+<p>AIで作ったハモリを1本のステムから取り出すと、同じ残響が入っていることがあります。そのままダブリングとして重ねると、残響も二重になります。残響は共通のバスで一度だけ掛け直すか、ドライに近い素材を使います。</p>
+<p>分離ステムは、伴奏の残りや位相の乱れが入りやすくなります。モノラルで確かめ、ハモリとダブリングを左右に置いたあとも、センターの主旋律が残っているか、歌詞が聞き取れるかを見ます。伴奏が少ない場所で確かめると、判断しやすくなります。</p>
+<p>元の無加工のダウンロードは、必ず別の名前で残します。生成直後のファイルと、加工後のファイルのどちらを配信に使ったかをメモしておくと、配信会社の審査で制作の記録を求められたときに説明が楽になります。</p>
+
+<h4>進める順番 — 5つのステップ</h4>
+<p>1つ目は、役割を決めること。主旋律、ハモリ、ダブリング、アッドリブの4つに分け、どれをセンターに置くかを決めます。</p>
+<p>2つ目は、音程と歌詞を決めること。ハモリは3度と6度から選び、主旋律とそろえます。</p>
+<p>3つ目は、定位とレベルを仮で決めること。主旋律をセンターに置き、ハモリとダブリングを左右に振り、レベルを下げます。</p>
+<p>4つ目は、帯域を分けること。主旋律の明るさを残し、ハモリを少し暗くし、ダブリングの低域を切ります。</p>
+<p>5つ目は、モノラルと小さな音量で通して聴くこと。歌詞が聞き取れるか、主旋律が前に出ているかを確かめ、足しすぎたら戻します。</p>
+
+<h4>現場で使う3つのチェック</h4>
+<ul class="check">
+  <li>ハモリとダブリングを足す前に、主旋律・ハモリ・ダブリング・アッドリブの役割を分けたか</li>
+  <li>主旋律はセンターに残し、ハモリとダブリングを左右に置き、レベルと帯域で主旋律の席を空けたか</li>
+  <li>モノラルと小さな音量で通して聴き、歌詞が聞き取れるか、厚みが主旋律を消していないかを確かめたか</li>
+</ul>
+<p>厚みは、足すほど良くなるとは限りません。主旋律の言葉が前に出ているかを最初に確かめ、そこからはみ出す厚みは、思い切って下げます。聴く人が覚えているのは、ハモリの本数ではなく、歌の中心です。</p>
+<div class="mag-cta">次回（第29回）は「ディレイの使い方 — 繰り返しで奥行きと厚みを足す」をお届けします。</div>
+<div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ハモリ、ダブリング、ボーカルの定位と帯域処理についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        ]]></content:encoded>
+    </item>
     <item>
       <title>ファイルの中の印を、だれが読むのか — カリフォルニアAI透明性法の1月1日、Sibylle Baier名義の「Feel the Fire」、Suno Spinのリミックス既定</title>
       <link>https://audioguys.jp/articles/california-ai-transparency-provenance-baier-suno-spin/</link>
