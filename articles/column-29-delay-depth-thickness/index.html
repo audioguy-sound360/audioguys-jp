@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第29回。ディレイのタイム・フィードバック・ミックスをテンポに合わせて決め、戻りの帯域とダッキングで歌詞を守りながら、奥行きと厚みを足す手順を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-29-delay-depth-thickness/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-29-delay-depth-thickness/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-29-delay-depth-thickness/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-29-delay-depth-thickness/" />
+  <meta property="og:title" content="第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第29回。ディレイのタイム・フィードバック・ミックスをテンポに合わせて決め、戻りの帯域とダッキングで歌詞を守りながら、奥行きと厚みを足す手順を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-29-delay-depth-thickness.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第29回。ディレイのタイム・フィードバック・ミックスをテンポに合わせて決め、戻りの帯域とダッキングで歌詞を守りながら、奥行きと厚みを足す手順を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-29-delay-depth-thickness.png" />
+  <meta property="article:published_time" content="2026-12-30" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-29-delay-depth-thickness/#article",
+        "headline": "第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す",
+        "description": "『バランス・エンジニアの手帖』第29回。ディレイのタイム・フィードバック・ミックスをテンポに合わせて決め、戻りの帯域とダッキングで歌詞を守りながら、奥行きと厚みを足す手順を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-29-delay-depth-thickness.png"],
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-29-delay-depth-thickness/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す", "item": "https://audioguys.jp/articles/column-29-delay-depth-thickness/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第29回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第29回</span>
+          <h1>第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全10項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">ディレイの3つのつまみ — タイム、フィードバック、ミックス</a></li>
+            <li><a href="#sec-2">フィードバック — 1〜3回で切れるくらいに</a></li>
+            <li><a href="#sec-3">ミックスとセンド — ドライは残す</a></li>
+            <li><a href="#sec-4">戻りの帯域を絞る — ハイパスとローパス</a></li>
+            <li><a href="#sec-5">歌詞を守る — ダッキングとオートメーション</a></li>
+            <li><a href="#sec-6">奥行きと厚みの役割分担 — 短いディレイと長いディレイ</a></li>
+            <li><a href="#sec-7">ボーカル以外にも — スネア、ギター、シンセ</a></li>
+            <li><a href="#sec-8">AI生成ボーカルと分離ステムの場合</a></li>
+            <li><a href="#sec-9">進める順番 — 5つのステップ</a></li>
+            <li><a href="#sec-10">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ディレイの使い方。左はタイム・フィードバック・ミックス・戻りの帯域を決めるパネル、右はドライに続いて375ms、750ms、1125msと繰り返しが小さくなる様子、下段に短いディレイと長いディレイの役割分担、AIボーカルと分離ステムの注意をまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+          <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">ディレイの使い方 — 繰り返しで奥行きと厚みを足す</text>
+
+          <rect x="40" y="32" width="300" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+          <text x="52" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">① 3つのつまみをテンポから決める</text>
+
+          <rect x="52" y="56" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+          <text x="62" y="71" font-size="8" font-weight="700" fill="#2F5D50">ディレイタイム</text>
+          <text x="318" y="71" font-size="7.5" fill="#68746E" text-anchor="end">120BPM：8分250ms／付点8分375ms／16分125ms</text>
+
+          <rect x="52" y="80" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+          <text x="62" y="95" font-size="8" font-weight="700" fill="#2F5D50">フィードバック</text>
+          <text x="318" y="95" font-size="7.5" fill="#68746E" text-anchor="end">1〜3回で切れる程度（20〜35%）。50%超は残響寄り</text>
+
+          <rect x="52" y="104" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+          <text x="62" y="119" font-size="8" font-weight="700" fill="#2F5D50">ミックス（センド）</text>
+          <text x="318" y="119" font-size="7.5" fill="#68746E" text-anchor="end">10〜20%から。元の声はドライのまま</text>
+
+          <rect x="52" y="128" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+          <text x="62" y="143" font-size="8" font-weight="700" fill="#2F5D50">戻りの帯域</text>
+          <text x="318" y="143" font-size="7.5" fill="#68746E" text-anchor="end">ハイパス200〜400Hz／ローパス3〜5kHz</text>
+
+          <text x="52" y="163" font-size="7.5" fill="#68746E">歌詞を二重にしない。ボーカルはドライを残し、センドで返す。</text>
+          <text x="52" y="175" font-size="7.5" fill="#2F5D50">タイムは曲のテンポに同期。迷ったら付点8分から。</text>
+
+          <rect x="352" y="32" width="328" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+          <text x="364" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">② 繰り返しの絵 — 付点8分・フィードバック少なめ</text>
+
+          <line x1="364" y1="128" x2="668" y2="128" stroke="#DCE5DE" stroke-width="1"/>
+          <rect x="372" y="64" width="22" height="64" fill="#2F5D50"/>
+          <text x="383" y="58" font-size="7" font-weight="700" fill="#2F5D50" text-anchor="middle">ドライ</text>
+          <rect x="462" y="80" width="22" height="48" fill="#2F5D50" fill-opacity="0.8"/>
+          <text x="473" y="74" font-size="7" fill="#68746E" text-anchor="middle">375ms</text>
+          <text x="473" y="140" font-size="7" fill="#68746E" text-anchor="middle">L</text>
+          <rect x="552" y="96" width="22" height="32" fill="#C3A46B"/>
+          <text x="563" y="90" font-size="7" fill="#68746E" text-anchor="middle">750ms</text>
+          <text x="563" y="140" font-size="7" fill="#68746E" text-anchor="middle">R</text>
+          <rect x="642" y="110" width="22" height="18" fill="#C3A46B" fill-opacity="0.7"/>
+          <text x="653" y="104" font-size="7" fill="#68746E" text-anchor="middle">1125ms</text>
+          <text x="653" y="140" font-size="7" fill="#68746E" text-anchor="middle">L</text>
+
+          <text x="364" y="154" font-size="7.5" fill="#68746E">戻りはハイパス200〜400Hz、ローパス3〜5kHzで暗く。</text>
+          <text x="364" y="166" font-size="7.5" fill="#68746E">歌っている間はダッキングで2〜4dB下げる。</text>
+          <text x="364" y="178" font-size="7.5" fill="#2F5D50">左右に交互に返すピンポンで、センターの歌詞を守る。</text>
+
+          <text x="40" y="200" font-size="8.5" fill="#2F5D50">③ 短いディレイ（30〜60ms）は厚み、長いディレイ（250〜500ms）は奥行き。リバーブは部屋、ディレイは壁。</text>
+          <text x="40" y="216" font-size="8" fill="#68746E">AIボーカルは残響がすでにある。残響を二重にせず、戻りを暗くして金属的な響きを抑える。</text>
+          <text x="40" y="232" font-size="8" fill="#68746E">分離ステムはモノラルで確かめる。元の無加工ファイルは別名で保存（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="ディレイの使い方。左はタイム・フィードバック・ミックスを決めるパネル、右は付点8分で繰り返しが小さくなる図と戻りの帯域・ダッキングをまとめた模式図" font-family="'Noto Sans JP', sans-serif">
+          <text x="14" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">ディレイの使い方 — 繰り返しで奥行きと厚みを足す</text>
+          <text x="14" y="29" font-size="8" fill="#7E6C4F">テンポに同期し、戻りを暗く、歌詞を守る</text>
+
+          <rect x="12" y="38" width="150" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+          <text x="18" y="50" font-size="7.5" font-weight="700" fill="#2F5D50">① 3つのつまみ</text>
+          <rect x="18" y="55" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+          <text x="87" y="66" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">タイム：120BPM 8分250ms</text>
+          <rect x="18" y="73" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+          <text x="87" y="84" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">タイム：付点8分375ms／16分125ms</text>
+          <rect x="18" y="91" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+          <text x="87" y="102" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">フィードバック：1〜3回（20〜35%）</text>
+          <rect x="18" y="109" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+          <text x="87" y="120" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">ミックス：10〜20%から・ドライ残す</text>
+          <text x="18" y="138" font-size="6.4" fill="#68746E">50%超は残響寄り。歌詞を二重にしない</text>
+          <text x="18" y="151" font-size="6.4" fill="#2F5D50">タイムはテンポに同期。付点8分から</text>
+
+          <rect x="170" y="38" width="158" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+          <text x="178" y="50" font-size="7.5" font-weight="700" fill="#2F5D50">② 繰り返しの絵（付点8分）</text>
+
+          <line x1="178" y1="108" x2="322" y2="108" stroke="#DCE5DE" stroke-width="0.9"/>
+          <rect x="184" y="64" width="14" height="44" fill="#2F5D50"/>
+          <text x="191" y="60" font-size="6" font-weight="700" fill="#2F5D50" text-anchor="middle">ドライ</text>
+          <rect x="236" y="76" width="14" height="32" fill="#2F5D50" fill-opacity="0.8"/>
+          <text x="243" y="72" font-size="6" fill="#68746E" text-anchor="middle">375ms</text>
+          <rect x="284" y="88" width="14" height="20" fill="#C3A46B"/>
+          <text x="291" y="84" font-size="6" fill="#68746E" text-anchor="middle">750ms</text>
+          <text x="243" y="118" font-size="6" fill="#68746E" text-anchor="middle">L</text>
+          <text x="291" y="118" font-size="6" fill="#68746E" text-anchor="middle">R</text>
+
+          <text x="178" y="130" font-size="6.4" fill="#68746E">戻りはHPF 200〜400Hz／LPF 3〜5kHz</text>
+          <text x="178" y="142" font-size="6.4" fill="#68746E">歌っている間はダッキングで2〜4dB下げる</text>
+          <text x="178" y="154" font-size="6.4" fill="#2F5D50">短い30〜60ms＝厚み／長い＝奥行き</text>
+
+          <text x="14" y="172" font-size="7.2" fill="#2F5D50">テンポに合わせ、戻りを暗く。短いディレイは厚み、長いディレイは奥行き。</text>
+          <text x="14" y="184" font-size="7.2" fill="#68746E">AIボーカルは残響を足しすぎない。元の無加工ファイルは別名で保存（模式図）。</text>
+    </svg><figcaption>図29　左はディレイのタイム・フィードバック・ミックスと戻りの帯域を決めるパネル。右はドライに続いて375ms・750ms・1125msと繰り返しが小さくなる様子で、戻りをハイパス200〜400Hz・ローパス3〜5kHzで絞り、左右に交互に返すことを示す。下段に短いディレイと長いディレイの役割分担、AIボーカル・分離ステムの注意をまとめる。</figcaption></figure>
+          <div class="modal-body article-body">
+
+<p class="modal-lead"><p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p></p>
+
+<p>前回は、ハモリとダブリングで声に厚みを足す話をしました。別のテイクを左右に置き、主旋律の席を空ける。同じ考え方は、ディレイにも当てはまります。ディレイは、音を遅らせて繰り返す、いちばん身近な空間の道具です。リバーブと同じように残響を作りますが、はっきりした繰り返しが聞こえる点が違います。</p>
+<p>うっかり掛けると、歌詞が二重に聞こえ、声がぼやけます。うまく掛けると、声の奥に壁ができ、サビに厚みが出ます。今回は、ディレイを、タイム・フィードバック・ミックスの3つに分け、歌詞を邪魔しない置き方を整理します。</p>
+
+<h4 id="sec-1">ディレイの3つのつまみ — タイム、フィードバック、ミックス</h4>
+<p>ディレイで決めるのは、大きく3つです。1つ目はディレイタイム。音が返ってくるまでの時間です。2つ目はフィードバック。返ってきた音をもう一度ディレイに送り、何回繰り返すかを決めます。3つ目はミックス。元の音にどれくらいの量の繰り返しを混ぜるかです。</p>
+<p>主に使うディレイは、テンポに同期させます。曲の速さから音符の長さを計算し、その単位で返します。120 BPMなら1拍は500ミリ秒。8分音符は250ミリ秒、16分音符は125ミリ秒、付点8分音符は375ミリ秒です。90 BPMなら1拍は約667ミリ秒、8分音符は333ミリ秒、付点8分音符は500ミリ秒になります。</p>
+<p>迷ったら、付点8分音符から始めます。元の音に対して繰り返しが少し後ろにずれるので、歌詞に重ならず、リズムにも馴染みやすい長さです。バラードなら4分音符、速い曲や細かいフレーズなら16分音符も候補になります。</p>
+<p>テンポから計算しても、耳で聴くと重く感じたり、軽く感じたりすることがあります。そのときは、計算値を基準にして、音符を8分や付点8分に切り替えるか、テンポ同期のまま少しだけ長さを動かします。計算に合わせるのではなく、曲のグルーヴに合わせます。生演奏のドラムや、テンポが揺れるボーカルでは、グリッドより実際の演奏を基準にします。拍の後ろに少し付く「レイバック」を残したいときは、ディレイもそれをなぞるようにします。</p>
+
+<h4 id="sec-2">フィードバック — 1〜3回で切れるくらいに</h4>
+<p>フィードバックを上げると、繰り返しが長く残ります。20〜35%ほどなら、2〜3回で聞こえなくなります。50%を超えると何度も返り続け、リバーブに近い響きになります。ボーカルに掛けるときは、20〜35%を目安にし、最後の言葉だけを残したいときはオートメーションで量を上げます。</p>
+<p>フィードバックを上げすぎると、前のフレーズの繰り返しが次の歌詞の上に残ります。歌詞が二重に聞こえるのは、たいていこれが原因です。繰り返しの回数を数えるのではなく、歌詞が聞き取れるかどうかで決めます。</p>
+
+<h4 id="sec-3">ミックスとセンド — ドライは残す</h4>
+<p>ディレイは、インサートではなくセンドで送るのが基本です。ボーカル本体はドライのまま残し、別のトラックで返します。インサートで丸ごと掛けると、元の声まで遅れて聞こえ、歌詞がぼやけます。</p>
+<p>センドの量は10〜20%から始めます。最初は少なく感じるくらいがちょうどよく、通して聴くと十分に聞こえます。返ってくる音の音量は、元の声よりはっきり低くします。左右に振る場合は、ピンポンディレイのように左と右に交互に返すと、センターの歌詞を邪魔しません。</p>
+
+<h4 id="sec-4">戻りの帯域を絞る — ハイパスとローパス</h4>
+<p>ディレイのリターンには、EQを掛けます。ハイパスを200〜400Hz、ローパスを3〜5kHzにすると、繰り返しは少し暗く、細くなります。部屋の奥から返ってくる音のように聞こえ、元の声との区別がつきます。</p>
+<p>低域を切るのは特に大事です。ベースやキックの低い音がディレイで返ると、小節をまたいで濁ります。ボーカルに送るときも、200Hzより下は切ります。逆に、戻りを明るくしたいときは、ローパスを6〜8kHzまで上げますが、サ行の子音が繰り返されて耳に付くことがあります。そのときは、ディレイの前にディエッサーを置くか、ローパスを下げます。</p>
+
+<h4 id="sec-5">歌詞を守る — ダッキングとオートメーション</h4>
+<p>歌っている間は、ディレイを下げる方法があります。ダッキングです。ボーカルをトリガーにして、歌っている間だけディレイのリターンを2〜4dB下げます。フレーズの切れ目で、繰り返しがすっと戻ってきます。</p>
+<p>もっと単純なのは、最後の一音だけに掛ける方法です。フレーズの終わりや、息継ぎの場所でセンドを上げ、歌い出しで下げます。歌詞の邪魔をせずに、余韻だけを残せます。オートメーションを書くのが面倒なら、最初からフィードバックを下げて、短く切れるようにするのも手です。</p>
+
+<h4 id="sec-6">奥行きと厚みの役割分担 — 短いディレイと長いディレイ</h4>
+<p>ディレイの時間によって、聴こえ方は変わります。30〜60ミリ秒の短いディレイは、元の音とほぼ重なって聞こえ、声に厚みを足します。ダブリングの代わりに使える長さです。ただし、同じ音をコピーするだけでは厚みは出ないので、左右に少しずつ時間を変えて、片側を20〜40ミリ秒遅らせます。</p>
+<p>250〜500ミリ秒の長いディレイは、繰り返しがはっきり分かり、奥行きを作ります。壁に当たって返ってくる音のように使います。リバーブが「部屋の広さ」を作るのに対して、ディレイは「壁の距離」を作る道具です。</p>
+<p>両方を使うときは、順番を決めます。まずディレイで繰り返しを作り、その先にリバーブを足すと、繰り返しが部屋の中で広がって聞こえます。リバーブのあとにディレイを足すと、残響そのものが繰り返され、音が濁りやすくなります。ボーカルでは、ディレイのリターンをリバーブに送る形が扱いやすいです。</p>
+<p>第13回で扱ったプリディレイも、ここで効きます。リバーブの立ち上がりを20〜40ミリ秒ほど遅らせると、ディレイの1回目とリバーブの頭が同時に来なくなり、音の頭が濁りにくくなります。ディレイの1回目が戻るタイミングと、リバーブの立ち上がりを、時間軸の上で一度並べてみます。</p>
+
+<h4 id="sec-7">ボーカル以外にも — スネア、ギター、シンセ</h4>
+<p>ディレイは、ボーカルだけの道具ではありません。スネアに16分音符のディレイを薄く返すと、サビの広がりが出ます。ギターに20〜40ミリ秒の短いディレイを左右に分けて返すと、ダブリングの代わりに厚みが出ます。シンセやパッドには、付点8分のディレイを40〜50%のフィードバックで長く残します。</p>
+<p>どれも、リターンの帯域を絞り、低域を切ることが共通します。ドラムやベースにディレイを送ると、リズムが濁りやすくなります。送るのは、中域から高域が中心の音に絞ります。</p>
+
+<h4 id="sec-8">AI生成ボーカルと分離ステムの場合</h4>
+<p>AI生成のボーカルは、最初から残響が入っていることがあります。そのままディレイを足すと、残響が二重になり、声が遠くなります。まずドライに近い状態を確かめ、すでに残響がある素材には、ディレイの量を減らすか、残響の少ない部分だけに送ります。高域に金属的な響きがある素材は、戻りを暗くすると目立ちにくくなります。</p>
+<p>分離ステムは、伴奏の残りや、位相の乱れが混じりやすい素材です。ディレイを送る前に、モノラルで確かめます。左右に返したディレイが位相の関係で打ち消されるなら、モノラル再生では広がりも一緒に消えます。センターの歌詞とはぶつかりませんが、広がりを残したいときは、返す量や左右の時間差を調整します。元の無加工のダウンロードは、必ず別の名前で残します。生成直後のファイルと、加工後のファイルのどちらを配信に使ったかをメモしておくと、配信会社の審査で制作の記録を求められたときに説明が楽になります。</p>
+
+<h4 id="sec-9">進める順番 — 5つのステップ</h4>
+<p>1つ目は、テンポを確認すること。曲の速さからディレイタイムを決め、付点8分や8分など、音符の単位で合わせます。</p>
+<p>2つ目は、フィードバックを決めること。1〜3回で切れる程度（20〜35%）から始めます。</p>
+<p>3つ目は、ミックスの量を決めること。センドで10〜20%から送り、元の声はドライのまま残します。</p>
+<p>4つ目は、戻りの帯域を絞ること。ハイパスを200〜400Hz、ローパスを3〜5kHzにし、必要ならダッキングで歌っている間だけ下げます。</p>
+<p>5つ目は、モノラルと小さな音量で通して聴くこと。歌詞が二重に聞こえないか、バイパスと比べて声が前に出ているかを確かめ、強すぎれば量を下げます。</p>
+
+<h4 id="sec-10">現場で使う3つのチェック</h4>
+<ul class="check">
+  <li>ディレイタイムを曲のテンポに合わせ、フィードバックを1〜3回で切れる程度に決めたか</li>
+  <li>戻りをハイパス・ローパス・ダッキングで整え、歌詞が二重に聞こえないようにしたか</li>
+  <li>モノラルと小さな音量で通して聴き、リバーブとの役割分担と、短い・長いディレイの使い分けを確かめたか</li>
+</ul>
+<p>ディレイは、足すほど豊かに聞こえる道具ではありません。歌詞が前に出ていて、その奥に壁がある。そのくらいがちょうどよく聞こえます。繰り返しの数を決めるのではなく、最後に残る言葉が伝わるかどうかで決めます。</p>
+<div class="mag-cta">次回（第30回）は「オートメーションの書き方 — 曲の流れを数字で残す」をお届けします。</div>
+<div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ディレイ、フィードバック、テンポ同期、リターンEQ、ダッキングについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-29-delay-depth-thickness/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す&url=https://audioguys.jp/articles/column-29-delay-depth-thickness/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-28-harmony-doubling-vocal-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第28回 ハモリとダブリング — 主旋律を消さずに厚みを足す</span></a></li>
+                <li><a href="/articles/column-27-pitch-timing-correction/"><span class="r-cat">音響コラム</span><span class="r-title">第27回 ピッチとタイミングの補正 — 直す前に残す線を決める</span></a></li>
+                <li><a href="/articles/column-26-take-selection-comping/"><span class="r-cat">音響コラム</span><span class="r-title">第26回 テイクの選び方とコンピング — 残す部分を先に決める</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">ディレイの3つのつまみ — タイム、フィードバック、ミックス</a></li>
+            <li><a href="#sec-2">フィードバック — 1〜3回で切れるくらいに</a></li>
+            <li><a href="#sec-3">ミックスとセンド — ドライは残す</a></li>
+            <li><a href="#sec-4">戻りの帯域を絞る — ハイパスとローパス</a></li>
+            <li><a href="#sec-5">歌詞を守る — ダッキングとオートメーション</a></li>
+            <li><a href="#sec-6">奥行きと厚みの役割分担 — 短いディレイと長いディレイ</a></li>
+            <li><a href="#sec-7">ボーカル以外にも — スネア、ギター、シンセ</a></li>
+            <li><a href="#sec-8">AI生成ボーカルと分離ステムの場合</a></li>
+            <li><a href="#sec-9">進める順番 — 5つのステップ</a></li>
+            <li><a href="#sec-10">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-28-harmony-doubling-vocal-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第28回 ハモリとダブリング — 主旋律を消さずに厚みを足す</span></a></li>
+              <li><a href="/articles/column-27-pitch-timing-correction/"><span class="r-cat">音響コラム</span><span class="r-title">第27回 ピッチとタイミングの補正 — 直す前に残す線を決める</span></a></li>
+              <li><a href="/articles/column-26-take-selection-comping/"><span class="r-cat">音響コラム</span><span class="r-title">第26回 テイクの選び方とコンピング — 残す部分を先に決める</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
