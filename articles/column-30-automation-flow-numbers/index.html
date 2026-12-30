@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第30回 オートメーションの書き方 — 曲の流れを数字で残す | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第30回。オートメーションで動かす音量・センド・フィルター・パンをフレーズの切れ目に置き、曲の流れを数字として残す書き方と、セッションとWAVに日付を付ける手順を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-30-automation-flow-numbers/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-30-automation-flow-numbers/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-30-automation-flow-numbers/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-30-automation-flow-numbers/" />
+  <meta property="og:title" content="第30回 オートメーションの書き方 — 曲の流れを数字で残す | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第30回。オートメーションで動かす音量・センド・フィルター・パンをフレーズの切れ目に置き、曲の流れを数字として残す書き方と、セッションとWAVに日付を付ける手順を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-30-automation-flow-numbers.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第30回 オートメーションの書き方 — 曲の流れを数字で残す | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第30回 オートメーションの書き方 — 曲の流れを数字で残す | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第30回。オートメーションで動かす音量・センド・フィルター・パンをフレーズの切れ目に置き、曲の流れを数字として残す書き方と、セッションとWAVに日付を付ける手順を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-30-automation-flow-numbers.png" />
+  <meta property="article:published_time" content="2026-12-31" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-30-automation-flow-numbers/#article",
+        "headline": "第30回 オートメーションの書き方 — 曲の流れを数字で残す",
+        "description": "『バランス・エンジニアの手帖』第30回。オートメーションで動かす音量・センド・フィルター・パンをフレーズの切れ目に置き、曲の流れを数字として残す書き方と、セッションとWAVに日付を付ける手順を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-30-automation-flow-numbers.png"],
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-30-automation-flow-numbers/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第30回 オートメーションの書き方 — 曲の流れを数字で残す", "item": "https://audioguys.jp/articles/column-30-automation-flow-numbers/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第30回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第30回</span>
+          <h1>第30回 オートメーションの書き方 — 曲の流れを数字で残す</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全10項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">オートメーションで決める3つのこと</a></li>
+            <li><a href="#sec-2">音量 — フレーズの切れ目で、1〜3dB</a></li>
+            <li><a href="#sec-3">センド — 歌っている間は引く</a></li>
+            <li><a href="#sec-4">オートメーションを書かない場所</a></li>
+            <li><a href="#sec-5">フィルター — 場面の切り替えを1〜2小節で</a></li>
+            <li><a href="#sec-6">パンとプラグインのパラメータ</a></li>
+            <li><a href="#sec-7">数字で残す — ポイントとバージョン</a></li>
+            <li><a href="#sec-8">AI生成ボーカルと分離ステムの場合</a></li>
+            <li><a href="#sec-9">進める順番 — 5つのステップ</a></li>
+            <li><a href="#sec-10">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="オートメーションの書き方。左は動かすもの（ボーカルの音量、リバーブ・ディレイのセンド、フィルター、パン・プラグイン）と目安のパネル、右はAメロとサビで音量が1.5dB上がるオートメーションの模式図。下段にフレーズの切れ目にポイントを置き、20〜50msで動かす注意をまとめた図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">オートメーションの書き方 — 曲の流れを数字で残す</text>
+
+      <rect x="40" y="32" width="300" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">① 動かすもの — まず2本に絞る</text>
+
+      <rect x="52" y="56" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="71" font-size="8" font-weight="700" fill="#2F5D50">音量（ボーカル）</text>
+      <text x="318" y="71" font-size="7.5" fill="#68746E" text-anchor="end">フレーズの切れ目で1〜3dB</text>
+
+      <rect x="52" y="80" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="95" font-size="8" font-weight="700" fill="#2F5D50">センド（リバーブ・ディレイ）</text>
+      <text x="318" y="95" font-size="7.5" fill="#68746E" text-anchor="end">歌っている間は引く（5〜15%）</text>
+
+      <rect x="52" y="104" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="119" font-size="8" font-weight="700" fill="#2F5D50">フィルター</text>
+      <text x="318" y="119" font-size="7.5" fill="#68746E" text-anchor="end">1〜2小節かけてゆっくり動かす</text>
+
+      <rect x="52" y="128" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="143" font-size="8" font-weight="700" fill="#2F5D50">パン・プラグイン</text>
+      <text x="318" y="143" font-size="7.5" fill="#68746E" text-anchor="end">±5〜10%・動かすのは2〜3か所</text>
+
+      <text x="52" y="163" font-size="7.5" fill="#2F5D50">音量とセンドの2本から。母音の途中で動かさない。</text>
+      <text x="52" y="175" font-size="7.5" fill="#68746E">移動は20〜50ms。0.5dB刻みで十分。</text>
+
+      <rect x="352" y="32" width="328" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="364" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">② 音量のオートメーション — フレーズの切れ目にポイント</text>
+
+      <line x1="372" y1="100" x2="668" y2="100" stroke="#DCE5DE" stroke-width="1" stroke-dasharray="3 2"/>
+      <line x1="446" y1="64" x2="446" y2="128" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="520" y1="64" x2="520" y2="128" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="594" y1="64" x2="594" y2="128" stroke="#DCE5DE" stroke-width="1"/>
+
+      <polyline points="378,116 446,116 450,100 520,100 524,116 594,116 598,100 664,100" fill="none" stroke="#2F5D50" stroke-width="1.8"/>
+      <circle cx="409" cy="116" r="2.8" fill="#C3A46B"/>
+      <circle cx="448" cy="108" r="2.2" fill="#C3A46B"/>
+      <circle cx="483" cy="100" r="2.8" fill="#C3A46B"/>
+      <circle cx="521" cy="108" r="2.2" fill="#C3A46B"/>
+      <circle cx="557" cy="116" r="2.8" fill="#C3A46B"/>
+      <circle cx="596" cy="108" r="2.2" fill="#C3A46B"/>
+      <circle cx="631" cy="100" r="2.8" fill="#C3A46B"/>
+
+      <text x="409" y="109" font-size="7" fill="#68746E" text-anchor="middle">0dB</text>
+      <text x="478" y="92" font-size="7" font-weight="700" fill="#2F5D50" text-anchor="middle">サビ +1.5dB</text>
+      <text x="557" y="109" font-size="7" fill="#68746E" text-anchor="middle">0dB</text>
+      <text x="631" y="92" font-size="7" font-weight="700" fill="#2F5D50" text-anchor="middle">サビ +1.5dB</text>
+
+      <text x="409" y="139" font-size="7" fill="#68746E" text-anchor="middle">Aメロ</text>
+      <text x="483" y="139" font-size="7" fill="#68746E" text-anchor="middle">サビ</text>
+      <text x="557" y="139" font-size="7" fill="#68746E" text-anchor="middle">Aメロ</text>
+      <text x="631" y="139" font-size="7" fill="#68746E" text-anchor="middle">サビ</text>
+      <text x="376" y="151" font-size="7" fill="#68746E">小節の番号で位置を確認</text>
+      <text x="364" y="163" font-size="7.5" fill="#68746E">ポイントは息つぎの前と、次の歌い出しの直前に置く。</text>
+      <text x="364" y="175" font-size="7.5" fill="#2F5D50">曲全体を上げ下げしすぎると、マスタリングで押し戻される。</text>
+
+      <text x="40" y="200" font-size="8.5" fill="#2F5D50">③ フレーズの切れ目に置き、移動は20〜50ms。音量は1〜3dB、センドは5〜15%（リバーブ）・10〜20%（ディレイ）。</text>
+      <text x="40" y="216" font-size="8" fill="#68746E">フィルターは1〜2小節かけて、パンは±5〜10%。プラグインは2〜3か所に絞る。</text>
+      <text x="40" y="232" font-size="8" fill="#68746E">オートメーション付きのセッションと、レンダリングしたWAVの両方に、バージョン名と日付、変更点のメモを残す（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="オートメーションの書き方。左は動かすもの4つと目安のパネル、右はAメロからサビで音量が上がるオートメーションの模式図。下段にフレーズの切れ目に置く注意をまとめた図" font-family="'Noto Sans JP', sans-serif">
+      <text x="14" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">オートメーションの書き方 — 曲の流れを数字で残す</text>
+      <text x="14" y="29" font-size="8" fill="#7E6C4F">フレーズの切れ目にポイントを置き、数字で残す</text>
+
+      <rect x="12" y="38" width="150" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="18" y="50" font-size="7.5" font-weight="700" fill="#2F5D50">① 動かすもの（まず2本）</text>
+      <rect x="18" y="55" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="66" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">音量：フレーズごとに1〜3dB</text>
+      <rect x="18" y="73" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="84" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">センド：歌っている間は引く</text>
+      <rect x="18" y="91" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="102" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">フィルター：1〜2小節で動かす</text>
+      <rect x="18" y="109" width="138" height="16" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="87" y="120" font-size="6.2" font-weight="700" fill="#2F5D50" text-anchor="middle">プラグイン：2〜3か所に絞る</text>
+      <text x="18" y="138" font-size="6.4" fill="#68746E">母音の途中で動かさない</text>
+      <text x="18" y="151" font-size="6.4" fill="#2F5D50">パンは±5〜10%、0.5dB刻み</text>
+
+      <rect x="170" y="38" width="158" height="122" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="178" y="50" font-size="7.5" font-weight="700" fill="#2F5D50">② 音量のオートメーション</text>
+
+      <line x1="250" y1="62" x2="250" y2="110" stroke="#DCE5DE" stroke-width="0.9"/>
+      <polyline points="178,100 250,100 254,80 318,80" fill="none" stroke="#2F5D50" stroke-width="1.5"/>
+      <circle cx="214" cy="100" r="2.2" fill="#C3A46B"/>
+      <circle cx="286" cy="80" r="2.2" fill="#C3A46B"/>
+      <text x="214" y="93" font-size="6" fill="#68746E" text-anchor="middle">Aメロ 0dB</text>
+      <text x="286" y="73" font-size="6" font-weight="700" fill="#2F5D50" text-anchor="middle">サビ +1.5dB</text>
+
+      <text x="178" y="122" font-size="6.4" fill="#68746E">切れ目にポイント、移動は20〜50ms</text>
+      <text x="178" y="134" font-size="6.4" fill="#68746E">サビ+1〜2dB、Aメロ−1〜2dB</text>
+      <text x="178" y="146" font-size="6.4" fill="#68746E">センドは歌っている間引く（5〜15%）</text>
+
+      <text x="14" y="172" font-size="7.2" fill="#2F5D50">フレーズの切れ目に置き、母音の途中で動かさない。</text>
+      <text x="14" y="184" font-size="7.2" fill="#68746E">セッションとWAVにバージョン名・日付・変更点を残す（模式図）。</text>
+    </svg><figcaption>図30　左は動かすもの（ボーカルの音量、リバーブ・ディレイのセンド、フィルター、パン・プラグイン）と目安のパネル。右はAメロとサビで音量が1.5dB上がるオートメーションの模式図で、フレーズの切れ目にポイントを置き、移動は20〜50ms、音量は1〜3dBを示す。下段にセッションとWAVの両方にバージョン名と日付を残す注意をまとめる。</figcaption></figure>
+          <div class="modal-body article-body">
+
+<p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+
+<p>前回は、ディレイの戻りを歌っている間だけ下げるダッキングの話をしました。あの下げ幅も、時間に沿って動く値です。こうした動きを、つまみを手で回す代わりに、曲の小節の上にポイントとして置くのがオートメーションです。</p>
+<p>オートメーションを使うと、曲の流れが数字として残ります。セッションを閉じて次の日に開いても、同じミックスを同じところから聴けます。今回は、何を動かし、どこにポイントを置き、どう記録するかを整理します。</p>
+
+<h4 id="sec-1">オートメーションで決める3つのこと</h4>
+<p>オートメーションで決めるのは、大きく3つです。1つ目は何を動かすか。2つ目はどこで動かすか。3つ目はどれくらい動かすかです。</p>
+<p>何を動かすかは、ボーカルの音量、リバーブやディレイのセンド、フィルター、パン、プラグインのパラメータなど、思いつくだけあります。ただし、すべてを動かすと、どこで何をしたのか自分でも分からなくなります。最初は動かすものを2つに絞ります。ボーカルの音量と、リバーブ／ディレイのセンドです。慣れてから、フィルターとパン、最後にプラグインのパラメータを加えます。</p>
+
+<h4 id="sec-2">音量 — フレーズの切れ目で、1〜3dB</h4>
+<p>ボーカルの音量のオートメーションは、いちばんよく使うものです。歌詞が聞き取りにくい行を、1〜3dB上げます。大きくても4〜5dBにします。サビを+1〜2dB、Aメロを−1〜2dBにするのも、やりやすい動きです。ただし、曲全体の音量を上げ下げしすぎると、マスタリングで結局押し戻されます。前後の行と比べて「この行だけ少し小さい、大きい」と感じたときに、その差だけを直します。</p>
+<p>ポイントを置く場所は、フレーズの切れ目です。母音の途中でレベルが動くと、声が揺れて聞こえます。息つぎの前と、次の歌い出しの直前にポイントを置き、移動は20〜50msの短い時間で済ませます。歌い出しが息と一緒に上がる場合は、音の頭ではなく少し前から動かします。</p>
+<p>基準は、1行ごとに止めて聴くことです。伴奏と比べて小さいのか、前の行と比べて小さいのかを確かめてから、値を決めます。数字は0.5dB刻みで十分です。0.5dBを2か所動かすより、1dBを1か所動かすほうが、ミックスは素直に変わります。</p>
+
+<h4 id="sec-3">センド — 歌っている間は引く</h4>
+<p>第13回のリバーブと第29回のディレイで扱った、歌っている間に戻りを下げる動きも、オートメーションで書けます。センドを送る側で書くなら、歌っている間はセンドを下げておき、フレーズの終わりに戻します。</p>
+<p>いちばん単純なのは、フレーズの最後の1音だけを持ち上げる書き方です。最後の言葉や、息つぎの場所でセンドを上げ、次の歌い出しの前に戻します。上げる幅は、リバーブで5〜15%、ディレイで10〜20%ほどが目安の範囲です。長く上げすぎると、前のフレーズの残響が次の歌詞に重なります。</p>
+<p>ダッキングのプラグインで代わりに書ける場所は、そちらに任せます。手で書くのは、ダッキングが拾いすぎる場所だけに絞ります。息が多い歌手、間が長いバラード、語尾が上がるフレーズなど、機械の判断が合わないところです。</p>
+
+<h4 id="sec-4">オートメーションを書かない場所</h4>
+<p>すべての違和感をオートメーションで直すと、ポイントが増えすぎて、あとで何が原因だったか分からなくなります。まずテイクを選び直す（第26回）、音程とタイミングを直す（第27回）、EQとコンプレッサーで整える。それでも残った「行ごとの差」だけをオートメーションにします。1曲で動かす場所は、5〜10か所ほどに収まる形が扱いやすいです。</p>
+<p>編集で直せることは、編集で直します。行ごとの音量差は、クリップのゲイン（クリップゲイン）で直すと、ポイントを打たずに済みます。オートメーションは、区間の中で滑らかに動かしたいときや、センドやプラグインの値を動かすときに使います。</p>
+
+<h4 id="sec-5">フィルター — 場面の切り替えを1〜2小節で</h4>
+<p>フィルターのオートメーションは、場面を切り替えるときに使います。イントロでこもった音から開く、ブレイクの前にこもらせる、サビの頭で戻す。こうした動きは、ハイパスかローパスのカットオフの周波数を動かします。</p>
+<p>動かす速さは、1〜2小節かけてゆっくりにします。数拍で大きく動かすと「シュワッ」という音が耳に付き、曲の流れから浮きます。切る場所と開く場所を、小節の頭にそろえると自然に聞こえます。</p>
+<p>動かすのはカットオフだけで、Q（共鳴）は動かしません。Qを上げたままスイープすると、特定の音域だけが急に膨らみます。EQのオートメーションなら、周波数は変えず、ゲインを1〜2dBだけ動かします。</p>
+
+<h4 id="sec-6">パンとプラグインのパラメータ</h4>
+<p>パンのオートメーションは、左右に大きく振るというより、センターからの距離を少し動かすものと考えます。±5〜10%の範囲で、セクションを追ってゆっくり動かします。サビの頭で急に左右へ広げると、聴いている人はその瞬間に気が付きます。</p>
+<p>プラグインのパラメータを動かすのは、2〜3か所に絞ります。たとえば、ディエッサーのスレッショルドをサビだけ1〜2dB下げる、コンプレッサーのスレッショルドを間奏で上げる、テープのドライブをサビの頭で少し足す、などです。動かす前に、いったん手で回して、良い向きと量を確かめます。オートメーションは、手で回した動きを記録する道具として使うと迷いません。</p>
+
+<h4 id="sec-7">数字で残す — ポイントとバージョン</h4>
+<p>オートメーションのよさは、曲の流れが数字として残ることです。あとで見返したときに、どこで何をしたかが分かる形にしておきます。</p>
+<p>ポイントの位置は、小節番号で確認します。テンポと拍子を確かめ、曲のどこが何小節目かを確認してから置きます。時刻だけでなく小節番号で覚えると、テンポを変えたときに探しやすくなります。</p>
+<p>セッションの名前には、バージョン番号と日付を入れます（例：mix_v3_20261231）。変更点は1行でメモに残します。「サビ頭、ボーカル+1.5dB」「2番のディレイを−3%」などです。あとから読んで分かる言葉で書きます。</p>
+<p>書くときのモードは、まずReadで再生し、書く場所だけTouchで上書きします。曲を通してつまみを動かし続けると、関係のない場所にもポイントが増えます。区間を決めて、そこだけを書きます。</p>
+<p>受け渡しには2つとも残します。オートメーションを反映してレンダリングしたWAVは、配信とマスタリングに使います。オートメーション付きのセッションは、あとで直すときに使います。プラグインのバージョンが変わると、オートメーションの値が同じ音にならないことがあるので、レンダリングしたWAVを正として扱います。</p>
+
+<h4 id="sec-8">AI生成ボーカルと分離ステムの場合</h4>
+<p>AI生成のボーカルは、音量が均一で、フレーズごとの強弱が乏しいことがあります。そのままミックスすると、どの行も同じ大きさで並び、歌詞が耳に入ってきません。音量のオートメーションで1〜2dBの抑揚を足すと、自然になります。AIボーカルはテイクを選び直せないので、オートメーションが「テイクの代わり」になります。</p>
+<p>分離ステムは、伴奏の残りが混じっていることがあります。歌っていない部分でセンドを上げすぎると、伴奏の残りまで残響をまとって浮きます。逆に、息つぎの音量を下げすぎると、不自然な無音ができます。息つぎは消さず、1〜2dB下げる程度にします。</p>
+<p>生成したままの無加工ファイルは、必ず別の名前で残します。オートメーションを書いたあとのファイルと、どちらを配信に使ったかをメモしておくと、配信会社の審査で制作の記録を求められたときに説明が楽になります。</p>
+
+<h4 id="sec-9">進める順番 — 5つのステップ</h4>
+<p>1つ目は、曲を最後まで通して聴き、気になるところをメモすること。音量の違和感、残響が多すぎる場所、場面の切り替えを、小節番号つきで書き出します。</p>
+<p>2つ目は、ボーカルの音量。フレーズの切れ目にポイントを置き、1〜3dBで直します。</p>
+<p>3つ目は、リバーブとディレイのセンド。歌っている間は引く、フレーズの終わりだけ残す、という形にします。</p>
+<p>4つ目は、フィルターとパンの大きな動き。1〜2小節かけて、小節の頭に合わせて動かします。</p>
+<p>5つ目は、通して聴くこと。モノラルと小さな音量でも確かめ、バイパスと比べて、オートメーションがないほうが自然なら戻します。</p>
+
+<h4 id="sec-10">現場で使う3つのチェック</h4>
+<ul class="check">
+  <li>動かす場所はフレーズの切れ目で、母音の途中で音量が動いていないか</li>
+  <li>音量の動きは1〜3dBに収まり、曲全体のバランスがマスタリングで押し戻されない範囲か</li>
+  <li>オートメーション付きのセッションと、レンダリングしたWAVの両方に、バージョン名と日付、変更点のメモを付けて保存したか</li>
+</ul>
+<p>オートメーションは、曲を飾るための道具ではありません。歌詞が届き、場面が自然に変わるように、手で回していた動きを覚えておくための道具です。ポイントの数を増やすより、歌詞が聞き取れるかどうかで決めます。</p>
+<div class="mag-cta">次回（第31回）は「ノイズ処理とゲート — 息と空気感を残す」をお届けします。</div>
+<div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。オートメーション、センド、フィルター、ダッキングについての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-30-automation-flow-numbers/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第30回 オートメーションの書き方 — 曲の流れを数字で残す&url=https://audioguys.jp/articles/column-30-automation-flow-numbers/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-29-delay-depth-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す</span></a></li>
+                <li><a href="/articles/column-28-harmony-doubling-vocal-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第28回 ハモリとダブリング — 主旋律を消さずに厚みを足す</span></a></li>
+                <li><a href="/articles/column-27-pitch-timing-correction/"><span class="r-cat">音響コラム</span><span class="r-title">第27回 ピッチとタイミングの補正 — 直す前に残す線を決める</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">オートメーションで決める3つのこと</a></li>
+            <li><a href="#sec-2">音量 — フレーズの切れ目で、1〜3dB</a></li>
+            <li><a href="#sec-3">センド — 歌っている間は引く</a></li>
+            <li><a href="#sec-4">オートメーションを書かない場所</a></li>
+            <li><a href="#sec-5">フィルター — 場面の切り替えを1〜2小節で</a></li>
+            <li><a href="#sec-6">パンとプラグインのパラメータ</a></li>
+            <li><a href="#sec-7">数字で残す — ポイントとバージョン</a></li>
+            <li><a href="#sec-8">AI生成ボーカルと分離ステムの場合</a></li>
+            <li><a href="#sec-9">進める順番 — 5つのステップ</a></li>
+            <li><a href="#sec-10">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-29-delay-depth-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す</span></a></li>
+              <li><a href="/articles/column-28-harmony-doubling-vocal-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第28回 ハモリとダブリング — 主旋律を消さずに厚みを足す</span></a></li>
+              <li><a href="/articles/column-27-pitch-timing-correction/"><span class="r-cat">音響コラム</span><span class="r-title">第27回 ピッチとタイミングの補正 — 直す前に残す線を決める</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>

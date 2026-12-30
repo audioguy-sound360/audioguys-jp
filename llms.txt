@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [「聴かれるか」と「説明できるか」 — AIアーティストが6か月で66%減、韓国実演家851人の50.8%が減収予想、Suno Liner NotesとMetaのステム分離](https://audioguys.jp/articles/ai-artists-listener-drop-korean-performers-liner-notes-stem-fission/) — 2026-12-31 · 著作権・収益
+- [第30回 オートメーションの書き方 — 曲の流れを数字で残す](https://audioguys.jp/articles/column-30-automation-flow-numbers/) — 2026-12-31 · 音響コラム
 - [「AIを聴くかどうか」を、だれが決めるのか — bbno$のAIフィルター請願、Wise Music対Sunoの2027年日程、NexTone・IMPELの帰属技術検証](https://audioguys.jp/articles/bbno-ai-filter-petition-wise-music-suno-nextone-impel/) — 2026-12-30 · 著作権・収益
 - [第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す](https://audioguys.jp/articles/column-29-delay-depth-thickness/) — 2026-12-30 · 音響コラム
 - [公式の名前の下で、AIはどう扱われるか — 故人Coolioの公式チャンネル、イスラエルKanのユーロビジョン2027、聖飢魔Ⅱの全編生成AI MV](https://audioguys.jp/articles/coolio-ai-channel-israel-kan-eurovision-seikima-ai-mv/) — 2026-12-29 · 著作権・収益
