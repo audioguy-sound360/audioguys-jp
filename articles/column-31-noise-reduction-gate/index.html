@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="google-site-verification" content="EeGuLXc4Cuxl7Qyl1s_DZWfX3VeFVj3-WhyyfrcwP2g" />
+  <!-- Google Analytics 4 · audioguys.jp · AUDIOGUY Web Network -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X14PWFDMR8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X14PWFDMR8');</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>第31回 ノイズ処理とゲート — 息と空気感を残す | AUDIOGUYS.JP</title>
+  <meta name="description" content="『バランス・エンジニアの手帖』第31回。ゲートの5つの値（スレッショルド・レンジ・アタック・ホールド・リリース）を弱く短く掛け、息つぎと空気感を残すノイズ処理の順番と手順を整理します。" />
+  <link rel="canonical" href="https://audioguys.jp/articles/column-31-noise-reduction-gate/" />
+  <link rel="alternate" hreflang="ja" href="https://audioguys.jp/articles/column-31-noise-reduction-gate/" />
+  <link rel="alternate" hreflang="x-default" href="https://audioguys.jp/articles/column-31-noise-reduction-gate/" />
+  <link rel="alternate" type="application/rss+xml" title="AUDIOGUYS.JP RSS" href="https://audioguys.jp/rss.xml" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta name="googlebot" content="index,follow" />
+  <meta name="author" content="チェ・ジョンフン（AUDIOGUY INC. / SOUND360）" />
+  <meta name="theme-color" content="#F7F9F7" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AUDIOGUYS.JP" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:url" content="https://audioguys.jp/articles/column-31-noise-reduction-gate/" />
+  <meta property="og:title" content="第31回 ノイズ処理とゲート — 息と空気感を残す | AUDIOGUYS.JP" />
+  <meta property="og:description" content="『バランス・エンジニアの手帖』第31回。ゲートの5つの値（スレッショルド・レンジ・アタック・ホールド・リリース）を弱く短く掛け、息つぎと空気感を残すノイズ処理の順番と手順を整理します。" />
+  <meta property="og:image" content="https://audioguys.jp/assets/og/column-31-noise-reduction-gate.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="第31回 ノイズ処理とゲート — 息と空気感を残す | AUDIOGUYS.JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@audioguy_jp" />
+  <meta name="twitter:title" content="第31回 ノイズ処理とゲート — 息と空気感を残す | AUDIOGUYS.JP" />
+  <meta name="twitter:description" content="『バランス・エンジニアの手帖』第31回。ゲートの5つの値（スレッショルド・レンジ・アタック・ホールド・リリース）を弱く短く掛け、息つぎと空気感を残すノイズ処理の順番と手順を整理します。" />
+  <meta name="twitter:image" content="https://audioguys.jp/assets/og/column-31-noise-reduction-gate.png" />
+  <meta property="article:published_time" content="2027-01-01" />
+  <meta property="article:section" content="音響コラム" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://audioguys.jp/articles/column-31-noise-reduction-gate/#article",
+        "headline": "第31回 ノイズ処理とゲート — 息と空気感を残す",
+        "description": "『バランス・エンジニアの手帖』第31回。ゲートの5つの値（スレッショルド・レンジ・アタック・ホールド・リリース）を弱く短く掛け、息つぎと空気感を残すノイズ処理の順番と手順を整理します。",
+        "image": ["https://audioguys.jp/assets/og/column-31-noise-reduction-gate.png"],
+        "datePublished": "2027-01-01",
+        "dateModified": "2027-01-01",
+        "inLanguage": "ja",
+        "articleSection": "音響コラム",
+        "isAccessibleForFree": true,
+        "author": {"@type":"Person","name":"チェ・ジョンフン","alternateName":"Junghoon Choi","jobTitle":"CEO & Sound Engineer","url":"https://audioguys.jp/"},
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://audioguys.jp/#organization",
+          "name": "AUDIOGUY INC.",
+          "url": "https://audioguys.jp/",
+          "logo": {"@type": "ImageObject", "url": "https://audioguys.jp/assets/og/og-default.png", "width": 1200, "height": 630}
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://audioguys.jp/articles/column-31-noise-reduction-gate/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://audioguys.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "音響コラム", "item": "https://audioguys.jp/#column"},
+          {"@type": "ListItem", "position": 3, "name": "第31回 ノイズ処理とゲート — 息と空気感を残す", "item": "https://audioguys.jp/articles/column-31-noise-reduction-gate/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="/" aria-label="AUDIOGUYS トップへ戻る">
+        <span class="brand-logo">AUDIOGUYS</span>
+        <span class="brand-sub">AI MUSIC &amp; SOUND CREATION MAGAZINE</span>
+      </a>
+      <nav>
+        <a href="/#news">AI Music News</a>
+        <a href="/#sound">Sound &amp; Creation</a>
+        <a href="/#column">音響コラム</a>
+        <a href="/articles/">全記事</a>
+        <a href="/editorial/">編集方針</a>
+        <a href="/#company">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">30日間無料体験</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap article-shell">
+    <nav class="crumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>›</span>
+      <a href="/#column">音響コラム</a><span>›</span>
+      <span aria-current="page">音響コラム · 第31回</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <article class="article-page">
+          <span class="cat" style="color: var(--c2);">音響コラム · 第31回</span>
+          <h1>第31回 ノイズ処理とゲート — 息と空気感を残す</h1>
+          <p class="byline">文 · チェ・ジョンフン（サウンドエンジニア） · 著書『バランス・エンジニアの手帖』より</p>
+          <details class="toc-inline">
+            <summary>目次（全8項目）</summary>
+            <ol class="toc-list">
+            <li><a href="#sec-1">ノイズを4つに分ける</a></li>
+            <li><a href="#sec-2">処理の順番 — 録音、編集、ゲート、ノイズリダクション、EQ</a></li>
+            <li><a href="#sec-3">ゲートの5つの値 — 弱く、短く</a></li>
+            <li><a href="#sec-4">息と空気感を残す</a></li>
+            <li><a href="#sec-5">ノイズリダクション — 3〜6dBから</a></li>
+            <li><a href="#sec-6">AI生成ボーカルと分離ステムの場合</a></li>
+            <li><a href="#sec-7">進める順番 — 5つのステップ</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+            </ol>
+          </details>
+          <figure class="fig"><svg class="only-desktop" viewBox="0 0 720 258" role="img" aria-label="ノイズ処理とゲート。左はノイズの4つの種類（ヒス、ハム、クリック・ポップ、環境音）と対処のパネル、右はゲートの5つの値（スレッショルド、レンジ、アタック、ホールド、リリース）と、フレーズの間の息を残す模式図。下段に処理の順番と、息・空気感を残す注意をまとめた図" font-family="'Noto Sans JP', sans-serif">
+      <text x="40" y="22" font-size="12" font-weight="700" fill="#2F5D50">ノイズ処理とゲート — 息と空気感を残す</text>
+
+      <rect x="40" y="32" width="300" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="52" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">① ノイズの種類と対処 — まず分ける</text>
+
+      <rect x="52" y="56" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="71" font-size="8" font-weight="700" fill="#2F5D50">ヒス（連続するシュー音）</text>
+      <text x="318" y="71" font-size="7.5" fill="#68746E" text-anchor="end">ノイズリダクション3〜6dB</text>
+
+      <rect x="52" y="80" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="95" font-size="8" font-weight="700" fill="#2F5D50">ハム（50/60Hzと倍音）</text>
+      <text x="318" y="95" font-size="7.5" fill="#68746E" text-anchor="end">ノッチEQで狙って落とす</text>
+
+      <rect x="52" y="104" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="119" font-size="8" font-weight="700" fill="#2F5D50">クリック・ポップ（一瞬の雑音）</text>
+      <text x="318" y="119" font-size="7.5" fill="#68746E" text-anchor="end">波形を手で直す</text>
+
+      <rect x="52" y="128" width="276" height="22" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="62" y="143" font-size="8" font-weight="700" fill="#2F5D50">環境音（空調・PCファン）</text>
+      <text x="318" y="143" font-size="7.5" fill="#68746E" text-anchor="end">録音と編集で減らす</text>
+
+      <text x="52" y="163" font-size="7.5" font-weight="700" fill="#2F5D50">順番は 録音 → 編集 → ゲート → ノイズリダクション → EQ。</text>
+      <text x="52" y="175" font-size="7.5" fill="#68746E">センド（リバーブ・ディレイ）はゲートの後から送る。</text>
+
+      <rect x="352" y="32" width="328" height="150" rx="4" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1.2"/>
+      <text x="364" y="49" font-size="9.5" font-weight="700" fill="#2F5D50">② ゲートの5つの値 — 弱く、短く</text>
+
+      <rect x="364" y="54" width="304" height="16" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="372" y="65" font-size="7.8" font-weight="700" fill="#2F5D50">スレッショルド</text>
+      <text x="660" y="65" font-size="7.2" fill="#68746E" text-anchor="end">ノイズの床の少し上に置く</text>
+
+      <rect x="364" y="72" width="304" height="16" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="372" y="83" font-size="7.8" font-weight="700" fill="#2F5D50">レンジ（減衰量）</text>
+      <text x="660" y="83" font-size="7.2" fill="#68746E" text-anchor="end">−10〜−20dB。完全な無音にしない</text>
+
+      <rect x="364" y="90" width="304" height="16" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="372" y="101" font-size="7.8" font-weight="700" fill="#2F5D50">アタック</text>
+      <text x="660" y="101" font-size="7.2" fill="#68746E" text-anchor="end">0.1〜1ms。速すぎると子音が欠ける</text>
+
+      <rect x="364" y="108" width="304" height="16" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="372" y="119" font-size="7.8" font-weight="700" fill="#2F5D50">ホールド</text>
+      <text x="660" y="119" font-size="7.2" fill="#68746E" text-anchor="end">20〜80ms。語尾の余韻を残す</text>
+
+      <rect x="364" y="126" width="304" height="16" rx="3" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="372" y="137" font-size="7.8" font-weight="700" fill="#2F5D50">リリース</text>
+      <text x="660" y="137" font-size="7.2" fill="#68746E" text-anchor="end">50〜200ms。ゆっくり閉じる</text>
+
+      <line x1="364" y1="172" x2="548" y2="172" stroke="#DCE5DE" stroke-width="1"/>
+      <line x1="364" y1="160" x2="548" y2="160" stroke="#C3A46B" stroke-width="1" stroke-dasharray="3 2"/>
+      <polyline points="370,172 380,150 390,156 400,172" fill="none" stroke="#2F5D50" stroke-width="1.6"/>
+      <polyline points="410,172 414,165 418,161 422,165 426,172" fill="none" stroke="#C3A46B" stroke-width="1.6"/>
+      <polyline points="436,172 448,148 460,155 472,172" fill="none" stroke="#2F5D50" stroke-width="1.6"/>
+      <text x="668" y="164" font-size="7" fill="#7E6C4F" text-anchor="end">点線：スレッショルド</text>
+      <text x="668" y="177" font-size="7" fill="#7E6C4F" text-anchor="end">金の山：息（残す）</text>
+
+      <text x="40" y="200" font-size="8.5" font-weight="700" fill="#2F5D50">③ 息つぎは消さず1〜3dB下げる程度。フレーズ間のノイズの床は、曲全体でそろえる。</text>
+      <text x="40" y="216" font-size="8" fill="#68746E">エキスパンダー（1.5:1〜2:1・−3〜−8dB）なら、ゲートより自然に息を残せる。</text>
+      <text x="40" y="232" font-size="8" fill="#68746E">AIボーカルはゲートを弱く、分離ステムはノイズリダクション2〜4dBから。無加工ファイルは別名で残す（模式図）。</text>
+    </svg>
+
+    <svg class="only-mobile" viewBox="0 0 340 190" role="img" aria-label="ノイズ処理とゲート。左はノイズの4つの種類と対処、右はゲートの5つの値のパネル。下段に息と語尾を残し、AIボーカルはノイズ処理を弱くする注意をまとめた図" font-family="'Noto Sans JP', sans-serif">
+      <text x="14" y="16" font-size="9.5" font-weight="700" fill="#2F5D50">ノイズ処理とゲート — 息と空気感を残す</text>
+      <text x="14" y="29" font-size="8" fill="#7E6C4F">ゲートは歌っていない間のノイズを下げる道具</text>
+
+      <rect x="12" y="38" width="160" height="118" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="18" y="50" font-size="7.5" font-weight="700" fill="#2F5D50">① ノイズの種類と対処</text>
+      <rect x="18" y="55" width="148" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="23" y="66" font-size="6.2" font-weight="700" fill="#2F5D50">ヒス → ノイズリダクション3〜6dB</text>
+      <rect x="18" y="74" width="148" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="23" y="85" font-size="6.2" font-weight="700" fill="#2F5D50">ハム → ノッチEQで落とす</text>
+      <rect x="18" y="93" width="148" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="23" y="104" font-size="6.2" font-weight="700" fill="#2F5D50">クリック → 波形を手で直す</text>
+      <rect x="18" y="112" width="148" height="17" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="23" y="123" font-size="6.2" font-weight="700" fill="#2F5D50">環境音 → 録音と編集で減らす</text>
+      <text x="18" y="140" font-size="6.4" fill="#68746E">順番：録音→編集→ゲート→NR→EQ</text>
+      <text x="18" y="151" font-size="6.4" fill="#2F5D50">センドはゲートの後に送る</text>
+
+      <rect x="178" y="38" width="150" height="118" rx="3" fill="#F7F9F7" stroke="#DCE5DE" stroke-width="1"/>
+      <text x="184" y="50" font-size="7.5" font-weight="700" fill="#2F5D50">② ゲートの5つの値</text>
+      <rect x="184" y="55" width="138" height="14" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="189" y="65" font-size="6" font-weight="700" fill="#2F5D50">スレッショルド：床の少し上</text>
+      <rect x="184" y="71" width="138" height="14" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="189" y="81" font-size="6" font-weight="700" fill="#2F5D50">レンジ：−10〜−20dB</text>
+      <rect x="184" y="87" width="138" height="14" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="189" y="97" font-size="6" font-weight="700" fill="#2F5D50">アタック：0.1〜1ms</text>
+      <rect x="184" y="103" width="138" height="14" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="189" y="113" font-size="6" font-weight="700" fill="#2F5D50">ホールド：20〜80ms</text>
+      <rect x="184" y="119" width="138" height="14" rx="2" fill="#EEF3EF" stroke="#DCE5DE" stroke-width="0.8"/>
+      <text x="189" y="129" font-size="6" font-weight="700" fill="#2F5D50">リリース：50〜200ms</text>
+      <text x="184" y="146" font-size="6.4" fill="#2F5D50">息つぎは残し、無音にしない</text>
+
+      <text x="14" y="172" font-size="7.2" font-weight="700" fill="#2F5D50">息は消さず1〜3dB下げる程度。ノイズの床は曲全体でそろえる。</text>
+      <text x="14" y="184" font-size="7.2" fill="#68746E">AIボーカルはゲートを弱く、分離ステムはNR2〜4dBから（模式図）。</text>
+    </svg><figcaption>図31　左はノイズの4つの種類（ヒス、ハム、クリック・ポップ、環境音）と対処のパネル。右はゲートの5つの値（スレッショルド、レンジ、アタック、ホールド、リリース）と、フレーズの間の息を残す模式図。下段に処理の順番と、息・空気感を残す注意をまとめる。</figcaption></figure>
+          <div class="modal-body article-body">
+
+<p class="modal-lead">本コラムは著書『バランス・エンジニアの手帖』の内容を一部抜粋し、いま読める形に再構成したものです。</p>
+<p>前回は、オートメーションで曲の流れを数字として残す話をしました。今回は、ボーカルのトラックに残るノイズをどう下げるか、そのときに息と空気感をどう残すかを整理します。</p>
+<p>先に結論を書くと、ゲートは「歌っていない間」のノイズを下げる道具です。歌っている間に出るノイズは消えません。そして、ノイズをきれいに消すことより、息づかいと部屋の空気が不自然に切れていないことのほうが、聴いたときの印象を大きく左右します。</p>
+
+<h4 id="sec-1">ノイズを4つに分ける</h4>
+<p>ノイズ処理の前に、ノイズの種類を分けます。種類ごとに、効く道具が違います。</p>
+<p>1つ目はヒスです。「シュー」という連続する高い音で、マイクの自己雑音やプリアンプ、長いケーブルから出ます。2つ目はハムで、50Hzまたは60Hzの電源由来の音と、その倍音です。日本は東と西で周波数が違うため、現地の電源に合わせます。3つ目はクリックやポップで、一瞬だけ入る雑音です。ケーブルの接触や、口の動きで起きます。4つ目は環境音です。エアコン、PCのファン、照明、道路の音のように、部屋そのものが鳴らしている音です。</p>
+<p>ヒスはノイズリダクション、ハムはノッチのEQ、クリックは波形を手で直す編集、環境音は録音の時点で減らすのが基本です。ゲートは、このうち息つぎやフレーズの間に残る連続した音を下げる道具で、どれかの代わりにはなりません。</p>
+
+<h4 id="sec-2">処理の順番 — 録音、編集、ゲート、ノイズリダクション、EQ</h4>
+<p>順番は、録音で減らす、編集で切る、ゲート、ノイズリダクション、EQです。この順番を守ると、後ろの処理が呼吸や語尾を削りにくくなります。</p>
+<p>録音の時点で減らせることは多いです。マイクと口の距離を一定にし、PCのファンから離れ、エアコンを止めます。反射の多い部屋では、布や吸音材をマイクの後ろに置くだけでも変わります。録音で入った環境音は、後から消そうとすると声の成分も一緒に削ります。</p>
+<p>編集では、歌っていない部分の不要な音を切り、フレーズの切れ目に短いクロスフェードを入れます。残す息つぎは、消さずに少しだけ下げる程度にします。ゲートとノイズリダクションは、編集で直せなかったものに使います。</p>
+<p>そして、リバーブとディレイのセンドは、ゲートの後から送ります。先に残響をかけてからゲートを掛けると、残響の裾が細切れになり、息つぎのたびに不自然な無音ができます。</p>
+
+<h4 id="sec-3">ゲートの5つの値 — 弱く、短く</h4>
+<p>ゲートには、スレッショルド、レンジ、アタック、ホールド、リリースの5つの値があります。</p>
+<p>スレッショルドは、ゲートが開閉する境目の音量です。ノイズの床の少し上に置きます。息つぎの音量より上にすると、息が切れます。上げるほど静かになりますが、歌い出しや語尾の小さい部分も一緒に消えます。</p>
+<p>レンジは、閉じたときにどれだけ下げるかです。−10〜−20dBから始めます。−60dBで完全な無音にするより、ノイズの床を10〜20dB下げて薄く残すほうが、聴いたときに自然です。完全な無音のあとに声が戻ると、その切り替わりが耳に付きます。</p>
+<p>アタックは、ゲートが開くまでの時間です。0.1〜1msにします。速すぎると子音の頭が欠け、「サ」や「タ」が弱くなります。逆に遅すぎると、歌い出しの息が漏れます。歌い出しの子音を確かめて決めます。</p>
+<p>ホールドは、レベルが下がってもゲートを開いたままにする時間です。20〜80msにします。語尾の余韻が短いと、言葉が途切れて聞こえます。長すぎると、ノイズが漏れる時間が増えます。</p>
+<p>リリースは、ゲートが閉じるまでの時間です。50〜200msで、ゆっくり閉じます。急に閉じると、声の後ろが「プツッ」と切れます。静かなバラードでは長め、テンポの速い曲では短めから始めます。</p>
+<p>ゲートを強く掛けたくなる場所には、エキスパンダーを使う方法もあります。レシオ1.5:1〜2:1、レンジ−3〜−8dBで、小さい音を少し持ち上げ、大きい音はそのままにします。ゲートより自然に聞こえ、息つぎを残しやすくなります。</p>
+
+<h4 id="sec-4">息と空気感を残す</h4>
+<p>息は、声より小さい音です。ゲートを掛けると、いちばん先に消えるのが息です。息つぎは消さず、必要なら1〜3dB下げる程度にします。機材には、ブレスを検知してゲートを開く機能があるものもあります。声と同じくらい息を残したいときは、ブレスを別のトラックに分けてゲートの外に置く方法もあります。</p>
+<p>もう1つ大事なのは、ノイズの床を無音にしないことです。空気感の正体は、声の周りに薄く残る部屋の音です。フレーズの間を無音にすると、声だけが浮いて聞こえます。フレーズ間のノイズの残り方を、曲の最初から最後まで同じくらいにそろえます。ノイズの床が場所で変わると、切り貼りしたように聞こえます。</p>
+<p>曲の書き出しと終わりも同じです。頭とお尻だけを無音にせず、他のフレーズ間と同じ薄さで残すか、短いフェードで抜きます。頭とお尻の無音の長さは、曲の頭出しや曲間のつながり方にも影響します。</p>
+
+<h4 id="sec-5">ノイズリダクション — 3〜6dBから</h4>
+<p>ノイズリダクション（スペクトル減算のタイプ）は、歌っていない部分のノイズを1〜2秒録ってノイズの型を作り、そこから減らします。減らす量は3〜6dBから始め、多くても10dBにします。それ以上下げると、声の高域が削られ、水中のようなこもった音や、金属的な残り方になります。</p>
+<p>ハムはノッチのEQで狙って落とします。60Hzなら60Hz、120Hz、180Hzのように倍音を順に下げます。Qは狭めにして、隣の音を巻き込みません。ハムが小さい場合は、ノッチを増やすより、マイクの位置やケーブルを見直すほうが早いことがあります。</p>
+<p>ディエッサーは、ノイズリダクションの後に置きます。先にノイズを下げると、歯擦音の目立ち方が変わるためです。EQのハイパスは60〜80Hzに置き、マイクの近接効果で膨らんだ低域を整理します。</p>
+
+<h4 id="sec-6">AI生成ボーカルと分離ステムの場合</h4>
+<p>AI生成のボーカルは、ノイズの床がとても低く、息も均一に入っていることがあります。そのままゲートで下げると、息が消えて機械のように平坦になります。ノイズが少ない素材では、ゲートを掛けず、弱いノイズリダクションだけにするか、逆に薄いルームトーンを足して空気感を作ります。</p>
+<p>分離ステムは、フレーズの切れ目や語尾に、分離の残りが「スワッシュ」という息のような音として出ることがあります。ゲートで切ると、不自然な無音や、息だけが浮く場所ができます。分離ステムには、ゲートを弱く（レンジ−10dB程度）、ノイズリダクションは2〜4dBから掛けます。残留ノイズは、ノイズリダクションより、フレーズ間の編集とクロスフェードで整えるほうが自然です。</p>
+<p>元の無加工ファイルは、必ず別の名前で残します。ノイズ処理をしたあと、配信に使ったファイルと一緒に、処理の内容をメモしておきます。配信会社や権利管理団体の審査で制作の記録を求められたときに、説明が楽になります。</p>
+
+<h4 id="sec-7">進める順番 — 5つのステップ</h4>
+<p>1つ目は、ノイズの種類を聴き分けることです。ボーカルのトラックだけを、歌っていない部分から1分ほど流し、ヒス、ハム、クリック、環境音のどれが大きいかを確かめます。</p>
+<p>2つ目は、録音と編集で減らすこと。エアコンを止め、不要な部分を切り、フレーズの切れ目にクロスフェードを入れます。</p>
+<p>3つ目は、ゲートを弱く掛けること。スレッショルドはノイズの床の少し上、レンジは−10〜−20dB、アタック0.1〜1ms、ホールド20〜80ms、リリース50〜200msから始めます。</p>
+<p>4つ目は、ノイズリダクションを3〜6dBだけ掛けること。ハムはノッチ、ディエッサーはその後に置きます。</p>
+<p>5つ目は、通して聴くこと。ヘッドホンと小さな音量、モノラルで確かめ、バイパスと比べます。息が消えている、語尾が切れている、ノイズの床が場所で違う、と感じたら戻します。</p>
+
+<h4 id="sec-8">現場で使う3つのチェック</h4>
+<ul class="check">
+  <li>息つぎを消していないか。フレーズの前後で息が不自然に切れ、語尾が「プツッ」と鳴っていないか</li>
+  <li>フレーズの間を完全な無音にせず、ノイズの床が曲の最初から最後まで同じくらいにそろっているか</li>
+  <li>センド（リバーブ・ディレイ）はゲートの後に送り、ノイズ処理をしたファイルと無加工のオリジナルを別の名前で残したか</li>
+</ul>
+<p>ノイズ処理の目的は、ノイズをなくすことではなく、歌に集中できる状態を作ることです。息と部屋の空気が少し残っているほうが、声は近くに感じられます。数字を上げるより、息つぎの音を聴いて決めます。</p>
+<div class="mag-cta">次回（第32回）は「モノラルで聴く — スマートフォンで崩れないバランスの作り方」をお届けします。</div>
+<div class="sources"><b>出典</b>著書『バランス・エンジニアの手帖』より抜粋・再構成。ゲート、エキスパンダー、ノイズリダクション、ノッチフィルター、ブレス処理についての一般的な実務知見を参照。 <a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">Amazon Kindle（第1巻）</a></div>
+        
+          </div>
+
+          <div class="article-share">
+            <a href="https://b.hatena.ne.jp/entry/panel/https://audioguys.jp/articles/column-31-noise-reduction-gate/" target="_blank" rel="noopener">はてなブックマーク</a>
+            <a href="https://twitter.com/intent/tweet?text=第31回 ノイズ処理とゲート — 息と空気感を残す&url=https://audioguys.jp/articles/column-31-noise-reduction-gate/" target="_blank" rel="noopener">Xで共有 ↗</a>
+            <a href="/articles/">記事アーカイブ</a>
+            <a href="/">トップへ</a>
+          </div>
+        </article>
+
+        <section class="plugin-chips">
+          <p class="chips-label">RELATED TOOLS · AUDIOGUYS PLUGINS</p>
+          <h2>この記事の工程で使うプラグイン</h2>
+          <div class="chips">
+          <a class="chip chip--sm" style="--pc:#9D4F39" href="https://audioguysplugins.com/?lang=jp#p01" target="_blank" rel="noopener"><i></i><span class="no">01</span> Spatial Leveler</a>
+          <a class="chip chip--sm" style="--pc:#5A7564" href="https://audioguysplugins.com/?lang=jp#p04" target="_blank" rel="noopener"><i></i><span class="no">04</span> Mastering Comp Limiter</a>
+          </div>
+          <p class="chips-note">AUDIOGUYS Plugins 6種 — 30日間無料体験。
+            <a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">製品ページを見る ↗</a></p>
+        </section>
+
+        <section class="related">
+          <h2>関連記事</h2>
+          <ul>
+                <li><a href="/articles/column-30-automation-flow-numbers/"><span class="r-cat">音響コラム</span><span class="r-title">第30回 オートメーションの書き方 — 曲の流れを数字で残す</span></a></li>
+                <li><a href="/articles/column-29-delay-depth-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す</span></a></li>
+                <li><a href="/articles/column-28-harmony-doubling-vocal-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第28回 ハモリとダブリング — 主旋律を消さずに厚みを足す</span></a></li>
+          </ul>
+        </section>
+
+        <section class="article-cta">
+          <h2>AUDIOGUYS の制作ツール・サービス</h2>
+          <ul>
+            <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS プラグイン6種 — 30日間無料体験 ↗</a>（Spatial Leveler / Reverb / De-Artifact Mastering / Comp Limiter / Delay / Upmix）</li>
+            <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio — Dolby Atmos ミキシング / マスタリング受託 ↗</a></li>
+            <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">著書『バランス・エンジニアの手帖』全5巻（Amazon Kindle）↗</a></li>
+          </ul>
+        </section>
+
+        <p class="article-back"><a href="/">← AUDIOGUYS.JP トップ（最新記事一覧）へ戻る</a></p>
+      </div>
+
+      <aside class="article-side" aria-label="記事サイドメニュー">
+        <div class="article-side-inner">
+        <nav class="side-card toc" aria-label="目次">
+          <span class="side-card-label">目次 · CONTENTS</span>
+          <ol class="toc-list">
+            <li><a href="#sec-1">ノイズを4つに分ける</a></li>
+            <li><a href="#sec-2">処理の順番 — 録音、編集、ゲート、ノイズリダクション、EQ</a></li>
+            <li><a href="#sec-3">ゲートの5つの値 — 弱く、短く</a></li>
+            <li><a href="#sec-4">息と空気感を残す</a></li>
+            <li><a href="#sec-5">ノイズリダクション — 3〜6dBから</a></li>
+            <li><a href="#sec-6">AI生成ボーカルと分離ステムの場合</a></li>
+            <li><a href="#sec-7">進める順番 — 5つのステップ</a></li>
+            <li><a href="#sec-8">現場で使う3つのチェック</a></li>
+          </ol>
+        </nav>
+
+          <nav class="side-card side-related" aria-label="関連記事">
+            <span class="side-card-label">関連記事 · RELATED</span>
+            <ul class="side-rel-list">
+              <li><a href="/articles/column-30-automation-flow-numbers/"><span class="r-cat">音響コラム</span><span class="r-title">第30回 オートメーションの書き方 — 曲の流れを数字で残す</span></a></li>
+              <li><a href="/articles/column-29-delay-depth-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第29回 ディレイの使い方 — 繰り返しで奥行きと厚みを足す</span></a></li>
+              <li><a href="/articles/column-28-harmony-doubling-vocal-thickness/"><span class="r-cat">音響コラム</span><span class="r-title">第28回 ハモリとダブリング — 主旋律を消さずに厚みを足す</span></a></li>
+            </ul>
+            <a class="side-more" href="/articles/">全記事一覧 →</a>
+          </nav>
+
+          <a class="side-card side-yt" href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">
+            <span class="side-card-label">OFFICIAL YOUTUBE</span>
+            <strong>AUDIOGUYS 公式チャンネル</strong>
+            <span class="yt-handle">@audioguy_jp</span>
+            <p>AI音源のBefore / Afterを同じ音量で聴き比べる実音源検証を配信中。</p>
+            <span class="yt-cta">YouTubeで見る ↗</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="company">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>AUDIOGUY INC. / SOUND360</h4>
+        <p>ソウル（瑞草区・通義洞）を拠点に、東京・日本のパートナーとDolby Atmos制作、自社プラグイン開発、AI音楽レーベル運営を行っています。</p>
+        <p style="margin-top:10px;">代表：チェ・ジョンフン（CEO &amp; Sound Engineer）</p>
+        <p style="margin-top:4px;letter-spacing:.08em;">SEOUL · SINCE 2000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Magazine (AI &amp; Sound)</a></li>
+          <li><a href="/articles/">記事アーカイブ</a></li>
+          <li><a href="/#column">音響コラム（著書連載）</a></li>
+          <li><a href="/editorial/">編集方針・執筆陣</a></li>
+          <li><a href="https://www.amazon.co.jp/dp/B0HSKG2RS7" target="_blank" rel="noopener">バランス・エンジニアの手帖</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Family Sites</h4>
+        <ul class="foot-family">
+          <li><a href="https://audioguys.jp/"><span class="fs-name">audioguys.jp</span> ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener"><span class="fs-name">audioguysplugins.com</span> ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener"><span class="fs-name">sound360studio.com</span> ↗</a></li>
+          <li><a href="https://audioguyrecords.com/" target="_blank" rel="noopener"><span class="fs-name">audioguyrecords.com</span> ↗</a></li>
+          <li><a href="https://audioguy.co.kr/" target="_blank" rel="noopener"><span class="fs-name">audioguy.co.kr</span> ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official / Follow</h4>
+        <ul class="foot-social">
+          <li><a href="https://x.com/audioguy_jp" target="_blank" rel="noopener">X — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.youtube.com/@audioguy_jp" target="_blank" rel="noopener">YouTube — @audioguy_jp ↗</a></li>
+          <li><a href="https://www.threads.com/@audioguyrecords" target="_blank" rel="noopener">Threads — @audioguyrecords ↗</a></li>
+          <li><a href="https://www.instagram.com/audioguyrecords/" target="_blank" rel="noopener">Instagram — @audioguyrecords ↗</a></li>
+          <li><a href="https://audioguysplugins.com/?lang=jp" target="_blank" rel="noopener">AUDIOGUYS Plugins ↗</a></li>
+          <li><a href="https://www.sound360studio.com/" target="_blank" rel="noopener">SOUND360 Studio ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact (日本語対応)</h4>
+        <p>ビジネス・取材・制作のご相談：</p>
+        <p><strong>audioguy@audioguyrecords.com</strong></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© 2026 AUDIOGUY INC. All rights reserved.</div>
+  </footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-card.toc a[href^="#"]'));
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var line = y + 120;
+    var current = -1;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top + y <= line) current = i;
+    }
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+</body>
+</html>

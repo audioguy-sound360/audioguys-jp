@@ -60,6 +60,8 @@ Update cadence: daily (AI music news), weekly (columns)
 ## Articles (individual pages)
 
 <!-- llms:articles:begin -->
+- [線を引く日と、線の外で始める日 — ソウルのBottleMusicが2,606組のAIアーティストで公開β、カリフォルニアAI広告表示法が発効、AIラベル訴訟とKOMCA](https://audioguys.jp/articles/bottlemusic-ai-artists-california-sb1050-ai-label-komca/) — 2027-01-01 · 著作権・収益
+- [第31回 ノイズ処理とゲート — 息と空気感を残す](https://audioguys.jp/articles/column-31-noise-reduction-gate/) — 2027-01-01 · 音響コラム
 - [「聴かれるか」と「説明できるか」 — AIアーティストが6か月で66%減、韓国実演家851人の50.8%が減収予想、Suno Liner NotesとMetaのステム分離](https://audioguys.jp/articles/ai-artists-listener-drop-korean-performers-liner-notes-stem-fission/) — 2026-12-31 · 著作権・収益
 - [第30回 オートメーションの書き方 — 曲の流れを数字で残す](https://audioguys.jp/articles/column-30-automation-flow-numbers/) — 2026-12-31 · 音響コラム
 - [「AIを聴くかどうか」を、だれが決めるのか — bbno$のAIフィルター請願、Wise Music対Sunoの2027年日程、NexTone・IMPELの帰属技術検証](https://audioguys.jp/articles/bbno-ai-filter-petition-wise-music-suno-nextone-impel/) — 2026-12-30 · 著作権・収益
